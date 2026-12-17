@@ -18,14 +18,14 @@
 - **Hooks observados no bytecode da classe:** onCast.
 - **Condições/cancelamento:** lógica base de cast/cancelamento delegada ao framework Iron's Spells (AbstractSpell). Guards específicos no spell: nenhum `checkPreCastConditions` declarado na classe (pode herdar padrão); sem `onClientPreCast` declarado.
 - **Cooldown base:** 80.0s (DefaultConfig.setCooldownSeconds).
-- **Fluxo de execução:** `onCast` cria/aplica efeitos/entidades conforme bytecode; ver seção 3/4. 
+- **Fluxo de execução:** `onCast` cria/aplica efeitos/entidades conforme bytecode; ver seção 3/4.
 
 ## 3) Efeitos, alvos, área e consequências
 - **Entidades/projéteis/objetos criados (nomes de classe detectados):** NENHUMA entidade/projétil óbvio detectado por nome de classe no bytecode (busca nominal; pode haver entidades indiretas) — NÃO VERIFICADO como ausência total.
 - **Efeitos de mob vanilla detectados (MobEffects.*):** nenhum MobEffects.* direto no bytecode da classe do spell (busca nominal na classe).
 - **Efeitos CS detectados (CSPotionEffectRegistry.*):** nenhum CSPotionEffectRegistry.* direto no bytecode da classe do spell (busca nominal na classe).
 - **Teleporte/movimento direto:** não detectado por nome teleportTo/randomTeleport na classe do spell (busca nominal).
-- **Dano/cura/controle:** parâmetros numéricos de dano não foram todos extraídos automaticamente; baseSpellPower/spellPowerPerLevel e métodos getDamage/getSpellPower/getMinPower devem ser lidos no bytecode para fórmula exata. sem método `getDamage` nominal declarado (pode usar base ou entidades). 
+- **Dano/cura/controle:** parâmetros numéricos de dano não foram todos extraídos automaticamente; baseSpellPower/spellPowerPerLevel e métodos getDamage/getSpellPower/getMinPower devem ser lidos no bytecode para fórmula exata. sem método `getDamage` nominal declarado (pode usar base ou entidades).
 - **Alvo/área/colisão:** NÃO VERIFICADO em detalhe fino nesta passada (depende de entidades/projéteis e helpers Cataclysm/Irons). Sem evidência de raio/AOE numérico explícito no construtor além de campos acima.
 
 ## 4) Parâmetros, fórmulas e custos

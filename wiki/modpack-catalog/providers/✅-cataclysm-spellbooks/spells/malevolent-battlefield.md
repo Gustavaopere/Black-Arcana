@@ -25,7 +25,7 @@
 - **Efeitos de mob vanilla detectados (MobEffects.*):** DARKNESS.
 - **Efeitos CS detectados (CSPotionEffectRegistry.*):** nenhum CSPotionEffectRegistry.* direto no bytecode da classe do spell (busca nominal na classe).
 - **Teleporte/movimento direto:** não detectado por nome teleportTo/randomTeleport na classe do spell (busca nominal).
-- **Dano/cura/controle:** parâmetros numéricos de dano não foram todos extraídos automaticamente; baseSpellPower/spellPowerPerLevel e métodos getDamage/getSpellPower/getMinPower devem ser lidos no bytecode para fórmula exata. sem método `getDamage` nominal declarado (pode usar base ou entidades). 
+- **Dano/cura/controle:** parâmetros numéricos de dano não foram todos extraídos automaticamente; baseSpellPower/spellPowerPerLevel e métodos getDamage/getSpellPower/getMinPower devem ser lidos no bytecode para fórmula exata. sem método `getDamage` nominal declarado (pode usar base ou entidades).
 - **Alvo/área/colisão:** NÃO VERIFICADO em detalhe fino nesta passada (depende de entidades/projéteis e helpers Cataclysm/Irons). Sem evidência de raio/AOE numérico explícito no construtor além de campos acima.
 
 ## 4) Parâmetros, fórmulas e custos
