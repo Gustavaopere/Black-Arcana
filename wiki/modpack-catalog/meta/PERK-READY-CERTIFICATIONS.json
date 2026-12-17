@@ -101983,6 +101983,49 @@
       "modlist_declared_version": "1.1.14-1.21",
       "modlist_declared_jar": "cataclysm_spellbooks-1.1.14-1.21.jar"
     },
+    "✅-corail-tombstone/actions/castables/gemstone-of-familiar.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Identidade e versão de Gemstone of Familiar (ItemGemstoneOfFamiliar extends ItemCastableMagic)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Ativação, condições e consumidores de Gemstone of Familiar: uso (80 ticks, BOW), consome ao usar, revive familiar salvo via CommandTBReviveFamiliar.getLastSave() em ItemReceptacleOfFamiliar."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Parâmetros e limites: useDuration=80, useAnimation=BOW, maxStack=1, rarity=UNCOMMON, consumedOnUse=true, config gate allowGemstoneOfFamiliar."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Alvo SELF (jogador que usa); familiar revivido spawnado no mundo e vinculado ao receptáculo no inventário do jogador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Custo: 1 item consumido (shrink 1). Requer familiar salvo pré-existente (arquivo familiar_<uuid>.dat) e config gate allowGemstoneOfFamiliar=true."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Autoridade nativa: Tombstone executa revive; Black Arcana observa contrato estático. Gate de config permite desabilitar registro do item. Sem hooks mutadores certificados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemGemstoneOfFamiliar, ItemCastableMagic, CommandTBReviveFamiliar, ItemReceptacleOfFamiliar."
+        }
+      }
+    },
     "✅-cold-sweat": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-cold-sweat/EXACT-2.4.5-PHYSICAL-ARTIFACT-AUDIT.md",
