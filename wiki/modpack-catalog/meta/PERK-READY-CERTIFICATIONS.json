@@ -102112,6 +102112,49 @@
         }
       }
     },
+    "✅-corail-tombstone/actions/castables/grave-key.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Identidade e versão de Grave Key (ItemGraveKey extends ItemGraveMagic implements ICombineCraft, ISoulConsumer)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Ativação multi-modal: (1) Teleporte ativo via uso (clique direito) de chave encantada → valida localização, cross-dim config, spawn seguro → Helper.teleport + CallbackHandler → teleporta jogador para cova vinculada; (2) Combinação inventory craft (clique direito SECONDARY com outra Grave Key) → cria chave encantada (set ENCHANTED=true), consome ingrediente; (3) InventoryTick passivo (server tick) → se chave não-encantada a ≤207 blocos da cova na mesma dimensão, chance tiered (1/2400 a 1/300 por tick) → teleporte automático + consome 1 chave; (4) Reencantamento na morte → chance base + perk jailer×20% → set ENCHANTED=true; (5) Encantamento via alma (ISoulConsumer.setEnchant) → set ENCHANTED=true, consome 1 alma."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Parâmetros e limites: maxStack=1, fireResistant=false, isFoil=dinâmico (isEnchanted), rarity=UNCOMMON, config gates: allowGraveKey (registro), disableEnchantedGraveKeyRecipe (craft), teleportDim (cross-dim), nerfGhostlyShapeTeleportWithKey (pós-teleporte), chanceEnchantedGraveKey (reencantamento, -1=off), perk jailer bônus ×20%. Distância inventoryTick: √43000≈207 blocos. Chance inventoryTick: dist²<100 → 1/2400; tick par → 1/100; tick ímpar → 1/300. Data components: ENCHANTED, SOULBOUND=true, UNIQUE_IDENTIFIER_NO_SYNC (UUID dono), LOCATION, COOLDOWN_TIME."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Teleporte ativo: posição fixa armazenada no item (Location via data component), CastingType.SIMPLE_TELEPORT. Combinação: dois Grave Key no inventário (slot alvo + cursor). InventoryTick: automático, sem targeting do jogador — verifica proximidade à cova vinculada. Nenhum efeito de área."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Teleporte ativo: 0 itens (chave encantada não consumida). Combinação: 1 Grave Key base consumida → 1 encantada. InventoryTick: 1 Grave Key não-encantada consumida. Reencantamento morte: 0 itens. Encantamento alma: 1 alma (ConsumeResult.success(1)). Cooldown: 0 (getCastingCooldown=0). Restrições: config gates ativos, teleportDim=true para cross-dim, disableEnchantedGraveKeyRecipe=false para craft."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Autoridade nativa: Tombstone gerencia covas (BlockEntityPlayerGrave), teleporte (Helper.teleport), spawn (SpawnHelper), efeitos (EffectHelper.capDuration ghostly_shape), perks (ModPerks.jailer), triggers (teleport_to_grave, combine_in_inventory), pacotes (SMessageCombination). Dois namespaces config (SharedConfigTombstone + ConfigTombstone). Sem hooks mutadores certificados para Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemGraveKey, ItemGraveMagic, Helper, LangKey, SharedConfigTombstone, ConfigTombstone, SpawnHelper, CallbackHandler, ModDataComponents, ModBlocks, ModPerks, ModTriggers, ModEffects, ModSounds, EntityHelper, WorldHelper, InventoryHelper, EffectHelper, ProxyHelper, TimeHelper. Hash da classe ItemGraveKey: 8B02AF0DA2559C97393D9AD276460E172C201EC8BFA45A23A4D558124CE95CA3."
+        }
+      }
+    },
     "✅-cold-sweat": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-cold-sweat/EXACT-2.4.5-PHYSICAL-ARTIFACT-AUDIT.md",
