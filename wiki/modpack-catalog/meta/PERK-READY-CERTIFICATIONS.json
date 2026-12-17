@@ -99110,6 +99110,420 @@
           "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
         }
       }
+    },
+    "✅-companions/magic-books/black-hole.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para Magic Book Black Hole (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/black-hole.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/black-hole.md",
+          "reason": "Cooldown/campos (BLACK_HOLE_COOLDOWN, ATTRACT_RADIUS, ATTRACTION_SPEED) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/black-hole.md",
+          "reason": "AABB 12 blocos, filtro owner-chain, projétil forward; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/black-hole.md",
+          "reason": "Cooldown 160 ticks com redução Mage set 0.15/peça; sem mana explícito no use examinado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/README.md",
+          "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Javap AbstractMagicBook/BlackHoleBook/CompanionsConfig/Entities; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-companions/magic-books/brace.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para Magic Book Brace (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/brace.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/brace.md",
+          "reason": "Cooldown/campos (BRACE_COOLDOWN) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/brace.md",
+          "reason": "Self-buff projetil escudo; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/brace.md",
+          "reason": "Cooldown default com redução Mage set; sem mana explícito no use examinado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/README.md",
+          "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Javap AbstractMagicBook/BraceBook/CompanionsConfig; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-companions/magic-books/fire-mark.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para Magic Book Fire Mark (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/fire-mark.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/fire-mark.md",
+          "reason": "Cooldown/campos (FIRE_MARK_COOLDOWN) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/fire-mark.md",
+          "reason": "Projétil fire mark; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/fire-mark.md",
+          "reason": "Cooldown default com redução Mage set; sem mana explícito no use examinado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/README.md",
+          "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Javap AbstractMagicBook/FireMarkBook/CompanionsConfig; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-companions/magic-books/heal-ring.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para Magic Book Heal Ring (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/heal-ring.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/heal-ring.md",
+          "reason": "Cooldown/campos (HEAL_RING_COOLDOWN) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/heal-ring.md",
+          "reason": "Anel de cura AOE; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/heal-ring.md",
+          "reason": "Cooldown default com redução Mage set; sem mana explícito no use examinado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/README.md",
+          "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Javap AbstractMagicBook/HealRingBook/CompanionsConfig; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-companions/magic-books/ice-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para Magic Book Ice Shard (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-shard.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-shard.md",
+          "reason": "Cooldown/campos (ICE_SHARD_COOLDOWN) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-shard.md",
+          "reason": "Projétil ice shard; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-shard.md",
+          "reason": "Cooldown default com redução Mage set; sem mana explícito no use examinado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/README.md",
+          "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Javap AbstractMagicBook/IceShardBook/CompanionsConfig; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-companions/magic-books/ice-tornado.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para Magic Book Ice Tornado (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-tornado.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-tornado.md",
+          "reason": "Cooldown/campos (ICE_TORNADO_COOLDOWN) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-tornado.md",
+          "reason": "Projétil ice tornado AOE; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-tornado.md",
+          "reason": "Cooldown default com redução Mage set; sem mana explícito no use examinado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/README.md",
+          "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Javap AbstractMagicBook/IceTornadoBook/CompanionsConfig; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-companions/magic-books/magic-ray.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para Magic Book Magic Ray (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/magic-ray.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/magic-ray.md",
+          "reason": "Cooldown/campos (MAGIC_RAY_COOLDOWN) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/magic-ray.md",
+          "reason": "Ray/beam projetil; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/magic-ray.md",
+          "reason": "Cooldown default com redução Mage set; sem mana explícito no use examinado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/README.md",
+          "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Javap AbstractMagicBook/MagicRayBook/CompanionsConfig; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-companions/magic-books/naginata.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para Magic Book Naginata (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/naginata.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/naginata.md",
+          "reason": "Cooldown/campos (NAGINATA_COOLDOWN) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/naginata.md",
+          "reason": "Projétil naginata melee/ranged; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/naginata.md",
+          "reason": "Cooldown default com redução Mage set; sem mana explícito no use examinado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/README.md",
+          "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Javap AbstractMagicBook/NaginataBook/CompanionsConfig; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-companions/magic-books/stone-spikes.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para Magic Book Stone Spikes (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/stone-spikes.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/stone-spikes.md",
+          "reason": "Cooldown/campos (STONE_SPIKES_COOLDOWN) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/stone-spikes.md",
+          "reason": "Projétil stone spikes AOE; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/stone-spikes.md",
+          "reason": "Cooldown default com redução Mage set; sem mana explícito no use examinado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/README.md",
+          "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "reason": "Javap AbstractMagicBook/StoneSpikesBook/CompanionsConfig; hashes; índices regenerados."
+        }
+      }
     }
   },
   "providers": {
@@ -102001,6 +102415,25 @@
       "certified_semantic_roots": 0,
       "modlist_declared_version": "2.4.3.1",
       "modlist_declared_jar": "ColdSweat-2.4.3.1.jar"
+    },
+    "✅-companions": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+      "version": "1.3.9",
+      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
+      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_size_bytes": 7204213,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 9,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Companions 1.3.9 (JAR físico MODS_PATH) — provider de companions/magic books. Inventário exato: 9 Magic Books (Black Hole, Brace, Fire Mark, Heal Ring, Ice Shard, Ice Tornado, Magic Ray, Naginata, Stone Spikes) como subclasses concretas de AbstractMagicBook registradas em CompanionsItems; sem branch condicional de registro. Identidade reancorada do 1.3.4 (source pin GitHub) para JAR físico 1.3.9 SHA-exato. Universo semântico de Magic Books fechado em 9 raízes. NO_MUTATION/fail-closed.",
+      "status": "CATALOGED_STATIC_REVIEW_PENDING",
+      "semantic_root_count": 9,
+      "cataloged_semantic_roots": 9,
+      "certified_semantic_roots": 9,
+      "modlist_declared_version": "1.3.9",
+      "modlist_declared_jar": "companions-neoforge-1.21.1-1.3.9.jar"
     }
   },
   "known_rosters": {

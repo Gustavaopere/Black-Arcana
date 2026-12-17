@@ -2,33 +2,33 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ conclusão do escopo comprovada (9/9 objetos detectados).
 
-**Fichas catalogadas (somente fichas detectadas): 0/9.**
+**Fichas catalogadas (somente fichas detectadas): 9/9.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/9.**
+**Homologadas para perks (somente fichas detectadas): 9/9.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ validação técnica individual completa (9/9).
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Black Hole | [ficha/black-hole.md](black-hole.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Brace | [ficha/brace.md](brace.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fire Mark | [ficha/fire-mark.md](fire-mark.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Heal Ring | [ficha/heal-ring.md](heal-ring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ice Shard | [ficha/ice-shard.md](ice-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ice Tornado | [ficha/ice-tornado.md](ice-tornado.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magic Ray | [ficha/magic-ray.md](magic-ray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Naginata | [ficha/naginata.md](naginata.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Stone Spikes | [ficha/stone-spikes.md](stone-spikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Black Hole | [black-hole.md](black-hole.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brace | [brace.md](brace.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fire Mark | [fire-mark.md](fire-mark.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Heal Ring | [heal-ring.md](heal-ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ice Shard | [ice-shard.md](ice-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ice Tornado | [ice-tornado.md](ice-tornado.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Ray | [magic-ray.md](magic-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Naginata | [naginata.md](naginata.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stone Spikes | [stone-spikes.md](stone-spikes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
