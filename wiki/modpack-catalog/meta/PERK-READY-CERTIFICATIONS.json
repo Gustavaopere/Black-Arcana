@@ -102026,6 +102026,92 @@
         }
       }
     },
+    "✅-corail-tombstone/actions/castables/gemstone-of-guardian.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Identidade e versão de Gemstone of Guardian (ItemGemstoneOfGuardian extends ItemCastableMagic)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Ativação, condições e consumidores de Gemstone of Guardian: uso (clique direito), valida config gate allowGemstoneOfGuardian e proximidade de GraveGuardian via EntityHelper.noGraveGuardianAround, invoca GraveGuardian via Helper.spawnGraveGuardian, consome 1 item (não-Creative)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Parâmetros e limites: maxStack=64, fireResistant, isFoil=true, rarity=UNCOMMON, config gate allowGemstoneOfGuardian, raio exclusão distanceBetweenGraveGuardian (padrão 20 blocos X/Z, 20 fixo Y)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Alvo BLOCK (BlockPos no chão dentro de 5 blocos via EntityHelper.getBlockPosLookingAt). GraveGuardian spawnado no targetPos centralizado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Custo: 1 item consumido (shrink 1, salvo Creative). Requer config gate allowGemstoneOfGuardian=true e nenhum GraveGuardian vivo no raio configurável. Sem cooldown, sem mana/XP."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Autoridade nativa: Tombstone invoca entidade ModEntities.grave_guardian; Black Arcana observa contrato estático. Dois namespaces de config (SharedConfigTombstone + ConfigTombstone). Sem hooks mutadores certificados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemGemstoneOfGuardian, EntityHelper, Helper, LangKey, ModEntities, SharedConfigTombstone, ConfigTombstone. Hash da classe ItemGemstoneOfGuardian: B34A477D8462D3BA473FFDA39B80D36C69CC45E9D2878A6D419A566B043E5F4F."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/gemstone-of-merchant.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Identidade e versão de Gemstone of Merchant (ItemGemstoneOfMerchant extends ItemCastableMagic)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Ativação, condições e consumidores de Gemstone of Merchant: uso (clique direito) em Merchant (Villager ou AbstractMerchant), valida config gate allowGemstoneOfMerchant e condições de elegibilidade (Villager adulto com profissão e nível < 5; AbstractMerchant com nível passível de aumento), aumenta XP para máximo do nível e incrementa nível/carreira, consome 1 item (não-Creative)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Parâmetros e limites: maxStack=64, fireResistant, isFoil=true, rarity=UNCOMMON, config gate allowGemstoneOfMerchant, nível máximo Villager=5, XP por nível via VillagerData.getMaxXpPerLevel."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Alvo ENTIDADE (LivingEntity implementando Merchant, via raycast do jogador). CastingTarget.TARGET_ONLY. Sem área de efeito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Custo: 1 item consumido (shrink 1, salvo Creative). Requer config gate allowGemstoneOfMerchant=true e alvo Merchant elegível. Sem cooldown, sem mana/XP do jogador."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Autoridade nativa: Tombstone muta Villager (via mixin VillagerAccessor.callIncreaseMerchantCareer) e AbstractMerchant (API direta setVillagerXp/increaseLevel). Dois namespaces de config (SharedConfigTombstone + ConfigTombstone). Sem hooks mutadores certificados para Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemGemstoneOfMerchant, AbstractMerchant, VillagerAccessor (mixin), LangKey, SharedConfigTombstone. Hash da classe ItemGemstoneOfMerchant: 9528F23F9EDD36BF621146E17CCB48AD9428E56EE830A8DE950D55F7463E6DBD."
+        }
+      }
+    },
     "✅-cold-sweat": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-cold-sweat/EXACT-2.4.5-PHYSICAL-ARTIFACT-AUDIT.md",

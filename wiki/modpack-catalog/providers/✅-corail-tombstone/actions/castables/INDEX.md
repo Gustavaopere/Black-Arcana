@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 1/12.**
+**Fichas catalogadas (somente fichas detectadas): 3/12.**
 
-**Barra das fichas catalogadas:** `█░░░░░░░░░░░░░░░░░░░ 8.3%`
+**Barra das fichas catalogadas:** `███░░░░░░░░░░░░░░░░ 25.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/12.**
+**Homologadas para perks (somente fichas detectadas): 3/12.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `███░░░░░░░░░░░░░░░░ 25.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -21,8 +21,8 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Gemstone Of Familiar | [ficha/gemstone-of-familiar.md](gemstone-of-familiar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gemstone Of Guardian | [ficha/gemstone-of-guardian.md](gemstone-of-guardian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gemstone Of Merchant | [ficha/gemstone-of-merchant.md](gemstone-of-merchant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gemstone Of Guardian | [ficha/gemstone-of-guardian.md](gemstone-of-guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gemstone Of Merchant | [ficha/gemstone-of-merchant.md](gemstone-of-merchant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Grave Key | [ficha/grave-key.md](grave-key.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Lost Tablet | [ficha/lost-tablet.md](lost-tablet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Scroll | [ficha/magic-scroll.md](magic-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

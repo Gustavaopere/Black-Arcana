@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 1/22.**
+**Fichas catalogadas (somente fichas detectadas): 3/22.**
 
-**Barra das fichas catalogadas:** `█░░░░░░░░░░░░░░░░░░░ 4.5%`
+**Barra das fichas catalogadas:** `███░░░░░░░░░░░░░░░░░░ 13.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/22.**
+**Homologadas para perks (somente fichas detectadas): 3/22.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `███░░░░░░░░░░░░░░░░░░ 13.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -21,8 +21,8 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Gemstone Of Familiar | [actions/castables/gemstone-of-familiar.md](actions/castables/gemstone-of-familiar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gemstone Of Guardian | [actions/castables/gemstone-of-guardian.md](actions/castables/gemstone-of-guardian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gemstone Of Merchant | [actions/castables/gemstone-of-merchant.md](actions/castables/gemstone-of-merchant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gemstone Of Guardian | [actions/castables/gemstone-of-guardian.md](actions/castables/gemstone-of-guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gemstone Of Merchant | [actions/castables/gemstone-of-merchant.md](actions/castables/gemstone-of-merchant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Grave Key | [actions/castables/grave-key.md](actions/castables/grave-key.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Lost Tablet | [actions/castables/lost-tablet.md](actions/castables/lost-tablet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Scroll | [actions/castables/magic-scroll.md](actions/castables/magic-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
