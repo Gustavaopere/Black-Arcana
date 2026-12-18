@@ -116,20 +116,6 @@
       "evidence": "✅-apotheosis/SOURCE-CATALOG-CLOSURE-8.8.0.md",
       "catalog_manifest": "✅-apotheosis/SOURCE-CATALOG-MANIFEST-8.8.0.json",
       "note": "262 static object cards (99 affixes, 1 augmentation, 4 elites, 23 gems, 31 invaders, 30 items, 7 loot, 13 mechanics, 5 rarities, 9 rogue-spawners, 27 tier-augments, 4 trades, 5 world-tiers, 4 worldgen) sealed against source revision e825cd9d (Shadows-of-Fire/Apotheosis 8.8.0); 2110 tracked source files (320 java, 1790 resources) inventoried with SHA-256; 16 excluded cards (6 historical-only affixes/items, 10 twilightforest conditional gems/invaders). Source catalog closure only; hooks/QA NOT_VERIFIED/NOT_TESTED."
-    },
-    {
-      "provider": "✅-dreamless-spells",
-      "state": "PUBLISHER_ARTIFACT_CATALOG_CLOSED",
-      "version": "1.1.9",
-      "artifact_sha1": "d51960bfb8af1aafa5d716ef9a48c3135f36b956",
-      "artifact_sha256": "0BBA022B47C2A2C1FDA896FB3C68E34F23364EF987970E0A29C87EB3B8162F47",
-      "artifact_size_bytes": 443506,
-      "installed_artifact_identity": "CONSISTENT_1_1_9",
-      "physical_qa": "NOT_TESTED",
-      "mutating_hook": "NOT_VERIFIED",
-      "evidence": "✅-dreamless-spells/PUBLISHER-1.1.9-UNIVERSE-CLOSURE.md",
-      "catalog_manifest": "✅-dreamless-spells/PUBLISHER-1.1.9-CATALOG-MANIFEST.json",
-      "note": "5 canonical static object cards (4 spells: Drained, Dullard, Mute/Doorway Effect, Jadeskin + 1 Counterspell Empty School overlay) sealed against the 1.1.9 publisher artifact; 616 archive files (140 classes) inventoried with per-category rollup SHA-256; non-magic support surface (armors, curios, weapons, blocks, worldgen, mob, recipes) excluded from magic-object denominator with evidence. Counterspell overlay FAIL-CLOSED/QA-blocked; Empty Rune survival acquisition NOT_VERIFIED. Publisher artifact closure only; hooks/QA/installed identity NOT_VERIFIED/NOT_TESTED."
     }
   ],
   "next_provider": "✅-apotheotic-creation"
