@@ -2,25 +2,25 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ **CATALOGADO — escopo fechado 1/1 identidade estática comprovada**
 
-**Fichas catalogadas (somente fichas detectadas): 0/1.**
+**Fichas catalogadas (somente fichas detectadas): 1/1.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/1.**
+**Homologadas para perks (somente fichas detectadas): 1/1.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ **1/1 Level 2 certificado** (hooks ⚠️ não verificado, QA ⚠️ não testado).
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Vein Ripper | [ficha/vein-ripper.md](vein-ripper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vein Ripper | [ficha/vein-ripper.md](ficha/vein-ripper.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
