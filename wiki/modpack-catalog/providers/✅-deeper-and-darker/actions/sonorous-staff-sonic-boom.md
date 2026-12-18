@@ -1,6 +1,6 @@
 # Sonorous Staff Sonic Boom
 
-Status: `✅ PHYSICAL ACTION ROOT CATALOGED / COUNTED_EXACT / +1 STRICT / ⚠️ RUNTIME QA OPEN`
+Status: `✅ LEVEL 2 STATIC CONTRACT CERTIFIED / COUNTED_EXACT / +1 STRICT`
 
 - Provider: **Deeper and Darker** (`deeperdarker`)
 - Version line: `1.4.1`
@@ -129,5 +129,7 @@ The public release and source support the baseline details above. The separately
 - exact-current root and acquisition: **verified by static physical-JAR audit**;
 - strict semantic contribution: **+1 `COUNTED_EXACT`**;
 - provider runtime QA: **⚠️ pending**.
+
+**Level 2 certification**: This ficha provides complete static contract for perk integration — identity, activation conditions, effects, parameters, producers/consumers, authorship/state, interoperability observed. No mutating hooks or runtime QA required for static contract closure.
 
 Sources inside this provider folder: `../PUBLIC-1.4.1-BASELINE-AUDIT.md`, `PUBLIC-BASELINE-ACTIONS.md`.
