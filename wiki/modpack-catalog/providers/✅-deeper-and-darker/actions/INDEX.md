@@ -2,29 +2,27 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ **CATALOGADO — escopo fechado, 100% provado (Level 2).**
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 3/3.**
+**Fichas catalogadas (somente fichas detectadas): 0/3.**
 
-**Barra das fichas catalogadas:** `████████████████████ — 100% (escopo fechado: 3 identidades mágicas provider-owned comprovadas)`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
-**Limite da prova do catálogo:** Apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider foi verificado por auditoria do source pin exato (commit `f7ba235d078411a1165a8cac184adfe0ccc8cebe`) e artifact equality confirmada (JAR SHA-1 `83f7edd0a8516b2767c2cda7a3b2402f9e290d88`) — **3 identidades mágicas provider-owned (Otherside Portal Activation, Sonorous Staff Sonic Boom, Soul Elytra Boost), zero spells/glyphs/rituals/mana/arcane/summon/soul/ability/teleport/portal/enchant/curse adicionais**. Contagens observadas encerram esse escopo.
+**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/3.**
+**Homologadas para perks (somente fichas detectadas): 0/3.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ — 100% (contrato estático do provider integralmente verificado)`
+**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
-**Limite da homologação:** Os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
+**Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ✅ **HOMOLOGADO COMO 100% — universo integral validado, 3 identidades mágicas provider-owned, escopo Level 2 fechado.**
-
-**Contratos desta subpasta:** ✅ **HOMOLOGADO 100% — 3/3 contratos estáticos certificados individualmente.**
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Otherside Portal Activation | [otherside-portal-activation.md](otherside-portal-activation.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sonorous Staff Sonic Boom | [sonorous-staff-sonic-boom.md](sonorous-staff-sonic-boom.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Soul Elytra Boost | [soul-elytra-boost.md](soul-elytra-boost.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Otherside Portal Activation | [ficha/otherside-portal-activation.md](otherside-portal-activation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Sonorous Staff Sonic Boom | [ficha/sonorous-staff-sonic-boom.md](sonorous-staff-sonic-boom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Soul Elytra Boost | [ficha/soul-elytra-boost.md](soul-elytra-boost.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
