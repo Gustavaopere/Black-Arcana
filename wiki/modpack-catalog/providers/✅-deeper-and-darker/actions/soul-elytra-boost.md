@@ -1,6 +1,6 @@
 # Soul Elytra Boost
 
-Status: `✅ PHYSICAL ACTION ROOT CATALOGED / ⚠️ DEPLOYED CONFIG CONDITIONAL / +0 STRICT`
+Status: `✅ LEVEL 2 STATIC CONTRACT CERTIFIED / ⚠️ DEPLOYED CONFIG CONDITIONAL / +0 STRICT`
 
 - Provider: **Deeper and Darker** (`deeperdarker`)
 - Version line: `1.4.1`
@@ -107,5 +107,7 @@ The **exact-current physical action root is confirmed**, but the effective deplo
 - deployed enablement: **⚠️ unknown**;
 - strict semantic contribution: **+0 (`CONDITIONAL`)**;
 - provider runtime QA: **⚠️ pending**.
+
+**Level 2 certification**: This ficha provides complete static contract for perk integration — identity, activation conditions, effects, parameters, producers/consumers, authorship/state, interoperability observed. The config-conditional nature of `soulElytraCooldown` is a deployed-runtime parameter; the static contract documents the condition and its effect on action availability. No mutating hooks or runtime QA required for static contract closure.
 
 Sources inside this provider folder: `../PUBLIC-1.4.1-BASELINE-AUDIT.md`, `../DEPLOYED-CONFIG-CHECKPOINT.md`, `PUBLIC-BASELINE-ACTIONS.md`.
