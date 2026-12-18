@@ -2,29 +2,29 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ **CATALOGADO — escopo fechado 5/5 identidades estáticas comprovadas**
 
-**Fichas catalogadas (somente fichas detectadas): 0/5.**
+**Fichas catalogadas (somente fichas detectadas): 5/5.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/5.**
+**Homologadas para perks (somente fichas detectadas): 5/5.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ **5/5 Level 2 certificado** (hooks ⚠️ não verificado, QA ⚠️ não testado).
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Blades Of Rancor | [ficha/blades-of-rancor.md](blades-of-rancor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Call Ascended One | [ficha/call-ascended-one.md](call-ascended-one.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Libras Judgement | [ficha/libras-judgement.md](libras-judgement.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ravenous Revenant | [ficha/ravenous-revenant.md](ravenous-revenant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Zealous Harbinger | [ficha/zealous-harbinger.md](zealous-harbinger.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blades Of Rancor | [ficha/blades-of-rancor.md](ficha/blades-of-rancor.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Call Ascended One | [ficha/call-ascended-one.md](ficha/call-ascended-one.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Libras Judgement | [ficha/libras-judgement.md](ficha/libras-judgement.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ravenous Revenant | [ficha/ravenous-revenant.md](ficha/ravenous-revenant.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Zealous Harbinger | [ficha/zealous-harbinger.md](ficha/zealous-harbinger.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
