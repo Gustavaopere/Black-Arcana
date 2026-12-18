@@ -10,7 +10,7 @@ import json
 import unittest
 from pathlib import Path
 
-from check_perk_ready_indexes import inventory as catalog_inventory
+from check_perk_ready_indexes import inventory as catalog_inventory, mod_certified
 
 ROOT = Path(__file__).resolve().parents[2]
 PROVIDER = ROOT / "wiki/modpack-catalog/providers/✅-ars-nouveau"
@@ -19,6 +19,11 @@ SHA1 = "02782d071ee5fab3b5c4b8ced67b7e1748277dfd"
 SOURCE = "baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157"
 FIELDS = {"identity", "behavior", "parameters", "targeting",
           "costs", "integration", "validation"}
+
+def _certified_mod_count(ledger):
+    """Count mods with integral scope certified per generator logic."""
+    _, mods, cards = catalog_inventory()
+    return sum(mod_certified(mod, cards, ledger) for mod in mods)
 CASES = {
     "sunrise": ("ritual_sunrise", "RitualSunrise",
                 ("ClientboundSetTimePacket", "100", "18", "server.overworld")),
@@ -147,7 +152,7 @@ class ArsRitualStaticTests(unittest.TestCase):
         self.assertIn(f"Homologadas para perks (somente fichas detectadas): {ritual_count}/24.", self.index)
         self.assertIn(f"Homologadas para perks (somente fichas detectadas): {ars_count}/138.", self.ars)
         self.assertIn(f"Fichas com contrato técnico estático certificado: {len(objs)}/{len(catalog_inventory()[2])}.", self.top)
-        self.assertIn(f"Mods com escopo integral certificado: {len(self.json['providers'])}/164.", self.top)
+        self.assertIn(f"Mods com escopo integral certificado: {_certified_mod_count(self.json)}/164.", self.top)
         for slug in CASES:
             label = slug.replace("-", " ").title()
             # Same display name may exist in Glyphs/Effects and in Rituals.

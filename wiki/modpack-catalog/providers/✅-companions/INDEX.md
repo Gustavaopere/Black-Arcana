@@ -2,39 +2,39 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/9.**
+**Fichas catalogadas (somente fichas detectadas): 9/9.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
-**Homologadas para perks (somente fichas detectadas): 0/9.**
+**Homologadas para perks (somente fichas detectadas): 9/9.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Black Hole | [magic-books/black-hole.md](magic-books/black-hole.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Brace | [magic-books/brace.md](magic-books/brace.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fire Mark | [magic-books/fire-mark.md](magic-books/fire-mark.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Heal Ring | [magic-books/heal-ring.md](magic-books/heal-ring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ice Shard | [magic-books/ice-shard.md](magic-books/ice-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ice Tornado | [magic-books/ice-tornado.md](magic-books/ice-tornado.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magic Ray | [magic-books/magic-ray.md](magic-books/magic-ray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Naginata | [magic-books/naginata.md](magic-books/naginata.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Stone Spikes | [magic-books/stone-spikes.md](magic-books/stone-spikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Black Hole | [magic-books/black-hole.md](magic-books/black-hole.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brace | [magic-books/brace.md](magic-books/brace.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fire Mark | [magic-books/fire-mark.md](magic-books/fire-mark.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Heal Ring | [magic-books/heal-ring.md](magic-books/heal-ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ice Shard | [magic-books/ice-shard.md](magic-books/ice-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ice Tornado | [magic-books/ice-tornado.md](magic-books/ice-tornado.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Ray | [magic-books/magic-ray.md](magic-books/magic-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Naginata | [magic-books/naginata.md](magic-books/naginata.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stone Spikes | [magic-books/stone-spikes.md](magic-books/stone-spikes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Magic Books | 0/9 (0.0%) | 0 | [Abrir índice](magic-books/INDEX.md) |
+| ✅ | Magic Books | 9/9 (100.0%) | 9 | [Abrir índice](magic-books/INDEX.md) |
 
 ## Critério do ✅
 
