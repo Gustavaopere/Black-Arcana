@@ -2,26 +2,26 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ **CATALOGADO — escopo fechado 2/2 identidades estáticas comprovadas**
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 2/2.**
+**Fichas catalogadas (somente fichas detectadas): 0/2.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 2/2.**
+**Homologadas para perks (somente fichas detectadas): 0/2.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ **2/2 Level 2 certificado** (hooks ⚠️ não verificado, QA ⚠️ não testado).
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Crystalline Carver | [ficha/crystalline-carver.md](ficha/crystalline-carver.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Glacial Edge | [ficha/glacial-edge.md](ficha/glacial-edge.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Crystalline Carver | [ficha/crystalline-carver.md](crystalline-carver.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Glacial Edge | [ficha/glacial-edge.md](glacial-edge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

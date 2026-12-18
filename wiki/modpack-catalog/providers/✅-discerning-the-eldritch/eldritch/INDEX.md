@@ -2,33 +2,33 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ **CATALOGADO — escopo fechado 9/9 identidades estáticas comprovadas**
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 9/9.**
+**Fichas catalogadas (somente fichas detectadas): 0/9.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 9/9.**
+**Homologadas para perks (somente fichas detectadas): 0/9.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ **9/9 Level 2 certificado** (hooks ⚠️ não verificado, QA ⚠️ não testado).
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Abracadabra | [ficha/abracadabra.md](ficha/abracadabra.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Conjure Forsaken Aid | [ficha/conjure-forsaken-aid.md](ficha/conjure-forsaken-aid.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Conjure Gaoler | [ficha/conjure-gaoler.md](ficha/conjure-gaoler.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Esoteric Edge | [ficha/esoteric-edge.md](ficha/esoteric-edge.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Esoteric Strike | [ficha/esoteric-strike.md](ficha/esoteric-strike.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mend Flesh | [ficha/mend-flesh.md](ficha/mend-flesh.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Otherworldly Presence | [ficha/otherworldly-presence.md](ficha/otherworldly-presence.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Rift Walker | [ficha/rift-walker.md](ficha/rift-walker.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Silence | [ficha/silence.md](ficha/silence.md) | ✅ Level 2 certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Abracadabra | [ficha/abracadabra.md](abracadabra.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Conjure Forsaken Aid | [ficha/conjure-forsaken-aid.md](conjure-forsaken-aid.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Conjure Gaoler | [ficha/conjure-gaoler.md](conjure-gaoler.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Esoteric Edge | [ficha/esoteric-edge.md](esoteric-edge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Esoteric Strike | [ficha/esoteric-strike.md](esoteric-strike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mend Flesh | [ficha/mend-flesh.md](mend-flesh.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Otherworldly Presence | [ficha/otherworldly-presence.md](otherworldly-presence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Rift Walker | [ficha/rift-walker.md](rift-walker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Silence | [ficha/silence.md](silence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
