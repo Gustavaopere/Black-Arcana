@@ -4,6 +4,8 @@
 
 **Atualização 29/11/2026: ✅ 5/5 fichas observadas com contrato técnico estático certificado** — quatro spells e o overlay Counterspell, todos no JAR SHA-exato `d51960bfb8af1aafa5d716ef9a48c3135f36b956`; [dossiê de bytecode](EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md). **+0 novas identidades**, `provider_universe_closed=false`. Isso não homologa hook mutador, QA física, config efetiva, Empty Rune, reclassificação real de Counterspell nem universo integral do provider.
 
+**Fechamento de universo 2026-12-18: ✅ `provider_universe_closed=true` (escopo mágico).** [PUBLISHER-1.1.9-UNIVERSE-CLOSURE.md](PUBLISHER-1.1.9-UNIVERSE-CLOSURE.md) fecha o universo mágico canônico em **5/5 objetos independentes** contra o artefato publisher 1.1.9 (SHA-256 `0BBA022B…`, 616 membros / 140 classes) e documenta a exclusão da superfície de suporte não mágica (armaduras, curios, armas, blocos, worldgen, mob, receitas, damage type, upgrade orb, atributos/escola de suporte) por categoria com rollup SHA-256 em [PUBLISHER-1.1.9-CATALOG-MANIFEST.json](PUBLISHER-1.1.9-CATALOG-MANIFEST.json). O overlay Counterspell permanece FAIL-CLOSED / QA-blocked; aquisição survival de `Empty Rune` permanece NÃO VERIFICADO. Sem mutação, sem runtime, sem QA física.
+
 ## Estado canônico
 
 - mod id: `dreamless_spells`
@@ -14,7 +16,7 @@
 - release CurseForge: 2026-04-10
 - source oficial: `stikbug/Neoforge-Dreamless-Spells-N-Spellbooks`
 - source pin release-aligned: `71f7befa81f618d07bfa023c5c82d32fdb10077a`
-- estado: **RELEASE-ALIGNED SOURCE 1.1.9 / REGISTRY 4/4 / CONTRATOS ESTÁTICOS 5/5 OBSERVADOS / EMPTY PROGRESSION + COUNTERSPELL MIXIN QA-BLOCKED / UNIVERSO DO PROVIDER NÃO FECHADO**
+- estado: **RELEASE-ALIGNED SOURCE 1.1.9 / REGISTRY 4/4 / CONTRATOS ESTÁTICOS 5/5 OBSERVADOS / ESCOPO MÁGICO FECHADO 5/5 (UNIVERSE CLOSED 2026-12-18) / COUNTERSPELL MIXIN QA-BLOCKED / SUPORTE NÃO MÁGICO EXCLUIDO (MANIFESTO)**
 
 O SHA acima é o último commit oficial do dia da release 1.1.9 e contém apenas um rename interno posterior ao commit de receitas da mesma data. Ele é tratado como `release-aligned`, não como prova criptográfica de que o JAR do CurseForge foi compilado exatamente desse commit.
 
