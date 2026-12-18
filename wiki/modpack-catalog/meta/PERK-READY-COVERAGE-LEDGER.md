@@ -88,7 +88,7 @@ A terceira coluna indica **a situação incremental nesta branch a partir da bas
 | `✅-dimensional-sable` | 3 | Não auditado em escala para perks; requer conferência de fichas de objetos mágicos |
 | `✅-dis-enchanting-table` | 2 | Não auditado em escala para perks; requer conferência de fichas de objetos mágicos |
 | `✅-discerning-the-eldritch` | 32 | **22/22 fichas documentais** com parâmetros/consumidores e [contratos condicionais](../providers/✅-discerning-the-eldritch/SPELL-PERK-BOUNDARIES-1.4.4-1.21.md); hosts/config/Mastery Ritual/Survival/QA PENDING; +0 strict |
-| `✅-dragon-care` | 2 | Não auditado em escala para perks; requer conferência de fichas de objetos mágicos |
+| `✅-dragon-care` | 2 | **0/0 objetos mágicos independentes — fechamento `ZERO_SEMANTIC_HUSBANDRY_SUPPORT`**; [auditoria exata do artefato 1.3.1](../providers/✅-dragon-care/EXACT-1.3.1-ARTIFACT-AUDIT.md); [superfície semântica da fonte declarada](../providers/✅-dragon-care/SOURCE-1.3.1-SEMANTIC-SURFACE.md); [README](../providers/✅-dragon-care/README.md); +0 strict |
 | `✅-dreamless-spells` | 10 | Não auditado em escala para perks; requer conferência de fichas de objetos mágicos |
 | `✅-dungeons-delight` | 2 | Não auditado em escala para perks; requer conferência de fichas de objetos mágicos |
 | `✅-dynamic-rpg-resource-bars` | 2 | Não auditado em escala para perks; requer conferência de fichas de objetos mágicos |
