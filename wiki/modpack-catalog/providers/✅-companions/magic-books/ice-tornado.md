@@ -68,3 +68,4 @@ Source: `../SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md`.
 ### QA
 
 testar empurrão sem dano (i-frames, cancelamento), owner e aliados, vários alvos em AABB, AABB exposto a paredes e faces de blocos, corner collision, cliente/servidor, dois tornados simultâneos, spawn sem direção horizontal e performance em entidades numerosas. Não somar tick damage como novo cast ou Mastery genérica. **+0 IDs e adapters.**
+Prior static identity dossier (1.3.4, same 9 IDs): ../EXACT-BINARY-MAGIC-BOOKS-1.3.4.md.

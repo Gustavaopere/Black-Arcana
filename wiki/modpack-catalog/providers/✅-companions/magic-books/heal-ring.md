@@ -67,3 +67,4 @@ Source: `../SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md`.
 ### QA de aceitação
 
 LivingEntity com HP total/parcial, undead/entidades invertidas, aliados e hostis, duas ativações simultâneas, recast, chunk unload, death/logout do dono, delay e servidor dedicado. Recompensa de Mastery somente por delta de HP ou dano pós-settlement observável; nenhum hook seguro foi homologado. **+0 novas magias.**
+Prior static identity dossier (1.3.4, same 9 IDs): ../EXACT-BINARY-MAGIC-BOOKS-1.3.4.md.

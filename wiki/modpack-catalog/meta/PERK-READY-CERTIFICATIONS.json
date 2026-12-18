@@ -99116,8 +99116,8 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -99128,7 +99128,7 @@
       "scope_note": "Contrato técnico estático nível 2 para Magic Book Black Hole (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/black-hole.md",
           "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
         },
         "behavior": {
@@ -99152,7 +99152,7 @@
           "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/black-hole.md",
           "reason": "Javap AbstractMagicBook/BlackHoleBook/CompanionsConfig/Entities; hashes; índices regenerados."
         }
       }
@@ -99162,8 +99162,8 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -99174,7 +99174,7 @@
       "scope_note": "Contrato técnico estático nível 2 para Magic Book Brace (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/brace.md",
           "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
         },
         "behavior": {
@@ -99198,7 +99198,7 @@
           "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/brace.md",
           "reason": "Javap AbstractMagicBook/BraceBook/CompanionsConfig; hashes; índices regenerados."
         }
       }
@@ -99208,8 +99208,8 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -99220,7 +99220,7 @@
       "scope_note": "Contrato técnico estático nível 2 para Magic Book Fire Mark (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/fire-mark.md",
           "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
         },
         "behavior": {
@@ -99244,7 +99244,7 @@
           "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/fire-mark.md",
           "reason": "Javap AbstractMagicBook/FireMarkBook/CompanionsConfig; hashes; índices regenerados."
         }
       }
@@ -99254,8 +99254,8 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -99266,7 +99266,7 @@
       "scope_note": "Contrato técnico estático nível 2 para Magic Book Heal Ring (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/heal-ring.md",
           "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
         },
         "behavior": {
@@ -99290,7 +99290,7 @@
           "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/heal-ring.md",
           "reason": "Javap AbstractMagicBook/HealRingBook/CompanionsConfig; hashes; índices regenerados."
         }
       }
@@ -99300,8 +99300,8 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -99312,7 +99312,7 @@
       "scope_note": "Contrato técnico estático nível 2 para Magic Book Ice Shard (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-shard.md",
           "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
         },
         "behavior": {
@@ -99336,7 +99336,7 @@
           "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-shard.md",
           "reason": "Javap AbstractMagicBook/IceShardBook/CompanionsConfig; hashes; índices regenerados."
         }
       }
@@ -99346,8 +99346,8 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -99358,7 +99358,7 @@
       "scope_note": "Contrato técnico estático nível 2 para Magic Book Ice Tornado (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-tornado.md",
           "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
         },
         "behavior": {
@@ -99382,7 +99382,7 @@
           "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/ice-tornado.md",
           "reason": "Javap AbstractMagicBook/IceTornadoBook/CompanionsConfig; hashes; índices regenerados."
         }
       }
@@ -99392,8 +99392,8 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -99404,7 +99404,7 @@
       "scope_note": "Contrato técnico estático nível 2 para Magic Book Magic Ray (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/magic-ray.md",
           "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
         },
         "behavior": {
@@ -99428,7 +99428,7 @@
           "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/magic-ray.md",
           "reason": "Javap AbstractMagicBook/MagicRayBook/CompanionsConfig; hashes; índices regenerados."
         }
       }
@@ -99438,8 +99438,8 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -99450,7 +99450,7 @@
       "scope_note": "Contrato técnico estático nível 2 para Magic Book Naginata (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/naginata.md",
           "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
         },
         "behavior": {
@@ -99474,7 +99474,7 @@
           "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/naginata.md",
           "reason": "Javap AbstractMagicBook/NaginataBook/CompanionsConfig; hashes; índices regenerados."
         }
       }
@@ -99484,8 +99484,8 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -99496,7 +99496,7 @@
       "scope_note": "Contrato técnico estático nível 2 para Magic Book Stone Spikes (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.3.9 instalado. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/stone-spikes.md",
           "reason": "Identidade exata do JAR físico 1.3.9 (SHA1/256/size/modId) e registro de 9 Magic Books."
         },
         "behavior": {
@@ -99520,7 +99520,7 @@
           "reason": "Authority: Companions controla runtime; Black Arcana apenas documentação estática NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+          "path": "wiki/modpack-catalog/providers/✅-companions/magic-books/stone-spikes.md",
           "reason": "Javap AbstractMagicBook/StoneSpikesBook/CompanionsConfig; hashes; índices regenerados."
         }
       }
@@ -102418,10 +102418,10 @@
     },
     "✅-companions": {
       "universe_closed": true,
-      "evidence": "wiki/modpack-catalog/providers/✅-companions/SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md",
+      "evidence": "wiki/modpack-catalog/providers/✅-companions/README.md",
       "version": "1.3.9",
-      "artifact_sha1": "BB37311F222DA6CE53ACA399A5436B486456C63A",
-      "artifact_sha256": "5E2FA39F0CB580F9AACED405377D877E11CB459571C51A57D1F467DC5E333EC6",
+      "artifact_sha1": "bb37311f222da6ce53aca399a5436b486456c63a",
+      "artifact_sha256": "5e2fa39f0cb580f9aaced405377d877e11cb459571c51a57d1f467dc5e333ec6",
       "artifact_size_bytes": 7204213,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "object_count": 9,

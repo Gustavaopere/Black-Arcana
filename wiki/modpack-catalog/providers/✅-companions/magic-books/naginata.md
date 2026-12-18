@@ -71,3 +71,4 @@ Source: `../SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md`.
 ### Fontes, testes e limites
 
 QA prioritário: alvo entre mob e parede; entidade vista atrás de bloco; modo crouch vs normal; seis impactos coincidentes e invulnerability frames; cancelamento de `hurt`, PvP/party/owner-chain, spawn em chunks não carregados, efeitos de unload/restart, teto Y, dispersão e lag, além de atribuição de Mastery no hit realmente aceito. Não transformar seis projectiles em seis casts independentes nem impor policy Black Arcana em provider externo. **+0 IDs; integração RPG ⛔.**
+Prior static identity dossier (1.3.4, same 9 IDs): ../EXACT-BINARY-MAGIC-BOOKS-1.3.4.md.

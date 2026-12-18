@@ -69,3 +69,4 @@ Source: `../SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md`.
 ### QA prioritário
 
 exatamente-once de dano real, alvo descartado antes de `hurt`, efeitos em i-frames/cancelamento, team/owner, cinco entity bounces vs cinco block bounces, chunk unload/respawn com ID reciclado, speed herdada do player, client/server e possível bypass por raio de aquisição ao longo da cadeia. Não criar cinco ações mágicas pela cadeia do mesmo projectile. **+0 identidade mágica e +0 adapters.**
+Prior static identity dossier (1.3.4, same 9 IDs): ../EXACT-BINARY-MAGIC-BOOKS-1.3.4.md.

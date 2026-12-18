@@ -66,3 +66,4 @@ Source: `../SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md`.
 ### QA priorizado
 
 observar spawn client/server e fallback de raycast sem bloco; checar verticalidade da área, recast, alvos protegidos, refresh do status, descarga de chunk, configuração efetiva e aplicação downstream de `FIRE_MARK`. Não premiar Mastery a cada tick do anel. **+0 identidades novas, +0 adapters.**
+Prior static identity dossier (1.3.4, same 9 IDs): ../EXACT-BINARY-MAGIC-BOOKS-1.3.4.md.

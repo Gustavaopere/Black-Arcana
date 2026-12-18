@@ -70,3 +70,4 @@ Source: `../SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md`.
 ### QA e segurança
 
 testar construção com teto, caverna, bedrock e chunks não carregados; 16 candidatas e scans verticais em servidor lotado; injeção client-server do scheduler; vários alvos/iframes/status; friendly/PvP, world protection e reload. Não presumir WorldEffectPolicy Black Arcana aplicada ao projectile provider-native. **+0 raízes semânticas e adapters.**
+Prior static identity dossier (1.3.4, same 9 IDs): ../EXACT-BINARY-MAGIC-BOOKS-1.3.4.md.

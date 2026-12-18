@@ -71,3 +71,4 @@ Source: `../SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md`.
 ### Riscos e aceitação
 
 segmentos podem tentar `hurt` repetidamente em ticks sucessivos; procs/Mastery devem depender de resultado efetivamente aplicado e deduplicar por **identidade causal da conjuração**, ainda não demonstrada no provider. Testar paredão logo à frente (o source ainda gera o segmento bloqueado), vários alvos, i-frames, cancellation, owner offline, recasts, scheduler e permanência ao descarregar chunk; não declarar 30 acertos nem cooldown do Soul Mage idêntico ao jogador sem testar. **+0 novas magias, +0 adapters.**
+Prior static identity dossier (1.3.4, same 9 IDs): ../EXACT-BINARY-MAGIC-BOOKS-1.3.4.md.

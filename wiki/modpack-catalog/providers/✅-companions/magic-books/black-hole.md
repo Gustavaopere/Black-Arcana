@@ -69,3 +69,4 @@ Source: `../SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md`.
 ### Riscos de gameplay
 
 a busca por alvos é executada repetidamente no tick e tem potencial de custo proporcional às entidades no cubo; cap, limites negativos, owner e dimensão precisam teste. Verificar servidor dedicado, client, PvP, claims, choque com outros sistemas de movimento, estados de time counter, recast e unload; simulação de atração não é prova de dano. **+0 identidades; adapters RPG não implementados.**
+Prior static identity dossier (1.3.4, same 9 IDs): ../EXACT-BINARY-MAGIC-BOOKS-1.3.4.md.

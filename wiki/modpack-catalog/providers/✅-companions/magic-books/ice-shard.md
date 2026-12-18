@@ -69,3 +69,4 @@ Source: `../SOURCE-1.3.9-MAGIC-BOOK-INVENTORY.md`.
 ### QA
 
 contador de cinco filhos em servidor único; owner e client ghost, direção alterada entre charge e fase 2, alvo depois de logout, perda de alvo/dimensão, dano cancelado seguido de `setTicksFrozen`, caps PvP, team check e Mastery por hit efetivo com dedup do cast pai. Nenhum hook de `DamageType` ou de transformação elemental foi demonstrado. **+0 raízes.**
+Prior static identity dossier (1.3.4, same 9 IDs): ../EXACT-BINARY-MAGIC-BOOKS-1.3.4.md.
