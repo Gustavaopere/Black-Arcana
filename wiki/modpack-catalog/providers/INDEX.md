@@ -2,29 +2,29 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 26/164.**
+**Providers com catálogo concluído: 27/164.**
 
-**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 15.9%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
-**Fichas catalogadas (somente fichas detectadas): 2288/4273.**
+**Fichas catalogadas (somente fichas detectadas): 2293/4278.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.5%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.6%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
-**Revisão alfabética do catálogo semântico:** 9/164 providers com escopo explicitamente encerrado: 1 sem ações mágicas próprias e 3 com catálogo da versão-fonte documentado e 5 com catálogo do artefato publisher documentado. Esse contador NÃO equivale a providers perk-ready.
+**Revisão alfabética do catálogo semântico:** 10/164 providers com escopo explicitamente encerrado: 1 sem ações mágicas próprias e 3 com catálogo da versão-fonte documentado e 6 com catálogo do artefato publisher documentado. Esse contador NÃO equivale a providers perk-ready.
 
-**Barra da revisão alfabética:** `█░░░░░░░░░░░░░░░░░░░ 5.5%`
+**Barra da revisão alfabética:** `█░░░░░░░░░░░░░░░░░░░ 6.1%`
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2278/4273.**
+**Fichas com contrato técnico estático certificado: 2283/4278.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.3%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.4%`
 
-**Mods com escopo integral certificado: 25/164.**
+**Mods com escopo integral certificado: 26/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 15.2%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 15.9%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -101,7 +101,7 @@
 | ⚠️ | Dis Enchanting Table | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-dis-enchanting-table/INDEX.md) |
 | ⚠️ | Discerning The Eldritch | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-discerning-the-eldritch/INDEX.md) |
 | ⚠️ | Dragon Care | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-dragon-care/INDEX.md) |
-| ⚠️ | Dreamless Spells | 5/5 (100.0%) | 5 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-dreamless-spells/INDEX.md) |
+| ✅ | Dreamless Spells — ✅ catálogo do artefato publisher documentado — escopo mágico fechado 5/5 | 5/5 (100.0%) | 5 | ✅ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-dreamless-spells/INDEX.md) |
 | ⚠️ | Dungeons Delight | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-dungeons-delight/INDEX.md) |
 | ⚠️ | Dynamic Rpg Resource Bars | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-dynamic-rpg-resource-bars/INDEX.md) |
 | ⚠️ | Efiscompat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-efiscompat/INDEX.md) |
