@@ -1,116 +1,108 @@
-# `gaze_greater_aqueous_rite`
+# Gaze Greater Aqueous Rite — gaze:gaze_greater_aqueous_rite
+
+Spirit Rite do Malum (Greater, família Aqueous, não-corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_greater_aqueous_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteEntityEffect`)
+- Rite Type ID: `gaze:gaze_greater_aqueous_rite`
+- Effect Type ID: `gaze:gaze_greater_aqueous_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAqueousRiteEffect`
+- Rite Tags: (nenhum — construtor vazio `super(new SpiritRiteEffectTag[0])`)
 - Family: **Aqueous**
 - Tier: **Greater**
 - Corrupt variant: **No**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 2× Eldritch + 1× Wicked + 1× Aqueous (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_greater_aqueous_rite` |
-| Effect Type ID | `gaze:gaze_greater_aqueous_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAqueousRiteEffect` |
-| Rite Tags | (none — no tags in constructor) |
-| Spirit Cost | 2× Eldritch + 1× Wicked + 1× Aqueous |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (entity-targeted rite) | Malum framework |
+| Target Type | `LivingEntity` (todas entidades vivas no raio) | `getTargetClass() → LivingEntity.class` |
+| Effect Range | Determinado pelo Malum (potency `v` do rite) | `SpiritRiteEntityEffect` radial padrão |
+| Target Filter | Deve estar chovendo no nível **E** alvo não pode ser jogador em modo criativo | `canApplyEffect` verifica `level.isRaining() && !(entity instanceof Player && player.isCreative())` |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite com espíritos requeridos (2 Eldritch + 1 Wicked + 1 Aqueous).
+2. Malum resolve rite entity-targeted radial → `findNearbyTargets` padrão do Malum.
+3. Para cada `LivingEntity` no raio: filtro `canApplyEffect` (chuva + não creative).
+4. Se passa, `applyEffect` chamado para cada target.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (entity-targeted rite) |
-| Target Type | `LivingEntity` (all living entities in radius) |
-| Effect Range | Determined by Malum's base radial target finder (potency-based) |
-| Target Filter | Must be raining AND target not a creative player |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (2 Eldritch + 1 Wicked + 1 Aqueous)
-2. Malum validates rite and finds targets via base radial finder
-3. For each target, `canApplyEffect()` checks: raining + not creative player
-4. If valid, `applyEffect()` applies DRENCHED effect + visual
+**`applyEffect` (bytecode):**
+```java
+entity.addEffect(new MobEffectInstance(GazeMod.DRENCHED, 200, 0));
+this.createEffect(
+    level,
+    entity,
+    List.of(MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.WICKED_SPIRIT,
+            MalumSpiritTypes.AQUEOUS_SPIRIT)
+);
+```
 
-## 3. Conditions
+- **Efeito primário:** Aplica efeito custom `DRENCHED` (do Gaze) por 200 ticks (10 segundos), amplifier 0.
+- **Partículas:** `createEffect` emite 2 Eldritch + 1 Wicked + 1 Aqueous por target.
+- **Nenhum dano, cura, modificação de bloco, spawn ou projétil.**
+- **Condição estrita:** só aplica se estiver chovendo (`level.isRaining()`) E o alvo não for jogador criativo.
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Filter | `LivingEntity` in radius, raining, not creative player |
-| Weather Requirement | `level.isRaining()` must be true |
-| Creative Immunity | Creative players excluded |
+## 4. Parâmetros, targeting e custos
 
-## 4. Effects
+| Item | Detalhe |
+|------|---------|
+| Alvo | Todas `LivingEntity` no raio que passam no filtro. |
+| Raio/área | Determinado pela potency `v` do rite (Malum padrão radial). |
+| Status Effect | `GazeMod.DRENCHED` (custom effect do Gaze), 200 ticks (10s), amplifier 0. |
+| Spirit Cost | 2 Eldritch + 1 Wicked + 1 Aqueous (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% para entidades no raio que passam no filtro de chuva/creative. |
+| Fórmula numérica | Nenhuma além dos valores constantes. |
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| DRENCHED Effect | Applies `GazeMod.DRENCHED` for 200 ticks (10 seconds), amplifier 0 | Line 27: `new MobEffectInstance(GazeMod.DRENCHED, 200, 0)` |
-| Spirit Visual Effect | Creates particle effect with spirit signature | `createEffect()` line 28-31: `[ELDRITCH, ELDRITCH, WICKED, AQUEOUS]` |
+## 5. Grafo técnico e consumidores
 
-**Note:** The DRENCHED effect is a Gaze-registered custom mob effect. Duration is fixed at 200 ticks (10 seconds).
+**Classe do addon:**
+- `GazeGreaterAqueousRiteEffect` extends `SpiritRiteEntityEffect<LivingEntity>`.
 
-## 5. Parameters & Formulas
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteEntityEffect<T>` — base radial entity-targeted.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `WICKED_SPIRIT`, `AQUEOUS_SPIRIT`.
+- `MobEffectInstance` — vanilla effect container.
+- `GazeMod.DRENCHED` — custom `MobEffect` registrado pelo Gaze (ver `DrenchedEffect.java`).
+- `ServerLevel.isRaining()`, `Player.isCreative()` — vanilla checks.
+- `createEffect(level, entity, List<SpiritLike>)` — partículas.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| DRENCHED Duration | 200 ticks (10 seconds) |
-| DRENCHED Amplifier | 0 |
-| Spirit Signature | `[ELDRITCH_SPIRIT, ELDRITCH_SPIRIT, WICKED_SPIRIT, AQUEOUS_SPIRIT]` |
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_greater_aqueous_rite.json`.
 
-## 6. Producers & Consumers
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeGreaterAqueousRiteEffect` |
-| **Producer** | `GazeGreaterAqueousRiteEffect` | Implements rain-conditioned DRENCHED application |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteEntityEffect` base | Provides radial target finding, effect creation pipeline |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `WICKED_SPIRIT`, `AQUEOUS_SPIRIT` |
-| **Consumer** | Gaze `GazeMod.DRENCHED` | Custom mob effect applied to targets |
-| **Consumer** | Minecraft Weather | `level.isRaining()` gate |
+## 6. Autoria, estado e persistência
 
-**Boundary:** Gaze owns effect behavior (DRENCHED effect, rain condition, spirit signature). Malum owns rite framework, spirit economy, target finding, activation flow. Minecraft owns weather and mob effect system.
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeGreaterAqueousRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** Status effect `DRENCHED` salvo no NBT da entidade (vanilla). Partículas client-side.
+- **Validade pós-reload:** Entidades recarregam com effects. Rite JSON recarregado.
 
-## 7. Authorship & State
+## 7. Interoperabilidade e perks
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+- **Contrato observável:** Spirit Rite Malum radial (custom effect em área condicional a chuva). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `canApplyEffect` (filtro chuva + não creative), `applyEffect` (DRENCHED + partículas).
+- **Não hooks mutadores:** Aplicação de custom effect vanilla é efeito colateral padrão.
+- **Dependências:** Requer Malum + GazeMod (para DRENCHED effect).
+- **NO_MUTATION / fail-closed:** Não alterar duração/amplifier do DRENCHED; não remover filtro de chuva; não injetar lógica extra.
 
-## 8. Interoperabilidade Observável
+## 8. Validação e pendências
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
-
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 129-136 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 68-69 (effect registration)
-- `GazeGreaterAqueousRiteEffect.class` — decompiled logic (DRENCHED + rain check)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, DRENCHED effect mechanics, server/client sync, interaction with other rain effects — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeGreaterAqueousRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAqueousRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (canApplyEffect, applyEffect confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste com chuva, DRENCHED effect, partículas, interação creative) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

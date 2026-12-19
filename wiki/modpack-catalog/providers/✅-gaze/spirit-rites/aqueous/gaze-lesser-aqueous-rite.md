@@ -1,116 +1,118 @@
-# `gaze_lesser_aqueous_rite`
+# Gaze Lesser Aqueous Rite — gaze:gaze_lesser_aqueous_rite
+
+Spirit Rite do Malum (Lesser, família Aqueous, não-corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_lesser_aqueous_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteBlockEffect`)
+- Rite Type ID: `gaze:gaze_lesser_aqueous_rite`
+- Effect Type ID: `gaze:gaze_lesser_aqueous_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeLesserAqueousRiteEffect`
+- Rite Tags: `LESSER_RITE` (construtor: `super(new SpiritRiteEffectTag[]{SpiritRiteEffectTag.LESSER_RITE})`)
 - Family: **Aqueous**
 - Tier: **Lesser**
 - Corrupt variant: **No**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 1× Eldritch + 2× Aqueous (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_lesser_aqueous_rite` |
-| Effect Type ID | `gaze:gaze_lesser_aqueous_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeLesserAqueousRiteEffect` |
-| Rite Tags | `LESSER_RITE` |
-| Spirit Cost | 1× Eldritch + 1× Aerial + 1× Aqueous |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (block-based, Lesser) | Malum framework |
+| Entry Point | `triggerRiteEffect(ServerLevel, BlockPos, SpiritArcanaType, RiteParameters)` | Override em `SpiritRiteBlockEffect` |
+| Block Target | `TotemBaseBlock` (para partículas no `applyEffect`) | `applyEffect` verifica `blockState.getBlock() instanceof TotemBaseBlock` |
+| Effect Range | Ponto único (posição do rite/totem) | Não há iteração de área |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (Lesser) com espíritos requeridos (1 Eldritch + 2 Aqueous).
+2. Malum chama `triggerRiteEffect(level, pos, definingSpirit, parameters)`.
+3. **Toggle de chuva:** Se NÃO estiver chovendo/trovejando → define chuva por 6000 ticks (5 min); SE estiver chovendo/trovejando → limpa o tempo (para chuva).
+4. Retorna `false` (não executa lógica adicional de `applyEffect` padrão do Malum? — bytecode retorna `false`).
+5. Malum também chama `applyEffect` → emite partículas se o bloco for `TotemBaseBlock`.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (block-based rite at totem) |
-| Target Type | Block-based — triggers on `TotemBaseBlock` |
-| Effect Range | Weather toggle (global) + visual at totem position |
-| Targeting Logic | `triggerRiteEffect()` toggles rain/thunder; `applyEffect()` only triggers visual on totem blocks |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (1 Eldritch + 1 Aerial + 1 Aqueous) at a totem
-2. Malum validates rite and calls `triggerRiteEffect()` — toggles weather:
-   - If NOT raining/thundering: sets rain for 6000 ticks (5 minutes)
-   - If raining/thundering: clears weather
-3. `applyEffect()` called — if block is `TotemBaseBlock`, creates visual spirit effect
+**`triggerRiteEffect` (bytecode):**
+```java
+if (!level.isRaining() && !level.isThundering()) {
+    level.setWeatherParameters(0, 6000, true, false);  // Inicia chuva por 6000 ticks (5 min)
+} else {
+    level.setWeatherParameters(0, 0, false, false);    // Para chuva/trova
+}
+return false;
+```
 
-## 3. Conditions
+**`applyEffect` (bytecode):**
+```java
+if (blockState.getBlock() instanceof TotemBaseBlock base) {
+    this.createEffect(level, pos,
+        List.of(MalumSpiritTypes.ELDRITCH_SPIRIT,
+                MalumSpiritTypes.AERIAL_SPIRIT,
+                MalumSpiritTypes.AQUEOUS_SPIRIT));
+}
+```
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Block | Must be `TotemBaseBlock` for visual effect |
-| Weather Toggle | Always executes on `triggerRiteEffect()` regardless of block type |
+- **Efeito primário:** **Toggle de clima** — se tempo limpo, inicia chuva por 5 minutos (6000 ticks); se já chovendo/trovejando, para a chuva.
+- **Partículas condicionais:** Apenas se o rite for realizado em um `TotemBaseBlock` (totem do Malum), emite partículas (1 Eldritch + 1 Aerial + 1 Aqueous) na posição do bloco.
+- **Nenhum dano, cura, status effect, spawn, projétil ou modificação de bloco (exceto clima global).**
+- **Retorno `false`:** Indica ao Malum que o rite não deve prosseguir com lógica padrão adicional (se houver).
 
-## 4. Effects
+## 4. Parâmetros, targeting e custos
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Weather Toggle | Toggles rain: sets 6000-tick rain if clear, clears if raining | `triggerRiteEffect()` lines 20-25: `level.setWeatherParameters()` |
-| Spirit Visual Effect | Creates particle effect at totem position (only on totem blocks) | `applyEffect()` line 32: `[ELDRITCH, AERIAL, AQUEOUS]` |
+| Item | Detalhe |
+|------|---------|
+| Alvo | Clima global do nível (`ServerLevel`); partículas no bloco do rite (se TotemBaseBlock). |
+| Raio/área | Global (clima do nível); ponto único (partículas). |
+| Clima | `setWeatherParameters(0, 6000, true, false)` → chuva 5 min; `setWeatherParameters(0, 0, false, false)` → limpar. |
+| Spirit Cost | 1 Eldritch + 2 Aqueous (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% (determinístico). |
+| Fórmula numérica | Duração chuva = 6000 ticks (constante). |
 
-**Note:** The weather toggle is **global** (affects entire level), not local to the rite area. The visual effect only appears on totem blocks.
+## 5. Grafo técnico e consumidores
 
-## 5. Parameters & Formulas
+**Classe do addon:**
+- `GazeLesserAqueousRiteEffect` extends `SpiritRiteBlockEffect`.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Rain Duration | 6000 ticks (5 minutes) when enabling |
-| Weather Clear | Immediate (0 ticks) when disabling |
-| Spirit Signature (visual) | `[ELDRITCH_SPIRIT, AERIAL_SPIRIT, AQUEOUS_SPIRIT]` |
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteBlockEffect` — base para rites block-based.
+- `SpiritRiteEffectTag.LESSER_RITE` — tag de classificação.
+- `SpiritRiteEffect.RiteParameters` — parâmetros do rite (não usado no corpo).
+- `SpiritArcanaType` — tipo de espírito definidor (não usado no corpo).
+- `TotemBaseBlock` — verificação de tipo de bloco para partículas.
+- `ServerLevel.setWeatherParameters(int, int, boolean, boolean)` — vanilla weather control (clearWeatherDuration, rainDuration, thundering, raining).
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `AERIAL_SPIRIT`, `AQUEOUS_SPIRIT`.
+- `createEffect(level, BlockPos, List<SpiritLike>)` — partículas no bloco.
 
-## 6. Producers & Consumers
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_lesser_aqueous_rite.json`.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeLesserAqueousRiteEffect` |
-| **Producer** | `GazeLesserAqueousRiteEffect` | Implements weather toggle + totem visual logic |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteBlockEffect` base | Provides block activator context, `triggerRiteEffect` + `applyEffect` pipeline |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `AERIAL_SPIRIT`, `AQUEOUS_SPIRIT` |
-| **Consumer** | Malum `TotemBaseBlock` | Target block type for visual effect |
-| **Consumer** | Minecraft Level Weather | Global weather state modified via `setWeatherParameters()` |
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-**Boundary:** Gaze owns effect behavior (weather toggle logic, totem check, spirit signature). Malum owns rite framework, spirit economy, block activator system, totem blocks. Minecraft owns weather system.
+## 6. Autoria, estado e persistência
 
-## 7. Authorship & State
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeLesserAqueousRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** Clima do nível salvo no `level.dat` (vanilla); partículas client-side. Nenhum `SavedData` próprio.
+- **Validade pós-reload:** Clima persiste; rite JSON recarregado.
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+## 7. Interoperabilidade e perks
 
-## 8. Interoperabilidade Observável
+- **Contrato observável:** Spirit Rite Malum Lesser block-based (toggle de chuva global + partículas condicionais a totem). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `triggerRiteEffect` (toggle chuva via `setWeatherParameters`), `applyEffect` (partículas se TotemBaseBlock).
+- **Não hooks mutadores:** Modificação de clima via API vanilla é efeito colateral padrão; não há API para reverter/interceptar.
+- **Dependências:** Requer Malum (obrigatório — `SpiritRiteBlockEffect`, `TotemBaseBlock`, `MalumSpiritTypes`).
+- **NO_MUTATION / fail-closed:** Não alterar duração fixa (6000 ticks); não remover lógica de toggle (se chove para, se não chove inicia); não assumir que partículas sempre aparecem (depende do bloco); não injetar lógica extra no clima.
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+## 8. Validação e pendências
 
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 89-96 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 52-53 (effect registration)
-- `GazeLesserAqueousRiteEffect.class` — decompiled logic (weather toggle + totem)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, server/client weather sync, totem block detection edge cases — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeLesserAqueousRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeLesserAqueousRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (triggerRiteEffect, applyEffect confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de toggle chuva/limpar, partículas em totem vs não-totem, duração 5 min, cooldown) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

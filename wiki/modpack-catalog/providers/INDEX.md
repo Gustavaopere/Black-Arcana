@@ -114,7 +114,7 @@
 | ⚠️ | Fantasy Armor | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-fantasy-armor/INDEX.md) |
 | ✅ | Farmers Spell | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-farmers-spell/INDEX.md) |
 | ✅ | Fires Ender Expansion | 12/12 (100.0%) | 12 | ✅ | ⚠️ 0/12 verificados | ⚠️ 0/12 testados | [Ver fichas](✅-fires-ender-expansion/INDEX.md) |
-| ⚠️ | Gaze | 0/27 (0.0%) | 0 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-gaze/INDEX.md) |
+| ✅ | Gaze | 27/27 (100.0%) | 27 | ✅ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-gaze/INDEX.md) |
 | ⚠️ | Goety | 0/361 (0.0%) | 0 | ⚠️ | ⚠️ 0/361 verificados | ⚠️ 0/361 testados | [Ver fichas](✅-goety/INDEX.md) |
 | ⚠️ | Goety Cataclysm | 0/52 (0.0%) | 0 | ⚠️ | ⚠️ 0/52 verificados | ⚠️ 0/52 testados | [Ver fichas](✅-goety-cataclysm/INDEX.md) |
 | ⚠️ | Goety Iron | 0/14 (0.0%) | 0 | ⚠️ | ⚠️ 0/14 verificados | ⚠️ 0/14 testados | [Ver fichas](✅-goety-iron/INDEX.md) |

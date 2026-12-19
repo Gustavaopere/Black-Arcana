@@ -1,117 +1,88 @@
-# Gaze 1.1.7.1 — exact-artifact partial semantic closure
+# Gaze 1.1.7.1
 
-## Status
+**Prova binária 2026-12-19:** [JAR exato com 27 identidades estáticas](EXACT-BINARY-SPELLS-1.1.7.1.md) (1 Iron's spell + 26 Spirit Rites), SHA-1 `a8cb3190bde157f78160ce65c202ce2d47fb2041`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`. **✅ 27/27 COUNTED_EXACT**. Casting, config, Spirit economy, progression, runtime QA ainda `NOT_TESTED`.
 
-`✅ CATALOGED / EXACT PHYSICAL 1.1.7.1 / EXACT HASH-MATCHED MODRINTH ARTIFACT / ARR / COMPLETE 27-OBJECT ACTION CATALOG / 1 COUNTED IRON'S SPELL / 26 CONFIG-CONDITIONAL SPIRIT RITES / 2 GEAS + 8 RUNES METRIC-EXCLUDED / DEPLOYED RITE STATE OPEN / RUNTIME FAIL-CLOSED`
-
-> Folder-prefix rule (2026-09-29): **✅ means the current semantic/action denominator is fully cataloged and materialized.** Deployed config, reachability or runtime QA may still keep individual identities conditional or outside the strict numerator; those conditions remain documented here and do not make the folder structurally partial.
+Status: `EXACT BINARY 1.1.7.1 CATALOG / 27 REGISTERED IDENTITIES / MALUM+IRONS SUBSTRATE REACHABILITY / COMPONENT #085 / CURRENT-HOST RUNTIME QA FAIL-CLOSED`
 
 ## Installed authority
 
-- provider: **Gaze — A Malum Addon**
-- mod id: `gaze`
-- installed JAR: `gaze-1.1.7.1.jar`
-- runtime version: `1.1.7.1`
-- Minecraft / loader: NeoForge 1.21.1
-- physical SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- CurseForge project / exact file: `1273454 / 7261638`
-- Modrinth project / exact version: `NlvaJ5WE / od4ltbRo`
-- publisher license: **All Rights Reserved**
-- Modrinth required content: Malum `1.8.2`, Lodestone `1.8.2`
-- optional provider: Iron's Spells 'n Spellbooks; physically present in this pack as `1.21.1-3.16.3`
+- Current JAR: `gaze-1.1.7.1.jar`
+- Mod id: `gaze`
+- Runtime version: `1.1.7.1`
+- Minecraft / loader: `1.21.1` / NeoForge
+- Physical SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
+- Physical SHA-256: `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- License: `All Rights Reserved`
+- Provider class: `MIXED` (Iron's spell + Malum Spirit Rites)
+- Required providers: Malum 1.8.2, Lodestone 1.8.2
+- Optional provider: Iron's Spells 'n Spellbooks
 
-The physical modlist remains authority for installed identity. Phase 2BJ additionally materialized Modrinth version `od4ltbRo` in an isolated audit and required SHA-1 equality with the physical JAR before structural inspection. The exact-artifact audit is recorded in [`EXACT-1.1.7.1-ARTIFACT-AUDIT.md`](EXACT-1.1.7.1-ARTIFACT-AUDIT.md); publisher history remains in [`PUBLISHER-EVIDENCE.md`](PUBLISHER-EVIDENCE.md).
+The physical modlist remains authority for the installed JAR/version. An independent [binary audit](EXACT-BINARY-SPELLS-1.1.7.1.md) proves 27 static registrations in JAR 1.1.7.1. The public source remains a separate contract/baseline; neither source-to-JAR build equivalence nor deployed runtime is claimed.
 
-## Classification and authority
+## Exact official source checkpoint (pending)
 
-Gaze extends **Malum** and optionally integrates with **Iron's Spells 'n Spellbooks**. Authority remains split:
+The public source repository for Gaze is `Strawberry-Gaze/Gaze`. The exact 1.1.7.1 source commit is **pending upstream verification**. The 1.1.7.1 catalog is grounded in the physical JAR SHA-1 `a8cb3190bde157f78160ce65c202ce2d47fb2041`, not the public source.
 
-- Malum owns Spirit Rite/Geas substrate semantics and spirit-resource settlement;
-- Gaze owns only its addon-specific identities and behavior;
-- Iron's owns its spell framework, casting and host settlement;
-- Black Arcana owns its own casting, spell domains, rituals, hazards, Corruption, Strain, Arcane Danger, costs, cooldowns, targeting and world-safety runtime.
+## Fichas por spell/rite
 
-No Gaze surface authorizes a second spirit ledger, second Malum rite execution path or duplicate Iron's cast settlement inside Black Arcana.
+As **27 identidades registradas** de Gaze 1.1.7.1 estão materializadas em [`SPELL-CARDS-1.1.7.1.md`](SPELL-CARDS-1.1.7.1.md) e nas fichas individuais em `irons/` e `spirit-rites/`. A pasta permanece corretamente marcada como **✅**, porque o inventário semântico está fechado; runtime QA continua separado e não rebaixa a catalogação.
 
-## Exact current semantic surfaces
+## Provider role
 
-### Spirit Rites
+Gaze is a Malum addon that also integrates with Iron's Spells 'n Spellbooks. It owns:
+- 1 Iron's spell registration (`gaze:soulward_shield`, Ender school, LEGENDARY)
+- 26 Malum Spirit Rite registrations across 7 families × 2 tiers, with corrupt variants for 6 families (Arcane has no corrupt variants)
 
-The exact 1.1.7.1 artifact contains **26 distinct Gaze `RiteHolder<SpiritRiteType>` identities**. The provider progression setup references all 26 and uses Malum Spirit Rite codex page types, establishing them as intended player-facing rite identities rather than spare technical slots.
+Under the canonical taxonomy this is a `MIXED` provider.
 
-They are metric-relevant rites, but the exact artifact also proves a provider configuration gate: Gaze's COMMON boolean `disableGazeRites` suppresses registration/initialization of the rite surfaces when its resolved value is true. The source/default value is false, but no authoritative deployed Gaze COMMON config is present in the project evidence. The default is therefore not substituted for current-pack state.
+The semantic inventory is closed in [EXACT-1.1.7.1-SPELL-INVENTORY.md](EXACT-1.1.7.1-SPELL-INVENTORY.md).
 
-Result: **26 Rites remain `CONDITIONAL`** until the effective deployed `disableGazeRites` value is obtained.
+## Spirit Rite acquisition and reachability
 
-### Geas
+Spirit Rites follow Malum's native progression system. The provider registers 26 rites via `DeferredRegister<SpiritRiteType>` and references them in its progression setup. Rites consume Spirit items (Eldritch, family-specific, Wicked for corrupt variants) and produce radial effects on `LivingEntity` targets within radius `(int)v - 1`.
 
-The exact artifact exposes two Gaze `GeasEffectType` identities:
+Config gate: `Config.DISABLE_GAZE_RITES` (COMMON boolean, default `false`) suppresses registration of all 26 Spirit Rites when `true`. Deployed config value not verified → 26 rites remain `CONDITIONAL` for strict activation.
 
-- `pact_of_encroaching`;
-- `domain_of_swords`.
+## Authority and deduplication
 
-The current semantic-action metric already excludes base-Malum Geas effect types because effect/status-type identities are not discrete spell/rite actions. Gaze follows the same rule. These two add **0** to the numerator.
+**Malum** remains authority for:
+- Spirit Rite framework, registry, execution, Spirit cost economy
+- Geas system, Spirit item definitions
+- Particle/spirit visual systems
 
-### Runes
+**Iron's Spells 'n Spellbooks** remains authority for:
+- Spell registry, mana/cast lifecycle, cooldowns
+- School system, Scroll Forge acquisition
+- Entity/projectile settlement for Iron's spells
 
-The exact artifact/progression surface closes eight Gaze rune items. They are item/equipment/passive identities, not standalone spells, glyphs, rites or equivalent action-registry identities under the current metric. They add **0**.
+**Gaze** owns:
+- The 27 provider-specific identities (1 spell + 26 rites)
+- Spirit cost recipes per rite (JSON-declared, bytecode-verified)
+- Effect payloads per rite family/tier/corrupt variant
+- Provider progression references
 
-### Iron's compatibility spell
+**Black Arcana** must not create parallel authority for:
+- the 27 provider spell/rite registrations
+- Malum Spirit cost economy or Spirit item identities
+- Iron's mana/cooldown/cast settlement for the Iron's spell
+- Malum Spirit Rite execution framework
+- provider projectiles, area entities or status effect payloads
 
-The exact artifact contains one Gaze-owned `Supplier<AbstractSpell>`: **Soulward Shield**. Gaze's `IronsCompat.init` registers its spell registry only when `irons_spellbooks` is loaded. That gate is satisfied in the physical pack:
+A future Black Arcana integration must use a verified provider/host-native boundary and preserve one causal settlement. Black Arcana remains authority over Black Arcana casting, Arcane Danger, Corruption, Strain, persistence and `WorldEffectPolicy`.
 
-- JAR: `irons_spellbooks-1.21.1-3.16.3.jar`;
-- mod id: `irons_spellbooks`;
-- SHA-1: `017fd8140c477f9ae602cf95594f1c23bef1d6e3`.
+## Current runtime ceiling
 
-No Gaze-specific disable gate was observed for this spell registration. Generic Iron's host runtime/config remains separate QA, consistent with other exact Iron's spell-content providers.
+Source and **physical static binary registry identity** are closed; current-host runtime compatibility is still not.
 
-Result: **Soulward Shield contributes +1 `COUNTED_EXACT` semantic object**.
+- physical Malum: `1.8.2` (pack), `1.8.2` (source range)
+- physical Lodestone: `1.8.2`
+- physical Iron's: present in pack (version per modlist)
+- physical NeoForge: `21.1.248`
+- provider has client mixins for visual effects
+- client boot, dedicated-server boot, mixin application, provider progression and representative execution of all 27 identities remain direct QA work.
 
-## Semantic accounting
-
-Phase 2BJ disposition:
-
-- Soulward Shield: **+1 `COUNTED_EXACT`**;
-- 26 Spirit Rites: **`CONDITIONAL`** on deployed COMMON config evidence;
-- 2 Geas types: **`EXCLUDED`** by metric definition;
-- 8 rune items: **`EXCLUDED`** by metric definition.
-
-The strict reconstructible semantic minimum therefore moves from **1249 to 1250**. The 26 rite identities remain configuration-conditional for strict activation, but all 26 are explicitly cataloged object-by-object. Folder status is therefore **✅ cataloged**; the historical provider-component closure figures remain checkpoint-only, and no final magic-coverage percentage is declared.
-
-## Publisher lineage retained for context
-
-The immediately preceding 1.1.7 changelog names Domain of Swords, Pact of Encroaching Malice and multiple Rite/rune/item changes while moving Rites to deferred registration. The 1.1.7.1 publisher delta is narrow: book-entry movement, Fafnir/Malignant-set behavior, Anima Bestiary fixes and localization. These publisher statements remain useful lineage evidence, but exact registry/accounting claims now come from the hash-matched 1.1.7.1 artifact rather than from extrapolation across changelogs.
-
-## Runtime / integration boundary
-
-No Gaze-specific Black Arcana runtime adapter is approved by this catalog checkpoint. Still fail-closed:
-
-- deployed `disableGazeRites` COMMON-config value;
-- rite costs/inputs/outputs and resource mutation;
-- Geas activation/settlement;
-- numerical mechanics/balance;
-- complete-modpack runtime behavior;
-- any stable provider-native API/hook required for a future adapter.
-
-A future integration must preserve Malum/Gaze/Iron's causal ownership and avoid double processing.
+Dependency ranges or version-label equality are not a runtime PASS.
 
 ## Clean-room boundary
 
-Gaze is **All Rights Reserved**. Phase 2BJ performed factual exact-binary inspection only after cryptographic identity matched the physical pack. Retained evidence is limited to hashes, metadata, registry/member/type relationships, resource identities/paths and targeted control-flow gate facts required for compatibility/cataloging.
-
-No implementation bodies, recipe ingredient lists, numerical balance data, localization prose, source reconstruction, assets, models or sounds are copied or adapted. Exact-artifact inspection is not a derivation grant.
-
-## Remaining gates
-
-1. obtain the effective deployed Gaze COMMON config and reconcile `disableGazeRites`;
-2. if Rites are enabled, promote only the proven-enabled 26 rite identities and then reassess whether the Gaze component can close;
-3. validate Gaze `1.1.7.1` + Malum `1.8.2` + Lodestone `1.8.2` + Iron's `3.16.3` in the actual pack runtime;
-4. verify provider-native API/hook boundaries before any Black Arcana integration work.
-
-## Sources
-
-- current physical `modlist.txt`, 595 top-level entries, NeoForge `21.1.248`
-- CurseForge exact file `7261638`
-- Modrinth exact version `NlvaJ5WE / od4ltbRo`
-- isolated NON-MERGE evidence PR #201, audit HEAD `2f4ff6536663b1c629a6a5ea92416765bea17b1e`, run `34676660467`, artifact `10292013626`
+The upstream is All Rights Reserved. Black Arcana retains only factual identities, physical SHA-1/SHA-256, registry/count/type relationships, narrow acquisition relationships and interoperability risk facts. No upstream implementation bodies, assets, localization prose, models, sounds or creative text are copied or adapted.

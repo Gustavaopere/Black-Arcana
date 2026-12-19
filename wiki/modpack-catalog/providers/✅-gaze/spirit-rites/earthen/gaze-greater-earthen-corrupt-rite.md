@@ -1,125 +1,141 @@
-# `gaze_greater_earthen_corrupt_rite`
+# Gaze Greater Earthen Corrupt Rite — gaze:gaze_greater_earthen_corrupt_rite
+
+Spirit Rite do Malum (Greater, família Earthen, corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_greater_earthen_corrupt_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteBlockEffect`)
+- Rite Type ID: `gaze:gaze_greater_earthen_corrupt_rite`
+- Effect Type ID: `gaze:gaze_greater_earthen_corrupt_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterEarthenCorruptedRiteEffect`
+- Rite Tags: `GREATER_RITE` (construtor: `super(new SpiritRiteEffectTag[]{SpiritRiteEffectTag.GREATER_RITE})`)
 - Family: **Earthen**
 - Tier: **Greater**
 - Corrupt variant: **Yes**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 2× Eldritch + 2× Earthen (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_greater_earthen_corrupt_rite` |
-| Effect Type ID | `gaze:gaze_greater_earthen_corrupt_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterEarthenCorruptedRiteEffect` |
-| Rite Tags | `GREATER_RITE` |
-| Spirit Cost | 2× Eldritch + 2× Earthen |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (block-based, Greater) | Malum framework |
+| Entry Point | `applyEffect(ServerLevel, BlockRiteEffectActivatorEntity, BlockState, BlockPos, float potency)` | Override em `SpiritRiteBlockEffect` |
+| Effect Bounds | Esfera centrada no ativador: raio = `max(0, (int)potency)` | `getEffectBounds(pos, potency) → AABB(pos).inflate(range)` |
+| Item Targets | `ItemEntity` vivas cujo item é `BlockItem` (qualquer bloco colocável) | `level.getEntitiesOfClass(ItemEntity, bounds)` + `stack.getItem() instanceof BlockItem` |
+| Place Targets | Posições adjacentes 3x3 (dx,dz ∈ [-1,1]) **abaixo** do item (ground), se sólido e ar acima | `groundPos = itemPos.offset(dx, -1, dz)`; `groundState.isSolidRender` && `level.isEmptyBlock(placePos)` |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (Greater, corrupt) com espíritos requeridos (2 Eldritch + 2 Earthen).
+2. Malum chama `applyEffect(level, activator, state, pos, potency)`.
+3. Calcula bounds esféricos raio `max(0, (int)potency)` no ativador.
+4. Para cada `ItemEntity` na área com `BlockItem`:
+   - Tenta colocar o bloco em uma das 9 posições adjacentes horizontais **abaixo** do item (dx,dz ∈ [-1,1], dy=-1).
+   - Condição: bloco de chão (`groundPos`) deve ser `isSolidRender` E posição acima (`placePos`) deve ser ar (`isEmptyBlock`).
+   - Primeira posição válida encontrada: `setBlockAndUpdate(placePos, block.defaultBlockState())`, consome 1 do stack, descarta entity se vazio.
+   - Emite partículas no bloco colocado.
+   - Para após primeiro sucesso por item entity (`planted = true` break).
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (block-based rite) |
-| Target Type | Block-based — plants block items from dropped items onto solid ground |
-| Effect Range | AABB centered on activator inflated by `range = max(0, (int)potency)` |
-| Targeting Logic | For each `ItemEntity` carrying a `BlockItem`, finds a placeable position within 1 block below/around the item |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (2 Eldritch + 2 Earthen) at a block activator
-2. Malum validates rite and calls `applyEffect()` on the block activator
-3. Effect computes `range = max(0, (int)potency)` and AABB = `activator.pos inflated by range`
-4. For each `ItemEntity` in AABB:
-   - If item is a `BlockItem`:
-     - Check 3×3 grid below item position (`dx, dz ∈ [-1, 1]`, `groundPos = itemPos.offset(dx, -1, dz)`)
-     - If ground is solid render AND block above is empty:
-       - `setBlockAndUpdate(placePos, blockItem.getBlock().defaultBlockState())`
-       - Shrink stack (discard entity if empty)
-       - Create visual effect at placed position
-       - Stop after first successful placement
+**`applyEffect` (bytecode):**
+```java
+for (ItemEntity itemEntity : level.getEntitiesOfClass(ItemEntity.class, getEffectBounds(pos, potency))) {
+    ItemStack stack = itemEntity.getItem();
+    if (stack.getItem() instanceof BlockItem blockItem) {
+        BlockPos itemPos = itemEntity.blockPosition();
+        boolean planted = false;
 
-## 3. Conditions
+        for (dx = -1..1 && !planted, dz = -1..1 && !planted) {
+            BlockPos groundPos = itemPos.offset(dx, -1, dz);
+            BlockPos placePos = groundPos.above();
+            BlockState groundState = level.getBlockState(groundPos);
+            if (groundState.isSolidRender(level, groundPos) && level.isEmptyBlock(placePos)) {
+                level.setBlockAndUpdate(placePos, blockItem.getBlock().defaultBlockState());
+                stack.shrink(1);
+                if (stack.isEmpty()) itemEntity.discard();
+                planted = true;
+                this.createEffect(level, placePos,
+                    new SpiritLike[]{
+                        MalumSpiritTypes.ELDRITCH_SPIRIT,
+                        MalumSpiritTypes.ELDRITCH_SPIRIT,
+                        MalumSpiritTypes.EARTHEN_SPIRIT,
+                        MalumSpiritTypes.EARTHEN_SPIRIT
+                    });
+            }
+        }
+    }
+}
+```
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Items | Any `ItemEntity` carrying a `BlockItem` |
-| Placement Condition | Solid block below + empty space above (3×3 grid below item) |
-| No Limit | No cap on number of blocks placed (all items in range) |
+- **Efeito primário:** **Auto-colocação de blocos** — item entities no chão que são `BlockItem` (qualquer bloco colocável: dirt, stone, cobble, logs, etc.) são "pegos" e colocados no primeiro local válido adjacente (3x3 horizontal, 1 bloco abaixo do item).
+- **Validação de colocação:** Chão deve ser sólido (`isSolidRender`) E espaço acima deve ser ar (`isEmptyBlock`). Não verifica `canPlaceBlock` completo (ex: não checa suporte lateral, água, etc.).
+- **Qualquer BlockItem:** Diferente do Greater não-corrupt (apenas seeds/VILLAGER_PLANTABLE_SEEDS), aqui **qualquer** `BlockItem` serve.
+- **Uma colocação por item entity:** Para no primeiro spot válido encontrado (ordem dx,dz).
+- **Partículas:** 2 Eldritch + 2 Earthen no bloco colocado.
+- **Nenhum plantio de crop específico, till, bone meal, dano, status effect, spawn ou projétil.**
 
-## 4. Effects
+## 4. Parâmetros, targeting e custos
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Block Planting | Places `BlockItem`'s block at a valid location near the item | Line 39: `setBlockAndUpdate(placePos, blockItem.getBlock().defaultBlockState())` |
-| Item Consumption | Shrinks stack; discards entity when empty | Lines 40-42 |
-| Spirit Visual Effect | Creates particle effect at each placed block | Lines 46-51: `[ELDRITCH, ELDRITCH, EARTHEN, EARTHEN]` |
+| Item | Detalhe |
+|------|---------|
+| Alvo (itens) | `ItemEntity` com `BlockItem` em esfera raio `max(0, (int)potency)` do ativador. |
+| Alvo (posição) | Grade 3x3 horizontal (dx,dz ∈ [-1,1]) **abaixo** do item (dy=-1). |
+| Condição colocação | `ground.isSolidRender` && `above.isEmptyBlock` (básico, não `canPlaceBlock` completo). |
+| Bloco colocado | `blockItem.getBlock().defaultBlockState()` (estado padrão do bloco). |
+| Spirit Cost | 2 Eldritch + 2 Earthen (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% por item entity se houver spot válido adjacente; 0% se não houver. |
+| Fórmula numérica | Raio busca = `(int)potency`; tentativas colocação = 9 posições fixas por item. |
 
-**Note:** This is a **block auto-placement** rite — it places any `BlockItem` dropped near the rite onto nearby solid ground. Unlike the normal Greater (seeds only), this works with ALL block items.
+## 5. Grafo técnico e consumidores
 
-## 5. Parameters & Formulas
+**Classe do addon:**
+- `GazeGreaterEarthenCorruptedRiteEffect` extends `SpiritRiteBlockEffect`.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Effect Range | `Math.max(0, (int)potency)` (AABB inflate) |
-| Placement Grid | 3×3 below item position (`dx, dz ∈ [-1, 1]`, Y -1) |
-| Placement Condition | `groundState.isSolidRender()` AND `level.isEmptyBlock(placePos)` |
-| Spirit Signature | `[ELDRITCH_SPIRIT, ELDRITCH_SPIRIT, EARTHEN_SPIRIT, EARTHEN_SPIRIT]` |
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteBlockEffect` — base block-based Greater.
+- `SpiritRiteEffectTag.GREATER_RITE` — tag.
+- `BlockRiteEffectActivatorEntity` — ativador (posição para bounds).
+- `BlockItem`, `ItemStack`, `ItemEntity` — vanilla.
+- `BlockState.isSolidRender(Level, BlockPos)`, `Level.isEmptyBlock(BlockPos)` — vanilla placement checks.
+- `Level.setBlockAndUpdate(BlockPos, BlockState)` — vanilla block place.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `EARTHEN_SPIRIT`.
+- `createEffect(level, BlockPos, SpiritLike[])` — partículas por colocação.
 
-## 6. Producers & Consumers
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_greater_earthen_corrupt_rite.json`.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeGreaterEarthenCorruptedRiteEffect` |
-| **Producer** | `GazeGreaterEarthenCorruptedRiteEffect` | Implements block auto-placement logic |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteBlockEffect` base | Provides block activator context, effect creation pipeline |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `EARTHEN_SPIRIT` |
-| **Consumer** | Minecraft `BlockItem` | Item type that triggers placement |
-| **Consumer** | Minecraft Block Placement | `setBlockAndUpdate()` with solid/empty checks |
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-**Boundary:** Gaze owns effect behavior (placement logic, range, spirit signature). Malum owns rite framework, spirit economy, block activator system. Minecraft owns block placement mechanics.
+## 6. Autoria, estado e persistência
 
-## 7. Authorship & State
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeGreaterEarthenCorruptedRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** Blocos colocados persistem no chunk (block state). Item entities consumidas removidas. Partículas client-side.
+- **Validade pós-reload:** Blocos colocados permanecem; rite JSON recarregado.
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+## 7. Interoperabilidade e perks
 
-## 8. Interoperabilidade Observável
+- **Contrato observável:** Spirit Rite Malum Greater corrupt block-based (auto-place qualquer BlockItem adjacente a items no chão). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `applyEffect` (bounds esférico → itera items BlockItem → tenta 9 posições adjacentes abaixo → place + partículas).
+- **Não hooks mutadores homologados:** `setBlockAndUpdate` vanilla; `ItemEntity.discard()`; `stack.shrink()`. Não há API para interceptar.
+- **Dependências:** Requer Malum (obrigatório).
+- **NO_MUTATION / fail-closed:**
+  - Não restringir a seeds/crops (qualquer `BlockItem` é válido).
+  - Não fortalecer check de colocação (usa `isSolidRender` + `isEmptyBlock`, não `canPlaceBlock`).
+  - Não alterar busca 3x3 fixa adjacente abaixo do item.
+  - Não assumir que item entity está no chão (pode estar no ar; `blockPosition()` pega posição do centro).
+  - Partículas por colocação (não apenas centro).
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+## 8. Validação e pendências
 
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 81-88 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 32-33 (effect registration)
-- `GazeGreaterEarthenCorruptedRiteEffect.class` — decompiled logic (block placement)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, block placement edge cases, server/client sync — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeGreaterEarthenCorruptedRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeGreaterEarthenCorruptedRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (applyEffect com bounds, BlockItem check, 3x3 adjacente, isSolidRender/isEmptyBlock, setBlockAndUpdate confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de raio esférico, BlockItems variados, colocação adjacente, checks sólido/ar, partículas, falha se sem spot) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

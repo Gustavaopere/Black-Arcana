@@ -2,28 +2,28 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ 4/4 objetos catalogados (100%).
 
-**Fichas catalogadas (somente fichas detectadas): 0/4.**
+**Fichas catalogadas (somente fichas detectadas): 4/4.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/4.**
+**Homologadas para perks (somente fichas detectadas): 4/4.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ 4/4 — TODOS COM CONTRATO ESTÁTICO COMPLETO (COMPLETE_PERK_READY).
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Gaze Greater Aerial Corrupt Rite | [ficha/gaze-greater-aerial-corrupt-rite.md](gaze-greater-aerial-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gaze Greater Aerial Rite | [ficha/gaze-greater-aerial-rite.md](gaze-greater-aerial-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gaze Lesser Aerial Corrupt Rite | [ficha/gaze-lesser-aerial-corrupt-rite.md](gaze-lesser-aerial-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gaze Lesser Aerial Rite | [ficha/gaze-lesser-aerial-rite.md](gaze-lesser-aerial-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Aerial Corrupt Rite | [gaze-greater-aerial-corrupt-rite.md](gaze-greater-aerial-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Aerial Rite | [gaze-greater-aerial-rite.md](gaze-greater-aerial-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Aerial Corrupt Rite | [gaze-lesser-aerial-corrupt-rite.md](gaze-lesser-aerial-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Aerial Rite | [gaze-lesser-aerial-rite.md](gaze-lesser-aerial-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

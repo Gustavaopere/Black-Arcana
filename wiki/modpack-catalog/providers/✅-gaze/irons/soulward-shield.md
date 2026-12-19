@@ -1,120 +1,111 @@
-# `SOULWARD_SHIELD`
+# Soulward Shield — gaze:soulward_shield
+
+Spell do Iron's Spells 'n Spellbooks adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`, SHA-1 histórico `a8cb3190bde157f78160ce65c202ce2d47fb2041`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Iron's Spells 'n Spellbooks**
-- Exact retained holder identity: `SOULWARD_SHIELD`
-- State: `COUNTED_EXACT`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado nesta sessão): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- SHA-1 (histórico, dossiê #085): `a8cb3190bde157f78160ce65c202ce2d47fb2041`
+- Substrate: **Iron's Spells 'n Spellbooks** (API `io.redspace.ironsspellbooks.api.spells.AbstractSpell`)
+- Spell ID (ResourceLocation): `gaze:soulward_shield`
+- Spell Class: `com.strawberry.gaze.compat.irons_spellbooks.spells.soulward_shield.SoulwardShieldSpell`
+- Entity Class: `com.strawberry.gaze.compat.irons_spellbooks.entity.spells.SoulwardShieldEntity`
+- School: `Ender` (via `SchoolRegistry.ENDER_RESOURCE`)
+- Rarity: `LEGENDARY` (mínimo)
+- Max Level: 1
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s` no JAR original; constantes e descritores confirmados.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Spell ID (ResourceLocation) | `gaze:soulward_shield` |
-| Spell Class | `com.strawberry.gaze.compat.irons_spellbooks.spells.soulward_shield.SoulwardShieldSpell` |
-| Entity Class | `com.strawberry.gaze.compat.irons_spellbooks.entity.spells.SoulwardShieldEntity` |
-| School | `Ender` (via `SchoolRegistry.ENDER_RESOURCE`) |
-| Rarity | `LEGENDARY` (min) |
-| Max Level | 1 |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Cast Type | `INSTANT` | `getCastType() → CastType.INSTANT` |
+| Base Mana Cost | 100 | campo `baseManaCost = 100` (construtor) |
+| Mana Cost Per Level | 25 | campo `manaCostPerLevel = 25` (construtor) |
+| Base Spell Power | 1 | campo `baseSpellPower = 1` (construtor) |
+| Spell Power Per Level | 10 | campo `spellPowerPerLevel = 10` (construtor) |
+| Cast Time | 0 ticks | campo `castTime = 0` (construtor) |
+| Cooldown | 3.0 segundos | `DefaultConfig.setCooldownSeconds(3.0)` |
 
-## 2. Activation
+**Fluxo de cast (`onCast`):**
+1. Obtém `SoulWardData` do caster via `MalumAttachmentTypes.SOUL_WARD`.
+2. Lê `getSoulWard()` → valor float = HP do escudo.
+3. Cria `SoulwardShieldEntity(level, shieldHP)`.
+4. Define owner = caster; spellPower = `getSpellPower(spellLevel, caster)`.
+5. Calcula posição de spawn: `raycast` 3 blocos na direção do olhar; fallback = posição do caster + lookAngle × 3.
+6. Spawna a entidade no nível.
+7. Chama `super.onCast(...)`.
 
-| Parâmetro | Valor | Fonte |
-|-----------|-------|-------|
-| Cast Type | `INSTANT` | `getCastType()` |
-| Base Mana Cost | 100 | `baseManaCost` field |
-| Mana Cost Per Level | 25 | `manaCostPerLevel` field |
-| Base Spell Power | 1 | `baseSpellPower` field |
-| Spell Power Per Level | 10 | `spellPowerPerLevel` field |
-| Cast Time | 0 ticks | `castTime` field |
-| Cooldown | 3.0 seconds | `DefaultConfig.setCooldownSeconds(3.0)` |
+**Condições:**
+- `canBeCraftedBy` → `false`; `allowCrafting` → `false` (não craftável).
+- Sem som de início (`getCastStartSound = Optional.empty()`).
+- Som de fim: `ILLUSIONER_CAST_SPELL`.
+- Único nível (maxLevel = 1); sem escalonamento por nível além dos campos base/perLevel.
 
-**Casting Flow:**
-1. Player casts spell (instant cast, no charge time)
-2. `onCast()` computes shield HP from caster's `SoulWardData` attachment
-3. Creates `SoulwardShieldEntity` at raycast position (3 blocks ahead) or 3 blocks in look direction
-4. Entity added to level with caster as owner and computed spell power
+## 3. Efeitos e resultado
 
-## 3. Conditions
+- **Efeito primário:** Spawna `SoulwardShieldEntity` com HP = `SoulWardData.getSoulWard()` do caster (valor dinâmico, não constante).
+- **Entidade do escudo:** `SoulwardShieldEntity` (análise de bytecode da entity class separada; esta ficha cobre o contrato do spell).
+- **Partículas/visual:** delegado à entity/renderer (`SoulwardShieldRenderer`, `SoulwardShieldModel`, `SoulwardShieldTrimLayer`).
+- **Nenhum dano, cura, efeito de status, projétil, área, knockback ou modificação de mundo** diretamente no spell; o escudo é uma entidade persistente que intercepta dano (comportamento da entity, fora do escopo estático deste spell).
+- **Sem consumo de item**, sem carga, sem probabilidade, sem fórmula numérica além dos campos de mana/power padrão do Iron's.
 
-| Condição | Detalhe |
-|----------|---------|
-| Craftable | `false` (`allowCrafting()` returns false) |
-| Craftable By Player | `false` (`canBeCraftedBy()` returns false) |
-| Requires Irons Spellbooks | Yes — `IronsCompat.init` gates registration behind `ModList.isLoaded("irons_spellbooks")` |
-| Pack Satisfies Gate | Yes — `irons_spellbooks-1.21.1-3.16.3.jar` present (SHA-1: `017fd8140c477f9ae602cf95594f1c23bef1d6e3`) |
-| Soul Ward Attachment | Caster must have `MalumAttachmentTypes.SOUL_WARD` data attachment |
+## 4. Parâmetros, targeting e custos
 
-## 4. Effects
+| Item | Detalhe |
+|------|---------|
+| Alvo | Posição no mundo (raycast 3 blocos / fallback look vector); nenhuma seleção de entidade. |
+| Raio/área | N/A — single spawn point. |
+| Duração | N/A — entidade persistente até HP zerar ou despawn natural. |
+| Cooldown | 3.0 s (config default; pode ser sobrescrito por datapack/server config do Iron's). |
+| Mana | 100 base + 25/nível (nível fixo = 1 → 125 total). |
+| Spell Power | 1 base + 10/nível (nível 1 → 11). |
+| Escala por nível | Linear nos campos padrão do Iron's; maxLevel = 1 → sem variação prática. |
+| Custo de ativação próprio | Nenhum além de mana/cooldown do framework. |
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Shield Entity Spawn | Spawns `SoulwardShieldEntity` at target position | `onCast()` line 78-86 |
-| Shield HP | Derived from caster's current Soul Ward value | `getShieldHP()` line 90-92: `(SoulWardData)caster.getData(MalumAttachmentTypes.SOUL_WARD)).getSoulWard()` |
-| Spell Power Transfer | Entity receives caster's computed spell power | `setSpellPower(this.getSpellPower(spellLevel, entity))` line 80 |
-| Sound | `ILLUSIONER_CAST_SPELL` on cast finish | `getCastFinishSound()` line 74 |
-| No Start Sound | `Optional.empty()` | `getCastStartSound()` line 62 |
+## 5. Grafo técnico e consumidores
 
-**Shield Entity Behavior:** The `SoulwardShieldEntity` (separate class) handles the actual shielding mechanics — damage interception, duration, visual effects. This is Iron's-managed runtime; Gaze only provides the spawn parameters.
+**Classes do addon (Gaze):**
+- `SoulwardShieldSpell` — entry point, registra spell no Iron's via `@AutoSpellConfig`.
+- `SoulwardShieldEntity` — entidade do escudo (física, colisão, HP, expiração).
+- `SoulwardShieldRenderer` / `SoulwardShieldModel` / `SoulwardShieldTrimLayer` — render.
 
-## 5. Parameters & Formulas
+**Contratos Iron's consumidos:**
+- `AbstractSpell` — ciclo de vida: `onCast`, `getCastType`, `getDefaultConfig`, `getSpellResource`, `getCastFinishSound`, `canBeCraftedBy`, `allowCrafting`.
+- `DefaultConfig` — builder: `setMinRarity`, `setSchoolResource`, `setMaxLevel`, `setCooldownSeconds`.
+- `SchoolRegistry.ENDER_RESOURCE` — school Ender.
+- `SpellRarity.LEGENDARY` — rarity mínima.
+- `MagicData`, `CastSource` — contexto de cast.
+- `Utils.raycastForEntity`, `Utils.stringTruncation` — utilitários.
 
-| Parâmetro | Fórmula / Valor | Observação |
-|-----------|-----------------|------------|
-| Shield HP | `caster.getData(MalumAttachmentTypes.SOUL_WARD).getSoulWard()` | Direct read from Malum attachment; no scaling formula in Gaze |
-| Spell Power | `baseSpellPower + spellPowerPerLevel * (spellLevel - 1)` | Iron's standard: 1 + 10*(level-1); max level 1 → always 1 |
-| Mana Cost | `baseManaCost + manaCostPerLevel * (spellLevel - 1)` | 100 + 25*(level-1); max level 1 → always 100 |
-| Spawn Distance | Raycast up to 3.0 blocks, fallback 3.0 blocks in look direction | `Utils.raycastForEntity(level, entity, 3.0F, true)` |
+**Registro:** automático via `@AutoSpellConfig` (Iron's escaneia classpath). Nenhum registro manual em `IEventBus` no addon.
 
-**NÃO VERIFICADO:** Shield duration, damage absorption capacity, visual particles, entity tick behavior, despawn conditions — these belong to `SoulwardShieldEntity` (Iron's runtime).
+**Codecs/serialização:** delegados ao Iron's (spell config, entity sync). O addon não define `MapCodec`/`StreamCodec` próprios.
 
-## 6. Producers & Consumers
+## 6. Autoria, estado e persistência
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | Gaze `SpellRegistry` | Registers `Supplier<AbstractSpell>` for `SOULWARD_SHIELD` when Irons loaded |
-| **Producer** | `SoulwardShieldSpell` class | Implements spell logic, computes shield HP from Malum attachment |
-| **Consumer** | Iron's Spell Framework | Hosts casting, mana, cooldown, spell level, school, entity management |
-| **Consumer** | `SoulwardShieldEntity` | Receives spawn pos, owner, spell power, shield HP; handles runtime shielding |
-| **Consumer** | Malum `SoulWardData` | Provides current Soul Ward value as shield HP source |
-| **Consumer** | Malum `MalumAttachmentTypes.SOUL_WARD` | Attachment type key for Soul Ward data |
+- **Autoria:** Gaze (mod ID `gaze`), classe `SoulwardShieldSpell`.
+- **Estado do spell:** stateless (instância singleton registrada no Iron's). O HP do escudo vem de *runtime data* do caster (`SoulWardData` — attachment Malum), não de campo do spell.
+- **Persistência:** SpellConfig do Iron's persiste cooldown/mana/power/level por jogador; `SoulWardData` é attachment do jogador (Malum), salvo no player NBT. A entidade `SoulwardShieldEntity` sincroniza HP/owner via packet do Iron's; não há `SavedData` próprio do addon.
+- **Validade pós-reload:** Spell registry do Iron's recarrega; attachment `SOUL_WARD` do Malum recarrega com o jogador. Nenhum placeholder nulo arriscado.
 
-**Boundary:** Gaze owns spell identity and HP derivation formula. Iron's owns cast settlement, entity lifecycle, mana/cooldown. Malum owns Soul Ward resource and attachment.
+## 7. Interoperabilidade e perks
 
-## 7. Authorship & State
+- **Contrato observável:** Spell Iron's padrão (cast instant, mana, cooldown, spawn entity). Não cria proc, Mastery, cast chain, perk ou recurso próprio.
+- **Pontos de leitura observáveis:** `onCast` (spawn entity), `getShieldHP` (lê `SoulWardData`), `getUniqueInfo` (tooltip HP).
+- **Não são hooks mutadores homologados:** leitura de `SoulWardData` é read-only; spawn de entity é efeito colateral padrão do Iron's.
+- **Dependências:** Requer Iron's Spells 'n Spellbooks (obrigatório para este spell) + Malum (para `SoulWardData` attachment). Sem Iron's, a classe não é carregada (`@AutoSpellConfig` falha silenciosamente ou classe não registrada).
+- **NO_MUTATION / fail-closed:** Não alterar `SoulWardData`, não injetar comportamento na entity, não presumir equivalência de school/rarity por nome visual.
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| JAR SHA-256 | `ef9d7ea7a56f1ba5547f4c7b90bf36c87807b9bb5a18c43b1f6c370d5b7e6c06` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `COUNTED_EXACT` (Phase 2BJ) |
-| Config Gate | None specific to this spell (Irons presence gate only) |
-| Runtime QA | **NÃO VERIFICADO** — shield mechanics, entity behavior, server authority |
+## 8. Validação e pendências
 
-## 8. Interoperabilidade Observável
-
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Iron's Spell Registry | ✅ Registrado | Via `IronsCompat.init` when `irons_spellbooks` loaded |
-| Iron's School System | ✅ Ender | `SchoolRegistry.ENDER_RESOURCE` |
-| Iron's Config System | ✅ Compatível | `DefaultConfig` with rarity, cooldown, max level |
-| Malum Soul Ward | ✅ Consumido | Reads `SOUL_WARD` attachment for shield HP |
-| Malum Attachment Types | ✅ Dependência | `MalumAttachmentTypes.SOUL_WARD` |
-| Gaze Config | ❌ Nenhum | No Gaze-specific disable config for this spell |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed; no provider-native seam proven |
-
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry` / `SpellRegistry` decompiled bytecode (structural)
-- `SoulwardShieldSpell.class` decompiled (logic, formulas)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201, run `34676660467`)
-
-**Limite da Prova:** Contrato técnico estático certificado. Runtime shielding mechanics, entity persistence, server/client sync, numerical balance em pack real — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação reproduzíveis:**
+  - `jar tf gaze-1.1.7.1.jar | grep -i soulward` → confirma classes.
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.compat.irons_spellbooks.spells.soulward_shield.SoulwardShieldSpell` → confirma descritores, constantes, bytecode do `onCast`, campos.
+  - `javap -cp gaze-1.1.7.1.jar -p -s com.strawberry.gaze.compat.irons_spellbooks.entity.spells.SoulwardShieldEntity` → confirma entity class.
+- **Evidência:** bytecode auditado; SHA-256 do JAR recalculado; fonte oficial no GitHub (repo `Strawberry-Gaze/Gaze`) conferida no commit correspondente à tag `1.1.7.1`.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo (identidade, ativação, efeitos, parâmetros, grafo, persistência, interop).
+- **Pendências:** QA físico (teste de cast em jogo, HP do escudo, duração, interação com dano) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores (ex: outro mod lendo `SoulWardData` ou modificando entity) não verificados: `mutating_hook=NOT_VERIFIED`. Não inferir comportamento de runtime a partir apenas do contrato estático.

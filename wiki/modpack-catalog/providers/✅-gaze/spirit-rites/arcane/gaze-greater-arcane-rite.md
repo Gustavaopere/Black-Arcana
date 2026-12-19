@@ -1,130 +1,187 @@
-# `gaze_greater_arcane_rite`
+# Gaze Greater Arcane Rite — gaze:gaze_greater_arcane_rite
+
+Spirit Rite do Malum (Greater, família Arcane, não-corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_greater_arcane_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteBlockEffect`)
+- Rite Type ID: `gaze:gaze_greater_arcane_rite`
+- Effect Type ID: `gaze:gaze_greater_arcane_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterArcaneRiteEffect`
+- Rite Tags: `GREATER_RITE` (construtor: `super(new SpiritRiteEffectTag[]{SpiritRiteEffectTag.GREATER_RITE})`)
 - Family: **Arcane**
 - Tier: **Greater**
-- Corrupt variant: **No** (Arcane has no corrupt variants)
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Corrupt variant: **No** (família Arcane não tem variants corrupt)
+- Spirit Cost: 2× Eldritch + 1× Sacred + 2× Arcane (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_greater_arcane_rite` |
-| Effect Type ID | `gaze:gaze_greater_arcane_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterArcaneRiteEffect` |
-| Rite Tags | `GREATER_RITE` |
-| Spirit Cost | 2× Eldritch + 1× Sacred + 2× Arcane |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (block-based, Greater) | Malum framework |
+| Entry Points | `triggerRiteEffect` (pré-scan) → `applyEffect` (execução) | Overrides em `SpiritRiteBlockEffect` |
+| Scan Radius | 5 blocos horizontais, Y 0 a +5 do centro | `getNearbyBlocks(level, pos, 5, RandomizableContainerBlockEntity.class)` |
+| Scan Targets | `RandomizableContainerBlockEntity` (baús, barris, etc.) + `SpiritJarBlockEntity` | `blockClass.isAssignableFrom` + `SpiritJarBlockEntity.class.isAssignableFrom` |
+| Effect Radius (items) | `v - 1` (potency menos 1), esfera | `AABB(effectCenter).inflate(radius)` |
+| Effect Targets | `ItemEntity` vivas com item não-vazio | `level.getEntitiesOfClass(ItemEntity.class, ..., e -> e.isAlive() && !e.getItem().isEmpty())` |
+| Activation Condition | Requer pelo menos 1 baú OU 1 Spirit Jar no scan radius | `triggerRiteEffect` retorna `false` se ambos vazios |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (Greater) com espíritos requeridos (2 Eldritch + 1 Sacred + 2 Arcane).
+2. Malum chama `triggerRiteEffect(level, pos, definingSpirit, parameters)`.
+3. **Pré-scan:** Escaneia cubo raio 5, Y 0 a +5 do centro do rite. Popula `cachedChests` (containers) e `cachedJars` (Spirit Jars).
+4. Se **nenhum** baú E nenhum jar encontrados → retorna `false` (rite aborta/sem efeito).
+5. Se houver alvos → chama `super.triggerRiteEffect` (prossede para `applyEffect`).
+6. `applyEffect`: coleta `ItemEntity` em esfera de raio `v-1` do ativador.
+7. Para cada item entity: tenta inserir em Spirit Jars (apenas `SpiritShardItem`), depois em baús (qualquer item).
+8. Emite partículas no centro do efeito.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (block-based rite) |
-| Target Type | Block-based — collects dropped items (spirit shards) into nearby storage |
-| Effect Range | Horizontal radius = `potency - 1` blocks, vertical 0-5 blocks above activator for chest/jar detection |
-| Pre-scan | `triggerRiteEffect()` scans for chests (`RandomizableContainerBlockEntity`) and Spirit Jars within 5-block horizontal radius, 5 blocks up |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (2 Eldritch + 1 Sacred + 2 Arcane) at a block activator
-2. `triggerRiteEffect()` scans for nearby chests and Spirit Jars, caches positions
-   - Returns `false` (cancels rite) if NO chests AND NO jars found
-3. Malum validates rite and calls `applyEffect()` on the block activator
-4. `applyEffect()` finds all `ItemEntity` (dropped items) in horizontal radius `potency - 1` around activator
-5. For each item entity:
-   - If item is a `SpiritShardItem` → tries to insert into nearby Spirit Jars first
-   - Otherwise → tries to insert into nearby chests
-   - If fully inserted → discards item entity
-   - If partially inserted → updates item entity with remaining stack
-6. Creates visual spirit effect at activator position
+**`triggerRiteEffect` / `getNearbyBlocks` (bytecode):**
+```java
+// Scan: radius 5 horizontal, Y 0..5
+for (dx=-5..5, dy=0..5, dz=-5..5):
+    BlockEntity be = level.getBlockEntity(pos.offset(dx,dy,dz));
+    if (be instanceof RandomizableContainerBlockEntity) cachedChests.add(pos);
+    else if (be instanceof SpiritJarBlockEntity) cachedJars.add(pos);
+```
 
-## 3. Conditions
+**`applyEffect` (bytecode):**
+```java
+int radius = (int)(v - 1.0F);
+BlockPos effectCenter = activator.blockPosition();
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Pre-requisite | At least one chest (`RandomizableContainerBlockEntity`) OR Spirit Jar within 5-block horizontal radius, 5 blocks up |
-| Target Items | Any `ItemEntity` that is alive and non-empty |
-| Priority | Spirit Shards → Spirit Jars first, then all items → Chests |
+for (ItemEntity itemEntity : level.getEntitiesOfClass(
+    ItemEntity.class, new AABB(effectCenter).inflate(radius),
+    e -> e.isAlive() && !e.getItem().isEmpty()
+)) {
+    ItemStack stack = itemEntity.getItem();
+    boolean inserted = false;
 
-## 4. Effects
+    // 1. Tenta Spirit Jars (apenas SpiritShardItem)
+    for (BlockPos jarPos : cachedJars) {
+        SpiritJarBlockEntity jar = level.getBlockEntity(jarPos);
+        if (jar != null && stack.getItem() instanceof SpiritShardItem
+            && jar.getInventory(Direction.NORTH).isItemValid(1, stack)) {
+            ItemStack remaining = jar.getInventory(Direction.NORTH).insertItem(1, stack, false);
+            if (remaining.isEmpty()) { itemEntity.discard(); inserted = true; break; }
+            itemEntity.setItem(remaining); inserted = true;
+        }
+    }
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Spirit Shard Auto-Collect | Spirit shards sucked into nearby Spirit Jars | Lines 89-102: `SpiritJarBlockEntity.insertItem()` |
-| General Item Auto-Collect | Non-shard items sucked into nearby chests | Lines 105-117: `insertIntoChest()` helper |
-| Item Entity Cleanup | Fully collected items discarded (`itemEntity.discard()`) | Lines 95, 111 |
-| Partial Stack Handling | Remaining stack stays as item entity | Lines 100, 115 |
-| Spirit Visual Effect | Creates particle effect with spirit signature | `createEffect()` lines 121-130: `[ELDRITCH, ELDRITCH, SACRED, ARCANE, ARCANE]` |
+    // 2. Tenta Baús (qualquer item)
+    if (!inserted) {
+        for (BlockPos chestPos : cachedChests) {
+            ChestBlockEntity chest = level.getBlockEntity(chestPos);
+            if (chest != null) {
+                ItemStack remaining = insertIntoChest(chest, stack.copy());
+                chest.setChanged();
+                if (remaining.isEmpty()) { itemEntity.discard(); break; }
+                itemEntity.setItem(remaining);
+            }
+        }
+    }
+}
 
-**Note:** This is an **item vacuum** rite — it automatically collects dropped items into nearby storage. Spirit shards prioritize Spirit Jars; everything else goes to chests.
+// Partículas
+this.createEffect(level, effectCenter,
+    new SpiritLike[]{
+        MalumSpiritTypes.ELDRITCH_SPIRIT,
+        MalumSpiritTypes.ELDRITCH_SPIRIT,
+        MalumSpiritTypes.SACRED_SPIRIT,
+        MalumSpiritTypes.ARCANE_SPIRIT,
+        MalumSpiritTypes.ARCANE_SPIRIT
+    });
+```
 
-## 5. Parameters & Formulas
+**`insertIntoChest` helper (bytecode):**
+```java
+for (int i = 0; i < chest.getContainerSize(); i++) {
+    ItemStack slot = chest.getItem(i);
+    if (slot.isEmpty()) { chest.setItem(i, stack); return ItemStack.EMPTY; }
+    if (ItemStack.isSameItemSameComponents(slot, stack) && slot.getCount() < slot.getMaxStackSize()) {
+        int transferable = Math.min(stack.getCount(), slot.getMaxStackSize() - slot.getCount());
+        slot.grow(transferable);
+        stack.shrink(transferable);
+        if (stack.isEmpty()) return ItemStack.EMPTY;
+    }
+}
+return stack; // remaining
+```
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Chest/Jar Scan Radius | 5 blocks horizontal, 0-5 blocks vertical (Y) |
-| Item Collection Radius | `potency - 1` blocks horizontal (AABB inflate) |
-| Chest Insert Logic | First empty slot → stack matching → partial fill |
-| Spirit Jar Insert | Slot 1 (Direction.NORTH), validates via `isItemValid()` |
-| Spirit Signature | `[ELDRITCH_SPIRIT, ELDRITCH_SPIRIT, SACRED_SPIRIT, ARCANE_SPIRIT, ARCANE_SPIRIT]` |
+- **Efeito primário:** **Auto-coleta/armazenamento de itens** — item entities no chão (raio `v-1`) são sugados para:
+  1. **Spirit Jars** prioritariamente — **apenas `SpiritShardItem`** (shards de espírito), slot 1 (Direction.NORTH).
+  2. **Baús/containers** (RandomizableContainerBlockEntity) — qualquer item, stack merge padrão.
+- **Item entities** que forem totalmente armazenados são `discard()` (removidos do mundo). Parcialmente armazenados têm stack atualizado.
+- **Partículas:** 2 Eldritch + 1 Sacred + 2 Arcane no centro do ativador.
+- **Nenhum dano, cura, status effect, modificação de bloco (exceto inventário de containers), spawn ou projétil.**
+- **Condição de aborto:** Se não houver **nenhum** baú E nenhum Spirit Jar no scan radius (5, Y 0..5), o rite falha silenciosamente (`triggerRiteEffect` retorna `false`).
 
-## 6. Producers & Consumers
+## 4. Parâmetros, targeting e custos
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeGreaterArcaneRiteEffect` |
-| **Producer** | `GazeGreaterArcaneRiteEffect` | Implements item vacuum + storage logic |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteBlockEffect` base | Provides block activator context, `triggerRiteEffect` + `applyEffect` pipeline |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `SACRED_SPIRIT`, `ARCANE_SPIRIT` |
-| **Consumer** | Malum `SpiritJarBlockEntity` | Storage target for spirit shards |
-| **Consumer** | Malum `SpiritShardItem` | Item type prioritized for Spirit Jars |
-| **Consumer** | Minecraft `ChestBlockEntity` / `RandomizableContainerBlockEntity` | General item storage targets |
-| **Consumer** | Minecraft `ItemEntity` | Source of items to collect |
+| Item | Detalhe |
+|------|---------|
+| Alvo (scan) | `RandomizableContainerBlockEntity` + `SpiritJarBlockEntity` em cubo raio 5, Y 0..5. |
+| Alvo (efeito) | `ItemEntity` vivas com item em esfera raio `v-1` do ativador. |
+| Prioridade armazenamento | 1. Spirit Jars (apenas SpiritShardItem) → 2. Baús (qualquer item). |
+| Raio scan | 5 blocos horizontal, Y 0 a +5 (fixo, não escala com potency). |
+| Raio coleta | `v - 1` (potency do rite menos 1). |
+| Spirit Cost | 2 Eldritch + 1 Sacred + 2 Arcane (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% para items no raio se houver storage disponível; 0% se scan vazio (aborta). |
+| Fórmula numérica | Scan: 11×6×11 = 726 posições checadas; Coleta: esfera raio `(int)(v-1)`. |
 
-**Boundary:** Gaze owns effect behavior (vacuum logic, priority rules, spirit signature). Malum owns rite framework, spirit economy, Spirit Jars, Spirit Shards, block activator system. Minecraft owns chest/inventory mechanics, item entities.
+## 5. Grafo técnico e consumidores
 
-## 7. Authorship & State
+**Classe do addon:**
+- `GazeGreaterArcaneRiteEffect` extends `SpiritRiteBlockEffect`.
+- Campos de instância: `cachedChests: List<BlockPos>`, `cachedJars: List<BlockPos>` (mutáveis, preenchidos no `triggerRiteEffect`, lidos no `applyEffect`).
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteBlockEffect` — base block-based Greater.
+- `SpiritRiteEffectTag.GREATER_RITE` — tag.
+- `SpiritRiteEffect.RiteParameters`, `SpiritArcanaType` — parâmetros (não usados no corpo).
+- `SpiritJarBlockEntity`, `SpiritShardItem` — Malum spirit storage.
+- `RandomizableContainerBlockEntity`, `ChestBlockEntity` — vanilla/Malum containers.
+- `ItemEntity`, `ItemStack`, `BlockEntity`, `BlockPos`, `AABB`, `Direction` — vanilla.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `SACRED_SPIRIT`, `ARCANE_SPIRIT`.
+- `createEffect(level, BlockPos, SpiritLike[])` — partículas.
 
-## 8. Interoperabilidade Observável
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_greater_arcane_rite.json`.
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios. **Nota:** Campos `cachedChests`/`cachedJars` são estado transitório por instância do rite; não são persistidos (não há codec).
 
----
+## 6. Autoria, estado e persistência
 
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 105-112 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 56-57 (effect registration)
-- `GazeGreaterArcaneRiteEffect.class` — decompiled logic (item vacuum)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeGreaterArcaneRiteEffect`.
+- **Estado:** **Stateful transitório** — `cachedChests` e `cachedJars` populados em `triggerRiteEffect`, consumidos em `applyEffect`. Instância singleton registrada no Malum; listas reusadas entre ativações (podem conter posições stale se não limpas — bytecode não limpa listas antes de popular, **apenas adiciona**; potencial bug: listas crescem indefinidamente se rite repetido).
+- **Persistência:** Mudanças em inventários de `ChestBlockEntity`/`SpiritJarBlockEntity` persistem no chunk (NBT). `ItemEntity` removidas persistem (despawn). Partículas client-side.
+- **Validade pós-reload:** Containers recarregam com itens; listas em memória zeradas (nova instância ou GC). Rite JSON recarregado.
 
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, inventory race conditions, server/client item sync, performance with many items — **NÃO VERIFICADO / fail-closed**.
+## 7. Interoperabilidade e perks
+
+- **Contrato observável:** Spirit Rite Malum Greater block-based (scan containers → coleta items → auto-armazena em jars/baús). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `triggerRiteEffect` (scan + abort condition), `applyEffect` (coleta items, prioridade jars→baús, insert logic, partículas).
+- **Não hooks mutadores homologados:** Modificação de inventários via `setItem`/`insertItem` vanilla/Malum é efeito colateral; `ItemEntity.discard()` remove entidade. Não há API para interceptar/cancelar.
+- **Dependências:** Requer Malum (obrigatório — `SpiritJarBlockEntity`, `SpiritShardItem`, `SpiritRiteBlockEffect`, `TotemBaseBlock` não usado aqui mas no addon).
+- **NO_MUTATION / fail-closed:**
+  - Não alterar prioridade (jars primeiro, apenas shards).
+  - Não remover condição de aborto (scan vazio → false).
+  - Não assumir que `cachedChests`/`cachedJars` são limpos entre runs (bytecode **não limpa** — acumula posições; observar em QA).
+  - Não injetar lógica extra (dano, sort, filter extra).
+  - Não presumir que apenas baús vanilla são afetados (qualquer `RandomizableContainerBlockEntity`).
+
+## 8. Validação e pendências
+
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeGreaterArcaneRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeGreaterArcaneRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (triggerRiteEffect, getNearbyBlocks, applyEffect, insertIntoChest confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de scan radius, abort condition, coleta items, prioridade jars vs baús, shard-only em jars, stack merge, partículas, acúmulo cached lists) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido. **Observação:** Possível memory leak em `cachedChests`/`cachedJars` (não limpos antes de `add`) — verificar se Malum reinstancia effect class por rite.

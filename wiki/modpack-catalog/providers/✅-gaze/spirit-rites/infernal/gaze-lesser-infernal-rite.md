@@ -1,118 +1,121 @@
-# `gaze_lesser_infernal_rite`
+# Gaze Lesser Infernal Rite — gaze:gaze_lesser_infernal_rite
+
+Spirit Rite do Malum (Lesser, família Infernal, não-corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_lesser_infernal_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteBlockEffect`)
+- Rite Type ID: `gaze:gaze_lesser_infernal_rite`
+- Effect Type ID: `gaze:gaze_lesser_infernal_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeLesserInfernalRiteEffect`
+- Rite Tags: `LESSER_RITE` (construtor: `super(new SpiritRiteEffectTag[]{SpiritRiteEffectTag.LESSER_RITE})`)
 - Family: **Infernal**
 - Tier: **Lesser**
 - Corrupt variant: **No**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 1× Eldritch + 2× Infernal (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_lesser_infernal_rite` |
-| Effect Type ID | `gaze:gaze_lesser_infernal_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeLesserInfernalRiteEffect` |
-| Rite Tags | `LESSER_RITE` |
-| Spirit Cost | 1× Eldritch + 1× Earthen + 1× Infernal |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (block-based, Lesser) | Malum framework |
+| Entry Point | `applyEffect(ServerLevel, BlockRiteEffectActivatorEntity, BlockState, BlockPos, float potency)` | Override em `SpiritRiteBlockEffect` |
+| Effect Center | Posição do rite (`pos` parameter) | `pos.offset(dx, 0, dz)` |
+| Effect Radius | `max(0, (int)potency - 1)` (grade 2D horizontal) | `radius = Math.max(0, (int)potency - 1)` |
+| Block Target | `Blocks.STONE` (stone vanilla) | `targetState.is(Blocks.STONE)` |
+| Transformation | Stone → Netherrack | `level.setBlockAndUpdate(targetPos, Blocks.NETHERRACK.defaultBlockState())` |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (Lesser) com espíritos requeridos (1 Eldritch + 2 Infernal).
+2. Malum chama `applyEffect(level, activator, state, pos, potency)`.
+3. Calcula `radius = max(0, (int)potency - 1)`.
+4. Itera grade 2D `dx, dz ∈ [-radius, +radius]` no Y do `pos` (Y do rite).
+5. Para cada posição: se bloco é `STONE` → substitui por `NETHERRACK` + partículas.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (block-based rite) |
-| Target Type | Block-based — transmute stone to netherrack |
-| Effect Range | Square radius `max(0, (int)potency - 1)` at activator's Y level |
-| Targeting Logic | Iterates X/Z grid, checks for stone blocks, transmutes to netherrack |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (1 Eldritch + 1 Earthen + 1 Infernal) at a block activator
-2. Malum validates rite and calls `applyEffect()` on the block activator
-3. Effect computes `radius = max(0, (int)potency - 1)`
-4. Iterates X/Z grid `activator.pos ± radius` (same Y level)
-5. For each `STONE` block → `setBlockAndUpdate(NETHERRACK)` + visual effect
-6. Creates visual spirit effect at each transmute position
+**`applyEffect` (bytecode):**
+```java
+int radius = Math.max(0, (int)potency - 1);
 
-## 3. Conditions
+for (dx = -radius..radius, dz = -radius..radius) {
+    BlockPos targetPos = pos.offset(dx, 0, dz);
+    BlockState targetState = level.getBlockState(targetPos);
+    if (targetState.is(Blocks.STONE)) {
+        level.setBlockAndUpdate(targetPos, Blocks.NETHERRACK.defaultBlockState());
+        this.createEffect(level, targetPos,
+            List.of(MalumSpiritTypes.ELDRITCH_SPIRIT,
+                    MalumSpiritTypes.EARTHEN_SPIRIT,
+                    MalumSpiritTypes.INFERNAL_SPIRIT));
+    }
+}
+```
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Blocks | `STONE` blocks only at activator's Y level |
-| Transmute Condition | Block state is exactly `Blocks.STONE` |
+- **Efeito primário:** **Transmutação Stone → Netherrack** — todo bloco `STONE` (vanilla stone, não stone variants como andesite/diorite/granite) na grade 2D raio `radius` vira `NETHERRACK`.
+- **Partículas:** 1 Eldritch + 1 Earthen + 1 Infernal em **cada bloco transformado**.
+- **Apenas `Blocks.STONE` exato** — não afeta `COBBLESTONE`, `STONE_BRICKS`, `ANDESITE`, `DIORITE`, `GRANITE`, `DEEPSLATE`, etc. (check `targetState.is(Blocks.STONE)`).
+- **Y fixo:** Opera apenas no Y do `pos` (não verifica Y+1 ou Y-1).
+- **Nenhum dano a entidades, fogo, lava, status effect, spawn ou projétil.**
 
-## 4. Effects
+## 4. Parâmetros, targeting e custos
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Stone to Netherrack | Transmutes stone blocks to netherrack | Line 26: `setBlockAndUpdate(targetPos, Blocks.NETHERRACK.defaultBlockState())` |
-| Spirit Visual Effect | Creates particle effect at each transmute position | Line 27: `[ELDRITCH, EARTHEN, INFERNAL]` |
+| Item | Detalhe |
+|------|---------|
+| Alvo | Blocos `Blocks.STONE` em grade 2D raio `radius` no Y do rite. |
+| Raio/área | `radius = max(0, (int)potency - 1)`; grade `(2*radius+1)²` posições checadas. |
+| Transformação | `STONE` → `NETHERRACK.defaultBlockState()` (estado padrão). |
+| Spirit Cost | 1 Eldritch + 2 Infernal (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% para stone blocks na área. |
+| Fórmula numérica | `radius = max(0, (int)potency - 1)`. |
 
-**Note:** This is a **block transmutation** rite — it converts stone to netherrack, useful for building nether-like terrain without a portal.
+## 5. Grafo técnico e consumidores
 
-## 5. Parameters & Formulas
+**Classe do addon:**
+- `GazeLesserInfernalRiteEffect` extends `SpiritRiteBlockEffect`.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Transmute Radius | `Math.max(0, (int)potency - 1)` blocks in X/Z |
-| Y Level | Activator's Y (no vertical iteration) |
-| Block Check | `Blocks.STONE` only |
-| Output Block | `Blocks.NETHERRACK.defaultBlockState()` |
-| Spirit Signature | `[ELDRITCH_SPIRIT, EARTHEN_SPIRIT, INFERNAL_SPIRIT]` |
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteBlockEffect` — base block-based Lesser.
+- `SpiritRiteEffectTag.LESSER_RITE` — tag.
+- `BlockRiteEffectActivatorEntity` — ativador (não usado diretamente, `pos` vem do parâmetro).
+- `Blocks.STONE`, `Blocks.NETHERRACK` — vanilla block constants.
+- `ServerLevel.getBlockState`, `setBlockAndUpdate` — vanilla world ops.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `EARTHEN_SPIRIT`, `INFERNAL_SPIRIT`.
+- `createEffect(level, BlockPos, List<SpiritLike>)` — partículas por bloco transformado.
 
-## 6. Producers & Consumers
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_lesser_infernal_rite.json`.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeLesserInfernalRiteEffect` |
-| **Producer** | `GazeLesserInfernalRiteEffect` | Implements stone-to-netherrack transmute logic |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteBlockEffect` base | Provides block activator context, effect creation pipeline |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `EARTHEN_SPIRIT`, `INFERNAL_SPIRIT` |
-| **Consumer** | Minecraft `Blocks.STONE` / `Blocks.NETHERRACK` | Source and target block states |
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-**Boundary:** Gaze owns effect behavior (transmute rule, radius, spirit signature). Malum owns rite framework, spirit economy, block activator system. Minecraft owns block states and updates.
+## 6. Autoria, estado e persistência
 
-## 7. Authorship & State
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeLesserInfernalRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** Netherrack colocado persiste no chunk (block state). Partículas client-side.
+- **Validade pós-reload:** Netherrack permanece; rite JSON recarregado.
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+## 7. Interoperabilidade e perks
 
-## 8. Interoperabilidade Observável
+- **Contrato observável:** Spirit Rite Malum Lesser block-based (stone → netherrack em área 2D). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `applyEffect` (itera grade 2D, check STONE exato, setBlockAndUpdate NETHERRACK + partículas).
+- **Não hooks mutadores homologados:** `setBlockAndUpdate` vanilla; não há API para interceptar transmutação.
+- **Dependências:** Requer Malum (obrigatório).
+- **NO_MUTATION / fail-closed:**
+  - Não estender para stone variants (apenas `Blocks.STONE` exato).
+  - Não alterar Y fixo (apenas Y do `pos`).
+  - Não adicionar fogo/lava/spread.
+  - Partículas por bloco transformado (não apenas centro).
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+## 8. Validação e pendências
 
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 145-152 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 72-73 (effect registration)
-- `GazeLesserInfernalRiteEffect.class` — decompiled logic (stone transmute)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, server/client block sync, performance at high potency — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeLesserInfernalRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeLesserInfernalRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (applyEffect com grade 2D, STONE check, NETHERRACK transform + partículas confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de raio, stone exato vs variants, Y fixo, netherrack result, partículas, potency scaling) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.
