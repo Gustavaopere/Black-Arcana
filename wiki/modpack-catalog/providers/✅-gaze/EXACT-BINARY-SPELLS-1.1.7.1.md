@@ -6,7 +6,7 @@
 **JAR físico:** `gaze-1.1.7.1.jar`  \
 **SHA-1:** `a8cb3190bde157f78160ce65c202ce2d47fb2041`  \
 **SHA-256:** `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`  \
-**Registries:** 
+**Registries:**
 - Iron's `SpellRegistry` (provider-owned: 1 spell via `@AutoSpellConfig`)
 - Malum `DeferredRegister<SpiritRiteType>` (provider-owned: 26 rites)
 **Escolas:** `Ender` (Iron's), 7 famílias Malum Spirit Rite
