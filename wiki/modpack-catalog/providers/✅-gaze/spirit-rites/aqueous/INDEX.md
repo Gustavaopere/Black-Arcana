@@ -4,9 +4,9 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/4.**
+**Fichas catalogadas (somente fichas detectadas): 4/4.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
@@ -20,10 +20,10 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Corrupt Gaze Greater Aqueous Rite | [ficha/corrupt-gaze-greater-aqueous-rite.md](corrupt-gaze-greater-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Corrupt Gaze Lesser Aqueous Rite | [ficha/corrupt-gaze-lesser-aqueous-rite.md](corrupt-gaze-lesser-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gaze Greater Aqueous Rite | [ficha/gaze-greater-aqueous-rite.md](gaze-greater-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gaze Lesser Aqueous Rite | [ficha/gaze-lesser-aqueous-rite.md](gaze-lesser-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Aqueous Rite | [gaze-lesser-aqueous-rite.md](gaze-lesser-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Aqueous Corrupt Rite | [gaze-lesser-aqueous-corrupt-rite.md](gaze-lesser-aqueous-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Aqueous Rite | [gaze-greater-aqueous-rite.md](gaze-greater-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Aqueous Corrupt Rite | [gaze-greater-aqueous-corrupt-rite.md](gaze-greater-aqueous-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

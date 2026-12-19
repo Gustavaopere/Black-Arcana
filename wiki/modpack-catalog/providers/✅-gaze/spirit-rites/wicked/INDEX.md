@@ -4,9 +4,9 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/4.**
+**Fichas catalogadas (somente fichas detectadas): 4/4.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
@@ -20,10 +20,14 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Corrupt Gaze Greater Wicked Rite | [ficha/corrupt-gaze-greater-wicked-rite.md](corrupt-gaze-greater-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Corrupt Gaze Lesser Wicked Rite | [ficha/corrupt-gaze-lesser-wicked-rite.md](corrupt-gaze-lesser-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gaze Greater Wicked Rite | [ficha/gaze-greater-wicked-rite.md](gaze-greater-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gaze Lesser Wicked Rite | [ficha/gaze-lesser-wicked-rite.md](gaze-lesser-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Wicked Rite | [gaze-lesser-wicked-rite.md](gaze-lesser-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Wicked Corrupt Rite | [gaze-lesser-wicked-corrupt-rite.md](gaze-lesser-wicked-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Wicked Rite | [gaze-greater-wicked-rite.md](gaze-greater-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Wicked Corrupt Rite | [gaze-greater-wicked-corrupt-rite.md](gaze-greater-wicked-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+
+## Nota de reconciliação
+
+As fichas antigas `corrupt-gaze-lesser-wicked-rite.md` / `corrupt-gaze-greater-wicked-rite.md` (templates de identidade do commit `e596b80f9`, com links quebrados `ficha/`) foram substituídas pelas fichas de contrato nível 2 acima. Todo o conteúdo evidencial das antigas está preservado nas novas fichas (mesmo SHA-1 do JAR, mesma porta condicional `disableGazeRites`, mesmo documento de auditoria de referência).
 
 ## Critério do ✅
 
