@@ -4,9 +4,9 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 4/4.**
+**Fichas catalogadas (somente fichas detectadas): 0/4.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
@@ -20,14 +20,10 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Gaze Lesser Infernal Rite | [gaze-lesser-infernal-rite.md](gaze-lesser-infernal-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Infernal Corrupt Rite | [gaze-lesser-infernal-corrupt-rite.md](gaze-lesser-infernal-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Infernal Rite | [gaze-greater-infernal-rite.md](gaze-greater-infernal-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Infernal Corrupt Rite | [gaze-greater-infernal-corrupt-rite.md](gaze-greater-infernal-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-
-## Nota de reconciliação
-
-As fichas antigas `corrupt-gaze-lesser-infernal-rite.md` / `corrupt-gaze-greater-infernal-rite.md` (templates de identidade do commit `e596b80f9`, com links quebrados `ficha/`) foram substituídas pelas fichas de contrato nível 2 acima. Todo o conteúdo evidencial das antigas está preservado nas novas fichas (mesmo SHA-1 do JAR, mesma porta condicional `disableGazeRites`, mesmo documento de auditoria de referência).
+| ⚠️ | Gaze Greater Infernal Corrupt Rite | [ficha/gaze-greater-infernal-corrupt-rite.md](gaze-greater-infernal-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Infernal Rite | [ficha/gaze-greater-infernal-rite.md](gaze-greater-infernal-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Infernal Corrupt Rite | [ficha/gaze-lesser-infernal-corrupt-rite.md](gaze-lesser-infernal-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Infernal Rite | [ficha/gaze-lesser-infernal-rite.md](gaze-lesser-infernal-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

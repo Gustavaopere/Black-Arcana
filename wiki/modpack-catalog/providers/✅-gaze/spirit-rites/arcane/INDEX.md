@@ -4,9 +4,9 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 2/2.**
+**Fichas catalogadas (somente fichas detectadas): 0/2.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
@@ -20,8 +20,8 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Gaze Lesser Arcane Rite | [gaze-lesser-arcane-rite.md](gaze-lesser-arcane-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Arcane Rite | [gaze-greater-arcane-rite.md](gaze-greater-arcane-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Arcane Rite | [ficha/gaze-greater-arcane-rite.md](gaze-greater-arcane-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Arcane Rite | [ficha/gaze-lesser-arcane-rite.md](gaze-lesser-arcane-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

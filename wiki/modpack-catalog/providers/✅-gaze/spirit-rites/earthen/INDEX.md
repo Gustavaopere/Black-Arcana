@@ -4,9 +4,9 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 4/4.**
+**Fichas catalogadas (somente fichas detectadas): 0/4.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
@@ -20,10 +20,10 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Gaze Lesser Earthen Rite | [gaze-lesser-earthen-rite.md](gaze-lesser-earthen-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Earthen Corrupt Rite | [gaze-lesser-earthen-corrupt-rite.md](gaze-lesser-earthen-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Earthen Rite | [gaze-greater-earthen-rite.md](gaze-greater-earthen-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Earthen Corrupt Rite | [gaze-greater-earthen-corrupt-rite.md](gaze-greater-earthen-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Earthen Corrupt Rite | [ficha/gaze-greater-earthen-corrupt-rite.md](gaze-greater-earthen-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Earthen Rite | [ficha/gaze-greater-earthen-rite.md](gaze-greater-earthen-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Earthen Corrupt Rite | [ficha/gaze-lesser-earthen-corrupt-rite.md](gaze-lesser-earthen-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Earthen Rite | [ficha/gaze-lesser-earthen-rite.md](gaze-lesser-earthen-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

@@ -4,9 +4,9 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 4/4.**
+**Fichas catalogadas (somente fichas detectadas): 0/4.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
@@ -20,14 +20,10 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Gaze Lesser Sacred Rite | [gaze-lesser-sacred-rite.md](gaze-lesser-sacred-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Sacred Corrupt Rite | [gaze-lesser-sacred-corrupt-rite.md](gaze-lesser-sacred-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Sacred Rite | [gaze-greater-sacred-rite.md](gaze-greater-sacred-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Sacred Corrupt Rite | [gaze-greater-sacred-corrupt-rite.md](gaze-greater-sacred-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-
-## Nota de reconciliação
-
-As fichas antigas `corrupt-gaze-lesser-sacred-rite.md` / `corrupt-gaze-greater-sacred-rite.md` (templates de identidade do commit `e596b80f9`, com links quebrados `ficha/`) foram substituídas pelas fichas de contrato nível 2 acima. Todo o conteúdo evidencial das antigas está preservado nas novas fichas (mesmo SHA-1 do JAR, mesma porta condicional `disableGazeRites`, mesmo documento de auditoria de referência).
+| ⚠️ | Gaze Greater Sacred Corrupt Rite | [ficha/gaze-greater-sacred-corrupt-rite.md](gaze-greater-sacred-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Sacred Rite | [ficha/gaze-greater-sacred-rite.md](gaze-greater-sacred-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Sacred Corrupt Rite | [ficha/gaze-lesser-sacred-corrupt-rite.md](gaze-lesser-sacred-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Sacred Rite | [ficha/gaze-lesser-sacred-rite.md](gaze-lesser-sacred-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
