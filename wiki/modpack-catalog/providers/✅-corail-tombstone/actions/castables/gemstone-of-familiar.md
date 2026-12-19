@@ -114,7 +114,7 @@ javap -classpath "C:\Projetos - IA\OpenCode-GitHub\scratch\corail-tombstone-956"
 
 **Fluxo de dados:**
 ```
-[Comando /tombstone save_familiar] 
+[Comando /tombstone save_familiar]
     → arquivo familiar_<uuid>.dat (WorldSavedData / server config)
     → [Jogador usa Gemstone of Familiar]
     → CommandTBReviveFamiliar.getLastSave(player) lê arquivo
