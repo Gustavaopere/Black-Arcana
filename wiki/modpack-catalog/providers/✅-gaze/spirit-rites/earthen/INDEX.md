@@ -20,9 +20,9 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Corrupt Gaze Greater Earthen Rite | [ficha/corrupt-gaze-greater-earthen-rite.md](corrupt-gaze-greater-earthen-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Corrupt Gaze Lesser Earthen Rite | [ficha/corrupt-gaze-lesser-earthen-rite.md](corrupt-gaze-lesser-earthen-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Earthen Corrupt Rite | [ficha/gaze-greater-earthen-corrupt-rite.md](gaze-greater-earthen-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Greater Earthen Rite | [ficha/gaze-greater-earthen-rite.md](gaze-greater-earthen-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Earthen Corrupt Rite | [ficha/gaze-lesser-earthen-corrupt-rite.md](gaze-lesser-earthen-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Lesser Earthen Rite | [ficha/gaze-lesser-earthen-rite.md](gaze-lesser-earthen-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

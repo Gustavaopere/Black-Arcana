@@ -8,16 +8,109 @@
 - Family: **Aqueous**
 - Tier: **Greater**
 - Corrupt variant: **No**
-- State: `EXACT REGISTRY / CONFIG CONDITIONAL`
+- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
 
-## Gate
+## 1. Identity
 
-This player-facing Rite identity is exact, but current-pack enablement remains conditional until the deployed Gaze COMMON value `disableGazeRites=false` is proven.
+| Campo | Valor |
+|-------|-------|
+| Rite Type ID | `gaze:gaze_greater_aqueous_rite` |
+| Effect Type ID | `gaze:gaze_greater_aqueous_rite` |
+| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAqueousRiteEffect` |
+| Rite Tags | (none — no tags in constructor) |
+| Spirit Cost | 2× Eldritch + 1× Wicked + 1× Aqueous |
 
-## Evidence boundary
+## 2. Activation
 
-Identity, rite type relationship and progression visibility are proven. Inputs, costs, outputs, durations, numerical balance and runtime effects remain provider-owned and are not inferred or copied.
+| Parâmetro | Valor |
+|-----------|-------|
+| Trigger | Malum Spirit Rite activation (entity-targeted rite) |
+| Target Type | `LivingEntity` (all living entities in radius) |
+| Effect Range | Determined by Malum's base radial target finder (potency-based) |
+| Target Filter | Must be raining AND target not a creative player |
 
-Malum owns Spirit Rite runtime/resource settlement; Gaze owns this addon identity; Black Arcana does not duplicate the rite pipeline.
+**Activation Flow:**
+1. Player performs Spirit Rite with required spirits (2 Eldritch + 1 Wicked + 1 Aqueous)
+2. Malum validates rite and finds targets via base radial finder
+3. For each target, `canApplyEffect()` checks: raining + not creative player
+4. If valid, `applyEffect()` applies DRENCHED effect + visual
 
-Source: `../../EXACT-1.1.7.1-ARTIFACT-AUDIT.md`.
+## 3. Conditions
+
+| Condição | Detalhe |
+|----------|---------|
+| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
+| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
+| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
+| Target Filter | `LivingEntity` in radius, raining, not creative player |
+| Weather Requirement | `level.isRaining()` must be true |
+| Creative Immunity | Creative players excluded |
+
+## 4. Effects
+
+| Efeito | Descrição | Evidência |
+|--------|-----------|-----------|
+| DRENCHED Effect | Applies `GazeMod.DRENCHED` for 200 ticks (10 seconds), amplifier 0 | Line 27: `new MobEffectInstance(GazeMod.DRENCHED, 200, 0)` |
+| Spirit Visual Effect | Creates particle effect with spirit signature | `createEffect()` line 28-31: `[ELDRITCH, ELDRITCH, WICKED, AQUEOUS]` |
+
+**Note:** The DRENCHED effect is a Gaze-registered custom mob effect. Duration is fixed at 200 ticks (10 seconds).
+
+## 5. Parameters & Formulas
+
+| Parâmetro | Fórmula / Valor |
+|-----------|-----------------|
+| DRENCHED Duration | 200 ticks (10 seconds) |
+| DRENCHED Amplifier | 0 |
+| Spirit Signature | `[ELDRITCH_SPIRIT, ELDRITCH_SPIRIT, WICKED_SPIRIT, AQUEOUS_SPIRIT]` |
+
+## 6. Producers & Consumers
+
+| Role | Component | Relationship |
+|------|-----------|--------------|
+| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
+| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeGreaterAqueousRiteEffect` |
+| **Producer** | `GazeGreaterAqueousRiteEffect` | Implements rain-conditioned DRENCHED application |
+| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
+| **Consumer** | Malum `SpiritRiteEntityEffect` base | Provides radial target finding, effect creation pipeline |
+| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `WICKED_SPIRIT`, `AQUEOUS_SPIRIT` |
+| **Consumer** | Gaze `GazeMod.DRENCHED` | Custom mob effect applied to targets |
+| **Consumer** | Minecraft Weather | `level.isRaining()` gate |
+
+**Boundary:** Gaze owns effect behavior (DRENCHED effect, rain condition, spirit signature). Malum owns rite framework, spirit economy, target finding, activation flow. Minecraft owns weather and mob effect system.
+
+## 7. Authorship & State
+
+| Atributo | Valor |
+|----------|-------|
+| Mod Author | Strawberry (Gaze) |
+| Mod ID | `gaze` |
+| Version | `1.1.7.1` |
+| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
+| Minecraft | 1.21.1 |
+| Loader | NeoForge 21.1.248 |
+| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
+| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
+| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
+| Deployed Config Evidence | **NÃO DISPONÍVEL** |
+| Runtime QA | **NÃO VERIFICADO** |
+
+## 8. Interoperabilidade Observável
+
+| Ponto | Status | Detalhe |
+|-------|--------|---------|
+| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
+| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
+| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
+| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
+| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
+| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+
+---
+
+**Evidência Primária:**
+- `GazeRiteRegistry.class` — lines 129-136 (registration, spirit cost)
+- `GazeSpiritRiteEffectTypes.class` — lines 68-69 (effect registration)
+- `GazeGreaterAqueousRiteEffect.class` — decompiled logic (DRENCHED + rain check)
+- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
+
+**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, DRENCHED effect mechanics, server/client sync, interaction with other rain effects — **NÃO VERIFICADO / fail-closed**.

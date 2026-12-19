@@ -1,6 +1,10 @@
 # Current Magic Catalog Coverage
 
-## Current override — 2026-10-08 direct physical artifact intake
+## Current override - 2026-12-18 Gaze 1.1.7.1 static ficha documentation (conditional, +0 strict)
+
+Documentation-only progress on the already-closed Gaze exact artifact `gaze-1.1.7.1.jar` (SHA-1 `a8cb3190bde157f78160ce65c202ce2d47fb2041`): the `✅-gaze` provider folder now carries **27/27 static fichas** (1 Gaze-owned Iron's spell + 26 Spirit Rites) with SHA-exact bytecode evidence; twelve obsolete `corrupt-gaze-*` fiches were superseded with a reconciliation note. The 26 Spirit Rites remain config-conditional on the unavailable deployed `disableGazeRites` value, so the strict counted minimum, the global denominator and the structural folder inventory are **unchanged** by this documentation work. Override sections below this one remain historical.
+
+## Current override - 2026-10-08 direct physical artifact intake
 
 User-supplied matching physical JARs close Traveloptics's exact-current 33-ID spell registry and Deeper and Darker's exact-current three supernatural action roots. **Deeper +2 `COUNTED_EXACT`**, with Soul Elytra remaining deployed-config conditional; Traveloptics remains **+0 strict** pending Blackout and runtime gates. Thus the **current reconstructible strict minimum is 1851** (1849 + 2), not a semantic percentage. The catalog-only folder prefix rule now gives **164 = 164 ✅ + 0 ⚠️**: Traveloptics is materialized 33/33 and Deeper and Darker 3/3. Deployed configuration, survival acquisition, serializer acceptance and actual runtime remain ⚠️ separately; neither folder promotion changes the **1851** strict semantic minimum. The older 1849 references retained below are pre-intake historical snapshots. Details: [`../providers/✅-traveloptics/PHYSICAL-JAR-DIRECT-AUDIT-2026-10-08.md`](../providers/✅-traveloptics/PHYSICAL-JAR-DIRECT-AUDIT-2026-10-08.md) and [`../providers/✅-deeper-and-darker/PHYSICAL-JAR-DIRECT-AUDIT-2026-10-08.md`](../providers/✅-deeper-and-darker/PHYSICAL-JAR-DIRECT-AUDIT-2026-10-08.md).
 

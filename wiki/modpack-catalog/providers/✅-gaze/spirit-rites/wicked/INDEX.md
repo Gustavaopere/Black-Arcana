@@ -20,9 +20,9 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Corrupt Gaze Greater Wicked Rite | [ficha/corrupt-gaze-greater-wicked-rite.md](corrupt-gaze-greater-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Corrupt Gaze Lesser Wicked Rite | [ficha/corrupt-gaze-lesser-wicked-rite.md](corrupt-gaze-lesser-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Wicked Corrupt Rite | [ficha/gaze-greater-wicked-corrupt-rite.md](gaze-greater-wicked-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Greater Wicked Rite | [ficha/gaze-greater-wicked-rite.md](gaze-greater-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Wicked Corrupt Rite | [ficha/gaze-lesser-wicked-corrupt-rite.md](gaze-lesser-wicked-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Lesser Wicked Rite | [ficha/gaze-lesser-wicked-rite.md](gaze-lesser-wicked-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

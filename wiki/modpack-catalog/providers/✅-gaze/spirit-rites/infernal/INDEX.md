@@ -20,9 +20,9 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Corrupt Gaze Greater Infernal Rite | [ficha/corrupt-gaze-greater-infernal-rite.md](corrupt-gaze-greater-infernal-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Corrupt Gaze Lesser Infernal Rite | [ficha/corrupt-gaze-lesser-infernal-rite.md](corrupt-gaze-lesser-infernal-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Infernal Corrupt Rite | [ficha/gaze-greater-infernal-corrupt-rite.md](gaze-greater-infernal-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Greater Infernal Rite | [ficha/gaze-greater-infernal-rite.md](gaze-greater-infernal-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Infernal Corrupt Rite | [ficha/gaze-lesser-infernal-corrupt-rite.md](gaze-lesser-infernal-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Lesser Infernal Rite | [ficha/gaze-lesser-infernal-rite.md](gaze-lesser-infernal-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
