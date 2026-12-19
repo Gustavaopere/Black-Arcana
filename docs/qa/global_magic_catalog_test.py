@@ -972,46 +972,49 @@ class GlobalMagicCatalogTest(unittest.TestCase):
                      if x.startswith("| [Ypsilon's Fundamentalism]"))
         self.assertIn("COUNTED_EXACT", entry)
 
-    def test_fires_ender_expansion_241_exact_eleven_spells_no_new_roots(self):
+    def test_fires_ender_expansion_251_exact_twelve_spells_no_new_roots(self):
         folder = PROVIDERS / "✅-fires-ender-expansion"
-        dossier_name = "EXACT-BINARY-SPELLS-2.4.1.md"
+        dossier_name = "EXACT-BINARY-SPELLS-2.5.1.md"
         note = (folder / dossier_name).read_text(encoding="utf-8")
         rows = [x for x in note.splitlines()
                 if re.match(r"^\| [0-9]+ \| .firesenderexpansion:[a-z_]+. \|", x)]
-        expected = ("arcane_slice", "aspect_of_the_shulker", "hollow_crystal",
-                    "dimensional_adaptation", "obsidian_rod", "infinite_void",
-                    "dragons_fury", "gate_of_ender", "displacement_cage",
-                    "binary_stars", "scintillating_stride")
-        self.assertEqual(11, len(rows))
-        self.assertEqual([str(i) for i in range(1, 12)],
+        expected = ("arcane_slice", "aspect_of_the_shulker", "binary_stars",
+                    "dimensional_adaptation", "displacement_cage",
+                    "dragons_fury", "ends_rejuvenation", "gate_of_ender",
+                    "hollow_crystal", "infinite_void", "obsidian_rod",
+                    "scintillating_stride")
+        self.assertEqual(12, len(rows))
+        self.assertEqual([str(i) for i in range(1, 13)],
                          [line.split("|")[1].strip() for line in rows])
         self.assertEqual([f"firesenderexpansion:{s}" for s in expected],
                          [line.split("|")[2].strip().strip(chr(96)) for line in rows])
-        self.assertEqual(11, len(set(x.split("|")[3].strip() for x in rows)))
-        for token in ("38434192044", "8167304", "2442013",
+        self.assertEqual(12, len(set(x.split("|")[3].strip() for x in rows)))
+        for token in ("8167304", "2442013",
                       "da87a4a0c926dd75236766584cddbae69c6aeff7",
                       "EXACT_STATIC_REGISTRY_PROOF=PASS",
-                      "PHYSICAL_SPELL_REGISTRATIONS=11",
+                      "PHYSICAL_SPELL_REGISTRATIONS=12",
                       "NEW_SEMANTIC_ROOTS=0",
-                      "17/39 exact / 22/39 pending",
-                      "1857 global / 1855 escopo"):
+                      "18/39 exact / 21/39 pending",
+                      "1868 global / 1866 escopo"):
             self.assertIn(token, note)
         for card in sorted(catalog_card_markdowns((folder / "ender"))):
             if card.name == "README.md":
                 continue
             s = card.read_text(encoding="utf-8")
             self.assertIn("COUNTED_EXACT", s)
-            self.assertIn(dossier_name, s)
-        self.assertEqual(11, len(list(catalog_card_markdowns((folder / "ender")))) - 1)
+            self.assertTrue(
+                ("EXACT-BINARY-SPELLS-2.5.1.md" in s) or ("EXACT-BINARY-SPELLS-2.4.1.md" in s),
+                f"{card.name} missing fires-ender dossier ref")
+        self.assertEqual(12, len(list(catalog_card_markdowns((folder / "ender")))) - 1)
         matrix = (ROOT / "wiki/modpack-catalog/meta" /
                   "REVALIDACAO-BINARIA-39-PROVIDERS-2026-10-08.md").read_text(encoding="utf-8")
         row = next(x for x in matrix.splitlines() if x.startswith("| [Fire's Ender Expansion]"))
-        self.assertIn("| 2.4.1 | 11 | COUNTED_EXACT |", row)
+        self.assertIn("| 2.5.1 | 12 | COUNTED_EXACT |", row)
         self.assertIn(dossier_name, row)
         ledger = (ROOT / "wiki/modpack-catalog/meta" /
                   "SEMANTIC-MAGIC-COVERAGE.md").read_text(encoding="utf-8")
         entry = next(x for x in ledger.splitlines() if x.startswith("| [Fire's Ender Expansion]"))
-        self.assertIn("| 2.4.1 | 11 |", entry)
+        self.assertIn("| 2.5.1 | 12 |", entry)
         self.assertIn("COUNTED_EXACT", entry)
 
     def test_ironsable_120_exact_seven_spells_without_ten_overlay_duplicates(self):

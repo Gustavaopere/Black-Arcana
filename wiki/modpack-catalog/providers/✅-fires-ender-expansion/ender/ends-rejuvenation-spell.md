@@ -1,5 +1,7 @@
 # Ends Rejuvenation Spell
 
+**Dossiê documental - 2026-12-18.** `technical_perk_dossier: 1`; `source_status: SOURCE_PINNED`; identidade `COUNTED_EXACT` estática; fidelidade `SOURCE_PARAMETERS / SOURCE_CAUSALITY`; integração `CONDITIONAL`; configuração implantada e QA físico `PENDING`. **+0 identidades globais/estritas; nenhuma implementação de perk/runtime/Stage.** [Dossiê 2.5.1](../EXACT-BINARY-SPELLS-2.5.1.md).
+
 **Provider:** Fires Ender Expansion (Mod ID: `firesenderexpansion`, Version: 2.5.1, SHA-256: 329AF306E628224518E82EABF00D6F70A3975CDB346F5D95712EEFDC37DA39D5)
 
 ## 1. Identidade e Proveniência
