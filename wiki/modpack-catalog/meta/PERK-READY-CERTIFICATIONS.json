@@ -99524,6 +99524,522 @@
           "reason": "Javap AbstractMagicBook/StoneSpikesBook/CompanionsConfig; hashes; índices regenerados."
         }
       }
+    },
+    "✅-fires-ender-expansion/ender/arcane-slice.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/arcane-slice.md",
+          "reason": "Identidade e versão de Arcane Slice Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/arcane-slice.md",
+          "reason": "Ativação, condições e consumidores de Arcane Slice Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/arcane-slice.md",
+          "reason": "Parâmetros e limites documentados para Arcane Slice Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/arcane-slice.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Arcane Slice Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/arcane-slice.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Arcane Slice Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/arcane-slice.md",
+          "reason": "Autoridade nativa e limites das integrações de Arcane Slice Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/aspect-of-the-shulker.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/aspect-of-the-shulker.md",
+          "reason": "Identidade e versão de Aspect of the Shulker Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/aspect-of-the-shulker.md",
+          "reason": "Ativação, condições e consumidores de Aspect of the Shulker Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/aspect-of-the-shulker.md",
+          "reason": "Parâmetros e limites documentados para Aspect of the Shulker Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/aspect-of-the-shulker.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Aspect of the Shulker Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/aspect-of-the-shulker.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Aspect of the Shulker Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/aspect-of-the-shulker.md",
+          "reason": "Autoridade nativa e limites das integrações de Aspect of the Shulker Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/binary-stars.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/binary-stars.md",
+          "reason": "Identidade e versão de Binary Stars Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/binary-stars.md",
+          "reason": "Ativação, condições e consumidores de Binary Stars Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/binary-stars.md",
+          "reason": "Parâmetros e limites documentados para Binary Stars Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/binary-stars.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Binary Stars Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/binary-stars.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Binary Stars Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/binary-stars.md",
+          "reason": "Autoridade nativa e limites das integrações de Binary Stars Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/dimensional-adaptation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dimensional-adaptation.md",
+          "reason": "Identidade e versão de Dimensional Adaptation Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dimensional-adaptation.md",
+          "reason": "Ativação, condições e consumidores de Dimensional Adaptation Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dimensional-adaptation.md",
+          "reason": "Parâmetros e limites documentados para Dimensional Adaptation Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dimensional-adaptation.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Dimensional Adaptation Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dimensional-adaptation.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Dimensional Adaptation Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dimensional-adaptation.md",
+          "reason": "Autoridade nativa e limites das integrações de Dimensional Adaptation Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/displacement-cage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/displacement-cage.md",
+          "reason": "Identidade e versão de Displacement Cage Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/displacement-cage.md",
+          "reason": "Ativação, condições e consumidores de Displacement Cage Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/displacement-cage.md",
+          "reason": "Parâmetros e limites documentados para Displacement Cage Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/displacement-cage.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Displacement Cage Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/displacement-cage.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Displacement Cage Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/displacement-cage.md",
+          "reason": "Autoridade nativa e limites das integrações de Displacement Cage Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/dragons-fury.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dragons-fury.md",
+          "reason": "Identidade e versão de Dragon's Fury Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dragons-fury.md",
+          "reason": "Ativação, condições e consumidores de Dragon's Fury Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dragons-fury.md",
+          "reason": "Parâmetros e limites documentados para Dragon's Fury Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dragons-fury.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Dragon's Fury Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dragons-fury.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Dragon's Fury Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/dragons-fury.md",
+          "reason": "Autoridade nativa e limites das integrações de Dragon's Fury Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/ends-rejuvenation-spell.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/ends-rejuvenation-spell.md",
+          "reason": "Identidade e versão de Ends Rejuvenation Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/ends-rejuvenation-spell.md",
+          "reason": "Ativação, condições e consumidores de Ends Rejuvenation Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/ends-rejuvenation-spell.md",
+          "reason": "Parâmetros e limites documentados para Ends Rejuvenation Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/ends-rejuvenation-spell.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Ends Rejuvenation Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/ends-rejuvenation-spell.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Ends Rejuvenation Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/ends-rejuvenation-spell.md",
+          "reason": "Autoridade nativa e limites das integrações de Ends Rejuvenation Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/gate-of-ender.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/gate-of-ender.md",
+          "reason": "Identidade e versão de Gate of Ender Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/gate-of-ender.md",
+          "reason": "Ativação, condições e consumidores de Gate of Ender Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/gate-of-ender.md",
+          "reason": "Parâmetros e limites documentados para Gate of Ender Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/gate-of-ender.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Gate of Ender Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/gate-of-ender.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Gate of Ender Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/gate-of-ender.md",
+          "reason": "Autoridade nativa e limites das integrações de Gate of Ender Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/hollow-crystal.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/hollow-crystal.md",
+          "reason": "Identidade e versão de Hollow Crystal Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/hollow-crystal.md",
+          "reason": "Ativação, condições e consumidores de Hollow Crystal Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/hollow-crystal.md",
+          "reason": "Parâmetros e limites documentados para Hollow Crystal Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/hollow-crystal.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Hollow Crystal Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/hollow-crystal.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Hollow Crystal Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/hollow-crystal.md",
+          "reason": "Autoridade nativa e limites das integrações de Hollow Crystal Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/infinite-void.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/infinite-void.md",
+          "reason": "Identidade e versão de Infinite Void Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/infinite-void.md",
+          "reason": "Ativação, condições e consumidores de Infinite Void Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/infinite-void.md",
+          "reason": "Parâmetros e limites documentados para Infinite Void Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/infinite-void.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Infinite Void Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/infinite-void.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Infinite Void Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/infinite-void.md",
+          "reason": "Autoridade nativa e limites das integrações de Infinite Void Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/obsidian-rod.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/obsidian-rod.md",
+          "reason": "Identidade e versão de Obsidian Rod Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/obsidian-rod.md",
+          "reason": "Ativação, condições e consumidores de Obsidian Rod Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/obsidian-rod.md",
+          "reason": "Parâmetros e limites documentados para Obsidian Rod Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/obsidian-rod.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Obsidian Rod Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/obsidian-rod.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Obsidian Rod Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/obsidian-rod.md",
+          "reason": "Autoridade nativa e limites das integrações de Obsidian Rod Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-fires-ender-expansion/ender/scintillating-stride.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/scintillating-stride.md",
+          "reason": "Identidade e versão de Scintillating Stride Spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/scintillating-stride.md",
+          "reason": "Ativação, condições e consumidores de Scintillating Stride Spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/scintillating-stride.md",
+          "reason": "Parâmetros e limites documentados para Scintillating Stride Spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/scintillating-stride.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Scintillating Stride Spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/scintillating-stride.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Scintillating Stride Spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/ender/scintillating-stride.md",
+          "reason": "Autoridade nativa e limites das integrações de Scintillating Stride Spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
     }
   },
   "providers": {
@@ -102434,6 +102950,24 @@
       "certified_semantic_roots": 9,
       "modlist_declared_version": "1.3.9",
       "modlist_declared_jar": "companions-neoforge-1.21.1-1.3.9.jar"
+    },
+    "✅-fires-ender-expansion": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-fires-ender-expansion/EXACT-BINARY-SPELLS-2.5.1.md",
+      "version": "2.5.1",
+      "artifact_sha1": "ff881371ff04f77135f0a7f4f11ff80cc70bb53f",
+      "artifact_sha256": "329af306e628224518e82eabf00d6f70a3975cdb346f5d95712eefdc37da39d5",
+      "artifact_size_bytes": 2477428,
+      "source_revision": "FireOfPower/firesenderexpansion-1.21.1@5e4067e8112316f55c9f249530ba1917a7bf6643",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 12,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Universo semântico estático comprovado: 12 spells registradas via SpellRegistries no JAR físico 2.5.1 (SHA-1 FF881371FF04F77135F0A7F4F11FF80CC70BB53F, SHA-256 329AF306E628224518E82EABF00D6F70A3975CDB346F5D95712EEFDC37DA39D5). Evidência extraída por javap -p -c de classes SpellRegistries e 12 classes de spell concretas. Sem hooks mutadores, sem QA físico, NO_MUTATION.",
+      "status": "CATALOGED_STATIC_REVIEW_PENDING",
+      "semantic_root_count": 12,
+      "cataloged_semantic_roots": 12,
+      "certified_semantic_roots": 12
     }
   },
   "known_rosters": {

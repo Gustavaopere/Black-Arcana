@@ -23,7 +23,7 @@ IGNORED_PARTS = frozenset({
 })
 IGNORED_NAME = re.compile(
     r"^(?:index|overview|technical|catalog|progress|verification|source|audit|"
-    r"summary|evidence|readme|changelog|inventory|gate|policy|checkpoint|"
+    r"summary|evidence|readme|changelog|inventory|policy|checkpoint|"
     r"integration|compatibility|perk-ready|baseline|migration|coverage|notes|"
     r"safety|status|registry|qa)[-_]", re.I
 )
