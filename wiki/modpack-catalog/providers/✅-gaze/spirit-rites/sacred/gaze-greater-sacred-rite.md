@@ -1,128 +1,176 @@
-# `gaze_greater_sacred_rite`
+# Gaze Greater Sacred Rite — gaze:gaze_greater_sacred_rite
+
+Spirit Rite do Malum (Greater, família Sacred, não-corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_greater_sacred_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteBlockEffect`)
+- Rite Type ID: `gaze:gaze_greater_sacred_rite`
+- Effect Type ID: `gaze:gaze_greater_sacred_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterSacredRiteEffect`
+- Rite Tags: `GREATER_RITE` (construtor: `super(new SpiritRiteEffectTag[]{SpiritRiteEffectTag.GREATER_RITE})`)
 - Family: **Sacred**
 - Tier: **Greater**
 - Corrupt variant: **No**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 2× Eldritch + 2× Sacred (JSON: `GazeRiteRegistry.GAZE_GREATER_SACRED_RITE`)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_greater_sacred_rite` |
-| Effect Type ID | `gaze:gaze_greater_sacred_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterSacredRiteEffect` |
-| Rite Tags | `SpiritRiteEffectTag.GREATER_RITE` |
-| Corrupted Marker | none |
-| Spirit Cost | 2× Eldritch + 2× Sacred |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (block-based, Greater) | Malum framework |
+| Entry Point | `applyEffect(ServerLevel, BlockRiteEffectActivatorEntity, BlockState, BlockPos, float v)` | Override em `SpiritRiteBlockEffect` |
+| Effect Bounds | Cubo centrado no ativador: raio `v` (AABB `x±v, y±v, z±v`) | `new AABB(x-v, y-v, z-v, x+v, y+v, z+v)` |
+| Item Targets | `ItemEntity` na área com itens específicos | `level.getEntitiesOfClass(ItemEntity.class, effectBounds)` |
+| Items válidos | `Items.MELON_SLICE`, `Items.CARROT`, `MalumItems.MALIGNANT_LEAD` | Comparação `==` e `.equals()` |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (Greater) com espíritos requeridos (2 Eldritch + 2 Sacred).
+2. Malum chama `applyEffect(level, activator, state, pos, v)`.
+3. Calcula bounds esféricos/cúbicos raio `v` no ativador.
+4. Coleta todas `ItemEntity` na área.
+5. Conta stacks de: Melon Slice, Carrot, Malignant Lead.
+6. **Se melonCount ≥ 8 OU carrotCount ≥ 8:** consome 8 do item correspondente (melancia → glistering melon slice; cenoura → golden carrot), spawna resultado no centro + 1Y.
+7. **Se malignantLeadCount > 0:** consome TODO malignant lead na área, spawna Cthonic Gold (quantidade 1:1) no centro + 1Y.
+8. Se qualquer transformação ocorreu → emite partículas no centro (bloco do ativador).
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Greater Rite activation (block-targeted rite) |
-| Target | `BlockRiteEffectActivatorEntity` + block position + radius `v` (Malum greater-rite parameter) |
-| Effect Shape | Cubic AABB `±v` around the activator position |
-| Effect Type | `SpiritRiteBlockEffect` (no entity targeting) |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Greater Spirit Rite paying 2 Eldritch + 2 Sacred
-2. Malum delivers the activator entity, block state, position and radius `v` to `applyEffect()` (line 25)
-3. Effect logic (lines 29–97):
-   - Builds AABB `(x−v, y−v, z−v) … (x+v, y+v, z+v)`
-   - Collects `ItemEntity` entities inside; counts `MELON_SLICE`, `CARROT` and Malum `MALIGNANT_LEAD`
-   - **Melon branch:** if `melonCount >= 8` → consumes 8 melon slices and spawns **1 glistening melon slice** at `(x, y+1, z)`
-   - **Carrot branch:** else if `carrotCount >= 8` → consumes 8 carrots and spawns **1 golden carrot** at `(x, y+1, z)`
-   - **Malignant lead branch:** if `malignantLeadCount > 0` → converts **all** malignant lead stacks in range into Malum `CTHONIC_GOLD` 1:1 (one `ItemEntity` per source stack at `y+1`)
-   - If any transformation happened (`didTransform`), emits `createEffect(level, blockPos, [ELDRITCH, ELDRITCH, SACRED, SACRED])` — no spirit visual effect otherwise
+**`applyEffect` (bytecode):**
+```java
+AABB effectBounds = new AABB(x - v, y - v, z - v, x + v, y + v, z + v);
+List<ItemEntity> items = level.getEntitiesOfClass(ItemEntity.class, effectBounds);
 
-## 3. Conditions
+// Contagem
+int melonCount = 0, carrotCount = 0, malignantLeadCount = 0;
+for (ItemEntity itemEntity : items) {
+    ItemStack stack = itemEntity.getItem();
+    Item item = stack.getItem();
+    if (item == Items.MELON_SLICE) melonCount += stack.getCount();
+    else if (item == Items.CARROT) carrotCount += stack.getCount();
+    else if (item.equals(MalumItems.MALIGNANT_LEAD.get())) malignantLeadCount += stack.getCount();
+}
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Melon Gate | `melonCount >= 8` — counts `Items.MELON_SLICE` item entities only |
-| Carrot Gate | `carrotCount >= 8` (evaluated only when melon branch did not fire) |
-| Lead Gate | `malignantLeadCount > 0` — independent of the melon/carrot branches |
-| Effect Settlement | `createEffect` (spirit consumption visual/economy settlement) fires only if `didTransform` |
+boolean didTransform = false;
 
-## 4. Effects
+// Melon Slice → Glistering Melon Slice (precisa 8)
+if (melonCount >= 8 || carrotCount >= 8) {
+    Item targetItem = melonCount >= 8 ? Items.MELON_SLICE : Items.CARROT;
+    Item resultItem = melonCount >= 8 ? Items.GLISTERING_MELON_SLICE : Items.GOLDEN_CARROT;
+    int toConsume = 8;
+    for (ItemEntity itemEntity : items) {
+        ItemStack stack = itemEntity.getItem();
+        if (stack.getItem() == targetItem && toConsume > 0) {
+            int consumeAmount = Math.min(toConsume, stack.getCount());
+            stack.shrink(consumeAmount);
+            toConsume -= consumeAmount;
+            if (stack.isEmpty()) itemEntity.discard();
+        }
+    }
+    level.addFreshEntity(new ItemEntity(level, x, y + 1.0, z, new ItemStack(resultItem)));
+    didTransform = true;
+}
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Melon → Glistening Melon | 8 `MELON_SLICE` → 1 `GLISTERING_MELON_SLICE` at `y+1` | Lines 48–67: branch `melonCount >= 8`, `stack.shrink`, `new ItemEntity(..., GLISTERING_MELON_SLICE)` |
-| Carrot → Golden Carrot | 8 `CARROT` → 1 `GOLDEN_CARROT` at `y+1` | Lines 48–67: branch `carrotCount >= 8` |
-| Malignant Lead → Cthonic Gold | All Malum `MALIGNANT_LEAD` → Malum `CTHONIC_GOLD`, 1:1, per stack at `y+1` | Lines 69–87: `stack.shrink(convertAmount)`, `new ItemStack(CTHONIC_GOLD, convertAmount)` |
-| Spirit Visual Effect | Emitted only when a transformation occurred | Lines 89–97: `didTransform` guard |
+// Malignant Lead → Cthonic Gold (1:1, todo)
+if (malignantLeadCount > 0) {
+    int toConvert = malignantLeadCount;
+    for (ItemEntity itemEntity : items) {
+        ItemStack stack = itemEntity.getItem();
+        if (stack.getItem().equals(MalumItems.MALIGNANT_LEAD.get()) && toConvert > 0) {
+            int convertAmount = Math.min(toConvert, stack.getCount());
+            stack.shrink(convertAmount);
+            toConvert -= convertAmount;
+            if (stack.isEmpty()) itemEntity.discard();
+            level.addFreshEntity(new ItemEntity(level, x, y + 1.0, z, new ItemStack((ItemLike)MalumItems.CTHONIC_GOLD.get(), convertAmount)));
+        }
+    }
+    didTransform = true;
+}
 
-**Note:** Melon and carrot branches are mutually exclusive per activation (melon checked first); the lead branch is additive. Item consumption shrinks the source stacks; empty stacks are discarded. The 8:1 and 1:1 ratios are hard-coded.
+if (didTransform) {
+    this.createEffect(level, activator.blockPosition(),
+        new SpiritLike[]{
+            MalumSpiritTypes.ELDRITCH_SPIRIT, MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.SACRED_SPIRIT, MalumSpiritTypes.SACRED_SPIRIT
+        });
+}
+```
 
-## 5. Parameters & Formulas
+- **Efeito primário:** **Transmutação de itens no chão** (item entities) em área cúbica raio `v`:
+  - **8× Melon Slice → 1× Glistering Melon Slice** (prioridade sobre carrot se ambos ≥ 8)
+  - **8× Carrot → 1× Golden Carrot** (se melon < 8 e carrot ≥ 8)
+  - **N× Malignant Lead → N× Cthonic Gold** (1:1, todo lead na área)
+- **Consumo:** Stacks encolhem; entities descartadas se vazias. Consome de múltiplas entities se necessário.
+- **Resultado:** Spawnado como `ItemEntity` fresco no centro (X, Y+1, Z do ativador).
+- **Partículas:** 2 Eldritch + 2 Sacred no **bloco do ativador** (apenas 1 vez por ativação, se houve transformação).
+- **Nenhum dano, cura, status effect, modificação de bloco, spawn de entidade viva ou projétil.**
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Effect Bounds | AABB `±v` around activator (`v` = Malum greater-rite radius parameter) |
-| Melon Ratio | 8× `MELON_SLICE` → 1× `GLISTERING_MELON_SLICE` |
-| Carrot Ratio | 8× `CARROT` → 1× `GOLDEN_CARROT` |
-| Lead Ratio | N× Malum `MALIGNANT_LEAD` → N× Malum `CTHONIC_GOLD` |
-| Spawn Position | `(x, y+1.0, z)` of activator |
-| Spirit Signature | `[ELDRITCH_SPIRIT, ELDRITCH_SPIRIT, SACRED_SPIRIT, SACRED_SPIRIT]` |
+## 4. Parâmetros, targeting e custos
 
-## 6. Producers & Consumers
+| Item | Detalhe |
+|------|---------|
+| Alvo (itens) | `ItemEntity` com Melon Slice, Carrot ou Malignant Lead em cubo raio `v` do ativador. |
+| Raio/área | Cubo `AABB(x±v, y±v, z±v)` centrado no ativador. |
+| Requisito melon/carrot | Mínimo 8 unidades totais (soma de stacks). |
+| Requisito lead | Qualquer quantidade (> 0). |
+| Prioridade | Melon Slice tem prioridade sobre Carrot se ambos ≥ 8. |
+| Conversão Lead | 1:1, todo lead na área consumido. |
+| Spirit Cost | 2 Eldritch + 2 Sacred (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | Determinístico se itens suficientes na área. |
+| Fórmula numérica | Raio busca = `v` (float → double); consumo fixo 8; lead 1:1. |
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeGreaterSacredRiteEffect` |
-| **Producer** | `GazeGreaterSacredRiteEffect` | Implements item-transformation logic |
-| **Consumer** | Malum Spirit Rite System | Hosts greater-rite activation, activator entity, radius `v` |
-| **Consumer** | Malum `SpiritRiteBlockEffect` base | Provides block-effect pipeline and `createEffect` |
-| **Consumer** | Malum Items | `MALIGNANT_LEAD` (input) and `CTHONIC_GOLD` (output) are Malum-registry items |
-| **Consumer** | Vanilla items | `MELON_SLICE`, `CARROT`, `GLISTERING_MELON_SLICE`, `GOLDEN_CARROT` |
+## 5. Grafo técnico e consumidores
 
-**Boundary:** Gaze owns the transformation rules and spirit-cost signature. Malum owns the rite framework, radius, and the two Malum item identities; vanilla owns the food items.
+**Classe do addon:**
+- `GazeGreaterSacredRiteEffect` extends `SpiritRiteBlockEffect`.
 
-## 7. Authorship & State
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteBlockEffect` — base block-based Greater.
+- `SpiritRiteEffectTag.GREATER_RITE` — tag.
+- `BlockRiteEffectActivatorEntity` — ativador (posição X,Y,Z para bounds).
+- `ItemEntity`, `ItemStack`, `Item` — vanilla items/entities.
+- `Items.MELON_SLICE`, `Items.CARROT`, `Items.GLISTERING_MELON_SLICE`, `Items.GOLDEN_CARROT` — vanilla items.
+- `MalumItems.MALIGNANT_LEAD`, `MalumItems.CTHONIC_GOLD` — itens Malum (registry).
+- `ServerLevel.getEntitiesOfClass`, `addFreshEntity` — vanilla world ops.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `SACRED_SPIRIT`.
+- `createEffect(level, BlockPos, SpiritLike[])` — partículas no centro.
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+**Registro:** Código em `GazeRiteRegistry.GAZE_GREATER_SACRED_RITE` (ID `gaze_greater_sacred_rite`).
 
-## 8. Interoperabilidade Observável
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Malum Items | ✅ Dependência | `MALIGNANT_LEAD` input, `CTHONIC_GOLD` output (Malum registry) |
-| Item world mutation | ⚠️ Mutating | Consumes/creates `ItemEntity` — runtime outcome unverified (NO_MUTATION preserved at catalog level) |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+## 6. Autoria, estado e persistência
 
----
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeGreaterSacredRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** Itens consumidos removidos; novos itens spawnados como `ItemEntity` persistem no chunk. Partículas client-side.
+- **Validade pós-reload:** Itens no chão permanecem; rite JSON recarregado.
 
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 52–61 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 44–45 (effect registration)
-- `GazeGreaterSacredRiteEffect.class` — decompiled logic (`applyEffect` lines 25–98)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
+## 7. Interoperabilidade e perks
 
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Identidade dos itens Malum `MALIGNANT_LEAD`/`CTHONIC_GOLD`, runtime behavior, server/client sync — **NÃO VERIFICADO / fail-closed**.
+- **Contrato observável:** Spirit Rite Malum Greater block-based (transmuta item entities em área: melancia/cenoura → versões douradas 8:1; malignant lead → cthonic gold 1:1). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `applyEffect` (bounds cúbico → conta itens → consome 8 melon OU 8 carrot → spawna resultado; consome todo lead → spawna cthonic gold; partículas se transformou).
+- **Não hooks mutadores homologados:** `ItemEntity.discard()`, `stack.shrink()`, `addFreshEntity` vanilla; não há API para interceptar.
+- **Dependências:** Requer Malum (obrigatório — `MalumItems`, `SpiritRiteBlockEffect`).
+- **NO_MUTATION / fail-closed:**
+  - Não alterar ratio 8:1 (hardcoded).
+  - Não alterar prioridade melon > carrot (código explícito).
+  - Não assumir que apenas 1 stack é consumida (itera múltiplas entities).
+  - Não assumir posicionamento exato do resultado (sempre centro + 1Y).
+  - Partículas apenas se `didTransform` (não em toda ativação).
+  - Lead converte TODO na área (não limitado).
+
+## 8. Validação e pendências
+
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeGreaterSacredRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeGreaterSacredRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (applyEffect completo com bounds, contagem, consumo, prioridade, spawn, partículas confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de raio cúbico, contagem multi-stack, prioridade melon/carrot, lead 1:1, spawn centro+1Y, partículas condicionais) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

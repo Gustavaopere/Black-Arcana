@@ -1,126 +1,172 @@
-# `corrupt_gaze_greater_wicked_rite`
+# Gaze Greater Wicked Corrupt Rite — gaze:corrupt_gaze_greater_wicked_rite
+
+Spirit Rite do Malum (Greater, família Wicked, corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `corrupt_gaze_greater_wicked_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteBlockEffect`)
+- Rite Type ID: `gaze:corrupt_gaze_greater_wicked_rite`
+- Effect Type ID: `gaze:corrupt_gaze_greater_wicked_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterWickedCorruptedRiteEffect`
+- Rite Tags: `GREATER_RITE` (construtor: `super(new SpiritRiteEffectTag[]{SpiritRiteEffectTag.GREATER_RITE})`)
 - Family: **Wicked**
 - Tier: **Greater**
 - Corrupt variant: **Yes**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 2× Eldritch + 1× Arcane + 1× Wicked (JSON: `GazeRiteRegistry.GAZE_GREATER_CORRUPT_WICKED_RITE`)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:corrupt_gaze_greater_wicked_rite` |
-| Effect Type ID | `gaze:corrupt_gaze_greater_wicked_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterWickedCorruptedRiteEffect` |
-| Rite Tags | `SpiritRiteEffectTag.GREATER_RITE` |
-| Corrupted Marker | `SpiritRiteTypeBuilder.setCorrupted()` applied at registration |
-| Spirit Cost | 2× Eldritch + 1× Arcane + 1× Wicked |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (block-based, Greater) | Malum framework |
+| Entry Point | `applyEffect(ServerLevel, BlockRiteEffectActivatorEntity, BlockState, BlockPos, float v)` | Override em `SpiritRiteBlockEffect` |
+| Effect Bounds | Cubo centrado no ativador: raio `v` (AABB `x±v, y±v, z±v`) | `new AABB(x-v, y-v, z-v, x+v, y+v, z+v)` |
+| Block Target | `SpawnerBlockEntity` (spawner vanilla) na área | `level.getBlockEntity(blockPos) instanceof SpawnerBlockEntity` |
+| Activation Chance | **50%** por ativação (`!random.nextBoolean()`) | `if (!random.nextBoolean()) return;` |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (Greater, corrupt) com espíritos requeridos (2 Eldritch + 1 Arcane + 1 Wicked).
+2. Malum chama `applyEffect(level, activator, state, pos, v)`.
+3. **50% chance** de abortar silenciosamente (`random.nextBoolean()` → true = não executa).
+4. Se prossegue: calcula bounds cúbicos raio `v` no ativador.
+5. Itera todos blocos no cubo (`BlockPos.betweenClosedStream`).
+6. Para cada `SpawnerBlockEntity` encontrado:
+   - Obtém `BaseSpawner` do block entity.
+   - Obtém entidade de display via `spawner.getOrCreateDisplayEntity(level, blockPos)`.
+   - Se display entity não nulo: spawna `v` cópias dessa entidade ao redor do spawner.
+   - Posição aleatória: raio horizontal 4.0, Y offset `random.nextInt(3) - 1` (-1 a +1).
+   - Se spawna `Mob`: chama `mob.spawnAnim()`.
+7. Emite partículas **BLOCK_RITE_EFFECT** no bloco do ativador (centro do rite).
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Greater Rite activation (block-targeted corrupt rite) |
-| Target | `BlockRiteEffectActivatorEntity` + block position + radius `v` (Malum greater-rite parameter) |
-| Effect Shape | Cubic AABB `±v` around the activator position |
-| Effect Type | `SpiritRiteBlockEffect` (no entity targeting) |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs corrupt Greater Spirit Rite paying 2 Eldritch + 1 Arcane + 1 Wicked
-2. Malum delivers the activator, block state, position and radius `v` to `applyEffect()` (lines 25–63)
-3. **50% gate:** the entire effect body runs only when `!level.random.nextBoolean()` (line 27)
-4. When the gate passes, over every block position in the `±v` AABB (lines 32–55):
-   - If the block entity is a `SpawnerBlockEntity`:
-     - `spawner.getOrCreateDisplayEntity(level, blockPos)` → the entity type currently shown in the spawner
-     - Spawns **`v` copies** of that entity type around the spawner: X/Z within `range = 4.0` (`(random.nextDouble() - random.nextDouble()) * range + 0.5`), Y offset `random.nextInt(3) - 1` (−1..+2)
-     - `toSpawn.moveTo(...)`, `level.addFreshEntity(toSpawn)`; `spawnAnim()` if the spawn is a `Mob`
-5. Emits block-rite particle effect `MalumParticleEffectTypes.BLOCK_RITE_EFFECT` and `createEffect(level, BLOCK_RITE_EFFECT, blockPos, [ELDRITCH, ELDRITCH, ARCANE, WICKED])`
+**`applyEffect` (bytecode):**
+```java
+RandomSource random = level.random;
+if (!random.nextBoolean()) {
+    return; // 50% chance de não fazer nada
+}
 
-## 3. Conditions
+double x = activator.getX();
+double y = activator.getY();
+double z = activator.getZ();
+AABB area = new AABB(x - v, y - v, z - v, x + v, y + v, z + v);
+BlockPos.betweenClosedStream(area).forEach(blockPos -> {
+    if (level.getBlockEntity(blockPos) instanceof SpawnerBlockEntity spawnerEntity) {
+        BaseSpawner spawner = spawnerEntity.getSpawner();
+        Entity toSpawn = spawner.getOrCreateDisplayEntity(level, blockPos);
+        if (toSpawn == null) {
+            return;
+        }
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Chance Gate | 50%: `level.random.nextBoolean()` must be `false` for the body to execute |
-| Spawner Presence | Only `SpawnerBlockEntity` blocks inside the AABB produce spawns |
-| Display Entity | Requires `getOrCreateDisplayEntity` to return non-null; empty/null spawners are skipped |
+        for (int i = 0; i < v; i++) {
+            EntityType<?> type = toSpawn.getType();
+            toSpawn = type.create(level);
+            if (toSpawn != null) {
+                double range = 4.0;
+                double sx = blockPos.getX() + (random.nextDouble() - random.nextDouble()) * range + 0.5;
+                double sy = blockPos.getY() + random.nextInt(3) - 1;
+                double sz = blockPos.getZ() + (random.nextDouble() - random.nextDouble()) * range + 0.5;
+                toSpawn.moveTo(sx, sy, sz, random.nextFloat() * 360.0F, 0.0F);
+                level.addFreshEntity(toSpawn);
+                if (toSpawn instanceof Mob mob) {
+                    mob.spawnAnim();
+                }
+            }
+        }
+    }
+});
 
-## 4. Effects
+this.createEffect(
+    level,
+    MalumParticleEffectTypes.BLOCK_RITE_EFFECT,
+    activator.blockPosition(),
+    List.of(MalumSpiritTypes.ELDRITCH_SPIRIT, MalumSpiritTypes.ELDRITCH_SPIRIT, MalumSpiritTypes.ARCANE_SPIRIT, MalumSpiritTypes.WICKED_SPIRIT)
+);
+```
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Spawner Duplication | Spawns `v` copies of the spawner's displayed entity type around each spawner in range (50% chance the whole effect fires) | Lines 33–54: `SpawnerBlockEntity`, `getOrCreateDisplayEntity`, `type.create(level)`, `moveTo`, `addFreshEntity` |
-| Spawn Animation | `mob.spawnAnim()` when the spawn is a `Mob` | Line 51 |
-| Block Rite Particle | Malum `BLOCK_RITE_EFFECT` particle at the activator position | Lines 57–62 |
-| Spirit Settlement | `createEffect` with block-particle overload, 4-spirit signature | Lines 57–62 |
+- **Efeito primário:** **Spawn de entidades de spawners** na área cúbica raio `v` do ativador.
+- **Chance global:** 50% por ativação do rite (não por spawner).
+- **Por spawner encontrado:** Spawna `v` entidades (potency = quantidade).
+- **Entidade spawnada:** A mesma que o spawner está configurado para spawnar (`getOrCreateDisplayEntity` → `type.create(level)`).
+- **Posição de spawn:** Ao redor do spawner (não do ativador):
+  - X/Z: raio 4.0 blocos do centro do spawner (`blockPos.getX() + 0.5 ± 4.0`).
+  - Y: `blockPos.getY() + [-1, 0, +1]` (3 posições possíveis).
+  - Rotação: yaw aleatório 0–360°, pitch 0.
+- **Spawn animation:** Se for `Mob`, chama `spawnAnim()` (partículas de spawn vanilla).
+- **Partículas do rite:** `BLOCK_RITE_EFFECT` no **bloco do ativador** (centro do rite), 2 Eldritch + 1 Arcane + 1 Wicked.
+- **Nenhum dano, cura, status effect, modificação de bloco, projétil.**
 
-**Note:** The effect duplicates the *displayed* entity type only (not the full spawner spawn list), and the spawn count equals the greater-rite radius parameter `v`. Spawn positions are randomized within 4.0 blocks X/Z and −1..+2 Y. The 50% gate makes the effect stochastic.
+## 4. Parâmetros, targeting e custos
 
-## 5. Parameters & Formulas
+| Item | Detalhe |
+|------|---------|
+| Alvo (blocos) | `SpawnerBlockEntity` em cubo raio `v` do ativador. |
+| Raio/área (busca) | Cubo `AABB(x±v, y±v, z±v)` centrado no ativador. |
+| Raio/área (spawn) | Raio 4.0 horizontal ao redor de **cada spawner** encontrado. |
+| Quantidade por spawner | `v` entidades (potency = float `v`, cast para int no loop `i < v`). |
+| Chance ativação | 50% global (`!random.nextBoolean()`). |
+| Entidade spawnada | A configurada no spawner (`getOrCreateDisplayEntity` → `type.create`). |
+| Spirit Cost | 2 Eldritch + 1 Arcane + 1 Wicked (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 50% rite ativa; se ativa, 100% por spawner na área. |
+| Fórmula numérica | `v` cópias por spawner; spawn offset ±4.0 X/Z, Y ±1; 50% chance. |
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Effect Bounds | AABB `±v` around activator (`v` = Malum greater-rite radius parameter) |
-| Fire Chance | 50% (`!level.random.nextBoolean()`) |
-| Spawns per Spawner | `v` entities of the displayed type |
-| Spawn X/Z Spread | `blockPos + (random.nextDouble() - random.nextDouble()) * 4.0 + 0.5` |
-| Spawn Y Offset | `random.nextInt(3) - 1` → −1..+2 |
-| Spirit Signature | `[ELDRITCH_SPIRIT, ELDRITCH_SPIRIT, ARCANE_SPIRIT, WICKED_SPIRIT]` |
+## 5. Grafo técnico e consumidores
 
-## 6. Producers & Consumers
+**Classe do addon:**
+- `GazeGreaterWickedCorruptedRiteEffect` extends `SpiritRiteBlockEffect`.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and `.setCorrupted()` marker |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeGreaterWickedCorruptedRiteEffect` |
-| **Producer** | `GazeGreaterWickedCorruptedRiteEffect` | Implements spawner-duplication logic |
-| **Consumer** | Malum Spirit Rite System | Hosts corrupt greater-rite activation, activator entity, radius `v` |
-| **Consumer** | Malum `SpiritRiteBlockEffect` base | Provides block-effect pipeline and block-particle `createEffect` |
-| **Consumer** | Vanilla `SpawnerBlockEntity` / `BaseSpawner` | Spawner display-entity API — outside Gaze scope |
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteBlockEffect` — base block-based Greater.
+- `SpiritRiteEffectTag.GREATER_RITE` — tag.
+- `BlockRiteEffectActivatorEntity` — ativador (posição X,Y,Z para bounds).
+- `SpawnerBlockEntity`, `BaseSpawner` — vanilla spawner tile entity + logic.
+- `BaseSpawner.getOrCreateDisplayEntity(Level, BlockPos)` — vanilla: obtém entity de display do spawner.
+- `EntityType.create(Level)` — vanilla entity factory.
+- `ServerLevel.addFreshEntity(Entity)` — vanilla spawn.
+- `Mob.spawnAnim()` — vanilla spawn animation (partículas).
+- `BlockPos.betweenClosedStream(AABB)` — vanilla iteração cúbica.
+- `MalumParticleEffectTypes.BLOCK_RITE_EFFECT` — Malum particle type para block rites.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `ARCANE_SPIRIT`, `WICKED_SPIRIT`.
+- `createEffect(level, ParticleType, BlockPos, List<SpiritLike>)` — partículas no ativador.
 
-**Boundary:** Gaze owns the duplication rule, chance gate and spirit-cost signature. Malum owns the rite framework; vanilla owns spawner/entity-spawn semantics.
+**Registro:** Código em `GazeRiteRegistry.GAZE_GREATER_CORRUPT_WICKED_RITE` (ID `corrupt_gaze_greater_wicked_rite`).
 
-## 7. Authorship & State
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+## 6. Autoria, estado e persistência
 
-## 8. Interoperabilidade Observável
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeGreaterWickedCorruptedRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** Entidades spawnadas persistem no chunk (entidades normais). Partículas client-side.
+- **Validade pós-reload:** Entidades spawnadas permanecem. Spawners inalterados. Rite JSON recarregado.
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry` DeferredRegister, corrupt variant |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| World mutation | ⚠️ Mutating | Spawns entities (50% chance) — runtime outcome unverified (NO_MUTATION preserved at catalog level) |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+## 7. Interoperabilidade e perks
 
----
+- **Contrato observável:** Spirit Rite Malum Greater corrupt block-based (50% chance: para cada spawner em cubo raio `v`, spawna `v` cópias da entidade do spawner em raio 4 ao redor do spawner). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `applyEffect` (50% gate → iteração cúbica → por spawner: `v` spawns em raio 4 + spawnAnim + partículas no ativador).
+- **Não hooks mutadores homologados:** `addFreshEntity`, `spawnAnim` vanilla; spawner não modificado. Não há API para interceptar spawn de rite.
+- **Dependências:** Requer Malum (obrigatório — `SpiritRiteBlockEffect`, `MalumParticleEffectTypes`, `MalumSpiritTypes`).
+- **NO_MUTATION / fail-closed:**
+  - Não alterar chance 50% (hardcoded `!random.nextBoolean()`).
+  - Não alterar quantidade `v` por spawner (loop `i < v`).
+  - Não alterar raio spawn 4.0 (hardcoded `double range = 4.0`).
+  - Não alterar Y offset ±1 (hardcoded `random.nextInt(3) - 1`).
+  - Não assumir que spawna apenas mobs hostis (spawna o que o spawner tiver configurado).
+  - Partículas no **ativador** (não nos spawners, não nas entidades spawnadas).
+  - Não verificar se spawner está ativo/desativado (vanilla `getOrCreateDisplayEntity` retorna null se vazio).
 
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 252–262 (registration, spirit cost, `.setCorrupted()` at line 260)
-- `GazeSpiritRiteEffectTypes.class` — lines 86–87 (effect registration)
-- `GazeGreaterWickedCorruptedRiteEffect.class` — decompiled logic (`applyEffect` lines 25–64)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
+## 8. Validação e pendências
 
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Semântica de spawner/spawn, runtime behavior, server/client sync — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeGreaterWickedCorruptedRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeGreaterWickedCorruptedRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (applyEffect completo com 50% gate, iteração cúbica, spawner detection, v spawns por spawner, offset ±4/±1, spawnAnim, partículas BLOCK_RITE_EFFECT no ativador confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de chance 50%, cubo raio v, spawners múltiplos, v cópias cada, offset spawn, spawnAnim, partículas ativador) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

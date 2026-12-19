@@ -1,113 +1,107 @@
-# `gaze_lesser_arcane_rite`
+# Gaze Lesser Arcane Rite — gaze:gaze_lesser_arcane_rite
+
+Spirit Rite do Malum (Lesser, família Arcane, não-corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_lesser_arcane_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteEntityEffect`)
+- Rite Type ID: `gaze:gaze_lesser_arcane_rite`
+- Effect Type ID: `gaze:gaze_lesser_arcane_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeLesserArcaneRiteEffect`
+- Rite Tags: `AURA` (construtor: `super(new SpiritRiteEffectTag[]{SpiritRiteEffectTag.AURA})`)
 - Family: **Arcane**
 - Tier: **Lesser**
-- Corrupt variant: **No** (Arcane has no corrupt variants)
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Corrupt variant: **No** (família Arcane não tem variants corrupt)
+- Spirit Cost: 1× Eldritch + 2× Arcane (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_lesser_arcane_rite` |
-| Effect Type ID | `gaze:gaze_lesser_arcane_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeLesserArcaneRiteEffect` |
-| Rite Tags | `AURA` |
-| Spirit Cost | 2× Arcane + 1× Eldritch |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (entity-targeted, AURA) | Malum framework |
+| Target Type | `ServerPlayer` (apenas jogadores servidor) | `getTargetClass() → ServerPlayer.class` |
+| Target Filter | Nenhum (herda `canApplyEffect` padrão = true) | Não sobrescrito |
+| Effect Range | Determinado pelo Malum para rites AURA (geralmente jogador que realiza) | `SpiritRiteEntityEffect` com tag AURA |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite com espíritos requeridos (1 Eldritch + 2 Arcane).
+2. Malum resolve rite AURA → targeta o jogador (ServerPlayer).
+3. `applyEffect(level, target)` chamado diretamente.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (entity-targeted rite) |
-| Target Type | `ServerPlayer` (only server players) |
-| Effect Range | Determined by Malum's base aura target finder (potency-based) |
-| Targeting Logic | Base aura effect targeting (player-centric) |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (2 Arcane + 1 Eldritch)
-2. Malum validates rite and finds targets via base aura finder
-3. For each target, `applyEffect()` recovers Soul Ward + visual
+**`applyEffect` (bytecode):**
+```java
+SoulWardData data = (SoulWardData)target.getData(MalumAttachmentTypes.SOUL_WARD);
+data.recoverSoulWard(target, 3.0);
+this.createEffect(level, target,
+    new SpiritLike[]{
+        MalumSpiritTypes.ARCANE_SPIRIT,
+        MalumSpiritTypes.ARCANE_SPIRIT,
+        MalumSpiritTypes.ELDRITCH_SPIRIT
+    });
+```
 
-## 3. Conditions
+- **Efeito primário:** Recupera **3.0 de Soul Ward** do jogador — `SoulWardData.recoverSoulWard(target, 3.0)`. Soul Ward é o sistema de "shield" espiritual do Malum (attachment `MalumAttachmentTypes.SOUL_WARD`).
+- **Partículas:** `createEffect` emite 2 Arcane + 1 Eldritch no jogador.
+- **Nenhum dano, cura de HP, status effect vanilla, modificação de bloco, spawn ou projétil.**
+- **Apenas afeta Soul Ward** (não HP, não hunger, não XP).
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Filter | Only `ServerPlayer` entities (no other entity types) |
-| Soul Ward Requirement | Target must have `MalumAttachmentTypes.SOUL_WARD` attachment |
+## 4. Parâmetros, targeting e custos
 
-## 4. Effects
+| Item | Detalhe |
+|------|---------|
+| Alvo | `ServerPlayer` que realiza o rite (AURA targeta o performer). |
+| Raio/área | Single target (o jogador). |
+| Soul Ward Recovery | `3.0` (float, constante hardcoded). |
+| Spirit Cost | 1 Eldritch + 2 Arcane (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% (determinístico). |
+| Fórmula numérica | `recoverSoulWard(target, 3.0)` — valor fixo. |
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Soul Ward Recovery | Recovers 3.0 Soul Ward points on target | Line 23: `data.recoverSoulWard(target, 3.0)` |
-| Spirit Visual Effect | Creates particle effect with spirit signature | `createEffect()` line 24: `[ARCANE, ARCANE, ELDRITCH]` |
+## 5. Grafo técnico e consumidores
 
-**Note:** This rite directly heals the player's Soul Ward (Malum's mana-like resource). It's an aura-type effect centered on the player.
+**Classe do addon:**
+- `GazeLesserArcaneRiteEffect` extends `SpiritRiteEntityEffect<ServerPlayer>`.
 
-## 5. Parameters & Formulas
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteEntityEffect<T>` — base entity-targeted.
+- `SpiritRiteEffectTag.AURA` — tag indicando aura/buff no performer.
+- `SoulWardData` — Malum attachment data para Soul Ward (shield espiritual).
+- `MalumAttachmentTypes.SOUL_WARD` — attachment type key.
+- `ServerPlayer.getData(AttachmentType)` — vanilla attachment API.
+- `MalumSpiritTypes` — `ARCANE_SPIRIT`, `ELDRITCH_SPIRIT`.
+- `createEffect(level, entity, SpiritLike[])` — partículas.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Soul Ward Recovery | 3.0 (fixed float value) |
-| Spirit Signature | `[ARCANE_SPIRIT, ARCANE_SPIRIT, ELDRITCH_SPIRIT]` |
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_lesser_arcane_rite.json`.
 
-## 6. Producers & Consumers
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeLesserArcaneRiteEffect` |
-| **Producer** | `GazeLesserArcaneRiteEffect` | Implements Soul Ward recovery logic |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteEntityEffect` base | Provides aura target finding, effect creation pipeline |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ARCANE_SPIRIT`, `ELDRITCH_SPIRIT` |
-| **Consumer** | Malum `SoulWardData` | Provides `recoverSoulWard(player, amount)` method |
-| **Consumer** | Malum `MalumAttachmentTypes.SOUL_WARD` | Attachment type key for Soul Ward data |
+## 6. Autoria, estado e persistência
 
-**Boundary:** Gaze owns effect behavior (recovery amount, spirit signature). Malum owns rite framework, spirit economy, Soul Ward system, attachment types, aura targeting.
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeLesserArcaneRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** `SoulWardData` é attachment do jogador — persiste no NBT do jogador (Malum salva). Partículas client-side.
+- **Validade pós-reload:** Attachment recarregado com jogador; rite JSON recarregado.
 
-## 7. Authorship & State
+## 7. Interoperabilidade e perks
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+- **Contrato observável:** Spirit Rite Malum Lesser AURA (recupera Soul Ward do performer). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `applyEffect` (recoverSoulWard 3.0 + partículas Arcane/Eldritch).
+- **Não hooks mutadores homologados:** `recoverSoulWard` é API do Malum para modificar attachment; não há API para interceptar/cancelar.
+- **Dependências:** Requer Malum (obrigatório — `SoulWardData`, `MalumAttachmentTypes`, `SpiritRiteEntityEffect`, `AURA` tag).
+- **NO_MUTATION / fail-closed:** Não alterar valor fixo 3.0; não assumir que afeta HP/hunger; não injetar lógica extra (overheal, cap, etc.); Soul Ward tem cap próprio no Malum.
 
-## 8. Interoperabilidade Observável
+## 8. Validação e pendências
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
-
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 49-56 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 24-25 (effect registration)
-- `GazeLesserArcaneRiteEffect.class` — decompiled logic (Soul Ward recovery)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, Soul Ward max cap interaction, server/client sync — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeLesserArcaneRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeLesserArcaneRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (applyEffect com recoverSoulWard 3.0 + partículas confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de recuperação Soul Ward, partículas, cap Malum, cooldown) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

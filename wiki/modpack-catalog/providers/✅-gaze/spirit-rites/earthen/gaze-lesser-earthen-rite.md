@@ -1,118 +1,134 @@
-# `gaze_lesser_earthen_rite`
+# Gaze Lesser Earthen Rite — gaze:gaze_lesser_earthen_rite
+
+Spirit Rite do Malum (Lesser, família Earthen, não-corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_lesser_earthen_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteBlockEffect`)
+- Rite Type ID: `gaze:gaze_lesser_earthen_rite`
+- Effect Type ID: `gaze:gaze_lesser_earthen_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeLesserEarthenRiteEffect`
+- Rite Tags: `LESSER_RITE` (construtor: `super(new SpiritRiteEffectTag[]{SpiritRiteEffectTag.LESSER_RITE})`)
 - Family: **Earthen**
 - Tier: **Lesser**
 - Corrupt variant: **No**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 1× Eldritch + 2× Earthen (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_lesser_earthen_rite` |
-| Effect Type ID | `gaze:gaze_lesser_earthen_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeLesserEarthenRiteEffect` |
-| Rite Tags | `LESSER_RITE` |
-| Spirit Cost | 1× Eldritch + 1× Aerial + 1× Earthen |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (block-based, Lesser) | Malum framework |
+| Entry Point | `applyEffect(ServerLevel, BlockRiteEffectActivatorEntity, BlockState, BlockPos, float v)` | Override em `SpiritRiteBlockEffect` |
+| Effect Center | Acima do ativador (`activator.blockPosition().above()`) | `aboveCenter = center.above()` |
+| Effect Radius | `(int)v - 1` (grade 2D horizontal) | `radius = (int)v - 1` |
+| Precondition | Bloco acima do centro deve ser `CropBlock` **E** estar em `maxAge` | `aboveState.getBlock() instanceof CropBlock && crop.isMaxAge(aboveState)` |
+| Target Blocks | `CropBlock` em `maxAge` no raio 2D | `targetCrop.isMaxAge(targetState)` |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (Lesser) com espíritos requeridos (1 Eldritch + 2 Earthen).
+2. Malum chama `applyEffect(level, activator, state, pos, v)`.
+3. Verifica bloco **acima do centro** (`center.above()`): deve ser `CropBlock` em `maxAge` (pronto para colheita).
+4. Se **não** for crop max age → **nada acontece** (sem partículas, sem efeito).
+5. Se **for** crop max age → itera grade 2D `dx, dz ∈ [-radius, +radius]` no Y do `aboveCenter`.
+6. Para cada posição: se bloco é `CropBlock` E `isMaxAge` → `level.destroyBlock(targetPos, true)` (colhe com drop) + partículas.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (block-based rite on farmland) |
-| Target Type | Block-based — harvests mature crops |
-| Effect Range | Cube above center: `radius = (int)potency - 1` blocks in X/Z, 1 block up |
-| Targeting Logic | Checks block above activator; if mature crop, harvests all mature crops in radius |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (1 Eldritch + 1 Aerial + 1 Earthen) on farmland
-2. Malum validates rite and calls `applyEffect()` on the block activator
-3. Effect checks block above activator — if `CropBlock` at max age:
-   - Iterates X/Z grid `center.above() ± radius`
-   - For each `CropBlock` at max age → `destroyBlock(pos, true)` (drops items)
-4. Creates visual spirit effect at each harvested position
+**`applyEffect` (bytecode):**
+```java
+int radius = (int)v - 1;
+BlockPos center = activator.blockPosition();
+BlockPos aboveCenter = center.above();
+BlockState aboveState = level.getBlockState(aboveCenter);
 
-## 3. Conditions
+if (aboveState.getBlock() instanceof CropBlock crop) {
+    if (crop.isMaxAge(aboveState)) {
+        for (dx = -radius..radius, dz = -radius..radius) {
+            BlockPos targetPos = aboveCenter.offset(dx, 0, dz);
+            BlockState targetState = level.getBlockState(targetPos);
+            if (targetState.getBlock() instanceof CropBlock targetCrop
+                && targetCrop.isMaxAge(targetState)) {
+                level.destroyBlock(targetPos, true);  // Colhe com drop (true = drop items)
+                this.createEffect(level, targetPos,
+                    new SpiritLike[]{
+                        MalumSpiritTypes.ELDRITCH_SPIRIT,
+                        MalumSpiritTypes.AERIAL_SPIRIT,
+                        MalumSpiritTypes.EARTHEN_SPIRIT
+                    });
+            }
+        }
+    }
+}
+```
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Trigger Block | Must be on farmland with mature crop **directly above** activator |
-| Harvest Filter | Only `CropBlock` at max age within X/Z radius |
-| No Yield | `destroyBlock` with `true` = drops items normally |
+- **Efeito primário:** **Auto-colheita em área** — se o bloco acima do centro for crop maduro (`maxAge`), colhe **todos** crops maduros (`maxAge`) em grade 2D raio `radius = (int)v - 1` ao redor.
+- **Colheita:** `destroyBlock(pos, true)` → drop normal do crop (seeds + produce), particula de quebra vanilla.
+- **Partículas do rite:** 1 Eldritch + 1 Aerial + 1 Earthen em **cada bloco colhido**.
+- **Condição estrita:** Se bloco acima do centro **não** for crop max age → rite **não faz nada** (fail silencioso).
+- **Nenhum plantio, bone meal, till soil, dano a entidades, status effect, spawn ou projétil.**
 
-## 4. Effects
+## 4. Parâmetros, targeting e custos
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Crop Harvest | Destroys mature crops, dropping items (`destroyBlock(pos, true)`) | Line 30: `level.destroyBlock(targetPos, true)` |
-| Spirit Visual Effect | Creates particle effect at each harvested position | Line 31-33: `[ELDRITCH, AERIAL, EARTHEN]` |
+| Item | Detalhe |
+|------|---------|
+| Alvo | `CropBlock` em `maxAge` em grade 2D raio `radius` no Y acima do centro. |
+| Precondição | Bloco `aboveCenter` (acima do ativador) deve ser `CropBlock` E `isMaxAge()`. |
+| Raio/área | `radius = (int)v - 1`; grade `(2*radius+1)²` posições checadas. |
+| Colheita | `destroyBlock(pos, true)` → drop vanilla (items + xp se player). |
+| Spirit Cost | 1 Eldritch + 2 Earthen (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% para crops max age na área SE precondição atendida; 0% caso contrário. |
+| Fórmula numérica | `radius = (int)potency - 1`; checa `(2*radius+1)²` posições. |
 
-**Note:** This is a **harvest** rite — it only works on mature crops directly above the rite block. It drops the items like a normal harvest (no XP, no bonemeal interaction).
+## 5. Grafo técnico e consumidores
 
-## 5. Parameters & Formulas
+**Classe do addon:**
+- `GazeLesserEarthenRiteEffect` extends `SpiritRiteBlockEffect`.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Harvest Radius | `Math.max(0, (int)potency - 1)` blocks in X/Z |
-| Trigger | `CropBlock.isMaxAge()` on block above activator |
-| Harvest Filter | `CropBlock.isMaxAge()` at each position |
-| Spirit Signature | `[ELDRITCH_SPIRIT, AERIAL_SPIRIT, EARTHEN_SPIRIT]` per harvested crop |
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteBlockEffect` — base block-based Lesser.
+- `SpiritRiteEffectTag.LESSER_RITE` — tag.
+- `BlockRiteEffectActivatorEntity` — ativador (posição).
+- `CropBlock`, `CropBlock.isMaxAge(BlockState)` — vanilla crop logic.
+- `ServerLevel.destroyBlock(BlockPos, boolean)` — vanilla block break com drop.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `AERIAL_SPIRIT`, `EARTHEN_SPIRIT`.
+- `createEffect(level, BlockPos, SpiritLike[])` — partículas por bloco colhido.
 
-## 6. Producers & Consumers
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_lesser_earthen_rite.json`.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeLesserEarthenRiteEffect` |
-| **Producer** | `GazeLesserEarthenRiteEffect` | Implements crop harvest logic |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteBlockEffect` base | Provides block activator context, effect creation pipeline |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `AERIAL_SPIRIT`, `EARTHEN_SPIRIT` |
-| **Consumer** | Minecraft `CropBlock` | Target block type for harvest |
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-**Boundary:** Gaze owns effect behavior (harvest logic, radius, spirit signature). Malum owns rite framework, spirit economy, block activator system. Minecraft owns crop blocks and item drops.
+## 6. Autoria, estado e persistência
 
-## 7. Authorship & State
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeLesserEarthenRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** Blocos destruídos (crops colhidos) persistem no chunk (ar + drops no chão). Drops são `ItemEntity` vanilla. Partículas client-side.
+- **Validade pós-reload:** Farmland permanece; crops replantados se player quiser. Rite JSON recarregado.
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+## 7. Interoperabilidade e perks
 
-## 8. Interoperabilidade Observável
+- **Contrato observável:** Spirit Rite Malum Lesser block-based (colheita em área condicionada a crop central maduro). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `applyEffect` (check central crop maxAge → itera área → destroyBlock maxAge crops + partículas).
+- **Não hooks mutadores homologados:** `destroyBlock(pos, true)` é vanilla block break; drops e xp seguem regras vanilla. Não há API para interceptar.
+- **Dependências:** Requer Malum (obrigatório).
+- **NO_MUTATION / fail-closed:**
+  - Não remover precondição (central crop maxAge obrigatório).
+  - Não alterar `destroyBlock(pos, true)` (drop=true é intencional).
+  - Não assumir que apenas crops vanilla são afetados (`CropBlock` inclui modded).
+  - Não injetar bone meal, replantio, silk touch, fortune.
+  - Partículas por bloco colhido (não apenas centro).
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+## 8. Validação e pendências
 
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 57-64 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 26-27 (effect registration)
-- `GazeLesserEarthenRiteEffect.class` — decompiled logic (crop harvest)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, crop item drops, server/client sync — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeLesserEarthenRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeLesserEarthenRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (applyEffect com precondição + iteração + destroyBlock confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de precondição central, raio, colheita crops modded, drops, partículas, falha silenciosa se central não maxAge) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

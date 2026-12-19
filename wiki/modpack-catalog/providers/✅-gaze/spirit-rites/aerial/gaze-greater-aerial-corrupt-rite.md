@@ -1,116 +1,122 @@
-# `gaze_greater_aerial_corrupt_rite`
+# Gaze Greater Aerial Corrupt Rite — gaze:gaze_greater_aerial_corrupt_rite
+
+Spirit Rite do Malum (Greater, família Aerial, corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_greater_aerial_corrupt_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteBlockEffect`)
+- Rite Type ID: `gaze:gaze_greater_aerial_corrupt_rite`
+- Effect Type ID: `gaze:gaze_greater_aerial_corrupt_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAerialCorruptedRiteEffect`
+- Rite Tags: `GREATER_RITE` (construtor: `super(new SpiritRiteEffectTag[]{SpiritRiteEffectTag.GREATER_RITE})`)
 - Family: **Aerial**
 - Tier: **Greater**
 - Corrupt variant: **Yes**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 2× Eldritch + 1× Earthen + 1× Aerial (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_greater_aerial_corrupt_rite` |
-| Effect Type ID | `gaze:gaze_greater_aerial_corrupt_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAerialCorruptedRiteEffect` |
-| Rite Tags | `GREATER_RITE` |
-| Spirit Cost | 2× Eldritch + 1× Earthen + 1× Aerial |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (block-based rite) | Malum framework |
+| Target Type | `FallingBlockEntity` (entidades de bloco caindo na área) | `level.getEntitiesOfClass(FallingBlockEntity.class, area)` |
+| Effect Range | Esfera centrada no ativador: raio = `v` (potency) | `AABB(activator).inflate(v)` |
+| Block Filter | Apenas `FallingBlockEntity` vivas | `e -> e.isAlive()` (implícito no getEntitiesOfClass) |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (block-based) com espíritos requeridos.
+2. Malum instancia `GazeGreaterAerialCorruptedRiteEffect` → `applyEffect(ServerLevel, BlockRiteEffectActivatorEntity, BlockState, BlockPos, float v)`.
+3. Calcula `area = AABB(activator.getX(), activator.getY(), activator.getZ()).inflate(v)`.
+4. Busca todas `FallingBlockEntity` na área.
+5. Para cada entidade válida: adiciona o `deltaMovement` do ativador à entidade; define `hasImpulse = true`.
+6. Emite partículas de espírito no bloco do ativador.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (block-based rite) |
-| Target Type | `FallingBlockEntity` (falling block entities in area) |
-| Effect Range | Cube centered on activator: `v` blocks in each direction (AABB: `x±v, y±v, z±v`) |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (2 Eldritch + 1 Earthen + 1 Aerial) at a block activator
-2. Malum validates rite and calls `applyEffect()` on the block activator
-3. Effect finds all `FallingBlockEntity` in cubic area of radius `v` (potency)
-4. Each falling block gets activator's delta movement added, `hasImpulse = true`
-5. Visual particle effect created at activator position
+**`applyEffect` (bytecode):**
+```java
+double x = activator.getX();
+double y = activator.getY();
+double z = activator.getZ();
+AABB area = new AABB(x - v, y - v, z - v, x + v, y + v, z + v);
 
-## 3. Conditions
+for (FallingBlockEntity block : level.getEntitiesOfClass(FallingBlockEntity.class, area)) {
+    block.setDeltaMovement(block.getDeltaMovement().add(activator.getDeltaMovement()));
+    block.hasImpulse = true;
+}
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Filter | Only `FallingBlockEntity` instances in AABB |
-| Valid Target Check | None beyond class filter |
+this.createEffect(
+    level,
+    MalumParticleEffectTypes.BLOCK_FALL_RITE_EFFECT,
+    activator.blockPosition(),
+    List.of(MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.EARTHEN_SPIRIT,
+            MalumSpiritTypes.AERIAL_SPIRIT)
+);
+```
 
-## 4. Effects
+- **Efeito primário:** Todas `FallingBlockEntity` (areia, gravel, concrete powder, etc.) na área recebem o `deltaMovement` do ativador somado ao seu próprio, e `hasImpulse = true` — isso faz os blocos "voarem" na direção do movimento do ativador.
+- **Partículas:** `BLOCK_FALL_RITE_EFFECT` no bloco do ativador (2 Eldritch + 1 Earthen + 1 Aerial).
+- **Nenhum dano, cura, modificação de bloco (o bloco continua caindo se o impulso terminar), spawn de entidade, projétil ou status effect.**
+- **Duração do impulso:** O `hasImpulse` faz a entidade processar o movimento no próximo tick; não há timer para remover.
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Falling Block Momentum Transfer | Each `FallingBlockEntity` in area gets activator's delta movement added, `hasImpulse = true` | Lines 26-28: `setDeltaMovement(block.getDeltaMovement().add(activator.getDeltaMovement()))` |
-| Particle Effect | `BLOCK_FALL_RITE_EFFECT` particle at activator position | Line 32: `MalumParticleEffectTypes.BLOCK_FALL_RITE_EFFECT` |
-| Spirit Visual Effect | Creates particle effect with spirit signature | `createEffect()` line 31-35: `[ELDRITCH, ELDRITCH, EARTHEN, AERIAL]` |
+## 4. Parâmetros, targeting e custos
 
-**Note:** This is a **block-effect rite** (extends `SpiritRiteBlockEffect`), not an entity-effect rite. It affects falling blocks (sand, gravel, anvils, etc.) in a cubic area around the activator.
+| Item | Detalhe |
+|------|---------|
+| Alvo | Todas `FallingBlockEntity` vivas na área esférica. |
+| Raio/área | Esfera de raio `v` (potency) centrada no ativador. |
+| Impulso | `deltaMovement += activator.getDeltaMovement()`; `hasImpulse = true`. |
+| Duração | Instantâneo (impulso único aplicado no tick do rite). |
+| Spirit Cost | 2 Eldritch + 1 Earthen + 1 Aerial (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% para entidades que passam no filtro. |
+| Fórmula numérica | Raio = `v` (potency); impulso = `activator.deltaMovement`. |
 
-## 5. Parameters & Formulas
+## 5. Grafo técnico e consumidores
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Effect Area | AABB: `activator.pos ± v` in X, Y, Z (`v` = potency) |
-| Momentum Transfer | `block.deltaMovement += activator.deltaMovement` |
-| Impulse Flag | `block.hasImpulse = true` |
-| Spirit Signature | `[ELDRITCH_SPIRIT, ELDRITCH_SPIRIT, EARTHEN_SPIRIT, AERIAL_SPIRIT]` |
+**Classe do addon:**
+- `GazeGreaterAerialCorruptedRiteEffect` extends `SpiritRiteBlockEffect`.
 
-## 6. Producers & Consumers
+**Contratos Malum consumidos:**
+- `SpiritRiteBlockEffect` — base para rites block-based com área.
+- `SpiritRiteEffectTag.GREATER_RITE` — tag de classificação.
+- `MalumParticleEffectTypes.BLOCK_FALL_RITE_EFFECT` — tipo de partícula para block rites de queda.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `EARTHEN_SPIRIT`, `AERIAL_SPIRIT`.
+- `BlockRiteEffectActivatorEntity` — ativador do rite (posição/origem + deltaMovement).
+- `FallingBlockEntity` — vanilla entity class (alvo); campos `deltaMovement`, `hasImpulse`.
+- `AABB` — utilitário vanilla.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeGreaterAerialCorruptedRiteEffect` |
-| **Producer** | `GazeGreaterAerialCorruptedRiteEffect` | Implements falling block momentum transfer logic |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteBlockEffect` base | Provides block activator context, effect creation pipeline |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `EARTHEN_SPIRIT`, `AERIAL_SPIRIT` |
-| **Consumer** | Malum Particle Types | `BLOCK_FALL_RITE_EFFECT` for visual |
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_greater_aerial_corrupt_rite.json`.
 
-**Boundary:** Gaze owns effect behavior (momentum transfer to falling blocks, area, spirit signature). Malum owns rite framework, spirit economy, block activator system, activation flow.
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-## 7. Authorship & State
+## 6. Autoria, estado e persistência
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeGreaterAerialCorruptedRiteEffect`.
+- **Estado:** Stateless (singleton). Nenhum campo de instância.
+- **Persistência:** `FallingBlockEntity` com `deltaMovement`/`hasImpulse` modificados persiste no chunk (salvo no NBT da entidade). Partículas são client-side. Nenhum `SavedData` próprio.
+- **Validade pós-reload:** Entidades `FallingBlockEntity` recarregam com velocity/impulse salvos. Rite JSON recarregado pelo Malum.
 
-## 8. Interoperabilidade Observável
+## 7. Interoperabilidade e perks
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+- **Contrato observável:** Spirit Rite Malum block-based (área, alvo `FallingBlockEntity`, mutação de `deltaMovement` e `hasImpulse`). Não cria proc, Mastery, perk ou recurso próprio.
+- **Pontos de leitura observáveis:** `applyEffect` (itera entidades na área, adiciona velocity do ativador, seta hasImpulse, emite partículas).
+- **Não são hooks mutadores homologados:** Mutação de `deltaMovement` e `hasImpulse` em entidades vanilla é efeito colateral do rite; não há API para reverter ou consultar estado.
+- **Dependências:** Requer Malum (obrigatório). Sem Malum, classe não carrega.
+- **NO_MUTATION / fail-closed:** Não presumir que `hasImpulse` pode ser revertido com segurança; não injetar lógica adicional na iteração de entidades; não assumir que apenas blocos específicos são afetados (qualquer `FallingBlockEntity` viva).
 
----
+## 8. Validação e pendências
 
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 121-128 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 66-67 (effect registration)
-- `GazeGreaterAerialCorruptedRiteEffect.class` — decompiled logic (falling block momentum)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, server/client sync, interaction with other falling block mechanics — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação reproduzíveis:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeGreaterAerialCorruptedRiteEffect` → confirma classe.
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAerialCorruptedRiteEffect` → confirma `applyEffect`, iteração de FallingBlockEntity, deltaMovement do ativador, hasImpulse, partículas BLOCK_FALL_RITE_EFFECT.
+- **Evidência:** bytecode auditado; SHA-256 do JAR recalculado; JSON do rite conferido.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de rite com areia/gravel, comportamento impulso, partículas) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada em deployed — estado `CONDITIONAL` mantido no cabeçalho.

@@ -1,116 +1,111 @@
-# `gaze_lesser_wicked_rite`
+# Gaze Lesser Wicked Rite — gaze:gaze_lesser_wicked_rite
+
+Spirit Rite do Malum (Lesser, família Wicked, não-corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_lesser_wicked_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteEntityEffect`)
+- Rite Type ID: `gaze:gaze_lesser_wicked_rite`
+- Effect Type ID: `gaze:gaze_lesser_wicked_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeLesserWickedRiteEffect`
+- Rite Tags: (nenhum — construtor vazio `super(new SpiritRiteEffectTag[0])`)
 - Family: **Wicked**
 - Tier: **Lesser**
 - Corrupt variant: **No**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 1× Eldritch + 1× Earthen + 1× Wicked (JSON: `GazeRiteRegistry.GAZE_LESSER_WICKED_RITE`)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_lesser_wicked_rite` |
-| Effect Type ID | `gaze:gaze_lesser_wicked_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeLesserWickedRiteEffect` |
-| Rite Tags | none (empty `SpiritRiteEffectTag[0]`) |
-| Corrupted Marker | none |
-| Spirit Cost | 1× Eldritch + 1× Earthen + 1× Wicked |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (entity-targeted, radial) | Malum framework + `SpiritRiteEntityEffect` |
+| Target Type | `Monster` (mobs hostis vanilla/modded) | `getTargetClass() → Monster.class` |
+| Effect Range | Determinado pela potency `v` do rite (Malum padrão radial) | `SpiritRiteEntityEffect` base |
+| Target Filter | Nenhum adicional (herda `canApplyEffect` padrão = true) | Não sobrescrito |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (Lesser) com espíritos requeridos (1 Eldritch + 1 Earthen + 1 Wicked).
+2. Malum resolve rite entity-targeted radial → `findNearbyTargets` padrão.
+3. Para cada `Monster` no raio: `applyEffect` chamado.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (entity-targeted rite) |
-| Target Type | `Monster` (hostile mobs only — excludes players, animals, villagers) |
-| Effect Range | Malum base radial target finder (potency-based), filtered to `Monster` |
-| Targeting Logic | `SpiritRiteEntityEffect<Monster>` base pipeline |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite paying 1 Eldritch + 1 Earthen + 1 Wicked
-2. Malum validates rite and finds `Monster` targets via radial finder
-3. Per target, `applyEffect()` (lines 21–27):
-   - If `monster.getHealth() <= 10.0F` → applies `MOVEMENT_SLOWDOWN` (Slowness) for 120 ticks (6 s) at amplifier 4 (Slowness V)
-   - Emits `createEffect(level, monster, [ELDRITCH, EARTHEN, WICKED])` — spirit effect fires regardless of the health gate
+**`applyEffect` (bytecode):**
+```java
+if (monster.getHealth() <= 10.0F) {
+    monster.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 120, 4));
+}
 
-## 3. Conditions
+this.createEffect(level, monster, List.of(MalumSpiritTypes.ELDRITCH_SPIRIT, MalumSpiritTypes.EARTHEN_SPIRIT, MalumSpiritTypes.WICKED_SPIRIT));
+```
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Filter | `getTargetClass()` returns `Monster.class` |
-| Slowness Gate | `monster.getHealth() <= 10.0F` — only monsters at or below 10 health are slowed |
+- **Efeito primário:** Aplica **Slowness V** (amplifier 4) por **120 ticks (6 segundos)** a **Monsters com HP ≤ 10.0** (5 corações).
+- **Condição:** `monster.getHealth() <= 10.0F` — HP atual (não max HP).
+- **Efeito vanilla:** `MobEffects.MOVEMENT_SLOWDOWN` = Slowness. Amplifier 4 = nível V (90% redução de velocidade). Duração 120 ticks = 6s.
+- **Partículas:** 1 Eldritch + 1 Earthen + 1 Wicked por target.
+- **Nenhum dano, cura, modificação de bloco, spawn ou projétil.**
 
-## 4. Effects
+## 4. Parâmetros, targeting e custos
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Conditional Slowness | Slowness V (120 ticks) on monsters with ≤ 10.0 health | Line 22–23: `if (monster.getHealth() <= 10.0F) monster.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 120, 4))` |
-| Spirit Visual Effect | Emitted on every target unconditionally | Line 26: `[ELDRITCH_SPIRIT, EARTHEN_SPIRIT, WICKED_SPIRIT]` |
+| Item | Detalhe |
+|------|---------|
+| Alvo | Todas `Monster` no raio radial. |
+| Raio/área | Determinado pela potency `v` do rite (Malum padrão radial). |
+| Condição HP | `getHealth() <= 10.0F` (HP atual ≤ 5 corações). |
+| Status Effect | Slowness V (amplifier 4), 120 ticks (6s). |
+| Spirit Cost | 1 Eldritch + 1 Earthen + 1 Wicked (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% para Monsters elegíveis no raio (se HP ≤ 10). |
+| Fórmula numérica | HP threshold fixo 10.0; Slowness V 6s fixo. |
 
-**Note:** The effect is a low-health finisher marker: healthy monsters are untouched except for the visual effect. The health threshold (10.0F) is a hard-coded constant.
+## 5. Grafo técnico e consumidores
 
-## 5. Parameters & Formulas
+**Classe do addon:**
+- `GazeLesserWickedRiteEffect` extends `SpiritRiteEntityEffect<Monster>`.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Target Type | `Monster.class` |
-| Health Gate | `getHealth() <= 10.0F` |
-| Slowness | `MobEffects.MOVEMENT_SLOWDOWN`, 120 ticks, amplifier 4 |
-| Spirit Signature | `[ELDRITCH_SPIRIT, EARTHEN_SPIRIT, WICKED_SPIRIT]` |
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteEntityEffect<T>` — base radial entity-targeted.
+- `Monster` — vanilla entity classification (hostis).
+- `Entity.getHealth()` — vanilla HP atual.
+- `Entity.addEffect(MobEffectInstance)` — vanilla effect application.
+- `MobEffects.MOVEMENT_SLOWDOWN` — vanilla Slowness.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `EARTHEN_SPIRIT`, `WICKED_SPIRIT`.
+- `createEffect(level, entity, List<SpiritLike>)` — partículas por target.
 
-## 6. Producers & Consumers
+**Registro:** Código em `GazeRiteRegistry.GAZE_LESSER_WICKED_RITE` (ID `gaze_lesser_wicked_rite`).
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeLesserWickedRiteEffect` |
-| **Producer** | `GazeLesserWickedRiteEffect` | Implements the health-gated slowness |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteEntityEffect` base | Provides entity target finding and `createEffect` pipeline |
-| **Consumer** | Vanilla `Monster` health / `MobEffects` | Target health and potion-effect application |
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-**Boundary:** Gaze owns the health gate and effect constants. Malum owns the rite framework; vanilla owns `Monster` health and slowness behavior.
+## 6. Autoria, estado e persistência
 
-## 7. Authorship & State
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeLesserWickedRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** Slowness effect salvo no NBT da entidade (vanilla). Partículas client-side.
+- **Validade pós-reload:** Monsters recarregam com efeito restante. Rite JSON recarregado.
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+## 7. Interoperabilidade e perks
 
-## 8. Interoperabilidade Observável
+- **Contrato observável:** Spirit Rite Malum Lesser radial (aplica Slowness V 6s a Monsters com HP ≤ 10 em área). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `applyEffect` (check HP ≤ 10 → addEffect Slowness V 6s + partículas).
+- **Não hooks mutadores homologados:** `addEffect` vanilla; Slowness segue regras vanilla (pode ser curado, milk, beacon). Não há API para interceptar.
+- **Dependências:** Requer Malum (obrigatório).
+- **NO_MUTATION / fail-closed:**
+  - Não alterar threshold HP (10.0 fixo, HP atual não max).
+  - Não alterar amplifier/duração (Slowness V 6s hardcoded).
+  - Não afetar entidades não-Monster (ex: Animals, Players).
+  - Partículas por target (não apenas centro).
+  - Não verificar se já tem Slowness (aplica novo, vanilla gerencia merge).
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
+## 8. Validação e pendências
 
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 225–232 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 80–81 (effect registration)
-- `GazeLesserWickedRiteEffect.class` — decompiled logic (`applyEffect` lines 21–27)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, server/client sync — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeLesserWickedRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeLesserWickedRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (applyEffect com check HP ≤ 10 + addEffect Slowness V 120t + partículas confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de raio, threshold HP 10 exato, Slowness V duração, partículas, interação com mobs HP > 10) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

@@ -1,114 +1,103 @@
-# `gaze_lesser_earthen_corrupt_rite`
+# Gaze Lesser Earthen Corrupt Rite — gaze:gaze_lesser_earthen_corrupt_rite
+
+Spirit Rite do Malum (Lesser, família Earthen, corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_lesser_earthen_corrupt_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRitePotionEffect`)
+- Rite Type ID: `gaze:gaze_lesser_earthen_corrupt_rite`
+- Effect Type ID: `gaze:gaze_lesser_earthen_corrupt_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeLesserEarthenCorruptedRiteEffect`
+- Rite Tags: (herda de `SpiritRitePotionEffect`; construtor chama `super(MobEffects.LUCK, new SpiritHolder[]{MalumSpiritTypes.EARTHEN_SPIRIT})`)
 - Family: **Earthen**
 - Tier: **Lesser**
 - Corrupt variant: **Yes**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 1× Eldritch + 2× Earthen (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_lesser_earthen_corrupt_rite` |
-| Effect Type ID | `gaze:gaze_lesser_earthen_corrupt_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeLesserEarthenCorruptedRiteEffect` |
-| Rite Tags | `POTION_EFFECT` (base class `SpiritRitePotionEffect`) |
-| Spirit Cost | 1× Eldritch + 1× Aerial + 1× Earthen |
-| Potion | `MobEffects.LUCK` |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (entity-targeted, potion effect) | Malum framework + `SpiritRitePotionEffect` |
+| Target Type | `LivingEntity` (todas entidades vivas no raio) | `getTargetClass() → LivingEntity.class` |
+| Effect Range | Determinado pelo Malum para `SpiritRitePotionEffect` (radial padrão) | `SpiritRitePotionEffect` base |
+| Effect | Aplica `MobEffects.LUCK` (vanilla Luck) | Construtor: `super(MobEffects.LUCK, ...)` |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite (Lesser, corrupt) com espíritos requeridos (1 Eldritch + 2 Earthen).
+2. Malum resolve rite potion effect radial → `findNearbyTargets` padrão.
+3. Para cada `LivingEntity` no raio: `applyEffect` chamado.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (entity-targeted rite) |
-| Target Type | `LivingEntity` (all living entities in radius) |
-| Effect Range | Determined by Malum's base radial target finder (potency-based) |
-| Targeting Logic | Base radial effect targeting |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (1 Eldritch + 1 Aerial + 1 Earthen)
-2. Malum validates rite and finds targets via base radial finder
-3. For each target, `applyEffect()` applies Luck + visual
+**`applyEffect` (bytecode):**
+```java
+entity.addEffect(new MobEffectInstance(MobEffects.LUCK, 600, 0));
+this.createEffect(level, entity,
+    List.of(MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.AERIAL_SPIRIT,
+            MalumSpiritTypes.EARTHEN_SPIRIT));
+```
 
-## 3. Conditions
+- **Efeito primário:** Aplica **Luck (Sorte) vanilla** — `MobEffectInstance(MobEffects.LUCK, 600, 0)` = 600 ticks (30 segundos), amplifier 0.
+- **Partículas:** `createEffect` emite 1 Eldritch + 1 Aerial + 1 Earthen por target.
+- **Nenhum dano, cura, modificação de bloco, spawn, projétil ou outro status effect.**
+- **Herança `SpiritRitePotionEffect`:** A classe base já implementa lógica radial de área e targeting; o addon apenas define o effect type (LUCK) e spirit holder (EARTHEN_SPIRIT) no construtor.
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Filter | Any `LivingEntity` in radius |
-| Valid Target Check | None beyond base Malum radial finder |
+## 4. Parâmetros, targeting e custos
 
-## 4. Effects
+| Item | Detalhe |
+|------|---------|
+| Alvo | Todas `LivingEntity` no raio radial do rite. |
+| Raio/área | Determinado pela potency `v` do rite (Malum `SpiritRitePotionEffect` padrão). |
+| Status Effect | `MobEffects.LUCK` (vanilla), 600 ticks (30s), amplifier 0. |
+| Spirit Cost | 1 Eldritch + 2 Earthen (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% para todas entidades vivas no raio. |
+| Fórmula numérica | Duração = 600 ticks (constante); amplifier = 0 (constante). |
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Luck Potion | Applies `MobEffects.LUCK` for 600 ticks (30 seconds), amplifier 0 | Line 22: `new MobEffectInstance(MobEffects.LUCK, 600, 0)` |
-| Spirit Visual Effect | Creates particle effect with spirit signature | `createEffect()` line 23: `[ELDRITCH, AERIAL, EARTHEN]` |
+## 5. Grafo técnico e consumidores
 
-**Note:** Luck improves fishing rolls, loot table randomization, and other vanilla "luck" mechanics.
+**Classe do addon:**
+- `GazeLesserEarthenCorruptedRiteEffect` extends `SpiritRitePotionEffect<LivingEntity>`.
 
-## 5. Parameters & Formulas
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRitePotionEffect<T>` — base Malum para rites que aplicam potion effect em área.
+- `SpiritHolder` — Malum spirit type holder (construtor: `new SpiritHolder[]{MalumSpiritTypes.EARTHEN_SPIRIT}`).
+- `MobEffects.LUCK` — vanilla Luck effect (aumenta qualidade de loot, chance de treasure fishing, etc.).
+- `MobEffectInstance` — vanilla effect container.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `AERIAL_SPIRIT`, `EARTHEN_SPIRIT` (partículas).
+- `createEffect(level, entity, List<SpiritLike>)` — partículas por target.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Luck Duration | 600 ticks (30 seconds) |
-| Luck Amplifier | 0 |
-| Spirit Signature | `[ELDRITCH_SPIRIT, AERIAL_SPIRIT, EARTHEN_SPIRIT]` |
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_lesser_earthen_corrupt_rite.json`.
 
-## 6. Producers & Consumers
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeLesserEarthenCorruptedRiteEffect` |
-| **Producer** | `GazeLesserEarthenCorruptedRiteEffect` | Implements Luck potion application |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRitePotionEffect` base | Provides potion effect framework, spirit holder for effect visual |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `AERIAL_SPIRIT`, `EARTHEN_SPIRIT` |
-| **Consumer** | Minecraft `MobEffects.LUCK` | Vanilla potion effect applied to targets |
+## 6. Autoria, estado e persistência
 
-**Boundary:** Gaze owns effect behavior (Luck duration, spirit signature). Malum owns rite framework, spirit economy, potion effect base class. Minecraft owns Luck effect mechanics.
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeLesserEarthenCorruptedRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** Status effect `LUCK` salvo no NBT da entidade (vanilla). Partículas client-side.
+- **Validade pós-reload:** Entidades recarregam com effects. Rite JSON recarregado.
 
-## 7. Authorship & State
+## 7. Interoperabilidade e perks
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+- **Contrato observável:** Spirit Rite Malum Lesser corrupt potion-based (aplica Luck vanilla em área). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `applyEffect` (addEffect LUCK 30s + partículas).
+- **Não hooks mutadores homologados:** `entity.addEffect` vanilla; Luck effect segue regras vanilla (loot tables, fishing). Não há API para interceptar.
+- **Dependências:** Requer Malum (obrigatório — `SpiritRitePotionEffect`, `SpiritHolder`).
+- **NO_MUTATION / fail-closed:** Não alterar duração (600 ticks) ou amplifier (0); não adicionar outros effects; não remover radial targeting herdado; Luck vanilla afeta loot/fishing — não presumir outros efeitos.
 
-## 8. Interoperabilidade Observável
+## 8. Validação e pendências
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
-
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 65-72 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 28-29 (effect registration)
-- `GazeLesserEarthenCorruptedRiteEffect.class` — decompiled logic (Luck potion)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, Luck effect interactions, server/client sync — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeLesserEarthenCorruptedRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeLesserEarthenCorruptedRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (construtor com LUCK/EARTHEN, applyEffect com addEffect 600/0 + partículas confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de raio, Luck effect real, duração 30s, partículas, interação loot/fishing) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

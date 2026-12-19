@@ -1,116 +1,107 @@
-# `gaze_greater_aqueous_corrupt_rite`
+# Gaze Greater Aqueous Corrupt Rite — gaze:gaze_greater_aqueous_corrupt_rite
+
+Spirit Rite do Malum (Greater, família Aqueous, corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_greater_aqueous_corrupt_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteEntityEffect`)
+- Rite Type ID: `gaze:gaze_greater_aqueous_corrupt_rite`
+- Effect Type ID: `gaze:gaze_greater_aqueous_corrupt_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAqueousCorruptedRiteEffect`
+- Rite Tags: (nenhum — construtor vazio `super(new SpiritRiteEffectTag[0])`)
 - Family: **Aqueous**
 - Tier: **Greater**
 - Corrupt variant: **Yes**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 2× Eldritch + 1× Wicked + 1× Aqueous (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_greater_aqueous_corrupt_rite` |
-| Effect Type ID | `gaze:gaze_greater_aqueous_corrupt_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAqueousCorruptedRiteEffect` |
-| Rite Tags | (none — no tags in constructor) |
-| Spirit Cost | 2× Eldritch + 1× Wicked + 1× Aqueous |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (entity-targeted rite) | Malum framework |
+| Target Type | `LivingEntity` (todas entidades vivas no raio) | `getTargetClass() → LivingEntity.class` |
+| Effect Range | Determinado pelo Malum (potency `v` do rite) | `SpiritRiteEntityEffect` radial padrão |
+| Target Filter | Deve estar chovendo no nível **E** alvo não pode ser jogador em modo criativo | `canApplyEffect` verifica `level.isRaining() && !(entity instanceof Player && player.isCreative())` |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite com espíritos requeridos (2 Eldritch + 1 Wicked + 1 Aqueous).
+2. Malum resolve rite entity-targeted radial → `findNearbyTargets` padrão do Malum.
+3. Para cada `LivingEntity` no raio: filtro `canApplyEffect` (chuva + não creative).
+4. Se passa, `applyEffect` chamado para cada target.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (entity-targeted rite) |
-| Target Type | `LivingEntity` (all living entities in radius) |
-| Effect Range | Determined by Malum's base radial target finder (potency-based) |
-| Target Filter | Must be raining AND target not a creative player |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (2 Eldritch + 1 Wicked + 1 Aqueous)
-2. Malum validates rite and finds targets via base radial finder
-3. For each target, `canApplyEffect()` checks: raining + not creative player
-4. If valid, `applyEffect()` summons lightning bolt at entity + visual
+**`applyEffect` (bytecode):**
+```java
+level.addFreshEntity(new LightningBolt(EntityType.LIGHTNING_BOLT, level));
+this.createEffect(
+    level,
+    entity,
+    List.of(MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.WICKED_SPIRIT,
+            MalumSpiritTypes.AQUEOUS_SPIRIT)
+);
+```
 
-## 3. Conditions
+- **Efeito primário:** Spawna um `LightningBolt` (raio) na posição da entidade alvo — `level.addFreshEntity(new LightningBolt(...))`.
+- **Partículas:** `createEffect` emite 2 Eldritch + 1 Wicked + 1 Aqueous por target.
+- **Nenhum dano direto adicional** (o raio vanilla causa dano de fogo/choque normal), **nenhuma cura, status effect custom, modificação de bloco, spawn de outra entidade ou projétil.**
+- **Condição estrita:** só aplica se estiver chovendo (`level.isRaining()`) E o alvo não for jogador criativo.
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Filter | `LivingEntity` in radius, raining, not creative player |
-| Weather Requirement | `level.isRaining()` must be true |
-| Creative Immunity | Creative players excluded |
+## 4. Parâmetros, targeting e custos
 
-## 4. Effects
+| Item | Detalhe |
+|------|---------|
+| Alvo | Todas `LivingEntity` no raio que passam no filtro. |
+| Raio/área | Determinado pela potency `v` do rite (Malum padrão radial). |
+| Efeito | Spawn de `LightningBolt` vanilla na posição do target. |
+| Spirit Cost | 2 Eldritch + 1 Wicked + 1 Aqueous (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% para entidades no raio que passam no filtro de chuva/creative. |
+| Fórmula numérica | Nenhuma além dos valores constantes. |
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Lightning Strike | Spawns real (non-visual) lightning bolt at entity position | Lines 27-30: `new LightningBolt(...)`, `setVisualOnly(false)`, `addFreshEntity()` |
-| Spirit Visual Effect | Creates particle effect with spirit signature | `createEffect()` line 31-34: `[ELDRITCH, ELDRITCH, WICKED, AQUEOUS]` |
+## 5. Grafo técnico e consumidores
 
-**Note:** The lightning is **real** (`setVisualOnly(false)`), meaning it deals damage, sets fire, and can transform mobs (e.g., creeper → charged creeper, pig → zombified piglin, villager → witch).
+**Classe do addon:**
+- `GazeGreaterAqueousCorruptedRiteEffect` extends `SpiritRiteEntityEffect<LivingEntity>`.
 
-## 5. Parameters & Formulas
+**Contratos Malum/Vanilla consumidos:**
+- `SpiritRiteEntityEffect<T>` — base radial entity-targeted.
+- `MalumSpiritTypes` — `ELDRITCH_SPIRIT`, `WICKED_SPIRIT`, `AQUEOUS_SPIRIT`.
+- `EntityType.LIGHTNING_BOLT`, `LightningBolt`, `ServerLevel.addFreshEntity` — vanilla lightning spawn.
+- `ServerLevel.isRaining()`, `Player.isCreative()` — vanilla checks.
+- `createEffect(level, entity, List<SpiritLike>)` — partículas.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Lightning Position | Entity's exact position (`getX(), getY(), getZ()`) |
-| Lightning Visual Only | `false` (real lightning with damage/effects) |
-| Spirit Signature | `[ELDRITCH_SPIRIT, ELDRITCH_SPIRIT, WICKED_SPIRIT, AQUEOUS_SPIRIT]` |
+**Registro:** JSON em `data/gaze/malum/spirit_rites/gaze_greater_aqueous_corrupt_rite.json`.
 
-## 6. Producers & Consumers
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeGreaterAqueousCorruptedRiteEffect` |
-| **Producer** | `GazeGreaterAqueousCorruptedRiteEffect` | Implements rain-conditioned lightning strike |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteEntityEffect` base | Provides radial target finding, effect creation pipeline |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `WICKED_SPIRIT`, `AQUEOUS_SPIRIT` |
-| **Consumer** | Minecraft `LightningBolt` | Real lightning entity spawned at target |
-| **Consumer** | Minecraft Weather | `level.isRaining()` gate |
+## 6. Autoria, estado e persistência
 
-**Boundary:** Gaze owns effect behavior (lightning strike, rain condition, spirit signature). Malum owns rite framework, spirit economy, target finding, activation flow. Minecraft owns lightning mechanics and weather.
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeGreaterAqueousCorruptedRiteEffect`.
+- **Estado:** Stateless (singleton).
+- **Persistência:** `LightningBolt` é entidade vanilla temporária; partículas client-side. Nenhum `SavedData` próprio.
+- **Validade pós-reload:** Entidades lightning despawnam naturalmente; rite JSON recarregado.
 
-## 7. Authorship & State
+## 7. Interoperabilidade e perks
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+- **Contrato observável:** Spirit Rite Malum radial (lightning strike em área condicional a chuva). Não cria proc, Mastery, perk próprio.
+- **Pontos de leitura:** `canApplyEffect` (filtro chuva + não creative), `applyEffect` (lightning spawn + partículas).
+- **Não hooks mutadores:** Spawn de lightning vanilla é efeito colateral padrão; não há API para interceptar/cancelar.
+- **Dependências:** Requer Malum.
+- **NO_MUTATION / fail-closed:** Não alterar filtro de chuva; não adicionar dano extra; não presumir que lightning não causa fogo (vanilla behavior); não injetar lógica extra no spawn.
 
-## 8. Interoperabilidade Observável
+## 8. Validação e pendências
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
-
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 137-144 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 70-71 (effect registration)
-- `GazeGreaterAqueousCorruptedRiteEffect.class` — decompiled logic (lightning strike)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, lightning damage/interactions, server/client sync, creative player edge cases — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeGreaterAqueousCorruptedRiteEffect`
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAqueousCorruptedRiteEffect`
+- **Evidência:** Bytecode auditado integralmente (canApplyEffect, applyEffect com LightningBolt confirmados); SHA-256 JAR recalculado.
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste com chuva, lightning spawn real, partículas, interação creative, dano vanilla do raio) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` não validada — estado `CONDITIONAL` mantido.

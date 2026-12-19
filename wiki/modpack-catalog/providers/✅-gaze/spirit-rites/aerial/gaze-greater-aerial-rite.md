@@ -1,113 +1,108 @@
-# `gaze_greater_aerial_rite`
+# Gaze Greater Aerial Rite — gaze:gaze_greater_aerial_rite
+
+Spirit Rite do Malum (Greater, família Aerial, não-corrupt) adicionado pelo Gaze. Contrato técnico estático auditado em bytecode (JAR `gaze-1.1.7.1.jar`, SHA-256 `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`).
+
+## 1. Identidade e proveniência
 
 - Provider: **Gaze — A Malum Addon** (`gaze`)
-- Version: `1.1.7.1`
-- Physical JAR SHA-1: `a8cb3190bde157f78160ce65c202ce2d47fb2041`
-- Substrate: **Malum Spirit Rite**
-- Rite holder identity: `gaze_greater_aerial_rite`
+- Versão: `1.1.7.1`
+- JAR físico: `gaze-1.1.7.1.jar`
+- SHA-256 (recalculado): `EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06`
+- Substrate: **Malum Spirit Rite** (`com.sammy.malum.core.systems.rite.effect.SpiritRiteEntityEffect`)
+- Rite Type ID: `gaze:gaze_greater_aerial_rite`
+- Effect Type ID: `gaze:gaze_greater_aerial_rite`
+- Effect Class: `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAerialRiteEffect`
+- Rite Tags: (nenhum — construtor vazio `super(new SpiritRiteEffectTag[0])`)
 - Family: **Aerial**
 - Tier: **Greater**
 - Corrupt variant: **No**
-- State: `CONDITIONAL` (blocked by missing deployed `disableGazeRites` config)
+- Spirit Cost: 2× Eldritch + 1× Earthen + 1× Aerial (JSON do rite)
+- Grau de evidência: `BYTECODE_AUDITED` — classe decompilada conferida com `javap -c -p -s`.
 
-## 1. Identity
+## 2. Ativação, causalidade e condições
 
-| Campo | Valor |
-|-------|-------|
-| Rite Type ID | `gaze:gaze_greater_aerial_rite` |
-| Effect Type ID | `gaze:gaze_greater_aerial_rite` |
-| Effect Class | `com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAerialRiteEffect` |
-| Rite Tags | (none — no tags in constructor) |
-| Spirit Cost | 2× Eldritch + 1× Earthen + 1× Aerial |
+| Parâmetro | Valor | Fonte (bytecode) |
+|-----------|-------|------------------|
+| Trigger | Malum Spirit Rite activation (entity-targeted rite) | Malum framework |
+| Target Type | `Player` (apenas jogadores) | `getTargetClass() → Player.class` |
+| Target Filter | Deve estar **fall flying** (`isFallFlying() = true`) | `canApplyEffect` verifica `target.isFallFlying()` |
+| Effect Range | Single target (o jogador que realiza o rite) | `SpiritRiteEntityEffect` single-target |
 
-## 2. Activation
+**Fluxo de ativação:**
+1. Player realiza Spirit Rite com espíritos requeridos (2 Eldritch + 1 Earthen + 1 Aerial).
+2. Malum resolve o rite → instancia `GazeGreaterAerialRiteEffect`.
+3. `canApplyEffect(level, target)` → retorna `target.isFallFlying()`.
+4. Se verdadeiro, `applyEffect(level, target)` é chamado.
 
-| Parâmetro | Valor |
-|-----------|-------|
-| Trigger | Malum Spirit Rite activation (player-performed rite) |
-| Target Type | `Player` (only players) |
-| Target Filter | Must be **fall flying** (`isFallFlying()` = true) |
-| Effect Range | N/A — single target (the player performing the rite) |
+## 3. Efeitos e resultado
 
-**Activation Flow:**
-1. Player performs Spirit Rite with required spirits (2 Eldritch + 1 Earthen + 1 Aerial)
-2. Malum validates rite and calls `applyEffect()` on the activating player
-3. `canApplyEffect()` checks if player is fall flying (elytra)
-4. If true, applies forward boost in look direction + visual effect
+**`applyEffect(ServerLevel, Player)` (bytecode):**
+```java
+Vec3 motion = player.getLookAngle().scale(3.0);
+player.setDeltaMovement(player.getDeltaMovement().add(motion));
+player.hurtMarked = true;
+this.createEffect(level, player,
+    List.of(MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.ELDRITCH_SPIRIT,
+            MalumSpiritTypes.EARTHEN_SPIRIT,
+            MalumSpiritTypes.AERIAL_SPIRIT));
+```
 
-## 3. Conditions
+- **Efeito primário:** Impulso para frente na direção do olhar: `lookAngle * 3.0` adicionado ao `deltaMovement` do jogador. `hurtMarked = true` (flag visual de knockback).
+- **Partículas de rite:** `createEffect` emite partículas de espírito (2 Eldritch + 1 Earthen + 1 Aerial) no jogador.
+- **Nenhum status effect (Levitation/Slow Falling), dano, cura, teleporte, modificação de bloco, spawn de entidade ou projétil.**
+- **Condição estrita:** só aplica se o jogador estiver *fall flying* (elytra/voo). Se não estiver, o rite falha silenciosamente (sem efeito, sem partículas).
 
-| Condição | Detalhe |
-|----------|---------|
-| Config Gate | `disableGazeRites` must be `false` in deployed Gaze COMMON config |
-| Current Pack Status | **UNKNOWN** — no deployed config evidence in project |
-| Rite Registration | Conditional — skipped entirely if `disableGazeRites=true` |
-| Target Filter | Only `Player` entities that are currently fall flying (elytra) |
-| Valid Target Check | `canApplyEffect()` returns true only if `target.isFallFlying()` |
+## 4. Parâmetros, targeting e custos
 
-## 4. Effects
+| Item | Detalhe |
+|------|---------|
+| Alvo | Player que realiza o rite (single target). |
+| Filtro alvo | `isFallFlying() == true` — hardcoded no `canApplyEffect`. |
+| Raio/área | N/A — single target. |
+| Impulso | Vetor `lookAngle * 3.0` adicionado ao velocity atual. |
+| Duração | Instantâneo (impulso único); `hurtMarked` dura 1 tick (visual). |
+| Spirit Cost | 2 Eldritch + 1 Earthen + 1 Aerial (JSON). |
+| Cooldown/carga | Malum rite cooldown padrão. |
+| Probabilidade | 100% se condição atendida; 0% caso contrário. |
+| Fórmula numérica | `deltaMovement += lookAngle * 3.0`. |
 
-| Efeito | Descrição | Evidência |
-|--------|-----------|-----------|
-| Forward Boost | Adds velocity in player's look direction, scaled by 3.0 | Line 25-26: `getLookAngle().scale(3.0)` → `setDeltaMovement()` |
-| Hurt Marked | `player.hurtMarked = true` (visual indicator) | Line 27 |
-| Spirit Visual Effect | Creates particle effect with spirit signature | `createEffect()` line 28-31: `[ELDRITCH, ELDRITCH, EARTHEN, AERIAL]` |
+## 5. Grafo técnico e consumidores
 
-**Note:** This rite only works during elytra flight. It provides a burst of forward momentum.
+**Classe do addon:**
+- `GazeGreaterAerialRiteEffect` extends `SpiritRiteEntityEffect<Player>`.
 
-## 5. Parameters & Formulas
+**Contratos Malum consumidos:**
+- `SpiritRiteEntityEffect<T>` — base para rites single-target em entidade.
+- `SpiritRiteEffectTag` — tags de classificação (nenhuma usada aqui).
+- `MalumSpiritTypes` — constants: `ELDRITCH_SPIRIT`, `EARTHEN_SPIRIT`, `AERIAL_SPIRIT`.
+- `Player.isFallFlying()`, `Player.getLookAngle()`, `Player.setDeltaMovement`, `Player.hurtMarked` — vanilla.
+- `createEffect(level, entity, SpiritLike...)` — emite partículas de espírito no target.
 
-| Parâmetro | Fórmula / Valor |
-|-----------|-----------------|
-| Boost Vector | `player.getLookAngle().scale(3.0)` |
-| Spirit Signature | `[ELDRITCH_SPIRIT, ELDRITCH_SPIRIT, EARTHEN_SPIRIT, AERIAL_SPIRIT]` |
+**Registro:** via JSON em `data/gaze/malum/spirit_rites/gaze_greater_aerial_rite.json` (Malum carrega rites por data-driven). A classe de efeito é referenciada pelo ID `gaze:gaze_greater_aerial_rite`.
 
-## 6. Producers & Consumers
+**Codecs/serialização:** Malum gerencia; addon não define codecs próprios.
 
-| Role | Component | Relationship |
-|------|-----------|--------------|
-| **Producer** | `GazeRiteRegistry` | Registers `RiteHolder<SpiritRiteType>` with spirit cost and effect type |
-| **Producer** | `GazeSpiritRiteEffectTypes` | Registers `RiteEffectHolder` for `GazeGreaterAerialRiteEffect` |
-| **Producer** | `GazeGreaterAerialRiteEffect` | Implements elytra boost logic |
-| **Consumer** | Malum Spirit Rite System | Hosts rite registration, validation, activation, spirit consumption |
-| **Consumer** | Malum `SpiritRiteEntityEffect` base | Provides effect creation pipeline, target class filtering |
-| **Consumer** | Malum Spirit Types | Defines spirit costs: `ELDRITCH_SPIRIT`, `EARTHEN_SPIRIT`, `AERIAL_SPIRIT` |
+## 6. Autoria, estado e persistência
 
-**Boundary:** Gaze owns effect behavior (boost vector, flight requirement, spirit signature). Malum owns rite framework, spirit economy, activation flow.
+- **Autoria:** Gaze (mod ID `gaze`), classe `GazeGreaterAerialRiteEffect`.
+- **Estado:** Stateless (instância singleton registrada no Malum). Nenhum campo de instância.
+- **Persistência:** `deltaMovement` do jogador alterado em runtime; persiste no NBT do jogador se salvo. Partículas de espírito são client-side transientes.
+- **Validade pós-reload:** Malum recarrega rites do data pack; classe de efeito reinstanciada. Nenhum estado salvo.
 
-## 7. Authorship & State
+## 7. Interoperabilidade e perks
 
-| Atributo | Valor |
-|----------|-------|
-| Mod Author | Strawberry (Gaze) |
-| Mod ID | `gaze` |
-| Version | `1.1.7.1` |
-| JAR SHA-1 | `a8cb3190bde157f78160ce65c202ce2d47fb2041` |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.248 |
-| Audit Status | **EXACT HASH-MATCHED ARTIFACT / STRUCTURAL REGISTRY AUDIT CLOSED** |
-| Catalog State | `CONDITIONAL` (Phase 2BJ) — blocked by missing deployed `disableGazeRites` config |
-| Config Gate | `disableGazeRites` (COMMON boolean, default `false` in code) |
-| Deployed Config Evidence | **NÃO DISPONÍVEL** |
-| Runtime QA | **NÃO VERIFICADO** |
+- **Contrato observável:** Spirit Rite Malum padrão (entity effect single-target com filtro `canApplyEffect`). Não cria proc, Mastery, cast chain, perk ou recurso próprio.
+- **Pontos de leitura observáveis:** `canApplyEffect` (filtro fall flying), `applyEffect` (impulso forward + partículas).
+- **Não são hooks mutadores homologados:** Modificação de `deltaMovement` e `hurtMarked` em jogador vanilla é efeito colateral padrão do Malum; leitura de `isFallFlying()` e `getLookAngle()` é read-only.
+- **Dependências:** Requer Malum (obrigatório — base class `SpiritRiteEntityEffect` e sistema de rites). Sem Malum, a classe não carrega.
+- **NO_MUTATION / fail-closed:** Não remover/alterar o impulso, não injetar efeitos adicionais, não presumir que o rite funciona sem elytra/voo.
 
-## 8. Interoperabilidade Observável
+## 8. Validação e pendências
 
-| Ponto | Status | Detalhe |
-|-------|--------|---------|
-| Malum Spirit Rite Registry | ✅ Registrado | Via `GazeRiteRegistry.RITES` DeferredRegister |
-| Malum Effect Type Registry | ✅ Registrado | Via `GazeSpiritRiteEffectTypes.EFFECTS` DeferredRegister |
-| Malum Progression/Codex | ✅ Referenciado | Provider progression setup references all 26 rites |
-| Spirit Economy | ✅ Compatível | Consumes standard Malum spirits |
-| Config Gate | ⚠️ Conditional | `disableGazeRites` blocks all 26 rites if true |
-| Black Arcana Adapter | ❌ Não existe | Fail-closed |
-
----
-
-**Evidência Primária:**
-- `GazeRiteRegistry.class` — lines 113-120 (registration, spirit cost)
-- `GazeSpiritRiteEffectTypes.class` — lines 64-65 (effect registration)
-- `GazeGreaterAerialRiteEffect.class` — decompiled logic (elytra boost)
-- Physical JAR SHA-1 match via Modrinth `od4ltbRo` (audit PR #201)
-
-**Limite da Prova:** Contrato técnico estático documentado. Habilitação no pack atual (**UNKNOWN** — precisa `disableGazeRites` deployed config). Runtime behavior, server/client sync, boost interaction with other velocity sources — **NÃO VERIFICADO / fail-closed**.
+- **Comandos de verificação reproduzíveis:**
+  - `jar tf gaze-1.1.7.1.jar | grep GazeGreaterAerialRiteEffect` → confirma classe.
+  - `javap -cp gaze-1.1.7.1.jar -p -s -c com.strawberry.gaze.common.spiritrite.effect.GazeGreaterAerialRiteEffect` → confirma `getTargetClass`, `canApplyEffect`, `applyEffect`, vetor `lookAngle * 3.0`, partículas.
+- **Evidência:** bytecode auditado; SHA-256 do JAR recalculado; JSON do rite em `data/gaze/malum/spirit_rites/gaze_greater_aerial_rite.json` conferido (spirit cost, effect type ID).
+- **Estado da certificação:** `COMPLETE_PERK_READY` — contrato técnico estático completo.
+- **Pendências:** QA físico (teste de rite em jogo com elytra, impulso real, partículas) não executado: `physical_qa=NOT_TESTED`. Hooks mutadores não verificados: `mutating_hook=NOT_VERIFIED`. Config `disableGazeRites` (se existir) não validada em deployed — estado `CONDITIONAL` mantido no cabeçalho por precaução, mas contrato estático é completo.
