@@ -38,7 +38,7 @@ class Provider39EvidenceQueueTest(unittest.TestCase):
         self.assertEqual(39, len(matrix))
         self.assertEqual(69, len(crosswalk))
         self.assertTrue(set(matrix).issubset(crosswalk))
-        self.assertEqual(915, sum(x['semantic_objects'] for x in matrix.values()))
+        self.assertEqual(917, sum(x['semantic_objects'] for x in matrix.values()))
         self.assertEqual('ars_nouveau-1.21.1-5.13.1.jar', crosswalk['Ars Nouveau'])
 
     def test_missing_69_still_keeps_39_pending(self):
@@ -227,7 +227,7 @@ class Provider39EvidenceQueueTest(unittest.TestCase):
                           'catalog_evidence': 'COUNTED_EXACT'},
                          matrix["GTBC's Geomancy Plus"])
         self.assertEqual(
-            {'version': '1.0.5.1-1.21.1', 'semantic_objects': 6,
+            {'version': '1.0.7.1-1.21.1', 'semantic_objects': 8,
              'catalog_evidence': 'COUNTED_EXACT'},
             matrix["Farmer's Spell 'n Spellbooks"],
         )
@@ -313,7 +313,7 @@ class Provider39EvidenceQueueTest(unittest.TestCase):
             ('Backported Spellbooks', 'Provider 7', 'physical 0.1.2 / embedded 0.1.0', 6),
             ('Deeper & Darker Spellbooks', 'Provider 8', '1.3.3 Version B', 4),
             ("GTBC's Geomancy Plus", 'Provider 9', '1.1.0-1.21.1', 12),
-            ("Farmer's Spell 'n Spellbooks", 'Provider 10', '1.0.5.1-1.21.1', 6),
+            ("Farmer's Spell 'n Spellbooks", 'Provider 10', '1.0.7.1-1.21.1', 8),
             ("Ars 'n' Spells", 'Provider 11', '3.3.4', 5),
             ('Ars Controle', 'Provider 12', '1.6.16', 9),
             ('Ars Technica', 'Provider 13', '2.7.6', 11),

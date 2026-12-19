@@ -1026,7 +1026,7 @@ class MagicPendencyStatusTest(unittest.TestCase):
         tenth = next(s for s in self.binary.splitlines()
                      if s.startswith("| [Farmer\'s Spell \'n Spellbooks]"))
         self.assertIn("| COUNTED_EXACT |", tenth)
-        self.assertIn("EXACT-BINARY-SPELLS-1.0.5.1.md", tenth)
+        self.assertIn("EXACT-BINARY-SPELLS-1.0.7.1.md", tenth)
         eleventh = next(s for s in self.binary.splitlines()
                         if s.startswith("| [Ars \'n\' Spells]"))
         self.assertIn("| COUNTED_EXACT |", eleventh)

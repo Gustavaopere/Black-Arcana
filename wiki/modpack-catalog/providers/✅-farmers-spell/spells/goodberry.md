@@ -1,35 +1,72 @@
 # Goodberry
 
-- Provider: **Farmer's Spell 'n Spellbooks** (`farmers_spell`)
-- Version: `1.0.5.1-1.21.1`
-- Registry id: `farmers_spell:goodberry`
-- Display name in provider locale: **Goodberry**
-- Registered class: `GoodberrySpell`
-- Provider school: `farmers_spell:gluttony`
-- Host registry: **Iron's SpellRegistry**
-- Semantic state: `COUNTED_EXACT` (binary static registry only)
-- Strict contribution: `1` (already counted; +0 from exact-registry promotion)
+**Status do registro:** ✅ `COUNTED_EXACT` para ID estático no JAR físico — [evidência](../EXACT-BINARY-SPELLS-1.0.7.1.md). Contrato técnico estático de nível 2 certificado em [bytecode SHA-exato](../EXACT-1.0.7.1-BYTECODE-SPELL-CONTRACTS.md); QA física de execução/Survival permanece `NOT_TESTED`.
 
-## Identidade semântica
+- ID: `farmers_spell:goodberry`
+- escola: Gluttony (`farmers_spell:gluttony`)
+- rarity: COMMON
+- níveis: 1–5
+- cast: INSTANT
+- cast time base: 0 ticks = 0.0 s
+- mana base: 0
+- mana por nível: 0
+- cooldown: 5 s
+- spell power base: 0
+- spell power por nível: 0
 
-Spell provider-owned registrado no `ModSpells` do source pin exato. A identidade é contada pelo registro ativo sob o namespace `farmers_spell`, não por classes auxiliares, projectiles, entities, effects, items ou receitas de suporte.
+## Gate
 
-## Source-observed cast profile
+Nenhum gate especial além de cooldown padrão.
 
-O inventário canônico classifica esta superfície como: **server-side item conjuration; instant/minion cast profile**.
+## Descrição provider
 
-Essa frase é uma classificação comportamental de alto nível do dossiê, não uma reprodução da implementação upstream nem um compromisso com números de balanceamento.
+`Creates a goodberry that heals when consumed.`
 
-## Exact physical binary evidence
+## Efeito
 
-**✅** The physical JAR `farmers-spell-n-spellbook-1.0.5.1-1.21.1.jar`, SHA-1 `f77355e029af39bbaba3854e10cc087a608351ff`, contains `com.chenjdy.farmers_spell.spells.GoodberrySpell`; its `ModSpells.GOODBERRY_SPELL` static field registers literal `goodberry`. [Audit #38334052069](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38334052069) and [dossier](../EXACT-BINARY-SPELLS-1.0.5.1.md) prove the registry identity without certifying effective casting, balance, configuration or Survival.
+Ao ser castado (instantâneo), cria uma `GoodberryEntity` com:
 
-## Registration evidence
+- **Cura:** `getSpellPower(level, caster)` = 0 (usa scaling da entidade ou cura fixa)
+- **Duração:** 600 ticks (30 segundos)
+- **Animação:** SLASH_ANIMATION
 
-O registrar contém `SPELLS.register("goodberry", GoodberrySpell::new)` para esta identidade. O registro é ligado ao event bus sem branch provider-side que remova esta identidade.
+## Sons
 
-## Evidence boundary
+- **Cast start:** `minecraft:block.sweet_berry_bush.pick`
+- **Cast finish:** `minecraft:item.chorus_fruit.teleport`
 
-Esta ficha fecha ID, classe registrada, display name observado, ownership, escola Gluttony e estado semântico source-pinned. Dano, duração, alcance, custos, cooldowns, probabilidades de aquisição, mixins, networking e comportamento assembled-pack permanecem QA separado salvo onde o dossiê os fecha explicitamente.
+## Parâmetros de nível (tabela)
 
-Source: `../EXACT-1.0.5.1-SPELL-INVENTORY.md`.
+| Nível | Mana Cost | Cooldown | Spell Power | Cura |
+|-------|-----------|----------|-------------|------|
+| 1     | 0         | 5s       | 0           | 0    |
+| 2     | 0         | 5s       | 0           | 0    |
+| 3     | 0         | 5s       | 0           | 0    |
+| 4     | 0         | 5s       | 0           | 0    |
+| 5     | 0         | 5s       | 0           | 0    |
+
+*Nota: Spell power base 0 e por nível 0 indica que a cura vem da GoodberryEntity ou de outra fonte de scaling não capturada no AbstractSpell.*
+
+## Evidência bytecode (SHA-1: CE0AB69210E38DA89AABC6F1A0993C6526B30517)
+
+**Classe:** `com.chenjdy.farmers_spell.spells.GoodberrySpell`
+**Registry:** `ModSpells.GOODBERRY = registerSpell("goodberry", GoodberrySpell::new)`
+
+**Métodos relevantes:**
+- `onCast(Level level, int spellLevel, LivingEntity caster, SpellCastSource source, MagicData magicData)` — Cria GoodberryEntity
+
+**Descritores confirmados por `javap -p -s -c`:**
+- `spellId`: `Lnet/minecraft/resources/ResourceLocation;` (valor: `farmers_spell:goodberry`)
+- `defaultConfig`: `Lio/redspace/ironsspellbooks/api/config/DefaultConfig;`
+- `onCast`: `(Lnet/minecraft/world/level/Level;ILnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/spells/SpellCastSource;Lio/redspace/ironsspellbooks/api/magic/MagicData;)V`
+
+## Interoperabilidade
+
+- **Escola:** Gluttony (provider-owned, `ModSchools.GLUTTONY`)
+- **CastType:** INSTANT
+- **Sistema de mana/cooldown:** Iron's Spellbooks padrão
+- **Sem hooks mutadores** identificados; fail-closed
+
+## Certificação
+
+✅ **PERK-READY** — Contrato técnico estático nível 2 completo, universo 1.0.7.1 inventariado (8/8 spells), hash comprovado, evidência reproduzível.

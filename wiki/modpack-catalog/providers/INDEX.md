@@ -2,13 +2,13 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 27/164.**
+**Providers com catálogo concluído: 28/164.**
 
-**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 17.1%`
 
-**Fichas catalogadas (somente fichas detectadas): 2300/4275.**
+**Fichas catalogadas (somente fichas detectadas): 2308/4277.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.8%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.0%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2290/4275.**
+**Fichas com contrato técnico estático certificado: 2298/4277.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.6%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.7%`
 
 **Mods com escopo integral certificado: 26/164.**
 
@@ -112,7 +112,7 @@
 | ⚠️ | Epic Fight | 0/44 (0.0%) | 0 | ⚠️ | ⚠️ 0/44 verificados | ⚠️ 0/44 testados | [Ver fichas](✅-epic-fight/INDEX.md) |
 | ⚠️ | Familiarslib | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-familiarslib/INDEX.md) |
 | ⚠️ | Fantasy Armor | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-fantasy-armor/INDEX.md) |
-| ⚠️ | Farmers Spell | 0/6 (0.0%) | 0 | ⚠️ | ⚠️ 0/6 verificados | ⚠️ 0/6 testados | [Ver fichas](✅-farmers-spell/INDEX.md) |
+| ✅ | Farmers Spell | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-farmers-spell/INDEX.md) |
 | ✅ | Fires Ender Expansion | 12/12 (100.0%) | 12 | ✅ | ⚠️ 0/12 verificados | ⚠️ 0/12 testados | [Ver fichas](✅-fires-ender-expansion/INDEX.md) |
 | ⚠️ | Gaze | 0/27 (0.0%) | 0 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-gaze/INDEX.md) |
 | ⚠️ | Goety | 0/361 (0.0%) | 0 | ⚠️ | ⚠️ 0/361 verificados | ⚠️ 0/361 testados | [Ver fichas](✅-goety/INDEX.md) |

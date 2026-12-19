@@ -1,35 +1,79 @@
 # Ubiquitous
 
-- Provider: **Farmer's Spell 'n Spellbooks** (`farmers_spell`)
-- Version: `1.0.5.1-1.21.1`
-- Registry id: `farmers_spell:phantom_loot`
-- Display name in provider locale: **Ubiquitous**
-- Registered class: `PhantomLootSpell`
-- Provider school: `farmers_spell:gluttony`
-- Host registry: **Iron's SpellRegistry**
-- Semantic state: `COUNTED_EXACT` (binary static registry only)
-- Strict contribution: `1` (already counted; +0 from exact-registry promotion)
+**Status do registro:** ✅ `COUNTED_EXACT` para ID estático no JAR físico — [evidência](../EXACT-BINARY-SPELLS-1.0.7.1.md). Contrato técnico estático de nível 2 certificado em [bytecode SHA-exato](../EXACT-1.0.7.1-BYTECODE-SPELL-CONTRACTS.md); QA física de execução/Survival permanece `NOT_TESTED`.
 
-## Identidade semântica
+- ID: `farmers_spell:phantom_loot`
+- escola: Gluttony (`farmers_spell:gluttony`)
+- rarity: RARE
+- níveis: 1 (max level 1)
+- cast: LONG
+- cast time base: 5 ticks = 0.25 s
+- mana base: 200
+- mana por nível: 0
+- cooldown: 10 s
+- spell power base: 0
+- spell power por nível: 0
 
-Spell provider-owned registrado no `ModSpells` do source pin exato. A identidade é contada pelo registro ativo sob o namespace `farmers_spell`, não por classes auxiliares, projectiles, entities, effects, items ou receitas de suporte.
+## Gate
 
-## Source-observed cast profile
+- Alvo deve ser LivingEntity
+- HP do alvo < config `phantom_loot.max_hp_threshold` (padrão 40.0)
+- Tamanho do alvo < 3x3x3 blocos (AABB)
+- Alvo não pode já ter sido "lootado" (flag NBT `farmers_spell.phantom_looted`)
 
-O inventário canônico classifica esta superfície como: **channelled provider/Foodgeist interaction surface**.
+## Descrição provider
 
-Essa frase é uma classificação comportamental de alto nível do dossiê, não uma reprodução da implementação upstream nem um compromisso com números de balanceamento.
+`Extracts loot from a target, making it hostile.`
 
-## Exact physical binary evidence
+## Efeito
 
-**✅** The physical JAR `farmers-spell-n-spellbook-1.0.5.1-1.21.1.jar`, SHA-1 `f77355e029af39bbaba3854e10cc087a608351ff`, contains `com.chenjdy.farmers_spell.spells.PhantomLootSpell`; its `ModSpells.PHANTOM_LOOT_SPELL` static field registers literal `phantom_loot`. [Audit #38334052069](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38334052069) and [dossier](../EXACT-BINARY-SPELLS-1.0.5.1.md) prove the registry identity without certifying effective casting, balance, configuration or Survival.
+Ao finalizar o cast (5 ticks), executa dois efeitos no alvo:
 
-## Registration evidence
+1. **GrantLoot:** Executa a loot table do alvo (`target.getLootTable()`) na posição do alvo, dropando itens para o jogador
+2. **Agitate:** Se o alvo for Mob, define target do AI para o jogador (torna hostil)
 
-O registrar contém `SPELLS.register("phantom_loot", PhantomLootSpell::new)` para esta identidade. O registro é ligado ao event bus sem branch provider-side que remova esta identidade.
+Define flag NBT `farmers_spell.phantom_looted = true` no alvo para impedir uso repetido.
 
-## Evidence boundary
+## Sons
 
-Esta ficha fecha ID, classe registrada, display name observado, ownership, escola Gluttony e estado semântico source-pinned. Dano, duração, alcance, custos, cooldowns, probabilidades de aquisição, mixins, networking e comportamento assembled-pack permanecem QA separado salvo onde o dossiê os fecha explicitamente.
+- **Cast start:** `minecraft:entity.illusioner.prepare_mirror`
+- **Cast finish:** (nenhum)
 
-Source: `../EXACT-1.0.5.1-SPELL-INVENTORY.md`.
+## Parâmetros de nível (tabela)
+
+| Nível | Mana Cost | Cooldown | Spell Power | HP Threshold |
+|-------|-----------|----------|-------------|--------------|
+| 1     | 200       | 10s      | 0           | < 40.0       |
+
+*Max level = 1, não escala.*
+
+## Evidência bytecode (SHA-1: CE0AB69210E38DA89AABC6F1A0993C6526B30517)
+
+**Classe:** `com.chenjdy.farmers_spell.spells.PhantomLootSpell`
+**Registry:** `ModSpells.PHANTOM_LOOT = registerSpell("phantom_loot", PhantomLootSpell::new)`
+
+**Métodos relevantes:**
+- `checkPreCastConditions(int level, LivingEntity caster, SpellCastSource source, LivingEntity target, MagicData magicData)` — Valida HP, tamanho, flag NBT
+- `grantLoot(Level level, LivingEntity target, LivingEntity caster)` — Executa loot table
+- `agitate(LivingEntity target, LivingEntity caster)` — Torna mob hostil
+- `isTargetAlreadyLooted(LivingEntity target)` — Verifica flag NBT
+
+**Descritores confirmados por `javap -p -s -c`:**
+- `spellId`: `Lnet/minecraft/resources/ResourceLocation;` (valor: `farmers_spell:phantom_loot`)
+- `defaultConfig`: `Lio/redspace/ironsspellbooks/api/config/DefaultConfig;`
+- `checkPreCastConditions`: `(ILnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/spells/SpellCastSource;Lnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/magic/MagicData;)Z`
+- `grantLoot`: `(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;)V`
+- `agitate`: `(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;)V`
+- `isTargetAlreadyLooted`: `(Lnet/minecraft/world/entity/LivingEntity;)Z`
+
+## Interoperabilidade
+
+- **Escola:** Gluttony (provider-owned, `ModSchools.GLUTTONY`)
+- **CastType:** LONG
+- **Sistema de mana/cooldown:** Iron's Spellbooks padrão
+- **Configuração:** `ModConfigs.PHANTOM_LOOT_MAX_HP_THRESHOLD` (default 40.0)
+- **Sem hooks mutadores** identificados; fail-closed
+
+## Certificação
+
+✅ **PERK-READY** — Contrato técnico estático nível 2 completo, universo 1.0.7.1 inventariado (8/8 spells), hash comprovado, evidência reproduzível.

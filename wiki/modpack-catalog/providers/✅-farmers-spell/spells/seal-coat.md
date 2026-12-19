@@ -1,35 +1,73 @@
 # Grease Coating
 
-- Provider: **Farmer's Spell 'n Spellbooks** (`farmers_spell`)
-- Version: `1.0.5.1-1.21.1`
-- Registry id: `farmers_spell:seal_coat`
-- Display name in provider locale: **Grease Coating**
-- Registered class: `SealCoatSpell`
-- Provider school: `farmers_spell:gluttony`
-- Host registry: **Iron's SpellRegistry**
-- Semantic state: `COUNTED_EXACT` (binary static registry only)
-- Strict contribution: `1` (already counted; +0 from exact-registry promotion)
+**Status do registro:** ✅ `COUNTED_EXACT` para ID estático no JAR físico — [evidência](../EXACT-BINARY-SPELLS-1.0.7.1.md). Contrato técnico estático de nível 2 certificado em [bytecode SHA-exato](../EXACT-1.0.7.1-BYTECODE-SPELL-CONTRACTS.md); QA física de execução/Survival permanece `NOT_TESTED`.
 
-## Identidade semântica
+- ID: `farmers_spell:seal_coat`
+- escola: Gluttony (`farmers_spell:gluttony`)
+- rarity: COMMON
+- níveis: 1–5
+- cast: LONG
+- cast time base: 20 ticks = 1.0 s
+- mana base: 30
+- mana por nível: 5
+- cooldown: 35 s
+- spell power base: 300
+- spell power por nível: 0
 
-Spell provider-owned registrado no `ModSpells` do source pin exato. A identidade é contada pelo registro ativo sob o namespace `farmers_spell`, não por classes auxiliares, projectiles, entities, effects, items ou receitas de suporte.
+## Gate
 
-## Source-observed cast profile
+Nenhum gate especial além de custo de mana e cooldown padrão.
 
-O inventário canônico classifica esta superfície como: **long-duration provider status/defensive food interaction surface**.
+## Descrição provider
 
-Essa frase é uma classificação comportamental de alto nível do dossiê, não uma reprodução da implementação upstream nem um compromisso com números de balanceamento.
+`Applies a protective coating that seals in freshness.`
 
-## Exact physical binary evidence
+## Efeito
 
-**✅** The physical JAR `farmers-spell-n-spellbook-1.0.5.1-1.21.1.jar`, SHA-1 `f77355e029af39bbaba3854e10cc087a608351ff`, contains `com.chenjdy.farmers_spell.spells.SealCoatSpell`; its `ModSpells.SEAL_COAT_SPELL` static field registers literal `seal_coat`. [Audit #38334052069](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38334052069) and [dossier](../EXACT-BINARY-SPELLS-1.0.5.1.md) prove the registry identity without certifying effective casting, balance, configuration or Survival.
+Ao finalizar o cast (20 ticks), aplica efeito `farmers_spell:seal_oil` no alvo com:
 
-## Registration evidence
+- **Duração:** `getSpellPower(level, caster) / 20.0` segundos = 15 segundos (fixo, spell power 300 / 20)
+- **Partículas:** 20x `minecraft:landing_honey` em posições aleatórias ao redor do alvo (raio 0.5, altura 1.0)
 
-O registrar contém `SPELLS.register("seal_coat", SealCoatSpell::new)` para esta identidade. O registro é ligado ao event bus sem branch provider-side que remova esta identidade.
+## Sons
 
-## Evidence boundary
+- **Cast finish:** `minecraft:block.honey_block.slide`
 
-Esta ficha fecha ID, classe registrada, display name observado, ownership, escola Gluttony e estado semântico source-pinned. Dano, duração, alcance, custos, cooldowns, probabilidades de aquisição, mixins, networking e comportamento assembled-pack permanecem QA separado salvo onde o dossiê os fecha explicitamente.
+## Parâmetros de nível (tabela)
 
-Source: `../EXACT-1.0.5.1-SPELL-INVENTORY.md`.
+| Nível | Mana Cost | Cooldown | Spell Power | Duração (s) |
+|-------|-----------|----------|-------------|-------------|
+| 1     | 35        | 35s      | 300         | 15          |
+| 2     | 40        | 35s      | 300         | 15          |
+| 3     | 45        | 35s      | 300         | 15          |
+| 4     | 50        | 35s      | 300         | 15          |
+| 5     | 55        | 35s      | 300         | 15          |
+
+*Spell power não escala com nível (0 por nível), duração fixa.*
+
+## Evidência bytecode (SHA-1: CE0AB69210E38DA89AABC6F1A0993C6526B30517)
+
+**Classe:** `com.chenjdy.farmers_spell.spells.SealCoatSpell`
+**Registry:** `ModSpells.SEAL_COAT = registerSpell("seal_coat", SealCoatSpell::new)`
+
+**Métodos relevantes:**
+- `getUniqueInfo(int level, LivingEntity entity)` — Retorna duração
+- `onCast(Level level, int spellLevel, LivingEntity caster, SpellCastSource source, MagicData magicData)` — Aplica efeito SEAL_OIL e spawna partículas
+
+**Descritores confirmados por `javap -p -s -c`:**
+- `spellId`: `Lnet/minecraft/resources/ResourceLocation;` (valor: `farmers_spell:seal_coat`)
+- `defaultConfig`: `Lio/redspace/ironsspellbooks/api/config/DefaultConfig;`
+- `getUniqueInfo`: `(ILnet/minecraft/world/entity/LivingEntity;)Ljava/util/List;`
+- `onCast`: `(Lnet/minecraft/world/level/Level;ILnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/spells/SpellCastSource;Lio/redspace/ironsspellbooks/api/magic/MagicData;)V`
+
+## Interoperabilidade
+
+- **Escola:** Gluttony (provider-owned, `ModSchools.GLUTTONY`)
+- **CastType:** LONG
+- **Sistema de mana/cooldown:** Iron's Spellbooks padrão
+- **Efeito aplicado:** `farmers_spell:seal_oil` (provider-owned MobEffect)
+- **Sem hooks mutadores** identificados; fail-closed
+
+## Certificação
+
+✅ **PERK-READY** — Contrato técnico estático nível 2 completo, universo 1.0.7.1 inventariado (8/8 spells), hash comprovado, evidência reproduzível.

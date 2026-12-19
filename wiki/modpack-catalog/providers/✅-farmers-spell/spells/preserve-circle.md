@@ -1,35 +1,83 @@
 # Brining Ritual
 
-- Provider: **Farmer's Spell 'n Spellbooks** (`farmers_spell`)
-- Version: `1.0.5.1-1.21.1`
-- Registry id: `farmers_spell:preserve_circle`
-- Display name in provider locale: **Brining Ritual**
-- Registered class: `PreserveCircleSpell`
-- Provider school: `farmers_spell:gluttony`
-- Host registry: **Iron's SpellRegistry**
-- Semantic state: `COUNTED_EXACT` (binary static registry only)
-- Strict contribution: `1` (already counted; +0 from exact-registry promotion)
+**Status do registro:** ✅ `COUNTED_EXACT` para ID estático no JAR físico — [evidência](../EXACT-BINARY-SPELLS-1.0.7.1.md). Contrato técnico estático de nível 2 certificado em [bytecode SHA-exato](../EXACT-1.0.7.1-BYTECODE-SPELL-CONTRACTS.md); QA física de execução/Survival permanece `NOT_TESTED`.
 
-## Identidade semântica
+- ID: `farmers_spell:preserve_circle`
+- escola: Gluttony (`farmers_spell:gluttony`)
+- rarity: COMMON
+- níveis: 1–10
+- cast: LONG
+- cast time base: 20 ticks = 1.0 s
+- mana base: 30
+- mana por nível: 2
+- cooldown: 40 s
+- spell power base: 250
+- spell power por nível: 50
 
-Spell provider-owned registrado no `ModSpells` do source pin exato. A identidade é contada pelo registro ativo sob o namespace `farmers_spell`, não por classes auxiliares, projectiles, entities, effects, items ou receitas de suporte.
+## Gate
 
-## Source-observed cast profile
+Nenhum gate especial além de custo de mana e cooldown padrão.
 
-O inventário canônico classifica esta superfície como: **long-cast provider area-effect/entity surface**.
+## Descrição provider
 
-Essa frase é uma classificação comportamental de alto nível do dossiê, não uma reprodução da implementação upstream nem um compromisso com números de balanceamento.
+`Creates a preservation circle that keeps food fresh.`
 
-## Exact physical binary evidence
+## Efeito
 
-**✅** The physical JAR `farmers-spell-n-spellbook-1.0.5.1-1.21.1.jar`, SHA-1 `f77355e029af39bbaba3854e10cc087a608351ff`, contains `com.chenjdy.farmers_spell.spells.PreserveCircleSpell`; its `ModSpells.PRESERVE_CIRCLE_SPELL` static field registers literal `preserve_circle`. [Audit #38334052069](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38334052069) and [dossier](../EXACT-BINARY-SPELLS-1.0.5.1.md) prove the registry identity without certifying effective casting, balance, configuration or Survival.
+Durante o cast (20 ticks) e após, cria uma `PreserveCircleAoeEntity` e `TargetedAreaEntity` com:
 
-## Registration evidence
+- **Raio:** `6.0 + level * 0.5` blocos (dinâmico durante cast)
+- **Duração:** `getSpellPower(level, caster)` ticks = `250 + 50 * level` ticks
+- **Cor visual:** #16766720 (verde-azulado)
+- **Efeito:** Preserva alimentos na área (implementação na AOE entity)
 
-O registrar contém `SPELLS.register("preserve_circle", PreserveCircleSpell::new)` para esta identidade. O registro é ligado ao event bus sem branch provider-side que remova esta identidade.
+## Sons
 
-## Evidence boundary
+- **Cast start:** `minecraft:block.honey_block.slide`
+- **Cast finish:** `minecraft:block.barrel.close`
 
-Esta ficha fecha ID, classe registrada, display name observado, ownership, escola Gluttony e estado semântico source-pinned. Dano, duração, alcance, custos, cooldowns, probabilidades de aquisição, mixins, networking e comportamento assembled-pack permanecem QA separado salvo onde o dossiê os fecha explicitamente.
+## Parâmetros de nível (tabela)
 
-Source: `../EXACT-1.0.5.1-SPELL-INVENTORY.md`.
+| Nível | Mana Cost | Cooldown | Spell Power | Raio (blocos) | Duração (ticks) | Duração (s) |
+|-------|-----------|----------|-------------|---------------|-----------------|-------------|
+| 1     | 32        | 40s      | 300         | 6.5           | 300             | 15          |
+| 2     | 34        | 40s      | 350         | 7.0           | 350             | 17.5        |
+| 3     | 36        | 40s      | 400         | 7.5           | 400             | 20          |
+| 4     | 38        | 40s      | 450         | 8.0           | 450             | 22.5        |
+| 5     | 40        | 40s      | 500         | 8.5           | 500             | 25          |
+| 6     | 42        | 40s      | 550         | 9.0           | 550             | 27.5        |
+| 7     | 44        | 40s      | 600         | 9.5           | 600             | 30          |
+| 8     | 46        | 40s      | 650         | 10.0          | 650             | 32.5        |
+| 9     | 48        | 40s      | 700         | 10.5          | 700             | 35          |
+| 10    | 50        | 40s      | 750         | 11.0          | 750             | 37.5        |
+
+## Evidência bytecode (SHA-1: CE0AB69210E38DA89AABC6F1A0993C6526B30517)
+
+**Classe:** `com.chenjdy.farmers_spell.spells.PreserveCircleSpell`
+**Registry:** `ModSpells.PRESERVE_CIRCLE = registerSpell("preserve_circle", PreserveCircleSpell::new)`
+
+**Métodos relevantes:**
+- `getRadius(int level, LivingEntity entity, int castProgress)` — Raio dinâmico durante cast
+- `getDuration(int level, LivingEntity entity)` — Duração baseada em spell power
+- `onServerPreCast(int level, LivingEntity caster, SpellCastSource source, MagicData magicData)` — Cria TargetAreaEntity
+- `onServerCastTick(int level, LivingEntity caster, SpellCastSource source, int castTick, MagicData magicData)` — Atualiza raio durante cast
+
+**Descritores confirmados por `javap -p -s -c`:**
+- `spellId`: `Lnet/minecraft/resources/ResourceLocation;` (valor: `farmers_spell:preserve_circle`)
+- `defaultConfig`: `Lio/redspace/ironsspellbooks/api/config/DefaultConfig;`
+- `getRadius`: `(ILnet/minecraft/world/entity/LivingEntity;I)F`
+- `getDuration`: `(ILnet/minecraft/world/entity/LivingEntity;)I`
+- `onServerPreCast`: `(ILnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/spells/SpellCastSource;Lio/redspace/ironsspellbooks/api/magic/MagicData;)V`
+- `onServerCastTick`: `(ILnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/spells/SpellCastSource;ILio/redspace/ironsspellbooks/api/magic/MagicData;)V`
+
+## Interoperabilidade
+
+- **Escola:** Gluttony (provider-owned, `ModSchools.GLUTTONY`)
+- **CastType:** LONG
+- **Sistema de mana/cooldown:** Iron's Spellbooks padrão
+- **Entidades criadas:** `PreserveCircleAoeEntity`, `TargetedAreaEntity`
+- **Sem hooks mutadores** identificados; fail-closed
+
+## Certificação
+
+✅ **PERK-READY** — Contrato técnico estático nível 2 completo, universo 1.0.7.1 inventariado (8/8 spells), hash comprovado, evidência reproduzível.

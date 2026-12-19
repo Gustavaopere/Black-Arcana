@@ -2,54 +2,52 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ conclusão do escopo comprovada (22/22).
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 22/22.**
+**Fichas catalogadas (somente fichas detectadas): 0/22.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 22/22.**
+**Homologadas para perks (somente fichas detectadas): 0/22.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ✅ HOMOLOGADO como 100% (22/22 objetos certificados Level 2).
+**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Gemstone Of Familiar | [actions/castables/gemstone-of-familiar.md](actions/castables/gemstone-of-familiar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gemstone Of Guardian | [actions/castables/gemstone-of-guardian.md](actions/castables/gemstone-of-guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gemstone Of Merchant | [actions/castables/gemstone-of-merchant.md](actions/castables/gemstone-of-merchant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Grave Key | [actions/castables/grave-key.md](actions/castables/grave-key.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Lost Tablet | [actions/castables/lost-tablet.md](actions/castables/lost-tablet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magic Scroll | [actions/castables/magic-scroll.md](actions/castables/magic-scroll.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Scroll Of Knowledge | [actions/castables/scroll-of-knowledge.md](actions/castables/scroll-of-knowledge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tablet Of Assistance | [actions/castables/tablet-of-assistance.md](actions/castables/tablet-of-assistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tablet Of Cupidity | [actions/castables/tablet-of-cupidity.md](actions/castables/tablet-of-cupidity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tablet Of Guard | [actions/castables/tablet-of-guard.md](actions/castables/tablet-of-guard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tablet Of Home | [actions/castables/tablet-of-home.md](actions/castables/tablet-of-home.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tablet Of Recall | [actions/castables/tablet-of-recall.md](actions/castables/tablet-of-recall.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Dissonance | [actions/prayers/dissonance.md](actions/prayers/dissonance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Empathy | [actions/prayers/empathy.md](actions/prayers/empathy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Grave Prayer | [actions/prayers/grave-prayer.md](actions/prayers/grave-prayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Harmonization | [actions/prayers/harmonization.md](actions/prayers/harmonization.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Protection | [actions/prayers/protection.md](actions/prayers/protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Undead | [actions/prayers/undead.md](actions/prayers/undead.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Coral Chant | [actions/ritual-flute/coral-chant.md](actions/ritual-flute/coral-chant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Heal Dead Coral | [actions/ritual-flute/heal-dead-coral.md](actions/ritual-flute/heal-dead-coral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Remanence | [actions/ritual-flute/remanence.md](actions/ritual-flute/remanence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Silent Bond | [actions/ritual-flute/silent-bond.md](actions/ritual-flute/silent-bond.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gemstone Of Familiar | [actions/castables/gemstone-of-familiar.md](actions/castables/gemstone-of-familiar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gemstone Of Guardian | [actions/castables/gemstone-of-guardian.md](actions/castables/gemstone-of-guardian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gemstone Of Merchant | [actions/castables/gemstone-of-merchant.md](actions/castables/gemstone-of-merchant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Grave Key | [actions/castables/grave-key.md](actions/castables/grave-key.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Lost Tablet | [actions/castables/lost-tablet.md](actions/castables/lost-tablet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Magic Scroll | [actions/castables/magic-scroll.md](actions/castables/magic-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Scroll Of Knowledge | [actions/castables/scroll-of-knowledge.md](actions/castables/scroll-of-knowledge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tablet Of Assistance | [actions/castables/tablet-of-assistance.md](actions/castables/tablet-of-assistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tablet Of Cupidity | [actions/castables/tablet-of-cupidity.md](actions/castables/tablet-of-cupidity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tablet Of Guard | [actions/castables/tablet-of-guard.md](actions/castables/tablet-of-guard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tablet Of Home | [actions/castables/tablet-of-home.md](actions/castables/tablet-of-home.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tablet Of Recall | [actions/castables/tablet-of-recall.md](actions/castables/tablet-of-recall.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Dissonance | [actions/prayers/dissonance.md](actions/prayers/dissonance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Empathy | [actions/prayers/empathy.md](actions/prayers/empathy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Grave Prayer | [actions/prayers/grave-prayer.md](actions/prayers/grave-prayer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Harmonization | [actions/prayers/harmonization.md](actions/prayers/harmonization.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Protection | [actions/prayers/protection.md](actions/prayers/protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Undead | [actions/prayers/undead.md](actions/prayers/undead.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Coral Chant | [actions/ritual-flute/coral-chant.md](actions/ritual-flute/coral-chant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Heal Dead Coral | [actions/ritual-flute/heal-dead-coral.md](actions/ritual-flute/heal-dead-coral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Remanence | [actions/ritual-flute/remanence.md](actions/ritual-flute/remanence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Silent Bond | [actions/ritual-flute/silent-bond.md](actions/ritual-flute/silent-bond.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Actions / Castables | 12/12 (100%) | 12 | [Abrir índice](actions/castables/INDEX.md) |
-| ✅ | Actions / Prayers | 6/6 (100%) | 6 | [Abrir índice](actions/prayers/INDEX.md) |
-| ✅ | Actions / Ritual Flute | 4/4 (100%) | 4 | [Abrir índice](actions/ritual-flute/INDEX.md) |
+| ⚠️ | Actions | 0/22 (0.0%) | 0 | [Abrir índice](actions/INDEX.md) |
 
 ## Critério do ✅
 

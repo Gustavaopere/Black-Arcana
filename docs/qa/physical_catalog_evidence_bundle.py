@@ -176,7 +176,7 @@ def _valid_collector_report(name: str, doc: dict | None, exit_code: int) -> bool
                          'Backported Spellbooks': ('physical 0.1.2 / embedded 0.1.0', 6),
                          'Deeper & Darker Spellbooks': ('1.3.3 Version B', 4),
                          "GTBC's Geomancy Plus": ('1.1.0-1.21.1', 12),
-                         "Farmer's Spell 'n Spellbooks": ('1.0.5.1-1.21.1', 6),
+                         "Farmer's Spell 'n Spellbooks": ('1.0.7.1-1.21.1', 8),
                          "Ars 'n' Spells": ('3.3.4', 5),
                          "Tunes n' Tomes": ('1.1.0-HOTFIX', 16),
                          "ISS: Magic From The East": ('1.1.5', 22),
