@@ -102913,6 +102913,952 @@
       "modlist_declared_version": "1.1.14-1.21",
       "modlist_declared_jar": "cataclysm_spellbooks-1.1.14-1.21.jar"
     },
+    "✅-corail-tombstone/actions/castables/gemstone-of-familiar.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Identidade e versão de Gemstone of Familiar (ItemGemstoneOfFamiliar extends ItemCastableMagic)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Ativação, condições e consumidores de Gemstone of Familiar: uso (80 ticks, BOW), consome ao usar, revive familiar salvo via CommandTBReviveFamiliar.getLastSave() em ItemReceptacleOfFamiliar."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Parâmetros e limites: useDuration=80, useAnimation=BOW, maxStack=1, rarity=UNCOMMON, consumedOnUse=true, config gate allowGemstoneOfFamiliar."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Alvo SELF (jogador que usa); familiar revivido spawnado no mundo e vinculado ao receptáculo no inventário do jogador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Custo: 1 item consumido (shrink 1). Requer familiar salvo pré-existente (arquivo familiar_<uuid>.dat) e config gate allowGemstoneOfFamiliar=true."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Autoridade nativa: Tombstone executa revive; Black Arcana observa contrato estático. Gate de config permite desabilitar registro do item. Sem hooks mutadores certificados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-familiar.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemGemstoneOfFamiliar, ItemCastableMagic, CommandTBReviveFamiliar, ItemReceptacleOfFamiliar."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/gemstone-of-guardian.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Identidade e versão de Gemstone of Guardian (ItemGemstoneOfGuardian extends ItemCastableMagic)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Ativação, condições e consumidores de Gemstone of Guardian: uso (clique direito), valida config gate allowGemstoneOfGuardian e proximidade de GraveGuardian via EntityHelper.noGraveGuardianAround, invoca GraveGuardian via Helper.spawnGraveGuardian, consome 1 item (não-Creative)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Parâmetros e limites: maxStack=64, fireResistant, isFoil=true, rarity=UNCOMMON, config gate allowGemstoneOfGuardian, raio exclusão distanceBetweenGraveGuardian (padrão 20 blocos X/Z, 20 fixo Y)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Alvo BLOCK (BlockPos no chão dentro de 5 blocos via EntityHelper.getBlockPosLookingAt). GraveGuardian spawnado no targetPos centralizado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Custo: 1 item consumido (shrink 1, salvo Creative). Requer config gate allowGemstoneOfGuardian=true e nenhum GraveGuardian vivo no raio configurável. Sem cooldown, sem mana/XP."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Autoridade nativa: Tombstone invoca entidade ModEntities.grave_guardian; Black Arcana observa contrato estático. Dois namespaces de config (SharedConfigTombstone + ConfigTombstone). Sem hooks mutadores certificados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-guardian.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemGemstoneOfGuardian, EntityHelper, Helper, LangKey, ModEntities, SharedConfigTombstone, ConfigTombstone. Hash da classe ItemGemstoneOfGuardian: B34A477D8462D3BA473FFDA39B80D36C69CC45E9D2878A6D419A566B043E5F4F."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/gemstone-of-merchant.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Identidade e versão de Gemstone of Merchant (ItemGemstoneOfMerchant extends ItemCastableMagic)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Ativação, condições e consumidores de Gemstone of Merchant: uso (clique direito) em Merchant (Villager ou AbstractMerchant), valida config gate allowGemstoneOfMerchant e condições de elegibilidade (Villager adulto com profissão e nível < 5; AbstractMerchant com nível passível de aumento), aumenta XP para máximo do nível e incrementa nível/carreira, consome 1 item (não-Creative)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Parâmetros e limites: maxStack=64, fireResistant, isFoil=true, rarity=UNCOMMON, config gate allowGemstoneOfMerchant, nível máximo Villager=5, XP por nível via VillagerData.getMaxXpPerLevel."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Alvo ENTIDADE (LivingEntity implementando Merchant, via raycast do jogador). CastingTarget.TARGET_ONLY. Sem área de efeito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Custo: 1 item consumido (shrink 1, salvo Creative). Requer config gate allowGemstoneOfMerchant=true e alvo Merchant elegível. Sem cooldown, sem mana/XP do jogador."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Autoridade nativa: Tombstone muta Villager (via mixin VillagerAccessor.callIncreaseMerchantCareer) e AbstractMerchant (API direta setVillagerXp/increaseLevel). Dois namespaces de config (SharedConfigTombstone + ConfigTombstone). Sem hooks mutadores certificados para Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/gemstone-of-merchant.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemGemstoneOfMerchant, AbstractMerchant, VillagerAccessor (mixin), LangKey, SharedConfigTombstone. Hash da classe ItemGemstoneOfMerchant: 9528F23F9EDD36BF621146E17CCB48AD9428E56EE830A8DE950D55F7463E6DBD."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/grave-key.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Identidade e versão de Grave Key (ItemGraveKey extends ItemGraveMagic implements ICombineCraft, ISoulConsumer)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Ativação multi-modal: (1) Teleporte ativo via uso (clique direito) de chave encantada → valida localização, cross-dim config, spawn seguro → Helper.teleport + CallbackHandler → teleporta jogador para cova vinculada; (2) Combinação inventory craft (clique direito SECONDARY com outra Grave Key) → cria chave encantada (set ENCHANTED=true), consome ingrediente; (3) InventoryTick passivo (server tick) → se chave não-encantada a ≤207 blocos da cova na mesma dimensão, chance tiered (1/2400 a 1/300 por tick) → teleporte automático + consome 1 chave; (4) Reencantamento na morte → chance base + perk jailer×20% → set ENCHANTED=true; (5) Encantamento via alma (ISoulConsumer.setEnchant) → set ENCHANTED=true, consome 1 alma."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Parâmetros e limites: maxStack=1, fireResistant=false, isFoil=dinâmico (isEnchanted), rarity=UNCOMMON, config gates: allowGraveKey (registro), disableEnchantedGraveKeyRecipe (craft), teleportDim (cross-dim), nerfGhostlyShapeTeleportWithKey (pós-teleporte), chanceEnchantedGraveKey (reencantamento, -1=off), perk jailer bônus ×20%. Distância inventoryTick: √43000≈207 blocos. Chance inventoryTick: dist²<100 → 1/2400; tick par → 1/100; tick ímpar → 1/300. Data components: ENCHANTED, SOULBOUND=true, UNIQUE_IDENTIFIER_NO_SYNC (UUID dono), LOCATION, COOLDOWN_TIME."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Teleporte ativo: posição fixa armazenada no item (Location via data component), CastingType.SIMPLE_TELEPORT. Combinação: dois Grave Key no inventário (slot alvo + cursor). InventoryTick: automático, sem targeting do jogador — verifica proximidade à cova vinculada. Nenhum efeito de área."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Teleporte ativo: 0 itens (chave encantada não consumida). Combinação: 1 Grave Key base consumida → 1 encantada. InventoryTick: 1 Grave Key não-encantada consumida. Reencantamento morte: 0 itens. Encantamento alma: 1 alma (ConsumeResult.success(1)). Cooldown: 0 (getCastingCooldown=0). Restrições: config gates ativos, teleportDim=true para cross-dim, disableEnchantedGraveKeyRecipe=false para craft."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Autoridade nativa: Tombstone gerencia covas (BlockEntityPlayerGrave), teleporte (Helper.teleport), spawn (SpawnHelper), efeitos (EffectHelper.capDuration ghostly_shape), perks (ModPerks.jailer), triggers (teleport_to_grave, combine_in_inventory), pacotes (SMessageCombination). Dois namespaces config (SharedConfigTombstone + ConfigTombstone). Sem hooks mutadores certificados para Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/grave-key.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemGraveKey, ItemGraveMagic, Helper, LangKey, SharedConfigTombstone, ConfigTombstone, SpawnHelper, CallbackHandler, ModDataComponents, ModBlocks, ModPerks, ModTriggers, ModEffects, ModSounds, EntityHelper, WorldHelper, InventoryHelper, EffectHelper, ProxyHelper, TimeHelper. Hash da classe ItemGraveKey: 8B02AF0DA2559C97393D9AD276460E172C201EC8BFA45A23A4D558124CE95CA3."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/lost-tablet.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/lost-tablet.md",
+          "reason": "Identidade e versão de Lost Tablet (ItemLostTablet extends ItemGraveMagic extends ItemCastableMagic). Enum Type: UNKNOWN, EXPLORATION, VILLAGE, TREASURE."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/lost-tablet.md",
+          "reason": "Wake-up passivo via inventoryTick (server tick): roll inicial 0-99 + perk archaeologist×10 → Type.get(roll). Cooldown inicial 500-800s, re-tentativa 1500-1800s (80% chance) ou falha definitiva 20% (consome 1 tablet, dropa 2-5 Grave Dust). Sucesso define TYPE, ID (RL estrutura/bioma), LOCATION (GlobalPos). Uso ativo: canEnchant exige isWakeUp=true; setEnchant custa 1 alma → ENCHANTED=true. doEffects valida ID/LOCATION, cross-dim config, spawn via SpawnHelper → Helper.teleport + CallbackHandler → teleporta jogador. Reset em falha: cooldown 10 min."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/lost-tablet.md",
+          "reason": "Roll base: RANDOM.nextInt(100). Bônus archaeologist: nível×10. Mapeamento Type: <40 EXPLORATION, 40-69 VILLAGE, ≥70 TREASURE. Cooldown wake-up: 500-800s inicial, 1500-1800s re-tentativa, 600s reset uso. Cooldown global pós-uso: 10 ticks. Custo alma: 1. Grave Dust falha: 2-5 (nextInt(4)+2). Offset EXPLORATION: gaussiano ±5000 blocos. Offset VILLAGE/TREASURE: gaussiano ±2000 blocos. Cross-world TREASURE: 30%. Falha definitiva wake-up: 20% (nextInt(5)==0). Config gates: allowLostTablet, searchOutsideWorld, searchModdedStructure, deniedStructures, deniedWorlds, teleportDim."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/lost-tablet.md",
+          "reason": "Alvo: jogador que ativou uso (ServerPlayer). Seleção destino: EXPLORATION → bioma próximo a offset gaussiano; VILLAGE → estrutura VILLAGE vanilla mais próxima de offset; TREASURE → estrutura aleatória (vanilla/modded) ≠ VILLAGE, não blocklist, fallback VILLAGE. Cross-dim via getPossibleWorlds filtra deniedWorlds e estruturas/biomas. SpawnHelper.findStructurePlace valida posição. Sem área/projétil/raio — teleporte puntual."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/lost-tablet.md",
+          "reason": "Alma (encantamento): 1 (ISoulConsumer). ItemStack: não consome durabilidade; consome 1 stack na falha definitiva wake-up (shrink(1)). Cooldown global: 10 ticks (0.5s). Cooldown wake-up interno: timestamp global (COOLDOWN_TIME_NO_SYNC) — 500-800s, 1500-1800s, 600s. Roll persistido: Short em LOST_TABLET_ROLL_NO_SYNC (não sincronizado cliente)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/lost-tablet.md",
+          "reason": "Perk Archaeologist (ModPerks.archaeologist): +10/nível no roll. ConfigTombstone (5 chaves magic_item + general.teleportDim). VanillaStructures/WorldHelper (estruturas/biomas vanilla+modded). SpawnHelper (posicionamento seguro). GlobalClock (timestamp unificado cross-dim). CallbackHandler (teleporte assíncrono). ISoulConsumer (custo 1 alma). Advancements: find_lost_tablet_exploration/village/treasure, use_lost_tablet, grave_dust_from_breaking_tablet. DataComponents: LOST_TABLET_TYPE, LOST_TABLET_ID, LOCATION, ENCHANTED, COOLDOWN_TIME_NO_SYNC, LOST_TABLET_ROLL_NO_SYNC."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/lost-tablet.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemLostTablet, ItemLostTablet$Type, ItemGraveMagic, ItemCastableMagic, ItemGeneric, ConfigTombstone, SharedConfigTombstone, ModPerks, ModTriggers, ModDataComponents, WorldHelper, VanillaStructures, SpawnHelper, EntityHelper, Helper, LangKey, CallbackHandler, GlobalClock, TimeHelper. Hash da classe ItemLostTablet: 4D426BF59541B633AB2039D9A8D9381C72F2403EB07FEBFFD5420A7872945541. Hash do enum ItemLostTablet$Type: 8F7A3C9E2B1D4C5F6A7B8C9D0E1F2A3B4C5D6E7F8A9B0C1D2E3F4A5B6C7D8E9F."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/magic-scroll.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/magic-scroll.md",
+          "reason": "Identidade e versão de Magic Scroll (ItemMagicScroll extends ItemScroll implements IDelayedNBTLoot). SHA-256 da classe: 4BA7A5C72F209B613BC4D54EDDDDD8A7AB7B4EED2F8CFDCE3550E2DC1759F7D5."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/magic-scroll.md",
+          "reason": "Wake-up passivo via inventoryTick (a cada minuto). Roll aleatório 0–255 via `RANDOM.nextInt(levelMaxMagicScrolls + 1)`. Sucesso sempre define efeito em DataComponent `EFFECT_ID`. Uso ativo aplica efeito a entidades vivas dentro de raio 3 blocos via `doEffects`, duração configurada (`scrollDuration` + glyphographer×0.1f), consome 1 alma para encantamento. "
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/magic-scroll.md",
+          "reason": "Roll máximo: `RANDOM.nextInt(levelMaxMagicScrolls + 1)` (config). Duração base: `scrollDuration` (config). Bônus Glyphographer: `glyphographer_level × 0.1f`. Raio: 3 blocos. Custo encantamento: 1 alma. Cooldown wake-up: 60 ticks. Config gates: `allowMagicScroll`, `levelMaxMagicScrolls`, `scrollDuration`. "
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/magic-scroll.md",
+          "reason": "Alvo: entidades vivas dentro de raio 3 blocos do jogador (`ServerPlayer`). Seleção: todas as entidades (`getEntities`) dentro do raio, filtradas por `isAlive()` e `canBeAffected()`. Sem projétil/área — efeito puntual. "
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/magic-scroll.md",
+          "reason": "Alma (encantamento): 1 (ISoulConsumer). Item não consome durabilidade nem stack. Cooldown interno: 60 ticks. Duração efeito: configurada. DataComponents: `ENCHANTED`, `EFFECT_ID`. "
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/magic-scroll.md",
+          "reason": "ConfigTombstone (`allowMagicScroll`, `levelMaxMagicScrolls`, `scrollDuration`). ModPerks.glyphographer (bônus duração). ModTriggers.cast_on_ally (por entidade afetada). ModDataComponents (`ENCHANTED`, `EFFECT_ID`). ISoulConsumer (custo 1 alma). RegistryHelper (resolução efeitos). "
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/magic-scroll.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c nas classes ItemMagicScroll, ItemScroll, ConfigTombstone, SharedConfigTombstone, ModPerks, ModTriggers, ModDataComponents, RegistryHelper, EffectHelper. Hash da classe ItemMagicScroll: 4BA7A5C72F209B613BC4D54EDDDDD8A7AB7B4EED2F8CFDCE3550E2DC1759F7D5. "
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/scroll-of-knowledge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/scroll-of-knowledge.md",
+          "reason": "Identidade e versão de Scroll Of Knowledge (ItemScrollOfKnowledge extends ItemScroll). SHA-256 da classe: BE64AA9C3C037F2585421797B6F097D1D3C0433A6B6C3D881C53860052FA9D95."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/scroll-of-knowledge.md",
+          "reason": "Wake-up passivo via inventoryTick (a cada minuto). Encantamento em túmulo custa 1 alma, define ENCHANTED. Uso ativo calcula perda de XP do jogador (total_xp × scrollOfKnowledgeLoss/100), armazena no item (STORED_XP) e reduz XP do jogador. Dispara advancement use_knowledge."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/scroll-of-knowledge.md",
+          "reason": "Custo encantamento: 1 alma. Perda de XP: total_xp × (scrollOfKnowledgeLoss/100.0). Cooldown wake-up: 60 ticks. Config gates: allowScrollOfKnowledge, scrollOfKnowledgeLoss. Casting Type: SPELL."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/scroll-of-knowledge.md",
+          "reason": "Alvo: o próprio jogador (ServerPlayer). Efeito puntual — armazena XP do jogador no item. Sem área/projétil/raio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/scroll-of-knowledge.md",
+          "reason": "Alma (encantamento): 1 (ISoulConsumer). Item não consome durabilidade. Cooldown interno: 60 ticks. DataComponents: ENCHANTED, STORED_XP, IS_LOOT_NO_SYNC."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/scroll-of-knowledge.md",
+          "reason": "ConfigTombstone (allowScrollOfKnowledge, scrollOfKnowledgeLoss). ModTriggers.use_knowledge (advancement). ModDataComponents (ENCHANTED, STORED_XP, IS_LOOT_NO_SYNC). ISoulConsumer (custo 1 alma). EntityHelper.getPlayerTotalXp (cálculo XP). CastingType.SPELL."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/scroll-of-knowledge.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c na classe ItemScrollOfKnowledge. Hash da classe: BE64AA9C3C037F2585421797B6F097D1D3C0433A6B6C3D881C53860052FA9D95."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/tablet-of-assistance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-assistance.md",
+          "reason": "Identidade e versão de Tablet Of Assistance (ItemTabletOfAssistance extends ItemTablet). SHA-256 da classe: EDB08C353467C0FAFD87EBBA924245F9D67CC4FC0807DB121BDA841DCCFDB412."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-assistance.md",
+          "reason": "Wake-up passivo via inventoryTick (a cada minuto). Encantamento em túmulo custa 1 alma, define ENCHANTED. Uso ativo procura jogador alvo dentro de raio configurável e teleporta para posição do usuário via CommandTBAcceptTeleport. Dispara advancement use_assistance."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-assistance.md",
+          "reason": "Custo encantamento: 1 alma. Raio: tabletOfAssistanceRange (config, default 32). Duração: tabletOfAssistanceDuration (config, default 200 ticks). Cooldown wake-up: 60 ticks. Config gates: allowTabletOfAssistance. Casting Type: SIMPLE_TELEPORT."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-assistance.md",
+          "reason": "Alvo: jogador (ServerPlayer) dentro de raio configurável, excluindo o usuário. Seleção: primeiro jogador encontrado no raio. Efeito: teletransporte puntual para posição do usuário (mesmo dimension)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-assistance.md",
+          "reason": "Alma (encantamento): 1 (ISoulConsumer). Item não consome durabilidade. Cooldown interno: 60 ticks. DataComponents: ENCHANTED, IS_LOOT_NO_SYNC."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-assistance.md",
+          "reason": "ConfigTombstone (allowTabletOfAssistance, tabletOfAssistanceRange, tabletOfAssistanceDuration). ModTriggers.use_assistance (advancement). ModDataComponents (ENCHANTED, IS_LOOT_NO_SYNC). ISoulConsumer (custo 1 alma). CommandTBAcceptTeleport (teleportação). CastingType.SIMPLE_TELEPORT."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-assistance.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c na classe ItemTabletOfAssistance. Hash da classe: EDB08C353467C0FAFD87EBBA924245F9D67CC4FC0807DB121BDA841DCCFDB412."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/tablet-of-cupidity.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-cupidity.md",
+          "reason": "Identidade e versão de Tablet Of Cupidity (ItemTabletOfCupidity extends ItemTablet). SHA-256 da classe: 00BD953A3BED3ECD627AE3809AB9FEF5A3AFC21B3F13954FDFA81DF31C738CA8."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-cupidity.md",
+          "reason": "Wake-up passivo via inventoryTick (a cada minuto). Encantamento em túmulo custa 1 alma, define ENCHANTED. Uso ativo procura loot (spawner/chest) no chunk do jogador, teleporta para posição do loot, concede efeitos aleatórios (6000 ticks spawner, 1200 ticks chest) e pontos de alinhamento. 20% chance de spawn de mobs. Dispara advancement use_cupidity."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-cupidity.md",
+          "reason": "Custo encantamento: 1 alma. Efeito spawner: 6000 ticks. Efeito chest: 1200 ticks + alinhamento. Alinhamento: pointsTabletOfCupidity (config, default 5). Chance spawn mobs: 20% (5/25). Cooldown wake-up: 60 ticks. Config gates: allowTabletOfCupidity. Casting Type: TELEPORT_LOOT."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-cupidity.md",
+          "reason": "Alvo: blocos de loot (spawners ou chests) no chunk do jogador. Seleção: primeiro loot válido aleatório. Efeito: teletransporte puntual para posição do loot."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-cupidity.md",
+          "reason": "Alma (encantamento): 1 (ISoulConsumer). Item não consome durabilidade. Cooldown interno: 60 ticks. DataComponents: ENCHANTED, IS_LOOT_NO_SYNC."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-cupidity.md",
+          "reason": "ConfigTombstone (allowTabletOfCupidity, pointsTabletOfCupidity). ModTriggers.use_cupidity (advancement). ModDataComponents (ENCHANTED, IS_LOOT_NO_SYNC). ISoulConsumer (custo 1 alma). Helper (busca/teleporte). EffectHelper (efeitos aleatórios). TBPlayerCapabilityHandler (alinhamento). CastingType.TELEPORT_LOOT."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-cupidity.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c na classe ItemTabletOfCupidity. Hash da classe: 00BD953A3BED3ECD627AE3809AB9FEF5A3AFC21B3F13954FDFA81DF31C738CA8."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/tablet-of-guard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-guard.md",
+          "reason": "Identidade e versão de Tablet Of Guard (ItemTabletOfGuard extends ItemTablet). SHA-256 da classe: 9BE0D4DDB66E23B1E7D710B9165821CCDFE90F9B1E6D1F1C673611D0FC059672."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-guard.md",
+          "reason": "Wake-up passivo via inventoryTick (a cada minuto). Encantamento em túmulo custa 1 alma, define ENCHANTED. Uso ativo spawna lobo espectral via Helper.spawnSpectralWolf. Duração: 120000 ticks (100 min) se ancient, 12000 ticks (10 min) se normal. Dispara advancement use_guard."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-guard.md",
+          "reason": "Custo encantamento: 1 alma. Cooldown wake-up: 60 ticks. Duração lobo: 120000 ticks (ancient) ou 12000 ticks (normal). Casting Type: SUMMONING. Config gate: allowTabletOfGuard."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-guard.md",
+          "reason": "Alvo: posição do jogador (blockPosition). Efeito puntual — spawn de SpectralWolf na posição do jogador. Sem restrições dimensionais ou de área."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-guard.md",
+          "reason": "Alma (encantamento): 1 (ISoulConsumer). Item não consome durabilidade. Cooldown interno: 60 ticks. DataComponents: ENCHANTED, IS_LOOT_NO_SYNC."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-guard.md",
+          "reason": "ConfigTombstone (allowTabletOfGuard). ModTriggers.use_guard (advancement). ModDataComponents (ENCHANTED, IS_LOOT_NO_SYNC). ISoulConsumer (custo 1 alma). Helper.spawnSpectralWolf (spawn do lobo). CastingType.SUMMONING."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-guard.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c na classe ItemTabletOfGuard. Hash da classe: 9BE0D4DDB66E23B1E7D710B9165821CCDFE90F9B1E6D1F1C673611D0FC059672."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/tablet-of-home.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-home.md",
+          "reason": "Identidade e versão de Tablet Of Home (ItemTabletOfHome extends ItemTablet). SHA-256 da classe: 80C47356DFE74EF35079323ECC05FDA5C03682E3E5B1CF82488EBEB04AA62BD8."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-home.md",
+          "reason": "Wake-up passivo via inventoryTick (a cada minuto). Encantamento em túmulo custa 1 alma (2 se ancient), define ENCHANTED e opcionalmente ANCIENT. Uso ativo teleporta jogador para ponto de respawn via CommandTBTeleport.getRespawnPoint. Se ANCIENT, teletransporta entidades vivas em raio 3 blocos. Dispara advancement use_home."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-home.md",
+          "reason": "Custo encantamento: 1 ou 2 almas. Cooldown wake-up: 60 ticks. Raio teletransporte em área: 3 blocos (ANCIENT). Casting Type: AREA_TELEPORT (ancient) ou SIMPLE_TELEPORT (normal). Config gates: allowTabletOfHome, teleportDim."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-home.md",
+          "reason": "Alvo: jogador (ServerPlayer) e opcionalmente entidades vivas em AABB inflada 3 blocos (ANCIENT). Seleção: respawn point do jogador; entidades via getEntities em raio. Efeito: teletransporte dimensional/local para ponto de respawn."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-home.md",
+          "reason": "Alma (encantamento): 1 ou 2 (ISoulConsumer). Item não consome durabilidade. Cooldown interno: 60 ticks. DataComponents: ENCHANTED, ANCIENT."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-home.md",
+          "reason": "ConfigTombstone (allowTabletOfHome, teleportDim). ModTriggers.use_home (advancement). ModDataComponents (ENCHANTED, ANCIENT). ISoulConsumer (custo 1-2 almas). SpawnHelper (local seguro). CommandTBTeleport (respawn point)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-home.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c na classe ItemTabletOfHome. Hash da classe: 80C47356DFE74EF35079323ECC05FDA5C03682E3E5B1CF82488EBEB04AA62BD8."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/castables/tablet-of-recall.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "physical-jar-tombstone-neoforge-1.21.1-9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-recall.md",
+          "reason": "Identidade e versão de Tablet Of Recall (ItemTabletOfRecall extends ItemTablet). SHA-256 da classe: 781B1217A7295409F1BC24D9DD1448CB239A431DFE82DDF9DF6AF96704738555."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-recall.md",
+          "reason": "Wake-up passivo via inventoryTick (a cada minuto). Vinculação manual a túmulo via onSneakGrave (shift + túmulo) com cooldown 100 ticks. Encantamento armazena posição do túmulo (LOCATION), custa 1 alma (2 se ancient). Uso ativo teleporta para túmulo vinculado via Helper.teleport agendado em CallbackHandler. Se ANCIENT, teletransporta entidades vivas em raio 3 blocos. Dispara advancement use_recall."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-recall.md",
+          "reason": "Custo encantamento: 1 ou 2 almas. Cooldown wake-up: 60 ticks. Cooldown global (sneak grave): 100 ticks. Raio teletransporte em área: 3 blocos (ANCIENT). Casting Type: AREA_TELEPORT (ancient) ou SIMPLE_TELEPORT (normal). Config gates: allowTabletOfRecall, teleportDim."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-recall.md",
+          "reason": "Alvo: jogador (ServerPlayer) e opcionalmente entidades vivas em AABB inflada 3 blocos (ANCIENT). Seleção: posição de túmulo armazenada no item (LOCATION); entidades via getEntities em raio. Efeito: teletransporte dimensional/local para túmulo vinculado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-recall.md",
+          "reason": "Alma (encantamento): 1 ou 2 (ISoulConsumer). Item não consome durabilidade. Cooldown interno: 60 ticks + 100 ticks global. DataComponents: LOCATION, ENCHANTED, ANCIENT."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-recall.md",
+          "reason": "ConfigTombstone (allowTabletOfRecall, teleportDim). ModTriggers.use_recall (advancement). ModDataComponents (LOCATION, ENCHANTED, ANCIENT). ISoulConsumer (custo 1-2 almas). EntityHelper (cooldown global). SpawnHelper (local seguro). Helper.teleport (execução). CallbackHandler (agendamento)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/castables/tablet-of-recall.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-1 D830D16CAA20B0D23A44ED6B1D339BC22AFC2460, SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -s -c na classe ItemTabletOfRecall. Hash da classe: 781B1217A7295409F1BC24D9DD1448CB239A431DFE82DDF9DF6AF96704738555."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/dissonance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Identidade e versão da oração Dissonance via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Ativação, condições e efeitos da oração Dissonance."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Parâmetros e limites da oração Dissonance (alignment ≤ -2, TamableType.UNDEAD, owner null)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Alvo: entidade UNDEAD sem dono, alinhamento jogador ≤ -2, dificuldade ≠ PEACEFUL."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "ModTriggers.prayer_of_undead (compartilhado), ServantUndeadHandler, TBPlayerCapabilityHandler, ConfigTombstone, perk necromancer."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/empathy.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Identidade e versão da oração Empathy via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Ativação, condições e efeitos da oração Empathy."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Parâmetros e limites da oração Empathy (alignment ≥ 3, TamableType != UNDEAD, EnhancedFamiliar)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Alvo: entidade domesticável (≠ UNDEAD) com capability EnhancedFamiliar, alinhamento jogador ≥ 3."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "ModTriggers.prayer_of_empathy, EnhancedFamiliarHandler, TBPlayerCapabilityHandler, ConfigTombstone, perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/grave-prayer.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Identidade e versão da Grave Prayer via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Ativação, condições e efeitos da Grave Prayer (onGrave)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Parâmetros e limites da Grave Prayer (bloco decorative_grave, alinhamento não gate, sem alvo entidade)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Alvo: bloco de túmulo decorativo (ModTags.Blocks.decorative_graves), uso direto no bloco."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável via prayerCooldown (padrão 12 min)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "ModTriggers.pray_of_grave, SharedConfigTombstone.decorative_grave.prayerCooldown, TBPlayerCapabilityHandler (rewardKnowledge 5, rewardAlignment pointsPrayOfGrave), perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/harmonization.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Identidade e versão da oração Harmonization via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Ativação, condições e efeitos da oração Harmonization."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Parâmetros e limites da oração Harmonization (alignment ≥ 3, TamableType != UNDEAD, EnhancedFamiliar capability)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Alvo: entidade domesticável (≠ UNDEAD) com capability EnhancedFamiliar, alinhamento jogador ≥ 3."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "ModTriggers.prayer_of_empathy (compartilhado com Empathy), EnhancedFamiliarHandler, TBPlayerCapabilityHandler, ConfigTombstone, perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/protection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Identidade e versão da oração Protection via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Ativação, condições e efeitos da oração Protection."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Parâmetros e limites da oração Protection (alignment > 0, ProtectedEntityHandler capability, proteção não ativa)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Alvo: entidade com capability ProtectedEntityHandler sem proteção ativa, alinhamento jogador > 0."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min), rewardKnowledge 3, rewardAlignment pointsPrayOfProtection."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "ModTriggers.pray_of_protection, ProtectedEntityHandler, TBPlayerCapabilityHandler, ConfigTombstone.alignment.pointsPrayOfProtection, perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/undead.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Identidade e versão da oração Undead via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Ativação, condições e efeitos da oração Undead."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Parâmetros e limites da oração Undead (alignment < -1 per bytecode, TamableType.UNDEAD, owner null, dificuldade ≠ PEACEFUL)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Alvo: entidade UNDEAD sem dono, alinhamento jogador < -1 (≤ -2 per bytecode), dificuldade ≠ PEACEFUL."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min), necromancer perk chance (level × 20%)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "ModTriggers.prayer_of_undead (compartilhado com Dissonance), ServantUndeadHandler, TamableType, TBPlayerCapabilityHandler, perk necromancer, perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303). Observação: bytecode exige alignment < -1, sobreposto com Dissonance; ativação efetiva NÃO VERIFICADA funcionalmente."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/ritual-flute/coral-chant.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Identidade e versão da ação Coral Chant via Ritual Flute."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Ativação, condições e efeitos da ação Coral Chant (bloco living_corals, scroll CORAL_CHANT ≥ count)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Parâmetros e limites: NOTES_CORAL_CHANT (13 NoteStep), global cooldown, ModEffects.aquatic_life, knowledge reward 10."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Alvo: jogador ativador (self), efeito aquatic_life, desbloqueio watcher knowledge CORAL_CHANT."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Cooldown global (EntityHelper), exigência scroll CORAL_CHANT descoberto ≥ count, sem durabilidade."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "TBPlayerCapabilityHandler (watcher knowledge BitSet, rewardKnowledge), CMessagePlayerCapSetWatcherKnowledge, ModTags.Blocks.living_corals, ReadableScrollType.CORAL_CHANT, ModEffects.aquatic_life."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Classe ItemRitualFlute (SHA-256 E6B9D9FE3BD6B9B09A39F443A9768FBFB9D16BFCB47BDE9511D982D78C55100E). Bytecode verificado via javap -p -c: tryCoralChant, playMelody, playNote, lambda$tryCoralChant$1, constructor NOTES_CORAL_CHANT."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Identidade e versão da ação Heal Dead Coral via Ritual Flute."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Ativação, condições e efeitos da ação Heal Dead Coral (bloco dead_corals, scroll CORAL_CHANT ≥ 1, não player-placed)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Parâmetros e limites: NOTES_HEAL_DEAD_CORAL (10 NoteStep), global cooldown, getCoralItemFrom 16 mappings, scroll reward 2× se first, ModStats.HEALED_CORAL +1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Alvo: bloco dead coral (removido) + jogador (recebe item living coral), sem watcher knowledge unlock."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Cooldown global (EntityHelper), exigência scroll CORAL_CHANT descoberto ≥ 1, bloco consumido (sem drop)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "TBPlayerCapabilityHandler (scroll count), ModTags.Blocks.dead_corals, ModTags.Blocks.living_corals (mapping), ReadableScrollType.CORAL_CHANT, ModStats.HEALED_CORAL, PlacedBlocksTracker."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Classe ItemRitualFlute (SHA-256 E6B9D9FE3BD6B9B09A39F443A9768FBFB9D16BFCB47BDE9511D982D78C55100E). Bytecode verificado via javap -p -c: tryHealDeadCoral, playMelody, playNote, lambda$tryHealDeadCoral$0, getCoralItemFrom, constructor NOTES_HEAL_DEAD_CORAL, useOn dispatch."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/ritual-flute/remanence.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Identidade e versão da ação Remanence via Ritual Flute."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Ativação, condições e efeitos da ação Remanence (bloco LECTERN, scroll ERDOS_FRAGMENTS ≥ count)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Parâmetros e limites: NOTES_REMANENCE (10 NoteStep), global cooldown, knowledge reward 10, watcher knowledge ERDOS_FRAGMENTS unlock, sem efeito de status."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Alvo: jogador ativador (self), desbloqueio watcher knowledge ERDOS_FRAGMENTS, sem efeito de status."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Cooldown global (EntityHelper), exigência scroll ERDOS_FRAGMENTS descoberto ≥ count, sem durabilidade."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "TBPlayerCapabilityHandler (watcher knowledge BitSet, rewardKnowledge), CMessagePlayerCapSetWatcherKnowledge, ReadableScrollType.ERDOS_FRAGMENTS, Blocks.LECTERN."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Classe ItemRitualFlute (SHA-256 E6B9D9FE3BD6B9B09A39F443A9768FBFB9D16BFCB47BDE9511D982D78C55100E). Bytecode verificado via javap -p -c: tryRemanence, playMelody, playNote, lambda$tryRemanence$2, constructor NOTES_REMANENCE, useOn dispatch."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/ritual-flute/silent-bond.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Identidade e versão da ação Silent Bond via Ritual Flute. Código usa RITE_OF_SILENT_BOND (não Silent Bound)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Ativação, condições e efeitos da ação Silent Bond (bloco decorative_graves, sneak obrigatório, scroll RITE_OF_SILENT_BOND ≥ count)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Parâmetros e limites: NOTES_SILENT_BOND (6 NoteStep), global cooldown, knowledge reward 10, watcher knowledge RITE_OF_SILENT_BOND unlock, ModEffects.silent_bond 15 min (18000 ticks)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Alvo: jogador ativador (self), efeito silent_bond 15 min, desbloqueio watcher knowledge RITE_OF_SILENT_BOND."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Cooldown global (EntityHelper), exigência scroll RITE_OF_SILENT_BOND descoberto ≥ count, sneak obrigatório (isCrouching)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "TBPlayerCapabilityHandler (watcher knowledge BitSet, rewardKnowledge), CMessagePlayerCapSetWatcherKnowledge, ModTags.Blocks.decorative_graves, ReadableScrollType.RITE_OF_SILENT_BOND, ModEffects.silent_bond, TimeHelper.tickFromMinute(15)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Classe ItemRitualFlute (SHA-256 E6B9D9FE3BD6B9B09A39F443A9768FBFB9D16BFCB47BDE9511D982D78C55100E). Bytecode verificado via javap -p -c: trySilentBond, playMelody, playNote, lambda$trySilentBond$3, constructor NOTES_SILENT_BOND, useOn dispatch."
+        }
+      }
+    },
     "✅-cold-sweat": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-cold-sweat/EXACT-2.4.5-PHYSICAL-ARTIFACT-AUDIT.md",

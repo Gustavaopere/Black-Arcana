@@ -2,30 +2,30 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ conclusão do escopo comprovada (6/6 objetos).
 
-**Fichas catalogadas (somente fichas detectadas): 0/6.**
+**Fichas catalogadas (somente fichas detectadas): 6/6.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/6.**
+**Homologadas para perks (somente fichas detectadas): 6/6.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ validação técnica individual concluída (6/6).
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Dissonance | [ficha/dissonance.md](dissonance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Empathy | [ficha/empathy.md](empathy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Grave Prayer | [ficha/grave-prayer.md](grave-prayer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Harmonization | [ficha/harmonization.md](harmonization.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Protection | [ficha/protection.md](protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Undead | [ficha/undead.md](undead.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dissonance | [ficha/dissonance.md](dissonance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Empathy | [ficha/empathy.md](empathy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grave Prayer | [ficha/grave-prayer.md](grave-prayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Harmonization | [ficha/harmonization.md](harmonization.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Protection | [ficha/protection.md](protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Undead | [ficha/undead.md](undead.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

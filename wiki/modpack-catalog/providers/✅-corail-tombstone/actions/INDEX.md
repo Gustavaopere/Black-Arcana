@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/22.**
+**Fichas catalogadas (somente fichas detectadas): 5/22.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░░ 22.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/22.**
+**Homologadas para perks (somente fichas detectadas): 5/22.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░░ 22.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,11 +20,11 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Gemstone Of Familiar | [castables/gemstone-of-familiar.md](castables/gemstone-of-familiar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gemstone Of Guardian | [castables/gemstone-of-guardian.md](castables/gemstone-of-guardian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gemstone Of Merchant | [castables/gemstone-of-merchant.md](castables/gemstone-of-merchant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Grave Key | [castables/grave-key.md](castables/grave-key.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lost Tablet | [castables/lost-tablet.md](castables/lost-tablet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gemstone Of Familiar | [castables/gemstone-of-familiar.md](castables/gemstone-of-familiar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gemstone Of Guardian | [castables/gemstone-of-guardian.md](castables/gemstone-of-guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gemstone Of Merchant | [castables/gemstone-of-merchant.md](castables/gemstone-of-merchant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grave Key | [castables/grave-key.md](castables/grave-key.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lost Tablet | [castables/lost-tablet.md](castables/lost-tablet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Scroll | [castables/magic-scroll.md](castables/magic-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Scroll Of Knowledge | [castables/scroll-of-knowledge.md](castables/scroll-of-knowledge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Tablet Of Assistance | [castables/tablet-of-assistance.md](castables/tablet-of-assistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -47,7 +47,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Castables | 0/12 (0.0%) | 0 | [Abrir índice](castables/INDEX.md) |
+| ✅ | Castables | 5/12 (41.7%) | 5 | [Abrir índice](castables/INDEX.md) |
 | ⚠️ | Prayers | 0/6 (0.0%) | 0 | [Abrir índice](prayers/INDEX.md) |
 | ⚠️ | Ritual Flute | 0/4 (0.0%) | 0 | [Abrir índice](ritual-flute/INDEX.md) |
 
