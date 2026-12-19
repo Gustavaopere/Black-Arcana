@@ -18,44 +18,44 @@ O provider permanece **⚠️ parcial/condicionado**: `SOULWARD_SHIELD` é `COUN
 ### Sacred — 4
 
 - [`gaze_lesser_sacred_rite`](spirit-rites/sacred/gaze-lesser-sacred-rite.md)
-- [`corrupt_gaze_lesser_sacred_rite`](spirit-rites/sacred/corrupt-gaze-lesser-sacred-rite.md)
+- [`corrupt_gaze_lesser_sacred_rite`](spirit-rites/sacred/gaze-lesser-sacred-corrupt-rite.md)
 - [`gaze_greater_sacred_rite`](spirit-rites/sacred/gaze-greater-sacred-rite.md)
-- [`corrupt_gaze_greater_sacred_rite`](spirit-rites/sacred/corrupt-gaze-greater-sacred-rite.md)
+- [`corrupt_gaze_greater_sacred_rite`](spirit-rites/sacred/gaze-greater-sacred-corrupt-rite.md)
 
 ### Aerial — 4
 
 - [`gaze_lesser_aerial_rite`](spirit-rites/aerial/gaze-lesser-aerial-rite.md)
-- [`corrupt_gaze_lesser_aerial_rite`](spirit-rites/aerial/corrupt-gaze-lesser-aerial-rite.md)
+- [`corrupt_gaze_lesser_aerial_rite`](spirit-rites/aerial/gaze-lesser-aerial-corrupt-rite.md)
 - [`gaze_greater_aerial_rite`](spirit-rites/aerial/gaze-greater-aerial-rite.md)
-- [`corrupt_gaze_greater_aerial_rite`](spirit-rites/aerial/corrupt-gaze-greater-aerial-rite.md)
+- [`corrupt_gaze_greater_aerial_rite`](spirit-rites/aerial/gaze-greater-aerial-corrupt-rite.md)
 
 ### Aqueous — 4
 
 - [`gaze_lesser_aqueous_rite`](spirit-rites/aqueous/gaze-lesser-aqueous-rite.md)
-- [`corrupt_gaze_lesser_aqueous_rite`](spirit-rites/aqueous/corrupt-gaze-lesser-aqueous-rite.md)
+- [`corrupt_gaze_lesser_aqueous_rite`](spirit-rites/aqueous/gaze-lesser-aqueous-corrupt-rite.md)
 - [`gaze_greater_aqueous_rite`](spirit-rites/aqueous/gaze-greater-aqueous-rite.md)
-- [`corrupt_gaze_greater_aqueous_rite`](spirit-rites/aqueous/corrupt-gaze-greater-aqueous-rite.md)
+- [`corrupt_gaze_greater_aqueous_rite`](spirit-rites/aqueous/gaze-greater-aqueous-corrupt-rite.md)
 
 ### Earthen — 4
 
 - [`gaze_lesser_earthen_rite`](spirit-rites/earthen/gaze-lesser-earthen-rite.md)
-- [`corrupt_gaze_lesser_earthen_rite`](spirit-rites/earthen/corrupt-gaze-lesser-earthen-rite.md)
+- [`corrupt_gaze_lesser_earthen_rite`](spirit-rites/earthen/gaze-lesser-earthen-corrupt-rite.md)
 - [`gaze_greater_earthen_rite`](spirit-rites/earthen/gaze-greater-earthen-rite.md)
-- [`corrupt_gaze_greater_earthen_rite`](spirit-rites/earthen/corrupt-gaze-greater-earthen-rite.md)
+- [`corrupt_gaze_greater_earthen_rite`](spirit-rites/earthen/gaze-greater-earthen-corrupt-rite.md)
 
 ### Infernal — 4
 
 - [`gaze_lesser_infernal_rite`](spirit-rites/infernal/gaze-lesser-infernal-rite.md)
-- [`corrupt_gaze_lesser_infernal_rite`](spirit-rites/infernal/corrupt-gaze-lesser-infernal-rite.md)
+- [`corrupt_gaze_lesser_infernal_rite`](spirit-rites/infernal/gaze-lesser-infernal-corrupt-rite.md)
 - [`gaze_greater_infernal_rite`](spirit-rites/infernal/gaze-greater-infernal-rite.md)
-- [`corrupt_gaze_greater_infernal_rite`](spirit-rites/infernal/corrupt-gaze-greater-infernal-rite.md)
+- [`corrupt_gaze_greater_infernal_rite`](spirit-rites/infernal/gaze-greater-infernal-corrupt-rite.md)
 
 ### Wicked — 4
 
 - [`gaze_lesser_wicked_rite`](spirit-rites/wicked/gaze-lesser-wicked-rite.md)
-- [`corrupt_gaze_lesser_wicked_rite`](spirit-rites/wicked/corrupt-gaze-lesser-wicked-rite.md)
+- [`corrupt_gaze_lesser_wicked_rite`](spirit-rites/wicked/gaze-lesser-wicked-corrupt-rite.md)
 - [`gaze_greater_wicked_rite`](spirit-rites/wicked/gaze-greater-wicked-rite.md)
-- [`corrupt_gaze_greater_wicked_rite`](spirit-rites/wicked/corrupt-gaze-greater-wicked-rite.md)
+- [`corrupt_gaze_greater_wicked_rite`](spirit-rites/wicked/gaze-greater-wicked-corrupt-rite.md)
 
 ## Contagem
 
