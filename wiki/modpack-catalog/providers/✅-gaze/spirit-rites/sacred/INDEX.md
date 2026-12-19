@@ -20,9 +20,9 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Corrupt Gaze Greater Sacred Rite | [ficha/corrupt-gaze-greater-sacred-rite.md](corrupt-gaze-greater-sacred-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Corrupt Gaze Lesser Sacred Rite | [ficha/corrupt-gaze-lesser-sacred-rite.md](corrupt-gaze-lesser-sacred-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Sacred Corrupt Rite | [ficha/gaze-greater-sacred-corrupt-rite.md](gaze-greater-sacred-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Greater Sacred Rite | [ficha/gaze-greater-sacred-rite.md](gaze-greater-sacred-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Sacred Corrupt Rite | [ficha/gaze-lesser-sacred-corrupt-rite.md](gaze-lesser-sacred-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Lesser Sacred Rite | [ficha/gaze-lesser-sacred-rite.md](gaze-lesser-sacred-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

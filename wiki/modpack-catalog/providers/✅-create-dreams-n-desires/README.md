@@ -1,6 +1,6 @@
 # Create: Dreams n' Desires — 2.3a-BETA
 
-Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / ZERO_SEMANTIC_CREATE_AUTOMATION_TOOLS_CONTENT / +0 STRICT / RUNTIME QA SEPARATE`
+Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / ZERO_SEMANTIC_CREATE_AUTOMATION_TOOLS_CONTENT / +0 STRICT / BYTECODE-VERIFIED LEVEL 2 / RUNTIME QA SEPARATE`
 
 ## Current physical identity
 
@@ -9,9 +9,11 @@ Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / ZERO_SEMANTIC_CREAT
 - mod id: `dndesires`;
 - runtime: `2.3a-BETA`;
 - Minecraft / loader: 1.21.1 / NeoForge;
-- physical SHA-1: `72635119b4bcc49b050c50d6cbb1abb02bb3982a`.
+- physical SHA-1: `72635119b4bcc49b050c50d6cbb1abb02bb3982a`;
+- physical SHA-256: `d3f7f2384e8327c81671f2d48df15a0bba98ef04b727a430079cfc9145a7a379`;
+- bytes: `1,249,099`.
 
-Create: Dreams n' Desires is a broad Create addon for machines, logistics, kinetic equipment, tools, food and related content. Exact-current inspection does not expose a provider-owned spell, ritual, glyph, mana, arcane, teleport or portal action roster.
+Create: Dreams n' Desires is a broad Create addon for machines, logistics, kinetic equipment, tools, food and related content. Exact-current inspection (bytecode audit of all 227 classes) does not expose a provider-owned spell, ritual, glyph, mana, arcane, teleport or portal action roster.
 
 ## Exact publisher-artifact closure
 
@@ -22,65 +24,52 @@ NON-MERGE evidence PR **#560** audits Modrinth project/version `JmybsfWs / bqMxf
 - evidence artifact: `11290453324`;
 - evidence digest: `sha256:5be20be6f160b129ba71df82959761592d6f787f3c67680eb635ca81211f76a3`;
 - publisher SHA-1: `72635119b4bcc49b050c50d6cbb1abb02bb3982a`;
-- publisher SHA-256: `d3f7f2384e8327c81671f2d48df15a0bba98ef04b727a430079cfc9145a7a379`;
-- bytes: `1,249,099`.
+- publisher SHA-256: `d3f7f2384e8327c81671f2d48df15a0bba98ef04b727a430079cfc9145a7a379`.
 
-The publisher SHA-1 exactly equals the current physical pack SHA-1.
-
-See [`EXACT-2.3a-BETA-ARTIFACT-AUDIT.md`](EXACT-2.3a-BETA-ARTIFACT-AUDIT.md).
-
-## Exact semantic inventory
-
-The exact artifact contains:
-
-- **1,363** archive entries;
-- **227** classes;
-- **1,136** non-class resources;
-- **457** `data/dndesires/**` paths;
-- **233** provider recipes;
-- **82** provider loot-table paths;
-- **114** provider advancement paths;
-- **27** provider tag paths.
-
-Bounded semantic-name inventory is zero for spell, magic, ritual, mana, arcane, glyph, summon, soul, teleport and portal.
-
-The audit reports `ability=1` only because `durability` contains the substring `ability`; the exact hit is `data/minecraft/tags/item/enchantable/durability.json`. The four `enchant` hits are the vanilla `data/minecraft/tags/item/enchantable/**` tags used by tools, not provider-owned enchantment definitions.
-
-## Complete player-interaction surface
-
-Exhaustive signature indexing finds exactly eight classes with the bounded player-interaction methods used by this audit:
-
-1. `SpudSentryBlock` — owner/ammo/config interaction for a kinetic automated potato sentry;
-2. `StirlingEngineBlock` — opens/forwards the attached furnace container;
-3. `SmartHopperBlock` — inventory/logistics configuration;
-4. `MilkshakeItem` — ordinary drink completion/container return;
-5. `GatlingBreakerItem` — powered ranged block-breaking tool using Create zapper-beam presentation;
-6. `HandheldSawItem` — axe/tree-cutting tool interaction;
-7. `BurstPackageItem` — Create package/logistics behavior; contained spawn eggs can settle through vanilla SpawnEgg semantics when the package opens;
-8. `DispenserBlockMixin` — wrench/placement interaction compatibility.
-
-The provider also owns Handheld Drill excavation/vein-mining behavior, but that is block-break/tool lifecycle rather than a cast/use root.
-
-Spud Sentry firing is automated kinetic equipment behavior using Create potato-projectile infrastructure. It is not a player-selected summon or spell.
+Result: exact publisher/physical equality is proven.
 
 ## Semantic disposition
 
-**`ZERO_SEMANTIC_CREATE_AUTOMATION_TOOLS_CONTENT` / +0 strict.**
+**`ZERO_SEMANTIC_CREATE_AUTOMATION_TOOLS_CONTENT`** — +0 delta semântico estrito.
 
-Detailed disposition: [`SEMANTIC-SURFACE-DISPOSITION.md`](SEMANTIC-SURFACE-DISPOSITION.md).
+| Surface category | Count | Disposition |
+|---|---|---|
+| Kinetic fan processing (Industrial Fan + 4 types) | 5 | `EXCLUDED_KINETIC_FAN_PROCESSING` |
+| Kinetic transmission/control (gearshift, gearbox, controller, crank, multimeter) | 6 | `EXCLUDED_KINETIC_TRANSMISSION` / `EXCLUDED_KINETIC_CONTROL` / `EXCLUDED_KINETIC_DISPLAY` |
+| Kinetic processing (mixer, press) | 2 | `EXCLUDED_KINETIC_PROCESSING` |
+| Power generation (Stirling Engine) | 1 | `EXCLUDED_MACHINE_INFRA` |
+| Automated combat (Spud Sentry) | 1 | `EXCLUDED_AUTOMATED_TECH_COMBAT` |
+| Logistics machines (Smart Hopper, Bore, Fluid Gauge, Fluid Hatch, Roll Table) | 5 | `EXCLUDED_LOGISTICS` / `EXCLUDED_LOGISTICS_FLUID` |
+| Tools (Handheld Saw, Handheld Drill, Gatling Breaker) | 3 | `EXCLUDED_TECH_TOOL` |
+| Food (5 Milkshake variants) | 5 | `EXCLUDED_FOOD_EFFECT` |
+| Storage/ammo/upgrades (Kinetic Battery, Ammo, Upgrades, Creative Motor) | 6 | `EXCLUDED_KINETIC_STORAGE` / `EXCLUDED_KINETIC_AMMO` / `EXCLUDED_TECH_UPGRADE` / `EXCLUDED_CREATIVE_INFRA` |
+| Decoration (Casings) | 2 | `EXCLUDED_DECORATION` |
+| Compat/bridge (DispenserMixin, Sable mixins) | 2 | `EXCLUDED_COMPAT_INTERACTION` / `EXCLUDED_COMPAT_BRIDGE` |
+| Vanilla enchantment tags | 3 tags | `EXCLUDED_EXTERNAL_ENCHANTMENT_INFRA` |
 
-Milkshake potion effects, tool enchantability, kinetic machines, package contents, sentry projectiles and automation state remain food/tool/equipment/logistics/processing mechanics. They do not mint independent Black Arcana magic identities.
+**Provider-owned magical action roster: 0.**
 
 ## Authority boundary
 
-Create remains authority for base kinetics, contraption, package and potato-cannon infrastructure. D&D owns its machines, items, food, processing, sentry behavior and adapters. Black Arcana catalogs this surface but must not reinterpret technological/tool interactions as spells.
+- **Create** = kinetics, fan processing, fluid systems, tool contracts (base).
+- **DnDesires** = extensions of Create contracts: additional kinetic blocks, fan processing types, logistics machines, tools, food.
+- **Sable / other mods** = owners of any magical semantics encountered via compat mixins.
+- **Black Arcana** must not reinterpret Create/DnD kinetics/logistics/food/tool surfaces as magical identities.
 
-## Runtime QA remains separate
+## Fronteira de catálogo
 
-Catalog closure does not assert assembled-pack runtime PASS. Smart Hopper concurrency, fluids, Golden Mixer, Spud Sentry targeting, tools, Sable/contraption state, packets and Create version compatibility remain runtime/integration QA.
+Escopo: **STATIC_TECHNICAL_CATALOG_ONLY** (Level 2 — contrato técnico estático).
 
-## Result
+- **NO_MUTATION** / fail-closed: nenhum hook mutador, adapter, bridge ou runtime implementado.
+- **Clean-room**: apenas documentação própria + evidência mínima permitida.
+- Contratos estáticos certificados não promovem hooks mutadores nem QA físico.
+- Provider spec `051-create-dreams-n-desires.md` → `JÁ FOI`.
 
-**✅ Cataloged — zero provider-owned semantic magic objects.**
+## Arquivos do catálogo (esta pasta)
 
-Strict semantic delta: **+0**.
+| Arquivo | Descrição |
+|---|---|
+| `EXACT-2.3a-BETA-ARTIFACT-AUDIT.md` | Auditoria exata do JAR físico (hashes, estrutura, metadados, registries, bytecode, comandos reproduzíveis) |
+| `SEMANTIC-SURFACE-DISPOSITION.md` | Disposição semântica detalhada, busca limitada, 34 superfícies técnicas, justificativas |
+| `README.md` | Este arquivo — visão geral do provider v2.3a-BETA com identidade física, pin exato, disposição, fronteira |
+| `INDEX.md` | Índice do catálogo marcando ✅ CATALOGADO, escopo fechado, 100% barras, resumo de fechamento, índice de arquivos |

@@ -38,7 +38,7 @@ class Provider39EvidenceQueueTest(unittest.TestCase):
         self.assertEqual(39, len(matrix))
         self.assertEqual(69, len(crosswalk))
         self.assertTrue(set(matrix).issubset(crosswalk))
-        self.assertEqual(914, sum(x['semantic_objects'] for x in matrix.values()))
+        self.assertEqual(915, sum(x['semantic_objects'] for x in matrix.values()))
         self.assertEqual('ars_nouveau-1.21.1-5.13.1.jar', crosswalk['Ars Nouveau'])
 
     def test_missing_69_still_keeps_39_pending(self):
@@ -163,7 +163,7 @@ class Provider39EvidenceQueueTest(unittest.TestCase):
                           'catalog_evidence': 'COUNTED_EXACT'}, matrix['Ars Elemental'])
         self.assertEqual({'version': '1.2.0', 'semantic_objects': 7,
                           'catalog_evidence': 'COUNTED_EXACT'}, matrix['IronSable'])
-        self.assertEqual({'version': '2.4.1', 'semantic_objects': 11,
+        self.assertEqual({'version': '2.5.1', 'semantic_objects': 12,
                           'catalog_evidence': 'COUNTED_EXACT'}, matrix["Fire's Ender Expansion"])
         self.assertEqual({'version': '1.1.7.1', 'semantic_objects': 15,
                           'catalog_evidence': 'COUNTED_EXACT'}, matrix["Ypsilon's Fundamentalism"])
@@ -320,7 +320,7 @@ class Provider39EvidenceQueueTest(unittest.TestCase):
             ('Ars Zero', 'Provider 14', '2.0.2', 18),
             ('Ars Elemental', 'Provider 15', '0.7.10.1', 47),
             ('IronSable', 'Provider 16', '1.2.0', 7),
-            ("Fire's Ender Expansion", 'Provider 17', '2.4.1', 11),
+            ("Fire's Ender Expansion", 'Provider 17', '2.5.1', 12),
             ("Ypsilon's Fundamentalism", 'Provider 18', '1.1.7.1', 15),
             ("Tunes n' Tomes", 'Provider 19', '1.1.0-HOTFIX', 16),
             ("ISS: Magic From The East", 'Provider 20', '1.1.5', 22),

@@ -2,13 +2,13 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 25/164.**
+**Providers com catálogo concluído: 27/164.**
 
-**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 15.2%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
-**Fichas catalogadas (somente fichas detectadas): 2279/4273.**
+**Fichas catalogadas (somente fichas detectadas): 2300/4275.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.3%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.8%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2269/4273.**
+**Fichas com contrato técnico estático certificado: 2290/4275.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.1%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.6%`
 
-**Mods com escopo integral certificado: 24/164.**
+**Mods com escopo integral certificado: 26/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 14.6%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 15.9%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -74,7 +74,7 @@
 | ✅ | Cataclysm | 57/57 (100.0%) | 57 | ✅ | ⚠️ 0/57 verificados | ⚠️ 0/57 testados | [Ver fichas](✅-cataclysm/INDEX.md) |
 | ✅ | Cataclysm Spellbooks | 59/59 (100.0%) | 59 | ✅ | ⚠️ 0/59 verificados | ⚠️ 0/59 testados | [Ver fichas](✅-cataclysm-spellbooks/INDEX.md) |
 | ⚠️ | Cold Sweat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-cold-sweat/INDEX.md) |
-| ⚠️ | Companions | 0/9 (0.0%) | 0 | ⚠️ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-companions/INDEX.md) |
+| ✅ | Companions | 9/9 (100.0%) | 9 | ✅ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-companions/INDEX.md) |
 | ⚠️ | Corail Tombstone | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-corail-tombstone/INDEX.md) |
 | ⚠️ | Create Chromatic Return | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-create-chromatic-return/INDEX.md) |
 | ⚠️ | Create Cold Sweat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-create-cold-sweat/INDEX.md) |
@@ -113,7 +113,7 @@
 | ⚠️ | Familiarslib | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-familiarslib/INDEX.md) |
 | ⚠️ | Fantasy Armor | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-fantasy-armor/INDEX.md) |
 | ⚠️ | Farmers Spell | 0/6 (0.0%) | 0 | ⚠️ | ⚠️ 0/6 verificados | ⚠️ 0/6 testados | [Ver fichas](✅-farmers-spell/INDEX.md) |
-| ⚠️ | Fires Ender Expansion | 0/10 (0.0%) | 0 | ⚠️ | ⚠️ 0/10 verificados | ⚠️ 0/10 testados | [Ver fichas](✅-fires-ender-expansion/INDEX.md) |
+| ✅ | Fires Ender Expansion | 12/12 (100.0%) | 12 | ✅ | ⚠️ 0/12 verificados | ⚠️ 0/12 testados | [Ver fichas](✅-fires-ender-expansion/INDEX.md) |
 | ⚠️ | Gaze | 0/27 (0.0%) | 0 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-gaze/INDEX.md) |
 | ⚠️ | Goety | 0/361 (0.0%) | 0 | ⚠️ | ⚠️ 0/361 verificados | ⚠️ 0/361 testados | [Ver fichas](✅-goety/INDEX.md) |
 | ⚠️ | Goety Cataclysm | 0/52 (0.0%) | 0 | ⚠️ | ⚠️ 0/52 verificados | ⚠️ 0/52 testados | [Ver fichas](✅-goety-cataclysm/INDEX.md) |

@@ -20,9 +20,9 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Corrupt Gaze Greater Aqueous Rite | [ficha/corrupt-gaze-greater-aqueous-rite.md](corrupt-gaze-greater-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Corrupt Gaze Lesser Aqueous Rite | [ficha/corrupt-gaze-lesser-aqueous-rite.md](corrupt-gaze-lesser-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Aqueous Corrupt Rite | [ficha/gaze-greater-aqueous-corrupt-rite.md](gaze-greater-aqueous-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Greater Aqueous Rite | [ficha/gaze-greater-aqueous-rite.md](gaze-greater-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Aqueous Corrupt Rite | [ficha/gaze-lesser-aqueous-corrupt-rite.md](gaze-lesser-aqueous-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Lesser Aqueous Rite | [ficha/gaze-lesser-aqueous-rite.md](gaze-lesser-aqueous-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

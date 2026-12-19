@@ -20,9 +20,9 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Corrupt Gaze Greater Aerial Rite | [ficha/corrupt-gaze-greater-aerial-rite.md](corrupt-gaze-greater-aerial-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Corrupt Gaze Lesser Aerial Rite | [ficha/corrupt-gaze-lesser-aerial-rite.md](corrupt-gaze-lesser-aerial-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Greater Aerial Corrupt Rite | [ficha/gaze-greater-aerial-corrupt-rite.md](gaze-greater-aerial-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Greater Aerial Rite | [ficha/gaze-greater-aerial-rite.md](gaze-greater-aerial-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gaze Lesser Aerial Corrupt Rite | [ficha/gaze-lesser-aerial-corrupt-rite.md](gaze-lesser-aerial-corrupt-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gaze Lesser Aerial Rite | [ficha/gaze-lesser-aerial-rite.md](gaze-lesser-aerial-rite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
