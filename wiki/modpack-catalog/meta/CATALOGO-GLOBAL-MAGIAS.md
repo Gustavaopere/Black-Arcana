@@ -91,9 +91,9 @@ O mínimo canônico é **≥1.856 global / ≥1.854 escopo**: Requiem 0.1.7 não
 
 O [JAR auditado](../providers/✅-ars-n-spells/EXACT-BINARY-RITUALS-3.3.4.md) ([run #38336011675](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38336011675)) confirma SHA-1 físico/publisher, cinco rituais `ars_n_spells:*` estáticos, um incondicional e quatro sob gate Iron's, além de oito proxies de transporte `ars_cross_1..8` que não criam capacidades independentes. **11/39 exatos / 28/39 pendentes**, +0 semânticas, mínimos **1851/1849**; runtime/payment/Survival ⚠️.
 
-## Farmer's Spell 'n Spellbooks 1.0.5.1 — décima prova binária, 2026-10-12
+## Farmer's Spell 'n Spellbooks 1.0.7.1 — décima prova binária, 2026-12-19
 
-A [prova física 6/6](../providers/✅-farmers-spell/EXACT-BINARY-SPELLS-1.0.5.1.md) ([run #38334052069](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38334052069)) verificou JAR publisher SHA-1 = modlist física, `ModSpells` com seis inscrições `DeferredRegister` estáticas sem branches, bootstrap em `FarmersSpell` e as seis classes. `BerserkCleaverSpell` não é a sétima magia do JAR. **10/39 exatos / 29/39 pendentes**, +0 novas, mínimos **1851/1849**; config, magias no runtime, Alchemist Pot/cooking e Survival ⚠️.
+A [prova física 8/8](../providers/✅-farmers-spell/EXACT-BINARY-SPELLS-1.0.7.1.md) ([run #38334052069](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38334052069) — auditoria 1.0.5.1 histórica) verificou JAR físico `farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar`, **5 660 012 bytes**, SHA-1 `CE0AB69210E38DA89AABC6F1A0993C6526B30517`, `ModSpells` com oito inscrições `DeferredRegister` estáticas sem branches, bootstrap em `FarmersSpell` e as oito classes. `BerserkCleaverSpell` não é a nona magia do JAR. **8/8 spells COUNTED_EXACT** (1.0.5.1: seis + 1.0.7.1: +2 white_case_bloom/pan); config, magias no runtime, Alchemist Pot/cooking e Survival `NOT_TESTED`.
 
 ## GTBC's Geomancy Plus 1.1.0 — nona prova binária, 2026-10-12
 
