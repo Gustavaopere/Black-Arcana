@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** identidade física 2.2.8 confirmada (SHA-1 93362596730b940911e2d69f9c4d31d0b9d2712e, 290950 bytes); catálogo anterior é source-pinned 2.2.2 e NÃO revalidado para 2.2.8; perfil MAGIC BRIDGE / AFFIX+GEM preservado estruturalmente (60 classes, 7 codecs, 48 affixes spell/imbued, 27 gems); ZERO_SPELL +0 STRICT; NÃO certificado COMPLETE_PERK_READY.
 
 **Fichas catalogadas (somente fichas detectadas): 0/0.**
 
