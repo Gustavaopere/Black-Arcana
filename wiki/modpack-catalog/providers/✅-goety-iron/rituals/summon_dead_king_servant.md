@@ -1,36 +1,62 @@
-# Goety Iron 3.1 — ritual `summon_dead_king_servant`
+# Goety Iron 3.1 - `summon_dead_king_servant`
 
-Estado: **✅ CATALOGADO / `COUNTED_EXACT`** · ⚠️ execução real de Survival, config e API de ritual **pendentes**.
+Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / ⚠️ NÃO CERTIFICADO COMPLETE_PERK_READY**. Contrato de ritual comprovado no JAR hash-matched; efeitos runtime, settlement e QA permanecem **NÃO VERIFICADO**.
 
-## Identidade física e semântica
+## 1. Identidade e proveniência
 
-- **Ordinal não-Focus:** 12/12; ordinal no JAR ordenado por path: 13/14.
-- **Resource path literal:** `data/goetyiron/recipe/summon_dead_king_servant.json`.
-- **Recipe type do pacote:** `goety:ritual`.
-- **Campo `ritual_type`:** `goety:convert_complete_tamed`.
-- **Resultado semântico do ritual:** `goetyiron:deadking_servant`.
-- **Campo `result_ids` literal:** `goety:jei_dummy/none`.
-- **Condições no topo:** `[]` (sem condition declarada capturada no topo, não significa ausência de custo/requisito runtime).
-- **JAR físico e publisher hash-matched:** `GoetyIron-1.21.1-NeoForge-3.1.jar` / SHA-1 `c8529867e798661ed01fb2948abda23735888fc6`.
-- **Classe de evidência:** `COUNTED_EXACT`; matriz [14/14 paths](../RITUAL-INVENTORY-EXACT-3.1.md), reauditoria textual [#38186445480](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38186445480).
-- **Delta desta ficha:** **+0 novas identidades semânticas** — receita e outcome já contabilizados entre os 12 não-Focus.
+- **Mod/provider:** Goety Iron (`goetyiron`).
+- **Objeto:** ritual não-Focus `summon_dead_king_servant` (`data/goetyiron/recipe/summon_dead_king_servant.json`).
+- **Tipo:** ritual Goety `goety:ritual` (`ritual_type=goety:convert_complete_tamed`) — outcome `goety:jei_dummy/none`.
+- **Proveniência:** Artefato: `GoetyIron-1.21.1-NeoForge-3.1.jar` (SHA-1 `c8529867e798661ed01fb2948abda23735888fc6`, CurseForge project/file 1367643/8662179, modid `goetyiron` v3.1, NeoForge 1.21.1, licença publicada divergente MIT vs All Rights Reserved; postura clean-room mais restritiva).
+- **Fonte de verdade (estática):** `data/goetyiron/recipe/summon_dead_king_servant.json` + `RITUAL-CARDS-3.1.md` / `RITUAL-INVENTORY-EXACT-3.1.md`.
 
-## Natureza da operação
+## 2. Ativação, condições e causalidade
 
-O campo `ritual_type` é `goety:convert_complete_tamed`. O identificador `goetyiron:deadking_servant` é o destino semântico de conversão/summon documentado no payload da recipe. O `result_ids` `goety:jei_dummy/none` é um **marcador placeholder**, não item de recompensa, spell nem registry de cast independente.
+- **Ativação:** ritual Goety executado com `activation_item=irons_spellbooks:blood_staff`.
+- **Craft type:** `necroturgy`. **Research:** `forbidden`.
+- **entity_to_convert:** `{'tag': 'goety:necromancer', 'display_name': 'entity.irons_spellbooks.necromancer'}`; **entity_to_convert_tag:** `N/A`.
+- **Condições:** ingredientes/activation item presentes; requisitos de estrutura/altar do Goety: **NÃO VERIFICADO**.
+- **Causalidade runtime (o que acontece ao converter/summon):** **NÃO VERIFICADO** além do outcome declarado.
 
-Esta ficha documenta **um ritual empacotado pelo addon**, não uma magia de casting nova do Black Arcana. O path não é promovido a registry ID de spell independente.
+## 3. Efeitos primários e secundários
 
-## Ownership e execução condicionada
+- **Primário (declarado):** outcome de ritual `goety:jei_dummy/none` (craft/convert conforme `ritual_type=goety:convert_complete_tamed`).
+- **Secundários/runtime:** **NÃO VERIFICADO**.
 
-Goety controla infraestrutura de rituais, Soul Energy e servant lifecycle; Iron's fornece entidades/spell substrate quando usado; Goety Iron controla a adaptação e este pacote de receitas. O Black Arcana não duplica somas de custos, owner de servant, execução do ritual ou efeitos de outcome. Na ausência de API/evento provider-native comprovado para a versão física, qualquer bridge permanece **⛔ fail-closed**.
+## 4. Parâmetros e fórmulas
 
-**NÃO VERIFICADOS individualmente** nesta catalogação: entradas e catalisadores da recipe, quantidades, custos, tempos, gating, criatura de origem/estado anterior, condições externas/configs, chunk/dimensão, multiplicidade, XP/Mastery, câmbio de owner e comportamento em servidor dedicado real/Survival.
+| Parâmetro | Valor | Fonte |
+|---|---:|---|
+| ritual_type | `goety:convert_complete_tamed` | `summon_dead_king_servant.json` |
+| craftType | `necroturgy` | `summon_dead_king_servant.json` |
+| activation_item | `irons_spellbooks:blood_staff` | `summon_dead_king_servant.json` |
+| soulCost | `100` | `summon_dead_king_servant.json` |
+| duration | `45` | `summon_dead_king_servant.json` |
+| research | `forbidden` | `summon_dead_king_servant.json` |
+| ingredients | `irons_spellbooks:arcane_essence, irons_spellbooks:arcane_essence, irons_spellbooks:legendary_ink, irons_spellbooks:legendary_ink, irons_spellbooks:blood_rune, irons_spellbooks:blood_rune, irons_spellbooks:necronomicon_spell_book` | `summon_dead_king_servant.json` |
+| entity_to_convert | `{'tag': 'goety:necromancer', 'display_name': 'entity.irons_spellbooks.necromancer'}` | `summon_dead_king_servant.json` |
+| entity_to_convert_tag | `N/A` | `summon_dead_king_servant.json` |
+| result | `goety:jei_dummy/none` | `summon_dead_king_servant.json` |
 
-## Referências
+## 5. Grafos técnicos e consumidores
 
-- [Matriz nominal do JAR exato](../RITUAL-INVENTORY-EXACT-3.1.md).
-- [Inventário semântico original](../EXACT-3.1-ARTIFACT-AUDIT.md).
-- [Contrato do provider](../README.md).
+- **IDs:** recipe `goetyiron:summon_dead_king_servant`; outcome `goety:jei_dummy/none`.
+- **Consumidores:** framework de rituais Goety; outcome referencia entidade/item conforme result.
+- **Hooks Black Arcana:** nenhum.
 
-Clean-room factual: nenhum corpo de receita, classe, assets ou código de terceiros incluído.
+## 6. Autoria, estado e persistência
+
+- **Autoria:** Goety Iron (k1saki), clean-room restritivo por divergência de licença.
+- **Estado:** estático delimitado; não certificado.
+- **Persistência:** **NÃO VERIFICADO**.
+
+## 7. Interoperabilidade e design de perks
+
+- **Superfície segura:** identidade/contrato de ritual estático. Sem mutação.
+- **Riscos:** conversão/summon runtime não verificado; não assumir comportamento.
+
+## 8. Validação e pendências
+
+- **Validado:** JSON extraído do JAR hash-matched (`c8529867e798661ed01fb2948abda23735888fc6`).
+- **Não verificado:** comportamento runtime, settlement, compat, QA Survival.
+- **Próximo passo seguro:** bytecode da classe ritual/spell relacionada se necessário para certificação.
