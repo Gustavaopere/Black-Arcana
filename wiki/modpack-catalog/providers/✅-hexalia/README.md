@@ -1,3 +1,31 @@
+# Hexalia - physical installed 1.3.8.3 (drift note)
+
+Status: ⚠️ PHYSICAL_ID_CONFIRMED (1.3.8.3) / PRIOR CATALOG WAS 1.3.7 / STRUCTURAL RECIPE COUNTS MATCH BY JAR TYPE (NOT FULL SEMANTIC RE-AUDIT) / FAIL-CLOSED
+
+## Installed physical authority (local modpack, this pass)
+
+- Current JAR (installed): hexalia-1.3.8.3-1.21.1-neoforge.jar
+- Mod id (mods.toml): hexalia
+- Runtime version (mods.toml): 1.3.8.3
+- Minecraft / loader: 1.21.1 / NeoForge ([21.1,))
+- Physical SHA-1: da37170ce0b5e5e2c1e1c3b19b2d86a18eae4067
+- Physical size: 3250067 bytes
+- License (mods.toml): MIT
+- Deps: architectury, geckolib required; curios/accessories/patchouli/emi/rei optional.
+
+Hash/size computed locally (read-only). mods.toml extracted read-only.
+
+## Drift from prior catalog (1.3.7)
+
+Prior repo catalog documented 1.3.7 (SHA-1 ca90edf1664cf6d44fe7e5318c71069050499c7e, source pin 98c22aa). Installed is **1.3.8.3** (different SHA-1/size/version). The 1.3.7 source-pin claims do **not** transfer automatically.
+
+## Structural observation (read-only JAR, not semantic certification)
+
+From installed 1.3.8.3 JAR data/hexalia/recipe/*.json (155 files): types observed = hexalia:natures_ritual 29, hexalia:small_cauldron 9, hexalia:celestial_infusion type name not used as separate type but 6 ritual recipes carry 
+itual_kind: "celestial" (celestial_crystal/galeberries/moonweave_*), matching the 23+6 structure; also mutation 21, mortar_and_pestle 13, crafting shaped/shapeless. This matches counts but is **not** a full semantic re-audit of outputs/inputs/gates; per-object behavior/runtime remains **NÃO VERIFICADO** for 1.3.8.3.
+
+## Prior 1.3.7 catalog (kept below as historical, not re-certified for 1.3.8.3)
+
 # Hexalia — current physical/source 1.3.7
 
 ## Status
