@@ -2,11 +2,12 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ estrutura estática das 38 fichas de spell documentada (COUNTED_SOURCE_PINNED + identidade binária estática SHA-matched 1.4.0.14); **homologação integral para perks: NÃO** (0/38 contratos COMPLETE_PERK_READY).
 
-**Fichas catalogadas (somente fichas detectadas): 0/38.**
+**Fichas catalogadas (somente fichas detectadas): 38/38.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** ████████████████████ 100.0% (recorte: 38 spells ativos do registry 1.4.0.14; 3 roots de localização não registrados excluídos conforme inventário).
+
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
