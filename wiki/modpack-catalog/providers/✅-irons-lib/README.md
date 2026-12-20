@@ -1,3 +1,38 @@
+# Iron's Lib — 1.21.1-2.4.0 (physical installed, drift note)
+
+Status: `PHYSICAL_ID_CONFIRMED (2.4.0) / PRIOR CATALOG WAS 2.1.0 / ZERO_SEMANTIC_LIBRARY_INFRA PROFILE STRUCTURALLY PRESERVED / +0 STRICT / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass)
+
+- Current JAR (installed): `irons_lib-1.21.1-2.4.0.jar`;
+- mod id (neoforge.mods.toml): `irons_lib`;
+- runtime version (neoforge.mods.toml): `1.21.1-2.4.0`;
+- Minecraft / loader: 1.21.1 / NeoForge;
+- physical SHA-1: `de1eda4fd210ac622ef8df8e3245366ca0da5491`;
+- physical size: 490515 bytes;
+- license (neoforge.mods.toml): All Rights Reserved;
+- deps (neoforge.mods.toml): neoforge `[21.1.221,)`, minecraft `[1.21.1]`;
+- mixins config: `irons_lib.mixins.json`.
+
+Hash/size computed locally (read-only); neoforge.mods.toml extracted read-only.
+
+## Structural observation for 2.4.0 (fail-closed, this pass; NOT the 2.1.0 closure)
+
+- bounded archive inventory: **334 entries / 140 class files / 10 data files / 94 assets**;
+- data buckets: `irons_lib` player-statue + transmog-table (blocks/decorations/recipe), `irons_patreon_lib` player-statue + transmog-table blocks, `minecraft` axe/pickaxe mineable tags;
+- semantic-like spell/ritual/rite/glyph/ability paths and classes: **0**;
+- class set is library-infrastructure only: attribute event/remapping surface (`AttributeEventsHandler`, `AttributeInstance`, `AttributeRemapRegistry/Entry/ReloadListener`, `SyncAttributeRemapsPacket`), trans-mog/statue framework (`TransmogManager`, `PlayerStatueBlock/Entity`, `StatuePoseScreen`, `RandomizePlayerStatueProcessor`, ...), kinetic weapon (`KineticWeaponHandler`, `KineticAnimations`, `SpearAnimations`), soul-fire client mixins/helpers, Curios proxy, Patreon data, legacy registries and NeoForge mixins;
+- javap-verified: `IronsLibRegistries.register(IEventBus)` entry with sub-registry group (`AttributeRegistry`, `BlockRegistry`, `ComponentRegistry`, `ItemRegistry`, `MenuRegistry`, `SoundRegistry`, `StructureProcessorRegistry`, `Legacy`); `AttributeEventsHandler` exposes seven attribute event surfaces (damage, crit multiplier, break speed, block XP, mob XP, healing received, item attribute modifiers) consistent with the prior "7 common RPG attributes + attribute remapper" reading;
+- no provider-owned spell/glyph/ritual registrar or independent semantic-magic registration surface found in the class list.
+
+The 2.4.0 profile remains structurally consistent with the prior `ZERO_SEMANTIC_LIBRARY_INFRA / +0 STRICT` reading, but the 2.1.0 closure is **NOT re-certified** for 2.4.0 (fail-closed).
+
+## Drift from prior catalog (2.1.0)
+
+The prior repo catalog is **1.21.1-2.1.0** — physical SHA-1 `70fba64d12b6ff9553580e52101d989c89297797`, publisher-bounded closed-source library (CurseForge project `1492763`, no public source pin). Installed is **1.21.1-2.4.0** (different mod_version / SHA-1 / size). The 2.1.0 publisher-bounded closure is therefore **NOT re-verified** for 2.4.0.
+
+## Prior 2.1.0 catalog (kept below as historical, not re-certified for 2.4.0)
+
 # Iron's Lib — 1.21.1-2.1.0
 
 Status: `✅ CATALOGED / CURRENT PHYSICAL 2.1.0 / PUBLISHER+DOCUMENTATION-BOUNDED CLOSED-SOURCE LIBRARY / 7 COMMON RPG ATTRIBUTES + ATTRIBUTE REMAPPER + TRANSMOG/STATUE INFRA / 0 INDEPENDENT SPELLS+GLYPHS+RITUALS / ZERO_SEMANTIC_LIBRARY_INFRA / +0 STRICT / INTERNALS+RUNTIME QA FAIL-CLOSED`
