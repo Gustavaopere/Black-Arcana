@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ⚠️ **DRIFT VERSÃO (2026-12-19):** instância atual = `1.21.1-3.16.4` (SHA-1 `6a3758ab1861176cebe5fb0b3b536a0b3f678213`, 13.900.016 B) vs catálogo fixado em `3.16.3` (source-pinned `e4056af9…`); checagem estrutural de roster: 113 classes de spell 3.16.4 ↔ 113 fichas CAUSAL 3.16.3 (1:1, sem spell adicionado/removido a nível de classe); identidade física corrente **NÃO revalidada / NÃO re-certificada / FAIL-CLOSED**. Ver nota de drift no topo do `README.md`.
 
 **Fichas catalogadas (somente fichas detectadas): 0/111.**
 
