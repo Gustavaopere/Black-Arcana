@@ -42,7 +42,7 @@ Because the provider refreshes this while grounded, the movement penalty behaves
 When both conditions are true:
 
 - `livingEntity.onGround()`;
-- `livingEntity.isSuppressingBounce()`;
+- `livingEntity.isSuppressingBounce()`.
 
 the provider:
 
@@ -53,7 +53,7 @@ the provider:
 - spawns 8 slime-item particles;
 - returns from the tick path.
 
-The exact use of `isSuppressingBounce()` is preserved verbatim as a source fact. Its player-facing interpretation is counterintuitive relative to the phrase “bounce when landing”; this catalog does not reinterpret it. Runtime QA should confirm actual landing/crouch behavior in the installed pack.
+The exact use of `isSuppressingBounce()` is preserved verbatim as a source fact. Its player-facing interpretation is counterintuitive relative to the phrase "bounce when landing"; this catalog does not reinterpret it. Runtime QA should confirm actual landing/crouch behavior in the installed pack.
 
 ### Fall-distance handling
 
@@ -75,6 +75,4 @@ The first and third claims have direct paths above. The bounce behavior also has
 
 ## Deduplication / authority
 
-Hexalia already owns a witch-brew traversal package combining fall protection, bounce and grounded slowdown. Black Arcana should not create a generic duplicate brew/spell.
-
-Black Arcana also must not treat every grounded/bounce tick as a cast or progress event. Hexalia owns movement mutation and vanilla-effect application for this consumable.
+Hexalia already owns a witch-brew traversal package combining fall protection, bounce and grounded slowdown. Black Arcana should not create a generic duplicate brew/spell or treat every grounded/bounce tick as a cast or progress event. Hexalia owns movement mutation and vanilla-effect application for this consumable.
