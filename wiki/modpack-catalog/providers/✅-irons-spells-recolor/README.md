@@ -1,3 +1,25 @@
+# Iron's Spells 'n Spellbooks: Recolor — drift note (installed 1.4.0+1.21.1 vs catalog 1.3.3+1.21.1)
+
+Status: `VERSION DRIFT (installed 1.4.0+1.21.1 vs catalog 1.3.3+1.21.1) / MIXIN SURFACE STRUCTURALLY UNCHANGED (3 configs) / +0 STRICT SEMANTIC DELTA MAINTAINED AS DOCUMENTARY / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass — 2026-12-19)
+
+- Installed JAR: `recolor_tablet-1.4.0+1.21.1.jar` (read-only authority for the current instance);
+- physical SHA-1: `6b4f66c0706083ba7650cddb29a70042f11ad2e7`;
+- physical size: `1.128.563` bytes;
+- `jar tf` structural inventory: `1.156` entries, `565` top-level classes, `META-INF/neoforge.mods.toml` (NeoForge);
+- the 1.4.0 JAR still declares the **same three mixin configurations** as the cataloged 1.3.3 line — `mixins.recolor_tablet.json`, `mixins.recolor_tablet.geomancy.json`, `mixins.recolor_tablet.hazennstuff.json` — i.e. the same core + GTBC Geomancy Plus + Hazen N Stuff compatibility surfaces;
+- structural evidence kept at `scratch/recolor_tablet_140.txt` (session scratch, not versioned).
+
+## Drift from prior catalog (1.3.3+1.21.1)
+
+- Prior catalog pin: installed `1.3.3+1.21.1`, physical SHA-1 `f3806de891b04d554d05c279808b057fdf7bdab5` (see "Current physical identity" below); historical 1.3.2 body preserved there.
+- Installed identity is now `1.4.0+1.21.1` — version/hash drift, so the 1.3.3 catalog closure is **not** re-certified against the installed artifact (fail-closed protocol, same as providers 102/104/105/106).
+- Structural observation only (no decompilation): the 1.4.0 mixin surface is **unchanged in shape** (same three configs), consistent with the provider remaining a presentation/sync layer with **+0 independent spell identities**; internal behavioral differences inside classes, if any, are **not** assessed in this drift pass.
+- The existing ✅ ZERO_SEMANTIC closure remains valid **only for the 1.3.3 artifact**; the current physical 1.4.0 identity is **NOT re-verified / NÃO revalidado**.
+
+## Prior 1.3.3 catalog (kept below as historical; current physical identity not re-verified)
+
 # Iron's Spells 'n Spellbooks: Recolor — 1.3.3+1.21.1
 
 Status: `✅ CATALOGED / CURRENT PHYSICAL 1.3.3+1.21.1 / ZERO_SEMANTIC_PRESENTATION_SYNC / +0 STRICT / EXACT INTERNAL+RUNTIME QA SEPARATE`
