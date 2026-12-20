@@ -1,3 +1,31 @@
+# Iron's Spellbooks KubeJS — 4.0.3 (physical ABSENT in current instance, drift/absence note)
+
+Status: `PHYSICAL_JAR_ABSENT (4.0.3 not installed) / SOURCE-PIN CLOSURE PRESERVED AS DOCUMENTARY / KUBEJS SCRIPT SURFACE: 0 PACK-AUTHORED SPELL/SCHOOL/ATTRIBUTE DEFINITIONS (BOILERPLATE ONLY) / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass)
+
+- Provider JAR `irons_spells_js-4.0.3.jar`: **ABSENT** from the current `mods/` directory;
+- KubeJS core mod (`kubejs-neoforge-*.jar`): **ABSENT** from the current `mods/` directory;
+- the only trace is a historical crash-assistant metadata cache entry `local/crash_assistant/mod_data_cache_v5/irons_spells_js-4.0.3.jar.m.` (a cache record, not an installed artifact; not used as physical authority);
+- KubeJS script surface inspected read-only:
+  - `kubejs/startup_scripts/main.js`, `client_scripts/main.js`, `server_scripts/main.js` — boilerplate example scripts only (`console.info('Hello, World! ...')`);
+  - `local/kubejs/local_startup_scripts`, `local_server_scripts` — empty;
+  - `local/kubejs/dev.json` — KubeJS dev settings only;
+  - `local/kubejs/exported_packs`, `local/kubejs/export` — empty;
+- **0 pack-authored spell / school / attribute / magic-item definitions** found in the KubeJS script surface (consistent with the prior owner attestation of 0 pack-authored spell/school definitions).
+
+Hash/size not computed for `irons_spells_js` because the artifact is not present in the current instance.
+
+## Drift/absence from prior catalog (4.0.3)
+
+The prior repo catalog is **4.0.3** — `EXACT OFFICIAL SOURCE VERSION PIN` (`sentwayfarer/irons_spells_js` @ `f3c05a10...` on branch `2101`), `modId irons_spells_js`, physical SHA-1 `0481395c5847e2920d1425e77833bef87df63139`, and asserted `CURRENT PHYSICAL 4.0.3`. In the current instance the provider JAR is **absent** (and KubeJS core is absent). Therefore:
+
+- the **source-pin framework-surface closure** (scriptable Iron's spell+school framework, `IronsSpellsJSPlugin` KubeJS builder types, 5 declared `ISSEvents` handlers, no fixed built-in spell roster) remains valid **as documentary/source evidence**;
+- the **current physical identity (4.0.3 installed)** can **NOT** be re-verified in this instance (artifact absent) → **not re-certified** (fail-closed);
+- the KubeJS script surface observation above **confirms 0 pack-authored spell/school/attribute definitions**, corroborating the prior owner attestation.
+
+## Prior 4.0.3 catalog (kept below as historical; source-pin evidence valid, physical identity not re-verified for the current instance)
+
 # Iron's Spellbooks KubeJS — 4.0.3
 
 Status: `✅ CATALOGED / CURRENT PHYSICAL 4.0.3 / EXACT OFFICIAL SOURCE VERSION PIN / SCRIPTABLE IRON'S SPELL+SCHOOL FRAMEWORK / 0 FIXED BUILT-IN SPELL IDENTITIES / OWNER-ATTESTED 0 PACK-AUTHORED SPELL/SCHOOL DEFINITIONS / DEPLOYED-INSTANCE PARITY QA PENDING`
