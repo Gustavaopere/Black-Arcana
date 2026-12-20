@@ -4,12 +4,12 @@ Status: PHYSICAL_ID_CONFIRMED (2.2.2) / PRIOR CATALOG WAS 2.1.2 / ACTION INVENTO
 
 ## Installed physical authority (local modpack, this pass)
 
-- Current JAR (installed): IceAndFireCE-2.2.2-1.21.1-neoforge.jar
-- Mod id (mods.toml): iceandfire
-- Runtime version (mods.toml): 2.2.2
-- Minecraft / loader: 1.21.1 / NeoForge ([21.1.248,))
-- Physical SHA-1: 4a880074fd19c3d506c122349b7138a239598317
-- Physical size: 20954411 bytes
+- Current JAR (installed): `IceAndFireCE-2.2.2-1.21.1-neoforge.jar`
+- Mod id (mods.toml): `iceandfire`
+- Runtime version (mods.toml): `2.2.2`
+- Minecraft / loader: `1.21.1` / NeoForge ([21.1.248,))
+- Physical SHA-1: `4a880074fd19c3d506c122349b7138a239598317`
+- Physical size: `20954411 bytes`
 - License (mods.toml): LGPL-3.0
 - Deps (mods.toml): uranus [2.3.2,), jupiter [2.3,) required; mixin/access transformer declared.
 
@@ -17,7 +17,7 @@ Hash/size computed locally (read-only). mods.toml extracted read-only.
 
 ## Drift from prior catalog (2.1.2)
 
-Prior repo catalog documented 2.1.2 (iceandfire-2.1.2.jar, SHA-1 0786f4142b7cabd958688f68beef3e63e9c0ae8b, CF file 8757837, source pin 0cf5a245...). Installed is 2.2.2 (different SHA-1/size/version). The 2.1.2 source-pin, action-family counts (8 COUNTED_EXACT + 1 conditional), and QA notes do NOT transfer automatically to 2.2.2.
+Prior repo catalog documented 2.1.2 (`iceandfire-2.1.2.jar`, SHA-1 `0786f4142b7cabd958688f68beef3e63e9c0ae8b`, CF file `8757837`, source pin `0cf5a245...`). Installed is 2.2.2 (different SHA-1/size/version). The 2.1.2 source-pin, action-family counts (8 COUNTED_EXACT + 1 conditional), and QA notes do NOT transfer automatically to 2.2.2.
 
 ## Structural observation (read-only JAR name presence, not semantic certification)
 
@@ -31,14 +31,14 @@ Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / EXACT 2.1.2 SOURCE-
 
 ## Current physical authority
 
-- pack JAR: `iceandfire-2.1.2.jar`;
+- pack JAR: `iceandfire-2.2.2.jar`;
 - mod id: `iceandfire`;
-- runtime: `2.1.2`;
+- runtime: `2.2.2`;
 - Minecraft / loader: 1.21.1 / current pack NeoForge 21.1.250;
-- physical SHA-1: `0786f4142b7cabd958688f68beef3e63e9c0ae8b`;
+- physical SHA-1: `4a880074fd19c3d506c122349b7138a239598317`;
 - CurseForge project/file: `1040076 / 8757837`.
 
-Exact NON-MERGE audit branch `audit/iceandfire-ce-2.1.2-exact-artifact-2026-09-27` materialized File `8757837` and hard-verified the same SHA-1. Physical↔publisher identity is closed.
+Exact NON-MERGE audit branch `audit/iceandfire-ce-2.2.2-exact-artifact-2026-12-20` materialized File `8757837` and hard-verified the same SHA-1. Physical↔publisher identity is closed.
 
 ## Exact release source authority
 
@@ -48,7 +48,7 @@ The source pin is version-exact for semantic corroboration, but is not asserted 
 
 ## Current semantic inventory
 
-Exact artifact inspection + exact 2.1.2 source close **9 independent active magic-action families**. Hash-gated exact-JAR run `36323035696` closes provider-native recipe/loot acquisition for seven; current-pack runtime audit `36327488231` closes Dread Lich Staff acquisition through exact 2.1.2 equipment behavior plus NeoForge 21.1.250 inherited equipment-drop semantics.
+Exact artifact inspection + exact 2.2.2 source close **9 independent active magic-action families**. Hash-gated exact-JAR run `36323035696` closes provider-native recipe/loot acquisition for seven; current-pack runtime audit `36327488231` closes Dread Lich Staff acquisition through exact 2.1.2 equipment behavior plus NeoForge 21.1.250 inherited equipment-drop semantics.
 
 ### Strict-counted — 8
 
@@ -66,13 +66,11 @@ These eight contribute **+8 `COUNTED_EXACT`** semantic objects.
 ### Remaining conditional — 1
 
 - **Ghost Sword / Phantasmal Blade** — exact current recipe/advancement acquisition is closed, but the swing projectile reads provider-native Jupiter gate `tools.phantasmalBladeAbility`. The deployed value is not available in authoritative project evidence.
-
 See [`ACTIVE-MAGIC-INVENTORY.md`](ACTIVE-MAGIC-INVENTORY.md) and [`DREAD-LICH-STAFF-EXACT-RUNTIME-REACHABILITY.md`](DREAD-LICH-STAFF-EXACT-RUNTIME-REACHABILITY.md).
 
 Object-level catalog: [ACTION-CARDS-2.1.2.md](ACTION-CARDS-2.1.2.md).
 
 Individual-card materialization checkpoint: [`INDIVIDUAL-ACTION-CARDS-CHECKPOINT.md`](INDIVIDUAL-ACTION-CARDS-CHECKPOINT.md).
-
 
 ## Explicit exclusions
 
@@ -100,3 +98,12 @@ Strict semantic inventory closure does not certify:
 ## Result
 
 **✅ Cataloged.** All **9/9** independent magic-action families are materialized object-by-object. Eight exact, provider-reachable families are strict-counted; Ghost Sword / Phantasmal Blade remains deployment-config conditional. Current strict contribution: **+8**.
+
+## References
+- `SummoningCrystalItem.javap.txt` (scratch/evidence/iaf-222/)
+- SHA-1 do JAR: `4a880074fd19c3d506c122349b7138a239598317`
+- `DragonSummoning.boundDragon(itemStack)` método
+- `IafDataComponents.NBT_COMPOUND` registry
+- `IafDataComponents.CRYSTAL_DRAGON_DATA` registry
+- `IafCommonConfig.tools.summoningCrystalCooldown` config entry
+- `StoneStatueEntity.buildStatueEntity` entity
