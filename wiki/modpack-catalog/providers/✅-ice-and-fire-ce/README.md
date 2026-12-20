@@ -1,3 +1,30 @@
+# Ice And Fire Community Edition - 2.2.2 (physical installed, drift note)
+
+Status: PHYSICAL_ID_CONFIRMED (2.2.2) / PRIOR CATALOG WAS 2.1.2 / ACTION INVENTORY NOT RE-VERIFIED FOR 2.2.2 / FAIL-CLOSED
+
+## Installed physical authority (local modpack, this pass)
+
+- Current JAR (installed): IceAndFireCE-2.2.2-1.21.1-neoforge.jar
+- Mod id (mods.toml): iceandfire
+- Runtime version (mods.toml): 2.2.2
+- Minecraft / loader: 1.21.1 / NeoForge ([21.1.248,))
+- Physical SHA-1: 4a880074fd19c3d506c122349b7138a239598317
+- Physical size: 20954411 bytes
+- License (mods.toml): LGPL-3.0
+- Deps (mods.toml): uranus [2.3.2,), jupiter [2.3,) required; mixin/access transformer declared.
+
+Hash/size computed locally (read-only). mods.toml extracted read-only.
+
+## Drift from prior catalog (2.1.2)
+
+Prior repo catalog documented 2.1.2 (iceandfire-2.1.2.jar, SHA-1 0786f4142b7cabd958688f68beef3e63e9c0ae8b, CF file 8757837, source pin 0cf5a245...). Installed is 2.2.2 (different SHA-1/size/version). The 2.1.2 source-pin, action-family counts (8 COUNTED_EXACT + 1 conditional), and QA notes do NOT transfer automatically to 2.2.2.
+
+## Structural observation (read-only JAR name presence, not semantic certification)
+
+The 2.2.2 JAR contains entries matching the 9 previously cataloged action item families (cockatrice_scepter, deathworm_gauntlet x3 colors, gorgon_head, lich_staff, pixie_wand, siren_flute, summoning_crystal variants, stymphalian_feather_bundle, ghost_sword). This confirms item-name presence only; behavior, gating (e.g. phantasmal blade Jupiter gate), reachability, and runtime semantics for 2.2.2 remain NAO VERIFICADO.
+
+## Prior 2.1.2 catalog (kept below as historical, not re-certified for 2.2.2)
+
 # Ice And Fire Community Edition — 2.1.2
 
 Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / EXACT 2.1.2 SOURCE-SEMVER PIN / 9/9 ACTION FAMILIES MATERIALIZED / 8 COUNTED_EXACT + 1 CONDITIONAL / +8 STRICT / RUNTIME QA SEPARATE`
