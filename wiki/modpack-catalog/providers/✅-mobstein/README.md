@@ -1,3 +1,23 @@
+# Mobstein — drift note (installed 5.4.5 vs catalog 5.4.4)
+
+Status: `VERSION DRIFT (installed 5.4.5 vs catalog 5.4.4) / ZERO-INDEPENDENT-SEMANTIC-ACTION PROPERTY STRUCTURALLY PRESERVED / 5.4.4 CLOSURE PRESERVED AS DOCUMENTARY FOR 5.4.4 / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass — 2026-12-19)
+
+- Installed JAR: `mobstein-5.4.5-neoforge-1.21.1.jar`, size `11.473.427` bytes, physical SHA-1 `d0406756cb703df0f8a939309c725b82ba9d9b0a`;
+- `jar tf` structural inventory: `3.300` entries, `1.214` top-level classes;
+- a `(?i)(spell|rite|ritual|magic)` structural scan over class and asset paths returns **no genuine spell/rite/ritual/magic resource family** in 5.4.5 — the only hits are case-insensitive false positives where the substring "rite" appears inside unrelated identifiers (e.g. `Igoritem…`, `…eritem…`);
+- structural evidence kept at `scratch/mobstein_545.txt` (session scratch, not versioned).
+
+## Drift from prior catalog (5.4.4)
+
+- Prior catalog pin: `mobstein-5.4.4-neoforge-1.21.1.jar` (SHA-1 `3672d88f940ddd474a5429d7066b099cd0ce0c29`, package fingerprint `3386302902`), with the **ZERO INDEPENDENT SEMANTIC MAGIC ACTIONS / +0** exact hash-matched resource-only clean-room closure (evidence PR #316, audit HEAD `138441e4`, run `35285950286`) — see below.
+- Installed identity is now `5.4.5` — version/hash drift, so the 5.4.4 zero-semantic closure is **not** re-certified against the installed 5.4.5 artifact (fail-closed protocol, same as providers 102 / 104 / 105 / 106 / 107 / 108 / 111 / 112 / 113 / 114).
+- The structural 5.4.5 scan is observation-only: no independent magic-action family appeared, but no new certification is recorded for 5.4.5.
+- The existing 5.4.4 closure remains valid **only for the 5.4.4 artifact**; the current physical 5.4.5 identity is **NOT re-verified / NÃO revalidada**.
+
+## Prior 5.4.4 catalog (kept below as historical; current physical identity not re-verified)
+
 # Mobstein 5.4.4 — corporeal resurrection and anatomical experimentation provider
 
 ## Status
