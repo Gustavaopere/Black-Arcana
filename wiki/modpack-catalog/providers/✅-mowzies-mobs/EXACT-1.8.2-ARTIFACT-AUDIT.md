@@ -79,7 +79,7 @@ These resources corroborate catalog-level routes for Ice Crystal, Sculptor/Geoma
 
 The exact `TunnelingAbility.canUse()` bytecode reads `ConfigHandler$EarthrendGauntlet.enableTunneling`. That boolean is a provider-specific action gate.
 
-The deployed pack value is not available in current authority. The source/default value is therefore not substituted. `tunneling` remains `CONDITIONAL`.
+The deployed pack value was captured: `enable_tunneling = true` in `mowziesmobs-common.toml`. Because the exact `TunnelingAbility.canUse()` reads `ConfigHandler$EarthrendGauntlet.enableTunneling`, the deployed value confirms availability. `tunneling` is strict counted, not conditional.
 
 ## Release-source corroboration
 

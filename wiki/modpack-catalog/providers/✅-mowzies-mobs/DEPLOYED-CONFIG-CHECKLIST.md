@@ -1,6 +1,6 @@
 # Mowzie's Mobs 1.8.2 — deployed config closure checklist
 
-Status: `CURRENT EXACT ARTIFACT CLOSED / ONE DEPLOYED BOOLEAN REMAINS`
+Status: `CURRENT EXACT ARTIFACT CLOSED / DEPLOYED ENABLE_TUNNELING CONFIRMED TRUE`
 
 ## Already closed — do not redo
 
@@ -44,7 +44,6 @@ Either authoritative boolean resolves the catalog conditionality. Runtime/networ
 
 - this provider README;
 - `PLAYER-MAGIC-INVENTORY.md`;
-- `wiki/modpack-catalog/meta/SEMANTIC-MAGIC-COVERAGE.md` only if the effective value is true and the strict numerator changes;
 - `CATALOG-COVERAGE-CURRENT.md`, `CURRENT-MAGIC-PROVIDERS.md` and global catalog status;
 - folder prefix ⚠️ → ✅ only after the declared catalog scope is fully resolved.
 

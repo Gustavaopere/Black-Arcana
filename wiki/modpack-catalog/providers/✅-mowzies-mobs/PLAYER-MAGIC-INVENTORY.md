@@ -14,13 +14,13 @@ Evidence basis: exact hash-matched current artifact plus bounded 1.8.2 public-so
 | `spawn_boulder` | Geomancy — Boulder Lift | 1 | active member; provider presents the boulder raise/launch flow as one player action |
 | `spawn_pillar` | Geomancy — Pillar Rise | 1 | active member; Earthrend/Geomancy eligibility path |
 | `rock_sling` | Geomancy staff power | 1 | active member; exact `ItemSculptorStaff` trigger; Sculptor loot resource packaged |
-| `tunneling` | Geomancy — Tunnel | 0 | active member but exact `canUse()` reads deployed `enableTunneling`; current value unavailable |
+| `tunneling` | Geomancy — Tunnel | 1 | active member; deployed `enable_tunneling = true` in `mowziesmobs-common.toml` confirms deployed availability; strict counted |
 | `hit_boulder` | technical/subaction slot | 0 | exact trigger comes from `EntityBoulderProjectile`; part of Boulder Lift interaction, not a second independent player power |
 | `backstab` | technical proc/animation slot | 0 | exact trigger comes from server backstab/critical path, not an independently invoked power |
 
-**Strict counted total: 10.**
+**Strict counted total: 11.**
 
-**Conditional total: 1 (`tunneling`).**
+**Conditional total: 0.**
 
 ## Declared but inactive player-ability ids
 

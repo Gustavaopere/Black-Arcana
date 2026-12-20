@@ -1,6 +1,6 @@
 # Mowzie's Mobs — 1.8.2
 
-Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / COMPLETE 11-POWER CATALOG / 10 STRICT DISCRETE PLAYER POWERS + 1 CONFIG-CONDITIONAL POWER / 13 ACTIVE PLAYER-ABILITY SLOTS / RUNTIME QA SEPARATE`
+Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / COMPLETE 11-POWER CATALOG / 11 STRICT DISCRETE PLAYER POWERS / 13 ACTIVE PLAYER-ABILITY SLOTS / RUNTIME QA SEPARATE`
 
 > Folder-prefix rule (2026-09-29): **✅ means the current semantic/action denominator is fully cataloged and materialized.** Deployed config, reachability or runtime QA may still keep individual identities conditional or outside the strict numerator; those conditions remain documented here and do not make the folder structurally partial.
 
@@ -34,9 +34,13 @@ Current array members:
 - `ice_breath`;
 - `spawn_boulder`;
 - `spawn_pillar`;
+- `rock_sling`;
+- `fireball` (declared but inactive);
+- `ground_slam` (declared but inactive);
+- `boulder_roll` (declared but inactive);
+- `fissure` (declared but inactive);
 - `tunneling`;
 - `hit_boulder`;
-- `rock_sling`;
 - `backstab`.
 
 Four declared ids are not current array members and are not promoted: `fireball`, `ground_slam`, `boulder_roll`, `fissure`.
@@ -49,8 +53,7 @@ Under the canonical semantic-magic metric, Mowzie's contributes **11 provider-ow
 
 - **4 Heliomancy:** `sunstrike`, `solar_beam`, `solar_flare`, `supernova`;
 - **1 Ice power:** `ice_breath`;
-- **3 strict Geomancy actions:** `spawn_boulder` (Boulder Lift), `spawn_pillar` (Pillar Rise), `rock_sling`;
-- **1 config-conditional Geomancy action:** `tunneling`;
+- **4 strict Geomancy actions:** `spawn_boulder` (Boulder Lift), `spawn_pillar` (Pillar Rise), `rock_sling`, `tunneling`;
 - **2 active Axe powers:** `wrought_axe_swing`, `wrought_axe_slam`.
 
 `hit_boulder` is not counted separately because exact binary causality ties it to the boulder-projectile interaction and the provider presents that hit/launch step as part of the Boulder Lift action. `backstab` is not counted because exact binary causality ties the ability slot to the dagger critical/backstab proc path rather than to an independent player-invoked power.
@@ -76,35 +79,34 @@ These facts close catalog-level identity and acquisition surfaces. Live encounte
 
 ## Conditional boundary — Tunneling
 
-The exact `TunnelingAbility.canUse()` bytecode references `ConfigHandler$EarthrendGauntlet.enableTunneling` directly. The deployed pack COMMON value is not captured in current authority.
+The exact `TunnelingAbility.canUse()` bytecode references `ConfigHandler$EarthrendGauntlet.enableTunneling` directly.
+
+The deployed pack COMMON value was captured: `enable_tunneling = true` in `mowziesmobs-common.toml`, and the exact `TunnelingAbility.canUse()` config-key read closes the deployed availability of the `tunneling` action.
 
 Therefore:
 
 - `tunneling` exists in the exact current player-ability array;
 - its provider-native action identity is cataloged;
-- it remains **`CONDITIONAL`** and contributes **+0 strict** until the deployed value is evidenced;
+- it is strict counted: it contributes **+1 strict** because the deployed config value is evidenced;
 - the other counted actions are not blocked by this specific boolean.
 
-Source default values are not substituted for the deployed pack config.
-
-Canonical closure procedure: [`DEPLOYED-CONFIG-CHECKLIST.md`](DEPLOYED-CONFIG-CHECKLIST.md). The read-only deployed-evidence collector now captures both the exact 1.8.2 physical fingerprint comparison and bounded `enable_tunneling` observations.
+Canonical closure procedure: [`DEPLOYED-CONFIG-CHECKLIST.md`](DEPLOYED-CONFIG-CHECKLIST.md). The read-only deployed-evidence collector captures both the exact 1.8.2 physical fingerprint comparison and bounded `enable_tunneling` observations; the deployed value is `true`.
 
 ## Strict semantic disposition
 
-- strict counted actions: **10**;
-- conditional actions: **1** (`tunneling`);
+- strict counted actions: **11**;
+- conditional actions: **0** (`tunneling` is strict on deployed `enable_tunneling = true`);
 - technical/subaction exclusions: **2** (`hit_boulder`, `backstab`);
 - inactive declared player-ability ids excluded: **4** (`fireball`, `ground_slam`, `boulder_roll`, `fissure`).
 
-**Strict semantic delta: +10 `COUNTED_EXACT`.**
+**Strict semantic delta: +11 `COUNTED_EXACT`.**
 
-Provider catalog status is **✅ Cataloged** because all 11 semantic roots are materialized. Tunneling remains deployment-conditioned and outside the strict numerator until its deployed config is evidenced.
+Provider catalog status is **✅ Cataloged** because all 11 semantic roots are materialized; `tunneling` is strict on deployed `enable_tunneling = true`.
 
 ## Runtime QA remains separate
 
 Still fail-closed:
 
-- deployed `mowziesmobs-common.toml`, especially `enable_tunneling`;
 - exact full-pack boss/structure/worldgen reachability;
 - trade/loot settlement and competition with datapack overrides;
 - power persistence, interruption, reconnect and multiplayer behavior;
@@ -113,6 +115,6 @@ Still fail-closed:
 
 ## Result
 
-**✅ Catalog complete; Tunneling remains deployment-conditioned.**
+**✅ Catalog complete; `tunneling` is strict on deployed `enable_tunneling = true`.**
 
-Current strict semantic contribution: **10 provider-owned discrete player powers**, plus **1 config-conditional Tunneling power**.
+Current strict semantic contribution: **11 provider-owned discrete player powers**, plus **0 config-conditional powers**.

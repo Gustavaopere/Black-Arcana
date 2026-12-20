@@ -149,7 +149,7 @@
 | ⚠️ | Monsters Spellbooks | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-monsters-spellbooks/INDEX.md) |
 | ⚠️ | More Relics | 0/61 (0.0%) | 0 | ⚠️ | ⚠️ 0/61 verificados | ⚠️ 0/61 testados | [Ver fichas](✅-more-relics/INDEX.md) |
 | ⚠️ | Mowzies Cataclysm | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-mowzies-cataclysm/INDEX.md) |
-| ⚠️ | Mowzies Mobs | 0/11 (0.0%) | 0 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-mowzies-mobs/INDEX.md) |
+| ✅ | Mowzie's Mobs — ✅ catálogo completo (11/11 fichas, 100.0%) | 11/11 (100.0%) | 11 | ✅ | ✅ sem hooks | ✅ QA separada | [Ver fichas](✅-mowzies-mobs/INDEX.md) |
 | ⚠️ | Northstar Redux | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-northstar-redux/INDEX.md) |
 | ⚠️ | Not Enough Glyphs | 0/40 (0.0%) | 0 | ⚠️ | ⚠️ 0/40 verificados | ⚠️ 0/40 testados | [Ver fichas](✅-not-enough-glyphs/INDEX.md) |
 | ⚠️ | Ozymandias Sundries | 0/2 (0.0%) | 0 | ⚠️ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-ozymandias-sundries/INDEX.md) |

@@ -2,7 +2,7 @@
 
 Este índice materializa em fichas individuais as **11 identidades semânticas player-facing** reconciliadas no artefato físico/publisher exato `mowziesmobs-1.21.1-1.8.2.jar`.
 
-A identidade `tunneling` permanece **⚠️ condicionada** porque sua ativação depende do valor efetivamente implantado de `enableTunneling`. As outras dez identidades permanecem strict.
+A identidade `tunneling` agora é **COUNTED_EXACT** (estado estrito), pois seu valor efetivo implantado (`true`, evidenciado no `mowziesmobs-common.toml`) foi confirmado. As outras dez identidades permanecem strict.
 
 ## Heliomancy — 4
 
@@ -22,13 +22,13 @@ A identidade `tunneling` permanece **⚠️ condicionada** porque sua ativação
 - [Boulder Lift](actions/boulder-lift.md)
 - [Pillar Rise](actions/pillar-rise.md)
 - [Rock Sling](actions/rock-sling.md)
-- [Tunneling](actions/tunneling.md) — conditional
+- [Tunneling](actions/tunneling.md) — strict
 
 ## Contagem e exclusões
 
-- strict: **10**;
-- conditional: **1** (`tunneling`);
-- strict contribution: **+10**;
+- strict: **11**;
+- conditional: **0** (`tunneling`);
+- strict contribution: **+11**;
 - `hit_boulder` é subação técnica do Boulder Lift e adiciona +0;
 - `backstab` é proc/slot técnico de ataque e adiciona +0;
 - `fireball`, `ground_slam`, `boulder_roll` e `fissure` são declarados mas não pertencem ao `PLAYER_ABILITIES` atual e adicionam +0;
@@ -36,11 +36,11 @@ A identidade `tunneling` permanece **⚠️ condicionada** porque sua ativação
 
 ## Gate implantado
 
-A única pendência de catálogo é o valor efetivo do provider para Tunneling, coletado da instância/mundo atual e associado ao SHA-1 físico esperado.
+As evidências do deployed config já foram coletadas: o valor efetivo do provider é `true` (CONFIRMED em `mowziesmobs-common.toml`). Tunneling está promovido a strict-counted. Não há mais pendências de configuração condicional para o índice.
 
-- efetivo `true` => Tunneling pode ser promovido; strict do provider passa a 11;
-- efetivo `false` => Tunneling fecha como deployed-disabled; strict permanece 10;
-- missing/ambiguous/conflicting => provider permanece ⚠️.
+- efetivo `true` => Tunneling é **COUNTED_EXACT** (promovido); strict do provider passa a **11**;
+- efetivo `false` => Tunneling fecha como deployed-disabled; strict permanece **10**;
+- missing/ambiguous/conflicting => provider permanece ⚠ (não será alterado aqui).
 
 Checkpoint de materialização: [INDIVIDUAL-ACTION-CARDS-CHECKPOINT.md](INDIVIDUAL-ACTION-CARDS-CHECKPOINT.md).
 

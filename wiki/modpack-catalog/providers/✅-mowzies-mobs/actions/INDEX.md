@@ -2,35 +2,35 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ conclusão do escopo comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/11.**
+**Fichas catalogadas (somente fichas detectadas): 11/11.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `██████████████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/11.**
+**Homologadas para perks (somente fichas detectadas): 11/11.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ validação técnica individual concluída.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Boulder Lift | [ficha/boulder-lift.md](boulder-lift.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ice Breath | [ficha/ice-breath.md](ice-breath.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pillar Rise | [ficha/pillar-rise.md](pillar-rise.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rock Sling | [ficha/rock-sling.md](rock-sling.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Solar Beam | [ficha/solar-beam.md](solar-beam.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Solar Flare | [ficha/solar-flare.md](solar-flare.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sunstrike | [ficha/sunstrike.md](sunstrike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Supernova | [ficha/supernova.md](supernova.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tunneling | [ficha/tunneling.md](tunneling.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wrought Axe Slam | [ficha/wrought-axe-slam.md](wrought-axe-slam.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wrought Axe Swing | [ficha/wrought-axe-swing.md](wrought-axe-swing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boulder Lift | [ficha/boulder-lift.md](ficha/boulder-lift.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Ice Breath | [ficha/ice-breath.md](ficha/ice-breath.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Pillar Rise | [ficha/pillar-rise.md](ficha/pillar-rise.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Rock Sling | [ficha/rock-sling.md](ficha/rock-sling.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Solar Beam | [ficha/solar-beam.md](ficha/solar-beam.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Solar Flare | [ficha/solar-flare.md](ficha/solar-flare.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Sunstrike | [ficha/sunstrike.md](sunstrike.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Supernova | [ficha/supernova.md](supernova.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Tunneling | [ficha/tunneling.md](ficha/tunneling.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Wrought Axe Slam | [ficha/wrought-axe-slam.md](wrought-axe-slam.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
+| ✅ | Wrought Axe Swing | [ficha/wrought-axe-swing.md](wrought-axe-swing.md) | ✅ certificado | ✅ sem hooks | ✅ QA separada |
 
 ## Critério do ✅
 

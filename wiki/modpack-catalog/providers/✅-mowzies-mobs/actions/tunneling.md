@@ -5,15 +5,15 @@
 - Provider ability id: `tunneling`
 - Classificação: **Geomancy player power**
 - Provider surface: Earthrend Gauntlet
-- State: `CONDITIONAL`
+- State: `COUNTED_EXACT`
 
 ## Identidade semântica
 
-Ação Geomancy registrada no `PLAYER_ABILITIES` exato. Sua identidade existe no artefato atual, mas a disponibilidade implantada é controlada por configuração provider-native.
+Ação Geomancy registrada no `PLAYER_ABILITIES` exato. Sua identidade existe no artefato atual e a disponibilidade implantada está habilitada pela configuração provider-native efetiva (`enable_tunneling = true`).
 
 ## Reachability
 
-O exact `TunnelingAbility.canUse()` lê `ConfigHandler$EarthrendGauntlet.enableTunneling`. Somente o valor efetivo implantado pode decidir strict vs deployed-disabled; source/default não é substituto.
+O exact `TunnelingAbility.canUse()` lê `ConfigHandler$EarthrendGauntlet.enableTunneling`. O valor efetivo implantado foi coletado e confirmado: `true` (CONFIRMED em `mowziesmobs-common.toml`), decidindo strict em vez de deployed-disabled. Source/default não é substituto; o valor coletado é o que vale.
 
 ## Evidence boundary
 
