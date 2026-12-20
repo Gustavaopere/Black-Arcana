@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ⚠️ **DRIFT VERSÃO (2026-12-19):** instância atual = `1.4.0+1.21.1` (SHA-1 `6b4f66c0706083ba7650cddb29a70042f11ad2e7`, 1.128.563 B) vs catálogo `1.3.3+1.21.1` (SHA-1 `f3806de891b04d554d05c279808b057fdf7bdab5`); superfície de mixin estruturalmente inalterada na 1.4.0 (mesmas 3 configs); fechamento ZERO_SEMANTIC 1.3.3 preservado como documental; identidade física corrente **NÃO revalidada / NÃO re-certificada / FAIL-CLOSED**. Ver nota de drift no topo do `README.md`.
 
 **Fichas catalogadas (somente fichas detectadas): 0/0.**
 
