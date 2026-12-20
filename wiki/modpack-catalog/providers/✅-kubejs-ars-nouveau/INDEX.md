@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ⚠️ **DRIFT/AUSÊNCIA (2026-12-19):** JAR do provider `kubejsarsnouveau` **ausente** na instância física atual (576 JARs, nenhum KubeJS); host `ars_nouveau` driftou 5.13.1 → 5.14.0 (SHA-1 `34172009aa3bdef9449e863c4223fdbe947a891d`); árvore `kubejs/` deployada observada apenas com scripts default "Hello, World!" (0 mutações de recipe/tome observadas); fechamento 1.3.2 (SHA-1 `f39f4f40…`) preservado como documental; identidade física corrente **NÃO revalidada / NÃO re-certificada / FAIL-CLOSED**. Ver nota de drift no topo do `README.md`.
 
 **Fichas catalogadas (somente fichas detectadas): 0/0.**
 
