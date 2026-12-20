@@ -4,7 +4,7 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/1.**
+**Fichas catalogadas (somente fichas detectadas): 1/1.**
 
 **Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
@@ -26,7 +26,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 0/1 (0.0%) | 0 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Actions | 1/1 (100.0%) | 0 | [Abrir índice](actions/INDEX.md) |
 
 ## Critério do ✅
 
