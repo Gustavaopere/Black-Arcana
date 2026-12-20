@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ⚠️ **DRIFT VERSÃO (2026-12-19):** instância atual = `legendary_monsters-2.2.4 MC 1.21.1.jar` (SHA-1 `85778d7f4b7c1546279be9374be3b71b47e2c47d`, 44.757.511 B) vs catálogo `2.2.2` (SHA-1 `8910859ba94190dd8cbc8c2c1e2f07562db729b4`, 44.757.560 B); roster estrutural dos 22 donos de ação inalterado na 2.2.4 (classes/asset level); fechamento 22/22 `COUNTED_EXACT` 2.2.2 preservado como documental; identidade física corrente **NÃO revalidada / NÃO re-certificada / FAIL-CLOSED**. Ver nota de drift no topo do `README.md`.
 
 **Fichas catalogadas (somente fichas detectadas): 0/22.**
 
