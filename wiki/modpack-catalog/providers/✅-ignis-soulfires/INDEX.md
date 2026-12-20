@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** identidade física 1.8.1 confirmada (SHA-1 d4b3fa568eb0a8f4dba0f4aec814d6154ab49a52); catálogo de ações abaixo é histórico 1.8.0 e NAO revalidado para 1.8.1. Nao ha certificacao COMPLETE_PERK_READY.
 
 **Fichas catalogadas (somente fichas detectadas): 0/8.**
 
