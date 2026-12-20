@@ -1,10 +1,13 @@
-# Goety Iron 3.1 - `FIERY_FOCUS`
+# Goety Iron 3.1 — `FIERY_FOCUS`
 
-Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / ⚠️ NÃO CERTIFICADO COMPLETE_PERK_READY**. Identidade e contrato de aquisição por ritual comprovados no JAR hash-matched; mecânica runtime do spell/summon, custos reais em jogo, cooldown, dano e QA permanecem **NÃO VERIFICADO**.
+Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / `COUNTED_EXACT` / ⚠️ NÃO CERTIFICADO COMPLETE_PERK_READY**. Identidade e contrato de aquisição por ritual comprovados no JAR hash-matched; mecânica runtime do spell/summon, custos reais em jogo, cooldown, dano e QA permanecem **NÃO VERIFICADO**.
 
 ## 1. Identidade e proveniência
 
 - **Mod/provider:** Goety Iron (`goetyiron`), addon para Goety / Iron's Spells 'n Spellbooks; conteúdo próprio do addon (não Goety base).
+- **Focus holder auditado:** `FIERY_FOCUS`
+- **Ordinal editorial:** 1/2; não é registry index ou ordem de ativação.
+- **+0 identidades semânticas** (holder factual do JAR; nenhuma ID runtime inventada).
 - **Objeto:** Focus holder `FIERY_FOCUS` (item/resultado de ritual `goetyiron:fiery_focus`).
 - **Tipo:** superfície `MagicFocus` do Goety vinculada a identidade de magia de summon própria do addon (conforme README/auditoria do provider). Classe concreta de spell/entidade summon: **NÃO VERIFICADO** nesta ficha.
 - **Proveniência:** Artefato: `GoetyIron-1.21.1-NeoForge-3.1.jar` (SHA-1 `c8529867e798661ed01fb2948abda23735888fc6`, CurseForge project/file 1367643/8662179, modid `goetyiron` v3.1, NeoForge 1.21.1, licença publicada divergente MIT vs All Rights Reserved; postura clean-room mais restritiva).
@@ -16,7 +19,7 @@ Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / ⚠️ NÃ
 - **Activation item:** `goety:animation_core`.
 - **Craft type:** `expert_nether`. **Research:** `haunting`.
 - **Condições/gates:** presença dos ingredientes e activation item no ritual; requisitos de altar/estrutura do Goety: **NÃO VERIFICADO** (framework Goety, não reprovado aqui). Gate de registration/config provider-specific: **ausente** para os 2 Focuses (README: 0 branches no static initializer, 0 config refs).
-- **Uso runtime do Focus (cast/summon):** **NÃO VERIFICADO** (requer evidência de runtime/spell class).
+- **Uso runtime do Focus (cast/summon):** **NÃO VERIFICADO** (requer evidência de runtime/spell class). IDs runtime não são inventadas.
 
 ## 3. Efeitos primários e secundários
 
@@ -58,6 +61,8 @@ Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / ⚠️ NÃ
 - **NO_MUTATION:** não implementar, não alterar configs/JARs, não registrar perk.
 
 ## 8. Validação e pendências
+
+- Ver também: [EXACT-3.1-ARTIFACT-AUDIT.md](../EXACT-3.1-ARTIFACT-AUDIT.md).
 
 - **Validado:** JSON de receita extraído do JAR hash-matched (`c8529867e798661ed01fb2948abda23735888fc6`); campos de ritual/ingredientes/resultado conferidos.
 - **Não verificado:** classe/ID de spell runtime, entidade summon, comportamento, dano, cooldown, custo de cast, QA Survival.

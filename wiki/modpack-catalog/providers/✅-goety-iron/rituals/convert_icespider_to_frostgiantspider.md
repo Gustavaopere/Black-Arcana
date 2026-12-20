@@ -1,12 +1,18 @@
-# Goety Iron 3.1 - `convert_icespider_to_frostgiantspider`
+# Goety Iron 3.1 — `convert_icespider_to_frostgiantspider`
 
-Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / ⚠️ NÃO CERTIFICADO COMPLETE_PERK_READY**. Contrato de ritual comprovado no JAR hash-matched; efeitos runtime, settlement e QA permanecem **NÃO VERIFICADO**.
+Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / `COUNTED_EXACT` / ⚠️ NÃO CERTIFICADO COMPLETE_PERK_READY**. Contrato de ritual comprovado no JAR hash-matched; efeitos runtime, settlement e QA permanecem **NÃO VERIFICADO**.
 
 ## 1. Identidade e proveniência
 
 - **Mod/provider:** Goety Iron (`goetyiron`).
 - **Objeto:** ritual não-Focus `convert_icespider_to_frostgiantspider` (`data/goetyiron/recipe/convert_icespider_to_frostgiantspider.json`).
-- **Tipo:** ritual Goety `goety:ritual` (`ritual_type=goety:convert_complete_tamed`) — outcome `goety:jei_dummy/none`.
+- **Resource path literal:** `data/goetyiron/recipe/convert_icespider_to_frostgiantspider.json`
+- **Resultado semântico do ritual:** `goetyiron:frost_giant_spider_servant`
+- **Ordinal não-Focus:** 1/12
+- **+0 novas identidades semânticas** (dedupe fechado pelo inventário exato).
+- **Tipo:** ritual Goety `goety:ritual`
+- **Recipe type do pacote:** `goety:ritual`
+- **Campo `ritual_type`:** `goety:convert_complete_tamed` (`ritual_type=goety:convert_complete_tamed`) — outcome `goety:jei_dummy/none`.
 - **Proveniência:** Artefato: `GoetyIron-1.21.1-NeoForge-3.1.jar` (SHA-1 `c8529867e798661ed01fb2948abda23735888fc6`, CurseForge project/file 1367643/8662179, modid `goetyiron` v3.1, NeoForge 1.21.1, licença publicada divergente MIT vs All Rights Reserved; postura clean-room mais restritiva).
 - **Fonte de verdade (estática):** `data/goetyiron/recipe/convert_icespider_to_frostgiantspider.json` + `RITUAL-CARDS-3.1.md` / `RITUAL-INVENTORY-EXACT-3.1.md`.
 
@@ -20,10 +26,14 @@ Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / ⚠️ NÃ
 
 ## 3. Efeitos primários e secundários
 
+- **Nota de evidência:** o campo `result` do recipe é `goety:jei_dummy/none` (marcador placeholder de JEI); o outcome semântico real auditado é `goetyiron:frost_giant_spider_servant` conforme inventário exato.
+
 - **Primário (declarado):** outcome de ritual `goety:jei_dummy/none` (craft/convert conforme `ritual_type=goety:convert_complete_tamed`).
 - **Secundários/runtime:** **NÃO VERIFICADO**.
 
 ## 4. Parâmetros e fórmulas
+
+Campos de runtime (dano, efeitos aplicados, targeting fino, settlement real) **NÃO VERIFICADOS individualmente** por esta ficha; apenas o contrato de ritual estático foi extraído.
 
 | Parâmetro | Valor | Fonte |
 |---|---:|---|
@@ -56,6 +66,8 @@ Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / ⚠️ NÃ
 - **Riscos:** conversão/summon runtime não verificado; não assumir comportamento.
 
 ## 8. Validação e pendências
+
+- Ver também: [RITUAL-INVENTORY-EXACT-3.1.md](../RITUAL-INVENTORY-EXACT-3.1.md), [EXACT-3.1-ARTIFACT-AUDIT.md](../EXACT-3.1-ARTIFACT-AUDIT.md).
 
 - **Validado:** JSON extraído do JAR hash-matched (`c8529867e798661ed01fb2948abda23735888fc6`).
 - **Não verificado:** comportamento runtime, settlement, compat, QA Survival.
