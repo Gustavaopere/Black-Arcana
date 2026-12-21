@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
-**Fichas catalogadas (somente fichas detectadas): 2357/4277.**
+**Fichas catalogadas (somente fichas detectadas): 2357/4289.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.1%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 55.0%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2347/4277.**
+**Fichas com contrato técnico estático certificado: 2347/4289.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 54.9%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 54.7%`
 
 **Mods com escopo integral certificado: 26/164.**
 
@@ -119,7 +119,7 @@
 | ⚠️ | Goety Cataclysm | 0/52 (0.0%) | 0 | ⚠️ | ⚠️ 0/52 verificados | ⚠️ 0/52 testados | [Ver fichas](✅-goety-cataclysm/INDEX.md) |
 | ⚠️ | Goety Iron | 0/14 (0.0%) | 0 | ⚠️ | ⚠️ 0/14 verificados | ⚠️ 0/14 testados | [Ver fichas](✅-goety-iron/INDEX.md) |
 | ⚠️ | Grapplemod Skybound | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-grapplemod-skybound/INDEX.md) |
-| ⚠️ | Gtbcs Geomancy Plus | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-gtbcs-geomancy-plus/INDEX.md) |
+| ⚠️ | Gtbcs Geomancy Plus | 0/12 (0.0%) | 0 | ⚠️ | ⚠️ 0/12 verificados | ⚠️ 0/12 testados | [Ver fichas](✅-gtbcs-geomancy-plus/INDEX.md) |
 | ⚠️ | Gtbcs Spelllib | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-gtbcs-spelllib/INDEX.md) |
 | ⚠️ | Hazen N Stuff | 0/38 (0.0%) | 0 | ⚠️ | ⚠️ 0/38 verificados | ⚠️ 0/38 testados | [Ver fichas](✅-hazen-n-stuff/INDEX.md) |
 | ⚠️ | Hazentouvelib | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-hazentouvelib/INDEX.md) |
