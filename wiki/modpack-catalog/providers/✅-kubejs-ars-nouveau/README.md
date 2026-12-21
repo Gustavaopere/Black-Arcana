@@ -1,3 +1,16 @@
+# KubeJS Ars Nouveau — drift/absence note (provider JAR absent in current physical instance)
+
+Status: `PROVIDER JAR ABSENT IN CURRENT PHYSICAL INSTANCE / HOST ARS NOUVEAU DRIFTED 5.13.1→5.14.0 / DEPLOYED KUBEJS SCRIPTS OBSERVED AS DEFAULT HELLO-WORLD (0 RECIPE/TOME MUTATIONS OBSERVED) / 1.3.2 CLOSURE PRESERVED AS DOCUMENTARY FOR PINNED ARTIFACT / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Current physical observation (local modpack, this pass — 2026-12-19)
+
+- The current `mods/` installation (576 files, all `.jar`) contains **no `kubejsarsnouveau` JAR and no KubeJS runtime JAR**; the catalog-pinned `kubejsarsnouveau-1.3.2.jar` (SHA-1 `f39f4f409e628731be551fd961fac2964768d358`) is not present in the current physical instance.
+- Host drift: installed `ars_nouveau-1.21.1-5.14.0.jar` (SHA-1 `34172009aa3bdef9449e863c4223fdbe947a891d`, 19.964.709 B) vs the 5.13.1 recorded in the catalog identity block below.
+- The instance still carries a `kubejs/` scripts tree (config + `main.js` in server/startup/client). Observed snapshot (read-only): each `main.js` is a default "Hello, World!" example (~116–117 B; `server_scripts/main.js` SHA-1 `6249ded51466cfc7b94ae9796f8c2caec5dac539`). **No KubeJS Ars Nouveau recipe/tome mutation script is observed in the currently deployed tree** — a structural observation for the deploy/reachability gate, not a re-certification: the provider JAR being absent means the bridge itself is not part of the current physical stack.
+- Fail-closed: the 1.3.2 closure below remains valid **only for the pinned 1.3.2 artifact**; the current physical identity (provider JAR absent; host 5.14.0) is **NOT re-verified / NÃO revalidada** (same protocol as providers 102 / 104 / 105 / 106 / 107).
+
+## Prior 1.3.2 catalog (kept below as historical; current physical identity not re-verified)
+
 # KubeJS Ars Nouveau — 1.3.2
 
 Status: `✅ CATALOGED / CURRENT PHYSICAL 1.3.2 / RECIPE-SCHEMA BRIDGE / 0 PROVIDER-OWNED SPELL OR GLYPH IDENTITIES / PACK SERVER-SCRIPT MUTATIONS UNVERIFIED / +0 STRICT`

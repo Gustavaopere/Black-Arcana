@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ 2/2 objetos catalogados (100%).
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
 **Fichas catalogadas (somente fichas detectadas): 2/2.**
 
@@ -16,12 +16,12 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ 2/2 — TODOS COM CONTRATO ESTÁTICO COMPLETO (COMPLETE_PERK_READY).
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Gaze Greater Arcane Rite | [gaze-greater-arcane-rite.md](gaze-greater-arcane-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Arcane Rite | [gaze-lesser-arcane-rite.md](gaze-lesser-arcane-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Arcane Rite | [ficha/gaze-greater-arcane-rite.md](gaze-greater-arcane-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Arcane Rite | [ficha/gaze-lesser-arcane-rite.md](gaze-lesser-arcane-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

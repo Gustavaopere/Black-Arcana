@@ -1,3 +1,26 @@
+# Cataclysm: Ignis Soulfires - 1.8.1 (physical installed, drift note)
+
+Status: PHYSICAL_ID_CONFIRMED (1.8.1) / PRIOR CATALOG WAS 1.8.0 / ACTION INVENTORY NOT RE-VERIFIED FOR 1.8.1 / FAIL-CLOSED
+
+## Installed physical authority (local modpack, this pass)
+
+- Current JAR (installed): ignissoulfires-1.8.1.jar
+- Mod id (mods.toml): ignissoulfires
+- Runtime version (mods.toml): 1.8.1
+- Minecraft / loader: 1.21.1 / NeoForge ([21.1.245,))
+- Physical SHA-1: d4b3fa568eb0a8f4dba0f4aec814d6154ab49a52
+- Physical size: 495597 bytes
+- License (mods.toml): Custom License; see META-INF/LICENSE.md
+- Deps (mods.toml): cataclysm [3.20,), lionfishapi [2.0,), curios [9.2.2+1.21.1,) required.
+
+Hash/size computed locally (read-only). mods.toml extracted read-only.
+
+## Drift from prior catalog (1.8.0)
+
+Prior repo catalog documented 1.8.0 (SHA-1 6f1c8cfe673aaff17f081ee9546e3600b4c72f1, 489267 bytes, publisher equality). Installed is **1.8.1** (different SHA-1/size/version). The 1.8.0 action inventory (8 discrete supernatural player actions, COUNTED_EXACT) is **NOT re-verified** for 1.8.1.
+
+## Prior 1.8.0 catalog (kept below as historical, not re-certified for 1.8.1)
+
 # Cataclysm: Ignis Soulfires — 1.8.0
 
 Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / 8 DISCRETE SUPERNATURAL PLAYER ACTIONS / COUNTED_EXACT / TOOL MODES + PASSIVE GEAR EXCLUDED / RUNTIME QA SEPARATE`
