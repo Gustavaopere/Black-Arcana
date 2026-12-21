@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
-**Fichas catalogadas (somente fichas detectadas): 2335/4277.**
+**Fichas catalogadas (somente fichas detectadas): 2357/4277.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.6%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.1%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2325/4277.**
+**Fichas com contrato técnico estático certificado: 2347/4277.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 54.4%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 54.9%`
 
 **Mods com escopo integral certificado: 26/164.**
 
@@ -139,7 +139,7 @@
 | ⚠️ | Irons Spells Recolor | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-irons-spells-recolor/INDEX.md) |
 | ⚠️ | Ironsable | 0/7 (0.0%) | 0 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ironsable/INDEX.md) |
 | ⚠️ | Ironsable X Winds Spellbooks | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ironsable-x-winds-spellbooks/INDEX.md) |
-| ⚠️ | Iss Magic From The East | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-iss-magic-from-the-east/INDEX.md) |
+| ⚠️ | Iss Magic From The East | 22/22 (100.0%) | 22 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-iss-magic-from-the-east/INDEX.md) |
 | ⚠️ | Kubejs Ars Nouveau | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-kubejs-ars-nouveau/INDEX.md) |
 | ⚠️ | Legendary Monsters | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-legendary-monsters/INDEX.md) |
 | ⚠️ | Legendary Spellbooks | 0/30 (0.0%) | 0 | ⚠️ | ⚠️ 0/30 verificados | ⚠️ 0/30 testados | [Ver fichas](✅-legendary-spellbooks/INDEX.md) |
