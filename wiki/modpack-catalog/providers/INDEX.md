@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
-**Fichas catalogadas (somente fichas detectadas): 2335/4277.**
+**Fichas catalogadas (somente fichas detectadas): 2357/4277.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.6%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.1%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2325/4277.**
+**Fichas com contrato técnico estático certificado: 2347/4277.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 54.4%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 54.9%`
 
 **Mods com escopo integral certificado: 26/164.**
 
