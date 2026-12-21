@@ -28,3 +28,45 @@ Goety controla execução de rituais, Soul Energy e servant lifecycle; Cataclysm
 **NÃO VERIFICADOS individualmente:** inputs/ingredientes, custos, Soul, duração, target anterior, configuração, progressão, owner, dano, persistência, cliente, dedicated server com pack real, multiplayer e Survival. A absence de conditions de topo não valida receita executável.
 
 [Inventário canônico](../RITUAL-INVENTORY-EXACT-1.21.1-1.8.2.md) · [auditoria agregada](../EXACT-1.21.1-1.8.2-ARTIFACT-AUDIT.md) · [README](../README.md). Documentação clean-room factual, sem redistribuição de material ARR.
+
+## 1. Identidade e proveniência
+
+- Provider dono do conteúdo: Goety Cataclysm, mod ID `goety_cataclysm` (addon sobre Goety + L_Ender's Cataclysm).
+- Versão exata do mod: 1.21.1-1.8.2; JAR: `goety_cataclysm-1.21.1-1.8.2.jar`; SHA-1 físico = publisher `4e3052a082200371b36e1a88fdce05e294d82757` (auditoria hash-matched; CurseForge project/file `1224214 / 8518940`).
+- Registro: inicializador auditado com 0 branches, 0 referências a `GCSpellConfig` e 0 flags enable/disable-like registradas na verificação restrita.
+
+- Identidade do objeto: outcome semântico `goety_cataclysm:the_prowler`.
+- Recipe path literal: `data/goety_cataclysm/recipe/thrall/summon_prowler_servant.json`.
+
+## 2. Ativação, causalidade e condições
+
+- Recipe path literal: `data/goety_cataclysm/recipe/thrall/summon_prowler_servant.json`.
+- Gatilhos/condições detalhadas (requisitos, custos, cooldown, guards, condições de cancelamento): NÃO VERIFICADO — ver seções "Identidade comprovada" / "Identidade do ritual no JAR" e "Limites da evidência" da ficha.
+
+## 3. Efeitos primários e secundários
+
+- Outcome semântico: `goety_cataclysm:the_prowler`.
+- Efeitos reais aplicados (dano, cura, status, summons, alterações de mundo, etc.): NÃO VERIFICADO — ver "Limites da evidência" da ficha.
+
+## 4. Parâmetros e fórmulas exatos
+
+- Parâmetros exatos (alcance, AOE, tipo de alvo, projéteis, duração/ticks, cooldown, custos, dano, potência, multiplicadores, escalonamento, probabilidade, unidades): NÃO VERIFICADO — ver "Limites da evidência" da ficha; ausência não fundamenta default/clamp sem evidência.
+
+## 5. Grafo técnico e consumidores
+
+- Registry/initializer auditado: 0 branches, 0 referências a `GCSpellConfig` e 0 flags enable/disable-like registradas na verificação restrita (0 referências = 0 callsites observáveis nesse recorte).
+- Classes, métodos, fields, signatures, resources/tags, chamadas e offsets: NÃO VERIFICADO no recorte estático permitido — ver "Limites da evidência" da ficha.
+
+## 6. Autoria, estado e persistência
+
+- Estado do objeto: catalogado / `COUNTED_EXACT` pela auditoria de JAR hash-matched; autoria rastreável via git history do Black-Arcana repo; persistência/NBT/deserialização: NÃO VERIFICADO.
+
+## 7. Interoperabilidade e design de perks
+
+- Parâmetros que perks, atributos e Mastery poderiam alterar: NÃO VERIFICADO (potencial conceitual não equivale a hook confirmado).
+- Pontos de extensão existentes/potenciais, authority do provider, riscos causais: ver "Autoridade e clean-room" / "Autoridade, limites e QA" da ficha; Black Arcana não pode duplicar costs, efeitos, summons, recursos, hooks ou cast pipelines; bridge futura exige contrato exato e prova causal, sob fail-closed.
+
+## 8. Validação e pendências
+
+- Evidências: JAR hash-matched (`4e3052a082200371b36e1a88fdce05e294d82757`), audit EXACT-1.21.1-1.8.2-ARTIFACT-AUDIT.md, RITUAL-INVENTORY-EXACT-1.21.1-1.8.2.md, FOCUS-CARDS-1.21.1-1.8.2.md.
+- Pendências por design do escopo nível 2: inputs/ingredientes, custos, Soul Energy, duração, configuração, target anterior, owner, dano, persistência, registry ID executável e QA física — ver "Limites da evidência" / "NÃO VERIFICADOS individualmente" da ficha.

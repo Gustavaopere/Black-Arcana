@@ -1,3 +1,28 @@
+# Iron's Spells 'n Spellbooks — drift note (installed 3.16.4 vs catalog 3.16.3)
+
+Status: `VERSION DRIFT (installed 1.21.1-3.16.4 vs catalog 3.16.3 source-pin) / ROSTER STRUCTURAL CHECK: NO SPELL ADDED/REMOVED AT CLASS LEVEL / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass — 2026-12-19)
+
+- Installed JAR: `irons_spellbooks-1.21.1-3.16.4.jar` (read-only authority for the current instance);
+- physical SHA-1: `6a3758ab1861176cebe5fb0b3b536a0b3f678213`;
+- physical size: `13.900.016` bytes;
+- `jar tf` structural inventory: `4.478` entries, `1.413` JSON resources, **0 spell data JSONs** — Iron's Spells registers spells in code, not in data JSONs;
+- spell implementation roster: **113 classes** at `io/redspace/ironsspellbooks/spells/<school>/<Name>Spell.class`, across the same 9 native schools (blood 10, eldritch 7, ender 16, evocation 17, fire 14, holy 13, ice 12, lightning 11, nature 13);
+- roster evidence kept at `scratch/irons_spells_3164.txt` and `scratch/irons_spells_3164_roster.txt` (session scratch, not versioned).
+
+## Drift from prior catalog (3.16.3 source-pin)
+
+- Prior catalog pin: `iron431/irons-spells-n-spellbooks@e4056af90302d37eb1739f5ff05020b020e6e252` declaring `1.21.1-3.16.3` (see Provenance below);
+- installed identity is now `3.16.4` — version/hash drift, so **no semantic re-certification** of the 110-skill catalog is performed against the installed artifact (fail-closed protocol, same as providers 102/104/105);
+- structural check only (no decompilation): the 113-class roster of the installed 3.16.4 maps 1:1 onto the spell entries already cataloged on `main` (113 `CAUSAL-PERKS-*-3.16.3.md` spell files, including `soulfire-ray`, `thunder-step` and legacy `cloud-of-regeneration`), with the only naming variance being the class `DragonBreath` vs file stem `DRAGONS-BREATH`;
+- `SoulfireRaySpell.java` was verified present in the pinned 3.16.3 source tree (`e4056af`, `src/main/java/io/redspace/ironsspellbooks/spells/fire/` lists 14 files including `SoulfireRaySpell.java`);
+- **no spell class added or removed** between the pinned 3.16.3 roster and the installed 3.16.4 roster at the class-name level; behavioral differences inside classes, if any, are **not** assessed in this drift pass;
+- the existing ✅/certifications remain valid **only for the pinned 3.16.3 source**; the current physical 3.16.4 identity is **NOT re-verified / NÃO revalidado**;
+- the README table "110/110 COMPLETO" vs INDEX "0/111" counter divergence is a pre-existing `provider_index_consistency` gate item and is not touched by this drift note.
+
+## Prior 3.16.3 catalog (kept below as historical; source-pin evidence valid, current physical identity not re-verified)
+
 # Iron's Spells 'n Spellbooks — índice canônico do provider
 
 - **Mod ID:** `irons_spellbooks`

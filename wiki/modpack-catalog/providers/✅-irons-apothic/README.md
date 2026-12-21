@@ -1,4 +1,39 @@
-# Iron's Apothic — 2.2.2
+# Iron's Apothic - 2.2.8 (physical installed, drift note)
+
+Status: `PHYSICAL_ID_CONFIRMED (2.2.8) / PRIOR CATALOG WAS SOURCE-PINNED 2.2.2 / MAGIC_BRIDGE_PROFILE STRUCTURALLY PRESERVED / +0 STRICT / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass)
+
+- Current JAR (installed): `irons_apothic-2.2.8.jar`;
+- mod id (neoforge.mods.toml): `irons_apothic`;
+- runtime version (neoforge.mods.toml): `2.2.8`;
+- Minecraft / loader: 1.21.1 / NeoForge;
+- physical SHA-1: `93362596730b940911e2d69f9c4d31d0b9d2712e`;
+- physical size: 290950 bytes;
+- license (neoforge.mods.toml): MIT + CC-BY-4.0;
+- author: MuonR;
+- deps (neoforge.mods.toml): `apotheosis [8.6.0,)` (mandatory, AFTER, BOTH), `irons_spellbooks` (required, `*`), neoforge `[21.1.0,)`, minecraft `[1.21.1, 1.22)`;
+- mixins config: `irons_apothic.mixins.json`.
+
+Hash/size computed locally (read-only). neoforge.mods.toml extracted read-only.
+
+## Structural observation for 2.2.8 (fail-closed, this pass; NOT the 2.2.2 source-pinned closure)
+
+- bounded archive inventory: **372 entries / 60 class files / 229 data files / 66 assets**;
+- data buckets (JSON): 176 affixes, 27 gems, 20 extra_gem_bonuses, 4 rarity_override;
+- spell/imbued affix JSON definitions: **48** (by slot: melee 15, ranged 10, armor 7, shield 6, imbued 5, magic_weapons 5);
+- class set is magic-bridge / affix / codec / loot / mixin only: the 7 custom affix codecs (`attribute`, `spell_effect`, `magic_telepathic`, `spell_level`, `spell_trigger`, `imbued_spell_trigger`, `mana_cost`), Iron's `AbstractSpell` / `EnchantmentHelper` / client mixins, spell-cast helpers (`SpellCastUtil`, `PendingSpellCasts`, `SpellDiscoveryUtil`, `BientitySpellCastAim`, ...), loot categories / gem rules and client / command / payload plumbing;
+- no provider-owned `DeferredRegister` / spell registrar or independent `AbstractSpell` registration surface found in the class list.
+
+The 2.2.8 profile is therefore structurally consistent with the prior `MAGIC BRIDGE / AFFIX + GEM SUPPORT SYSTEM / +0 STRICT` reading (7 affix codecs, 48 spell/imbued affix definitions), but the 2.2.2 source-pinned closure does not re-certify 2.2.8.
+
+## Drift from prior catalog (2.2.2)
+
+The prior repo catalog is **source-pinned to 2.2.2** (`muon-rw/Apotheosis-Irons-Spells@c5d5012...`, `mod_version=2.2.2`, no independent installed-JAR digest preserved). Installed is **2.2.8** (mod_version `2.2.8`, different SHA-1 / size). The 2.2.2 source-pinned magic-surface closure is **NOT re-verified** for 2.2.8.
+
+## Prior 2.2.2 catalog (kept below as historical, not re-certified for 2.2.8)
+
+# Iron's Apothic - 2.2.2
 
 Status: `CURRENT PHYSICAL COMPONENT / EXACT SOURCE-PINNED MAGIC BRIDGE / 7 CUSTOM AFFIX CODECS / 140 AFFIX DATA DEFINITIONS / 48 SPELL-TRIGGER OR IMBUED SPELL AFFIX DEFINITIONS / 24 GEM DEFINITIONS / ZERO PROVIDER-OWNED SPELL REGISTRATIONS / +0 STRICT SPELL-SEMANTIC / RUNTIME QA FAIL-CLOSED`
 

@@ -1,3 +1,29 @@
+# Legendary Spellbooks — drift note (installed 0.4.0 vs catalog 0.3.2)
+
+Status: `VERSION DRIFT (installed 0.4.0 vs catalog 0.3.2) / 30-ACTIVE-SPELL ROSTER STRUCTURALLY UNCHANGED / SOURCE-PINNED 0.3.2 CLOSURE PRESERVED AS DOCUMENTARY / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass — 2026-12-19)
+
+- Installed JAR: `legendary_spellbooks-neo-1.21.1-0.4.0.jar`, size `527.104` bytes, physical SHA-1 `b25e711442bd6c7754c6c57dbc153b84fd61910a`;
+- `jar tf` structural inventory: `434` entries, `142` top-level classes, `META-INF/neoforge.mods.toml` (NeoForge), one mixin config `legendary_spellbooks.mixins.json`;
+- all **30 cataloged active spell implementation classes** are present in the installed 0.4.0 JAR, unchanged at the class-name level, now under the repackaged layout `dev/higurashi/legendary_spellbooks/common/spells/<school>/`:
+  - Annihilation 9: `AnnihilationArrowSpell`, `AnnihilationBeamSpell`, `AnnihilationBombSpell`, `AnnihilationGeyserSpell`, `AnnihilationResonanceSpell`, `AnnihilationShockwaveSpell`, `FlamebornDriftSpell`, `ReleaseRiftwalkerPredatorSpell`, `SummonFlamebornKnightsSpell`;
+  - Blood 3 active: `HematiteTrishulaSpell`, `PossessedSoulBladeSpell`, `PossessedWingSpell` (plus the documented-inactive `PossessedFallingSoulBladeSpell`, same as in the 0.3.2 source notes);
+  - Evocation 1: `CollapsedKingdomsLegionSpell`; Fire 3: `FlameEaterSpell`, `FlameSectorSpell`, `SentinelSaturationSpell`; Ice 2: `GlacierEruptionSpell`, `GlacierRingburstSpell`;
+  - Lightning 9: `CloudRailSpell`, `CloudRingSpell`, `CumuloChargeSpell`, `EnergyBeamSpell`, `NimbusArraySpell`, `QuadTornadoSpell`, `ThunderFanburstSpell`, `TornadoSpell`, `TripleNimbusArraySpell`;
+  - Nature 3: `AmbushThornsSpell`, `FossilizedFurySpell`, `OvergrownShockwaveSpell`;
+- registry class `registries/LSSpellRegistry` is present (relocated from the 0.3.2 layout); the custom Annihilation school registries (`LSSchoolRegistry`, `LSDamageTypeRegistry`, `LSAttributeRegistry`, …) are present.
+- No spell added or removed at the class-name level between the cataloged 0.3.2 roster and the installed 0.4.0 roster. In-class behavioral differences (formulas, settlement, school routing) between 0.3.2 and 0.4.0 are **not** assessed in this drift pass.
+- Structural evidence kept at `scratch/lss_040.txt` (session scratch, not versioned).
+
+## Drift from prior catalog (0.3.2)
+
+- Prior catalog pin: `legendary_spellbooks-1.21.1+neo-0.3.2.jar` (sibling row #372, physical SHA-1 `bda5b1fbe50ad834a6a76ad36789743c1057ebf5`, 510.127 B), with the **30/30 `COUNTED_EXACT`** exact-binary closure (`EXACT-BINARY-SPELLS-0.3.2.md`, run `38453654179` SUCCESS) and the 17/10 source-pinned causal-engineering matrix (`PERK-CAUSAL-ENGINEERING-MATRIX-0.3.2.md`) — see below.
+- Installed identity is now `0.4.0` — version/hash drift, so the 0.3.2 closures are **not** re-certified against the installed 0.4.0 artifact (fail-closed protocol, same as providers 102 / 104 / 105 / 106 / 107 / 108 / 111 / 112).
+- The existing 30/30 closure and the source-pinned 0.3.2 matrix remain valid **only for the 0.3.2 artifact/source pin**; the current physical 0.4.0 identity is **NOT re-verified / NÃO revalidada**.
+
+## Prior 0.3.2 catalog (kept below as historical; current physical identity not re-verified)
+
 # Legendary Spellbooks — catálogo canônico
 
 ## Engenharia de perks por spell — 17/10/2026

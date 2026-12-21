@@ -1,3 +1,31 @@
+# IronSable — drift note (installed 1.3.0 vs catalog 1.2.0)
+
+Status: `VERSION DRIFT (installed 1.3.0 vs catalog 1.2.0) / 7-SPELL ROSTER STRUCTURALLY UNCHANGED / SEMANTIC CLOSURE PRESERVED AS DOCUMENTARY FOR 1.2.0 / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass — 2026-12-19)
+
+- Installed JAR: `ironsable-1.3.0.jar`, size `274.437` bytes, physical SHA-1 `319dbc28fd5ffc2c29b8e2e79c701e43a23bbd53`;
+- `jar tf` structural inventory: `160` entries, `99` top-level classes, `META-INF/neoforge.mods.toml` (NeoForge), one mixin config `ironsable.mixins.json`;
+- all **7 provider-owned spell implementation classes** are present in the installed 1.3.0 JAR, unchanged at the class-name level:
+  - `com/ironsable/spells/DownburstSpell.class` — `ironsable:downburst`
+  - `com/ironsable/spells/ElasticTetherSpell.class` — `ironsable:elastic_tether`
+  - `com/ironsable/spells/GyroscopicSpinSpell.class` — `ironsable:gyroscopic_spin`
+  - `com/ironsable/spells/KineticBarrierSpell.class` — `ironsable:kinetic_barrier`
+  - `com/ironsable/spells/MaelstromSpell.class` — `ironsable:maelstrom`
+  - `com/ironsable/spells/StasisLockSpell.class` — `ironsable:stasis_lock`
+  - `com/ironsable/spells/TempestsGraspSpell.class` — `ironsable:tempests_grasp`
+- a sibling addon `ironsable-wind-1.0.0.jar` (24.366 B, SHA-1 `c09c73a83deaf6439f2d33652898eb610dbfa4f3`) is also installed; it is **not** this provider's cataloged artifact and is not assessed here.
+- structural evidence kept at `scratch/ironsable_130.txt` (session scratch, not versioned).
+
+## Drift from prior catalog (1.2.0)
+
+- Prior catalog pin: installed `1.2.0` (`ironsable-1.2.0.jar`, CurseForge file `8598255`, 130.973 B, physical SHA-1 `6ea9ce03144ec741a1e8d322f06985366d9ecc9e`), with the **7/7 exact-binary closure** (`EXACT-BINARY-SPELLS-1.2.0.md`) — see "Prova binária mais recente (2026-10-13)" below.
+- Installed identity is now `1.3.0` — version/hash drift, so the 1.2.0 exact-binary closure is **not** re-certified against the installed 1.3.0 artifact (fail-closed protocol, same as providers 102/104/105/106/107).
+- Structural observation only (no decompilation): the installed 1.3.0 JAR still carries the **same 7 spell-class identities**; no spell class added or removed at the class-name level. In-class behavioral differences (levels, mana, cooldown, formulas, school routing, physics API) between 1.2.0 and 1.3.0 are **not** assessed in this drift pass.
+- The existing ✅ 7/7 closure remains valid **only for the 1.2.0 artifact**; the current physical 1.3.0 identity is **NOT re-verified / NÃO revalidado**.
+
+## Prior 1.2.0 catalog (kept below as historical; current physical identity not re-verified)
+
 # IronSable — provider catalog
 
 **✅ Prova binária mais recente (2026-10-13):** [dossiê 7/7 IDs próprios](EXACT-BINARY-SPELLS-1.2.0.md), [Java 21 #38408009738](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38408009738) SUCCESS, JAR CurseForge 8598255 **130973 bytes**, SHA-1 físico/publicador `6ea9ce03144ec741a1e8d322f06985366d9ecc9e`. `COUNTED_EXACT` para os **7 registros estáticos**, dez overlays seguem separados e sem incremento, **+0** raízes, campanha **16/39 exact / 23/39 pending**, mínimos **1857/1855**. Escolas das quatro fichas anteriormente indeterminadas comprovadas: Gyroscopic Spin Lightning, Stasis Lock Ender, Kinetic Barrier Evocation, Elastic Tether Ender; três Wind condicionais com fallback Evocation. Runtimes Sable/Iron's, física, configs e Survival ⚠️. O estado `RELEASE-PINNED/JAR BYTECODE QA PENDING` abaixo é checkpoint histórico superado para registry/ID, **não** para gameplay.

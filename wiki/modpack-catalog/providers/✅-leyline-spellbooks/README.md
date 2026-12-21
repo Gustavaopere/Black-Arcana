@@ -1,3 +1,25 @@
+# Leyline Spellbooks — drift note (installed 1.1.2 vs catalog 1.0.3)
+
+Status: `VERSION DRIFT (installed 1.1.2 vs catalog 1.0.3) / +1 OBSERVED NEW SPELL ROOT (SummonNightborn) AT CLASS+ASSET LEVEL / 1.0.3 14-IDENTITY CLOSURE PRESERVED AS DOCUMENTARY FOR 1.0.3 / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass — 2026-12-19)
+
+- Installed JAR: `leylines-1.1.2.jar`, size `1.834.066` bytes, physical SHA-1 `ecac2f64caf1846d142bc711a82cf40290ba27eb`;
+- `jar tf` structural inventory: `303` entries, `77` top-level classes, package layout `dev/semeth/leylines/`, `META-INF/neoforge.mods.toml` (NeoForge);
+- **15 spell implementation classes** present under `dev/semeth/leylines/spell/`: `AnchorRecallSpell`, `BeamSpell`, `BlinkStepSpell`, `ChargeLeylineSpell`, `ChronoTetherSpell`, `FissureSpell`, `LeyBlastSpell`, `LeyEclipseSpell`, `LeyResonanceSpell`, `LeyVeilSpell`, `LeylineDischargeSpell`, `RiftGateSpell`, `SummonNightbornSpell`, `TemporalStutterSpell`, `TetherGazeSpell`;
+- relative to the cataloged 1.0.3 **14 identities**, the installed 1.1.2 shows **+1 observed new spell root** at class+asset level: `SummonNightbornSpell` and asset `assets/leylines/textures/gui/spell_icons/summon_nightborn.png` (the other 14 names are all present at class/asset level);
+- registry class `LeySpellRegistry` present; whether the new root is registered unconditionally and its contract are **not** assessed in this drift pass (fail-closed: no 1.1.2 registry certification attempted);
+- structural evidence kept at `scratch/llines_112.txt` (session scratch, not versioned).
+
+## Drift from prior catalog (1.0.3)
+
+- Prior catalog pin: `leylines-1.0.3.jar` (SHA-1 `dfa6908731f432905caaaa1e53b4aedeaa26ed59`), with the **14/14 `COUNTED_EXACT`** Phase 2BG exact-artifact closure (`EXACT-1.0.3-SPELL-INVENTORY.md`, `EXACT-1.0.3-ARTIFACT-AUDIT.md`) and 14/14 individual spell cards (`SPELL-CARDS-1.0.3.md`) — see below.
+- Installed identity is now `1.1.2` — version/hash drift, so the 1.0.3 closure is **not** re-certified against the installed 1.1.2 artifact (fail-closed protocol, same as providers 102 / 104 / 105 / 106 / 107 / 108 / 111 / 112 / 113).
+- The observed `SummonNightbornSpell` root is a **structural observation only**; it is not added to the certified universe, and no ficha/ledger/counter changes are made for 1.1.2.
+- The existing 1.0.3 closure remains valid **only for the 1.0.3 artifact**; the current physical 1.1.2 identity is **NOT re-verified / NÃO revalidada**.
+
+## Prior 1.0.3 catalog (kept below as historical; current physical identity not re-verified)
+
 # Leyline Spellbooks 1.0.3
 
 Status: `EXACT HASH-MATCHED 1.0.3 ARTIFACT / 14 CURRENT REGISTERED SPELL IDENTITIES / NO PROVIDER-SPECIFIC SPELL LOCK OBSERVED / HOST RUNTIME/API QA FAIL-CLOSED`

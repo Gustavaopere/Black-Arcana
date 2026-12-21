@@ -1,3 +1,27 @@
+# Legendary Monsters — drift note (installed 2.2.4 vs catalog 2.2.2)
+
+Status: `VERSION DRIFT (installed 2.2.4 vs catalog 2.2.2) / 22-ACTION OWNER ROSTER STRUCTURALLY UNCHANGED / 22 COUNTED_EXACT CLOSURE PRESERVED AS DOCUMENTARY FOR 2.2.2 / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass — 2026-12-19)
+
+- Installed JAR: `legendary_monsters-2.2.4 MC 1.21.1.jar`, size `44.757.511` bytes, physical SHA-1 `85778d7f4b7c1546279be9374be3b71b47e2c47d`;
+- `jar tf` structural inventory: `3.420` entries, `738` top-level classes;
+- the package layout of the 2.2.4 build is `net/miauczel/legendary_monsters/` with custom item classes under `item/custom/`;
+- all **22 provider-owned supernatural player action owners** are structurally present in the installed 2.2.4 JAR (class/asset level):
+  - `BucklerOfAnnihilationItem`, `ChorusBladeItem`, `DinosaurBoneClubItem`, `EntitywarperItem` + `VoidEntityWarperItem`, `FieryBootsItem`, `FieryJawItem`, `TheGreatFrostItem`, `GuardSummonerItem`, `KnightSummonerItem`, `MonstrousAnchorItem`, `MossyChestplateItem`, `MossyHammerItem`, `SoulGreatSwordItem`, `WandOfCloudsItem`, `Axe_Of_LightningItem`, Tesseract (12 class/asset hits), `TeleportMachineBlock`/`TeleportMachineBlockEntity` + `eye_crystal` assets;
+  - Mossy Golem summon route: `MossyGolemEntity` + `totem_of_moss` recipe/asset present;
+  - Obliterator route: `THE_OBLITERATOR`/obliterator entity present (131 matching entries).
+- No root owner missing at the class/asset level between the cataloged 2.2.2 roster and the installed 2.2.4 roster. In-class behavioral differences (formulas, settlement, cooldowns, config) between 2.2.2 and 2.2.4 are **not** assessed in this drift pass.
+- Structural evidence kept at `scratch/lm_224.txt` (session scratch, not versioned).
+
+## Drift from prior catalog (2.2.2)
+
+- Prior catalog pin: `legendary_monsters-2.2.2 MC 1.21.1.jar` (sibling row #371, physical SHA-1 `8910859ba94190dd8cbc8c2c1e2f07562db729b4`, 44.757.560 B), with the **22/22 `COUNTED_EXACT`** exact-publisher-artifact closure (`EXACT-2.2.2-ARTIFACT-ACTION-AUDIT.md`, run `36940087686` SUCCESS) — see below.
+- Installed identity is now `2.2.4` — version/hash drift, so the 2.2.2 exact closure is **not** re-certified against the installed 2.2.4 artifact (fail-closed protocol, same as providers 102 / 104 / 105 / 106 / 107 / 108 / 111).
+- The existing ✅ 22-action closure remains valid **only for the 2.2.2 artifact**; the current physical 2.2.4 identity is **NOT re-verified / NÃO revalidada**.
+
+## Prior 2.2.2 catalog (kept below as historical; current physical identity not re-verified)
+
 # Legendary Monsters — 2.2.2
 
 Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / 22 COUNTED_EXACT SUPERNATURAL PLAYER ACTIONS / RUNTIME QA SEPARATE`
