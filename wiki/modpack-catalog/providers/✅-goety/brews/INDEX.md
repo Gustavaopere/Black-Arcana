@@ -21,6 +21,12 @@
 *Nenhuma ficha individual detectada nesta árvore pelas regras conservadoras.* Isso **não significa zero** magias/habilidades: podem existir inventários agregados, JSONs, classes ou registros ainda não desmembrados.
 
 
+## Subpastas
+
+| Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
+|---|---|---:|---:|---|
+| ⚠️ | Effects | 0/0 | 0 | [Abrir índice](effects/INDEX.md) |
+
 ## Critério do ✅
 
 **Catálogo:** fichas cobertas por fechamento validado de fonte/artefato no manifesto alfabético, ou por certificado técnico individual. O ✅ de uma subpasta cobre apenas seu recorte; o provider exige prova de escopo fechado.

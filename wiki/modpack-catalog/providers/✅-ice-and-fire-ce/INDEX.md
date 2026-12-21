@@ -2,15 +2,15 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** identidade física 2.2.2 confirmada (SHA-1 4a880074fd19c3d506c122349b7138a239598317); catálogo de ações abaixo é histórico 2.1.2 e NAO revalidado para 2.2.2. Nao ha certificacao COMPLETE_PERK_READY.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/9.**
+**Fichas catalogadas (somente fichas detectadas): 0/10.**
 
 **Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/9.**
+**Homologadas para perks (somente fichas detectadas): 0/10.**
 
 **Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
@@ -29,12 +29,14 @@
 | ⚠️ | Siren Flute | [actions/siren-flute.md](actions/siren-flute.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Stymphalian Feather Volley | [actions/stymphalian-feather-volley.md](actions/stymphalian-feather-volley.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Summoning Crystal | [actions/summoning-crystal.md](actions/summoning-crystal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cockatrice Scepter Beam | [fiche/cockatrice-scepter-beam.md](fiche/cockatrice-scepter-beam.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 0/9 (0.0%) | 0 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Fiche | 0/1 (0.0%) | 0 | [Abrir índice](fiche/INDEX.md) |
 
 ## Critério do ✅
 

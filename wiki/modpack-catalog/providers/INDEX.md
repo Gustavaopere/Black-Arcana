@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 17.1%`
 
-**Fichas catalogadas (somente fichas detectadas): 2308/4277.**
+**Fichas catalogadas (somente fichas detectadas): 2357/4279.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.0%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.1%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2298/4277.**
+**Fichas com contrato técnico estático certificado: 2347/4279.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.7%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 54.8%`
 
-**Mods com escopo integral certificado: 26/164.**
+**Mods com escopo integral certificado: 27/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 15.9%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -112,10 +112,10 @@
 | ⚠️ | Epic Fight | 0/44 (0.0%) | 0 | ⚠️ | ⚠️ 0/44 verificados | ⚠️ 0/44 testados | [Ver fichas](✅-epic-fight/INDEX.md) |
 | ⚠️ | Familiarslib | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-familiarslib/INDEX.md) |
 | ⚠️ | Fantasy Armor | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-fantasy-armor/INDEX.md) |
-| ✅ | Farmers Spell | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-farmers-spell/INDEX.md) |
+| ⚠️ | Farmers Spell | 8/8 (100.0%) | 8 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-farmers-spell/INDEX.md) |
 | ✅ | Fires Ender Expansion | 12/12 (100.0%) | 12 | ✅ | ⚠️ 0/12 verificados | ⚠️ 0/12 testados | [Ver fichas](✅-fires-ender-expansion/INDEX.md) |
-| ✅ | Gaze | 27/27 (100.0%) | 27 | ✅ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-gaze/INDEX.md) |
-| ⚠️ | Goety | 0/361 (0.0%) | 0 | ⚠️ | ⚠️ 0/361 verificados | ⚠️ 0/361 testados | [Ver fichas](✅-goety/INDEX.md) |
+| ⚠️ | Gaze | 27/27 (100.0%) | 27 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-gaze/INDEX.md) |
+| ⚠️ | Goety | 0/362 (0.0%) | 0 | ⚠️ | ⚠️ 0/362 verificados | ⚠️ 0/362 testados | [Ver fichas](✅-goety/INDEX.md) |
 | ⚠️ | Goety Cataclysm | 0/52 (0.0%) | 0 | ⚠️ | ⚠️ 0/52 verificados | ⚠️ 0/52 testados | [Ver fichas](✅-goety-cataclysm/INDEX.md) |
 | ⚠️ | Goety Iron | 0/14 (0.0%) | 0 | ⚠️ | ⚠️ 0/14 verificados | ⚠️ 0/14 testados | [Ver fichas](✅-goety-iron/INDEX.md) |
 | ⚠️ | Grapplemod Skybound | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-grapplemod-skybound/INDEX.md) |
@@ -124,7 +124,7 @@
 | ⚠️ | Hazen N Stuff | 0/38 (0.0%) | 0 | ⚠️ | ⚠️ 0/38 verificados | ⚠️ 0/38 testados | [Ver fichas](✅-hazen-n-stuff/INDEX.md) |
 | ⚠️ | Hazentouvelib | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-hazentouvelib/INDEX.md) |
 | ⚠️ | Hexalia | 0/43 (0.0%) | 0 | ⚠️ | ⚠️ 0/43 verificados | ⚠️ 0/43 testados | [Ver fichas](✅-hexalia/INDEX.md) |
-| ⚠️ | Ice And Fire Ce | 0/9 (0.0%) | 0 | ⚠️ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-ice-and-fire-ce/INDEX.md) |
+| ⚠️ | Ice And Fire Ce | 0/10 (0.0%) | 0 | ⚠️ | ⚠️ 0/10 verificados | ⚠️ 0/10 testados | [Ver fichas](✅-ice-and-fire-ce/INDEX.md) |
 | ⚠️ | Ice And Fire Dread Land | 0/1 (0.0%) | 0 | ⚠️ | ⚠️ 0/1 verificados | ⚠️ 0/1 testados | [Ver fichas](✅-ice-and-fire-dread-land/INDEX.md) |
 | ⚠️ | Ignis Soulfires | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ignis-soulfires/INDEX.md) |
 | ⚠️ | Ignis Soulfires Spellbooks | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ignis-soulfires-spellbooks/INDEX.md) |
@@ -139,7 +139,7 @@
 | ⚠️ | Irons Spells Recolor | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-irons-spells-recolor/INDEX.md) |
 | ⚠️ | Ironsable | 0/7 (0.0%) | 0 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ironsable/INDEX.md) |
 | ⚠️ | Ironsable X Winds Spellbooks | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ironsable-x-winds-spellbooks/INDEX.md) |
-| ⚠️ | Iss Magic From The East | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-iss-magic-from-the-east/INDEX.md) |
+| ✅ | Iss Magic From The East | 22/22 (100.0%) | 22 | ✅ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-iss-magic-from-the-east/INDEX.md) |
 | ⚠️ | Kubejs Ars Nouveau | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-kubejs-ars-nouveau/INDEX.md) |
 | ⚠️ | Legendary Monsters | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-legendary-monsters/INDEX.md) |
 | ⚠️ | Legendary Spellbooks | 0/30 (0.0%) | 0 | ⚠️ | ⚠️ 0/30 verificados | ⚠️ 0/30 testados | [Ver fichas](✅-legendary-spellbooks/INDEX.md) |

@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ **DRIFT VERSÃO (2026-12-19):** instância atual = `morerelics-1.8.0-forRelics-0.12.13-1.0-1.21.1.jar` (SHA-1 `59488d85803ac3516f4d21a7f9db7eda62bc3f77`, 983.056 B; base `relics-1.21.1-0.12.13.jar` SHA-1 `04a167c548332404bacf9355f197cb84a8107804`) vs catálogo `1.7.7-forRelics-0.12.8` (SHA-1 `bc220ed291187c97bd1896f1fdd29b2377879ae1`); varredura estrutural 1.8.0: 56/56 raízes de habilidade do pin 1.7.7 presentes como literais de byte no bytecode (observação apenas; 501 entries / 108 classes top-level em `jar tf`); fechamento 1.7.7 preservado como documental; identidade física corrente **NÃO revalidada / NÃO re-certificada / FAIL-CLOSED**. Ver nota de drift no topo do `README.md`.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
 **Fichas catalogadas (somente fichas detectadas): 0/61.**
 

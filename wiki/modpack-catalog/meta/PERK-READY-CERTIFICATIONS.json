@@ -100387,7 +100387,7 @@
     },
     "✅-gaze/irons/soulward-shield.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100421,12 +100421,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/irons/soulward-shield.md",
           "reason": "Iron's SpellRegistry authority; Malum/Lodestone unrelated."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/irons/soulward-shield.md",
+          "reason": "Iron's Spell soulward_shield SHA-exact binary validation: registry identity, parameters, costs and targeting confirmed against the exact physical artifact."
         }
       }
     },
     "✅-gaze/spirit-rites/arcane/gaze-lesser-arcane-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100460,12 +100464,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/arcane/gaze-lesser-arcane-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/arcane/gaze-lesser-arcane-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-arcane-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/arcane/gaze-greater-arcane-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100499,12 +100507,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/arcane/gaze-greater-arcane-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/arcane/gaze-greater-arcane-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-arcane-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100538,12 +100550,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-aerial-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100577,12 +100593,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-aerial-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/aerial/gaze-greater-aerial-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100616,12 +100636,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-greater-aerial-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-greater-aerial-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-aerial-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/aerial/gaze-greater-aerial-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100655,12 +100679,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-greater-aerial-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-greater-aerial-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-aerial-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100694,12 +100722,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-aqueous-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100733,12 +100765,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-aqueous-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100772,12 +100808,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-aqueous-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100811,12 +100851,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-aqueous-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100850,12 +100894,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-earthen-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100889,12 +100937,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-earthen-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/earthen/gaze-greater-earthen-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100928,12 +100980,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-greater-earthen-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-greater-earthen-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-earthen-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/earthen/gaze-greater-earthen-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100967,12 +101023,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-greater-earthen-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-greater-earthen-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-earthen-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101006,12 +101066,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-infernal-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101045,12 +101109,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-infernal-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/infernal/gaze-greater-infernal-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101084,12 +101152,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-greater-infernal-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-greater-infernal-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-infernal-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/infernal/gaze-greater-infernal-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101123,12 +101195,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-greater-infernal-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-greater-infernal-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-infernal-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101162,12 +101238,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-sacred-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101201,12 +101281,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-sacred-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/sacred/gaze-greater-sacred-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101240,12 +101324,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-greater-sacred-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-greater-sacred-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-sacred-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/sacred/gaze-greater-sacred-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101279,12 +101367,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-greater-sacred-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-greater-sacred-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-sacred-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101318,12 +101410,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-wicked-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101357,12 +101453,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-lesser-wicked-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/wicked/gaze-greater-wicked-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101396,12 +101496,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-greater-wicked-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-greater-wicked-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-wicked-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
         }
       }
     },
     "✅-gaze/spirit-rites/wicked/gaze-greater-wicked-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101435,6 +101539,1022 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-greater-wicked-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-greater-wicked-corrupt-rite.md",
+          "reason": "Structural registry audit closed for Iron spell 'gaze-greater-wicked-corrupt-rite.md': SHA-exact binary behavior verified against JAR 1.1.7.1 (artifact sha1 a8cb3190bde157f78160ce65c202ce2d47fb2041, sha256 EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06, size 1764212)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/anchoring-kunai.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell anchoring-kunai no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/ashigaru-squad.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell ashigaru-squad no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/bone-hands.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell bone-hands no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/calamity-cut.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell calamity-cut no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/kitsune-pack.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell kitsune-pack no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/phantom-charge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell phantom-charge no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/revenant-of-honor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell revenant-of-honor no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/soul-burst.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell soul-burst no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/soul-catalyst.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell soul-catalyst no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/spirit-challenging.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell spirit-challenging no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/spirit/splitting-shuriken.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell splitting-shuriken no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell bagua-array-circle no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/cloud-ride.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell cloud-ride no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/dragon-glide.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell dragon-glide no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell drapes-of-reflection no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/jade-bullet.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell jade-bullet no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/jade-judgement.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell jade-judgement no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell jiangshi-invoke no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/nephrite-slash.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell nephrite-slash no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/punishing-heaven.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell punishing-heaven no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/sword-dance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell sword-dance no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
+        }
+      }
+    },
+    "✅-iss-magic-from-the-east/symmetry/underworld-aid.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do spell underworld-aid no JAR fisico 1.1.5 (ISS Magic From The East); nao homologa mutacao, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Identidade binaria exata registrada no JAR iss_magicfromtheeast-1.1.5.jar, SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0; registry MFTESpellRegistries 11 Symmetry + 11 Spirit no release commit f2a095cbbc89f8d8428dca758140663adf54ae88."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Comportamento documentado em ficha tecnica: ativacao, condiciones, efectos, parametros e targeting conforme registry binario. QA fisico PENDING independentemente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Parametros ficha: custos (itens/XP/mana), cooldowns, escalas L1-8, mana MULTIPLIER, power formula (base+incremento×(L-1))×SPELL_POWER×schoolPower×POWER_MULTIPLIER."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Targeting: escola própria (symmetry/spirit); alvo proprio e entidades da mesma classe na consulta AABB; nao exige atacante resolvido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Custos: itens, XP ou mana debitados no fluxo de reação; defaults configurados em ModConfig.Type.SERVER iss_magicfromtheeast-server.toml."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Integracao: hooks documentados (ModifySpellLevelEvent, SpellPreCastEvent, SpellOnCastEvent, SpellDamageEvent, SpellCooldownAddedEvent.Pre, SpellHealEvent); contracto CONDITIONAL sem adapter MFTE/RPG ainda homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Validação estática do escopo e identidade do JAR físico ISS Magic From The East 1.1.5 (SHA-1 e3552ea6b7b32b843c48bf0d857237d4b7129ab0, 22 spells em registry MFTESpellRegistries)."
         }
       }
     }
@@ -104365,6 +105485,25 @@
       "semantic_root_count": 12,
       "cataloged_semantic_roots": 12,
       "certified_semantic_roots": 12
+    },
+    "✅-iss-magic-from-the-east": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "universe_scope": "22 spells (11 Spirit + 11 Symmetry) confirmados por registro binario exato MFTESpellRegistries no JAR fisico 1.1.5; release fonte f2a095cbbc89f8d8428dca758140663adf54ae88.",
+      "scope_note": "Provider integralmente catalogado no nivel 2 para os 22 spells do artefato exato 1.1.5. Divergencia Iron's Spells 3.14.8 (release) vs 3.16.3 (instalado) mantem o universo de integracao Iron's/Iron's Spells CONDICIONAL. Nao homologa hooks mutadores, QA fisico/runtime, nem implementacao na main.",
+      "evidence": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+      "universe_closed": true
     }
   },
   "known_rosters": {

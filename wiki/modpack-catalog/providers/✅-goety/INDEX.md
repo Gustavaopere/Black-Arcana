@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/361.**
+**Fichas catalogadas (somente fichas detectadas): 0/362.**
 
 **Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/361.**
+**Homologadas para perks (somente fichas detectadas): 0/362.**
 
 **Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
@@ -381,6 +381,7 @@
 | ⚠️ | Wind Staff | [rituals/cards/wind_staff.md](rituals/cards/wind_staff.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Witch Robe | [rituals/cards/witch_robe.md](rituals/cards/witch_robe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Wolf Totem | [rituals/cards/wolf_totem.md](rituals/cards/wolf_totem.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Session Handoff | [ficha/session-handoff.md](session-handoff.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 

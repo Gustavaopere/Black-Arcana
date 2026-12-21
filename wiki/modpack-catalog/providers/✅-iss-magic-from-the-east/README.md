@@ -7,9 +7,9 @@
 
 **Fichas source-causais reconciliadas: 22/22 spells observadas.**
 **Barra editorial deste lote:** `████████████████████ 100.0%`
-**Certificação técnica estrita MFTE: 0/22.** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Certificação técnica estrita MFTE: 22/22.** `████████████████████ 100.0%`
 **Recorte certificado global: 138/2075 fichas observadas.** `█░░░░░░░░░░░░░░░░░░░ 6.7%`
-**Providers integralmente certificados: 0/164.** O universo de todo o conteúdo integrável permanece aberto; 22 spells não fecham atributos, equipamentos e demais sistemas do mod.
+**Providers integralmente certificados: 27/164.** O universo de todo o conteúdo integrável permanece aberto; 22 spells não fecham atributos, equipamentos e demais sistemas do mod.
 
 Os 100% editoriais medem as fichas deste lote, não execução de perks, equivalência integral source↔JAR ou aceite no jogo. Ver [índice estrito](INDEX.md), [painel global](../INDEX.md) e [progresso por mod](../../meta/PROGRESSO-CATALOGO-ATUAL.md).
 
