@@ -139,7 +139,7 @@
 | ⚠️ | Irons Spells Recolor | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-irons-spells-recolor/INDEX.md) |
 | ⚠️ | Ironsable | 0/7 (0.0%) | 0 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ironsable/INDEX.md) |
 | ⚠️ | Ironsable X Winds Spellbooks | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ironsable-x-winds-spellbooks/INDEX.md) |
-| ⚠️ | Iss Magic From The East | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-iss-magic-from-the-east/INDEX.md) |
+| ⚠️ | Iss Magic From The East | 22/22 (100.0%) | 22 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-iss-magic-from-the-east/INDEX.md) |
 | ⚠️ | Kubejs Ars Nouveau | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-kubejs-ars-nouveau/INDEX.md) |
 | ⚠️ | Legendary Monsters | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-legendary-monsters/INDEX.md) |
 | ⚠️ | Legendary Spellbooks | 0/30 (0.0%) | 0 | ⚠️ | ⚠️ 0/30 verificados | ⚠️ 0/30 testados | [Ver fichas](✅-legendary-spellbooks/INDEX.md) |

@@ -101545,6 +101545,952 @@
           "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Anchoring Kunai (anchoring_kunai) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de anchoring_kunai no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Cadeia causal source-bounded de Anchoring Kunai documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Parametros/formulas/constantes relevantes de Anchoring Kunai registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Anchoring Kunai registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Custos/cooldown/cast/recargas de Anchoring Kunai registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/anchoring-kunai.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Ashigaru Squad (ashigaru_squad) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de ashigaru_squad no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Cadeia causal source-bounded de Ashigaru Squad documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Parametros/formulas/constantes relevantes de Ashigaru Squad registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Ashigaru Squad registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Custos/cooldown/cast/recargas de Ashigaru Squad registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/ashigaru-squad.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Bone Hands (bone_hands) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de bone_hands no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Cadeia causal source-bounded de Bone Hands documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Parametros/formulas/constantes relevantes de Bone Hands registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Bone Hands registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Custos/cooldown/cast/recargas de Bone Hands registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/bone-hands.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Calamity Cut (calamity_cut) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de calamity_cut no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Cadeia causal source-bounded de Calamity Cut documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Parametros/formulas/constantes relevantes de Calamity Cut registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Calamity Cut registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Custos/cooldown/cast/recargas de Calamity Cut registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/calamity-cut.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Kitsune Pack (kitsune_pack) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de kitsune_pack no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Cadeia causal source-bounded de Kitsune Pack documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Parametros/formulas/constantes relevantes de Kitsune Pack registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Kitsune Pack registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Custos/cooldown/cast/recargas de Kitsune Pack registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/kitsune-pack.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Phantom Charge (phantom_charge) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de phantom_charge no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Cadeia causal source-bounded de Phantom Charge documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Parametros/formulas/constantes relevantes de Phantom Charge registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Phantom Charge registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Custos/cooldown/cast/recargas de Phantom Charge registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/phantom-charge.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Revenant of Honor (revenant_of_honor) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de revenant_of_honor no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Cadeia causal source-bounded de Revenant of Honor documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Parametros/formulas/constantes relevantes de Revenant of Honor registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Revenant of Honor registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Custos/cooldown/cast/recargas de Revenant of Honor registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/revenant-of-honor.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Soul Burst (soul_burst) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de soul_burst no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Cadeia causal source-bounded de Soul Burst documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Parametros/formulas/constantes relevantes de Soul Burst registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Soul Burst registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Custos/cooldown/cast/recargas de Soul Burst registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-burst.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Soul Catalyst (soul_catalyst) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de soul_catalyst no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Cadeia causal source-bounded de Soul Catalyst documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Parametros/formulas/constantes relevantes de Soul Catalyst registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Soul Catalyst registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Custos/cooldown/cast/recargas de Soul Catalyst registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/soul-catalyst.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Spirit Challenging (spirit_challenging) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de spirit_challenging no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Cadeia causal source-bounded de Spirit Challenging documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Parametros/formulas/constantes relevantes de Spirit Challenging registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Spirit Challenging registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Custos/cooldown/cast/recargas de Spirit Challenging registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/spirit-challenging.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Splitting Shuriken (splitting_shuriken) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de splitting_shuriken no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Cadeia causal source-bounded de Splitting Shuriken documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Parametros/formulas/constantes relevantes de Splitting Shuriken registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Splitting Shuriken registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Custos/cooldown/cast/recargas de Splitting Shuriken registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/spirit/splitting-shuriken.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Bagua Array Circle (bagua_array_circle) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de bagua_array_circle no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Cadeia causal source-bounded de Bagua Array Circle documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Parametros/formulas/constantes relevantes de Bagua Array Circle registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Bagua Array Circle registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Custos/cooldown/cast/recargas de Bagua Array Circle registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/bagua-array-circle.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Cloud Ride (cloud_ride) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de cloud_ride no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Cadeia causal source-bounded de Cloud Ride documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Parametros/formulas/constantes relevantes de Cloud Ride registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Cloud Ride registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Custos/cooldown/cast/recargas de Cloud Ride registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/cloud-ride.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Dragon Glide (dragon_glide) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de dragon_glide no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Cadeia causal source-bounded de Dragon Glide documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Parametros/formulas/constantes relevantes de Dragon Glide registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Dragon Glide registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Custos/cooldown/cast/recargas de Dragon Glide registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/dragon-glide.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Drapes of Reflection (drapes_of_reflection) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de drapes_of_reflection no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Cadeia causal source-bounded de Drapes of Reflection documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Parametros/formulas/constantes relevantes de Drapes of Reflection registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Drapes of Reflection registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Custos/cooldown/cast/recargas de Drapes of Reflection registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/drapes-of-reflection.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Jade Bullet (jade_bullet) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de jade_bullet no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Cadeia causal source-bounded de Jade Bullet documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Parametros/formulas/constantes relevantes de Jade Bullet registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Jade Bullet registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Custos/cooldown/cast/recargas de Jade Bullet registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-bullet.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Jade Judgement (jade_judgement) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de jade_judgement no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Cadeia causal source-bounded de Jade Judgement documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Parametros/formulas/constantes relevantes de Jade Judgement registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Jade Judgement registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Custos/cooldown/cast/recargas de Jade Judgement registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jade-judgement.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Jiangshi Invoke (jiangshi_invoke) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de jiangshi_invoke no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Cadeia causal source-bounded de Jiangshi Invoke documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Parametros/formulas/constantes relevantes de Jiangshi Invoke registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Jiangshi Invoke registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Custos/cooldown/cast/recargas de Jiangshi Invoke registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/jiangshi-invoke.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Nephrite Slash (nephrite_slash) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de nephrite_slash no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Cadeia causal source-bounded de Nephrite Slash documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Parametros/formulas/constantes relevantes de Nephrite Slash registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Nephrite Slash registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Custos/cooldown/cast/recargas de Nephrite Slash registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/nephrite-slash.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Punishing Heaven (punishing_heaven) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de punishing_heaven no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Cadeia causal source-bounded de Punishing Heaven documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Parametros/formulas/constantes relevantes de Punishing Heaven registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Punishing Heaven registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Custos/cooldown/cast/recargas de Punishing Heaven registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/punishing-heaven.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Sword Dance (sword_dance) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de sword_dance no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Cadeia causal source-bounded de Sword Dance documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Parametros/formulas/constantes relevantes de Sword Dance registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Sword Dance registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Custos/cooldown/cast/recargas de Sword Dance registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/sword-dance.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
+    },
+    "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "WarPhan78/ISS_MagicFromTheEast-1.21.x@f2a095cbbc89f8d8428dca758140663adf54ae88",
+      "version": "1.1.5",
+      "artifact_sha1": "e3552ea6b7b32b843c48bf0d857237d4b7129ab0",
+      "artifact_sha256": "e5ab22492b300d8f5e797f3f9d196e1e06f4a4a1db3650ac5a5979e6956e4920",
+      "artifact_size_bytes": 1680780,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico da spell Underworld Aid (underworld_aid) no escopo RELEASE_BOUNDED_SOURCE: JAR fisico 1.1.5 SHA-exato + fonte oficial pinada f2a095c (pre-upload; paridade binaria nao demonstrada). Nao certifica hook mutador, runtime/config efetiva, QA fisico nem integracao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/EXACT-BINARY-SPELLS-1.1.5.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.5 e registro de underworld_aid no MFTESpellRegistries."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Cadeia causal source-bounded de Underworld Aid documentada com localizadores de classe/metodo na revisao pinada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Parametros/formulas/constantes relevantes de Underworld Aid registrados com limites explicitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Targeting/AOE/filtros/condicoes de Underworld Aid registrados no escopo estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Custos/cooldown/cast/recargas de Underworld Aid registrados quando aplicaveis; limites host declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-iss-magic-from-the-east/symmetry/underworld-aid.md",
+          "reason": "Sem hook mutador homologado; NO_MUTATION/fail-closed."
+        }
+      }
     }
   },
   "providers": {
@@ -104473,6 +105419,11 @@
       "semantic_root_count": 12,
       "cataloged_semantic_roots": 12,
       "certified_semantic_roots": 12
+    },
+    "✅-iss-magic-from-the-east": {
+      "scope": "22 spells registradas no JAR 1.1.5 (11 Spirit + 11 Symmetry), contrato estatico source-bounded",
+      "total": 22,
+      "source": "EXACT-BINARY-SPELLS-1.1.5.md"
     }
   },
   "known_rosters": {
