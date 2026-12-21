@@ -1,36 +1,72 @@
-# Goety Iron 3.1 — ritual `rotten_spell_book`
+# Goety Iron 3.1 — `rotten_spell_book`
 
-Estado: **✅ CATALOGADO / `COUNTED_EXACT`** · ⚠️ execução real de Survival, config e API de ritual **pendentes**.
+Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / `COUNTED_EXACT` / ⚠️ NÃO CERTIFICADO COMPLETE_PERK_READY**. Contrato de ritual comprovado no JAR hash-matched; efeitos runtime, settlement e QA permanecem **NÃO VERIFICADO**.
 
-## Identidade física e semântica
+## 1. Identidade e proveniência
 
-- **Ordinal não-Focus:** 11/12; ordinal no JAR ordenado por path: 12/14.
-- **Resource path literal:** `data/goetyiron/recipe/rotten_spell_book.json`.
-- **Recipe type do pacote:** `goety:ritual`.
-- **Campo `ritual_type`:** `goety:craft`.
-- **Resultado semântico do ritual:** `irons_spellbooks:rotten_spell_book`.
-- **Campo `result_ids` literal:** `irons_spellbooks:rotten_spell_book`.
-- **Condições no topo:** `[]` (sem condition declarada capturada no topo, não significa ausência de custo/requisito runtime).
-- **JAR físico e publisher hash-matched:** `GoetyIron-1.21.1-NeoForge-3.1.jar` / SHA-1 `c8529867e798661ed01fb2948abda23735888fc6`.
-- **Classe de evidência:** `COUNTED_EXACT`; matriz [14/14 paths](../RITUAL-INVENTORY-EXACT-3.1.md), reauditoria textual [#38186445480](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38186445480).
-- **Delta desta ficha:** **+0 novas identidades semânticas** — receita e outcome já contabilizados entre os 12 não-Focus.
+- **Mod/provider:** Goety Iron (`goetyiron`).
+- **Objeto:** ritual não-Focus `rotten_spell_book` (`data/goetyiron/recipe/rotten_spell_book.json`).
+- **Resource path literal:** `data/goetyiron/recipe/rotten_spell_book.json`
+- **Resultado semântico do ritual:** `irons_spellbooks:rotten_spell_book`
+- **Ordinal não-Focus:** 11/12
+- **+0 novas identidades semânticas** (dedupe fechado pelo inventário exato).
+- **Tipo:** ritual Goety `goety:ritual`
+- **Recipe type do pacote:** `goety:ritual`
+- **Campo `ritual_type`:** `goety:craft` (`ritual_type=goety:craft`) — outcome `irons_spellbooks:rotten_spell_book`.
+- **Proveniência:** Artefato: `GoetyIron-1.21.1-NeoForge-3.1.jar` (SHA-1 `c8529867e798661ed01fb2948abda23735888fc6`, CurseForge project/file 1367643/8662179, modid `goetyiron` v3.1, NeoForge 1.21.1, licença publicada divergente MIT vs All Rights Reserved; postura clean-room mais restritiva).
+- **Fonte de verdade (estática):** `data/goetyiron/recipe/rotten_spell_book.json` + `RITUAL-CARDS-3.1.md` / `RITUAL-INVENTORY-EXACT-3.1.md`.
 
-## Natureza da operação
+## 2. Ativação, condições e causalidade
 
-O campo `ritual_type` é `goety:craft`. O `result_ids` da recipe corresponde ao outcome de item `irons_spellbooks:rotten_spell_book`. Não se infere a sequência de ingredientes/catalisadores/custo somente a partir do resultado.
+- **Ativação:** ritual Goety executado com `activation_item=irons_spellbooks:diamond_spell_book`.
+- **Craft type:** `magic`. **Research:** `None`.
+- **entity_to_convert:** `N/A`; **entity_to_convert_tag:** `N/A`.
+- **Condições:** ingredientes/activation item presentes; requisitos de estrutura/altar do Goety: **NÃO VERIFICADO**.
+- **Causalidade runtime (o que acontece ao converter/summon):** **NÃO VERIFICADO** além do outcome declarado.
 
-Esta ficha documenta **um ritual empacotado pelo addon**, não uma magia de casting nova do Black Arcana. O path não é promovido a registry ID de spell independente.
+## 3. Efeitos primários e secundários
 
-## Ownership e execução condicionada
+- **Primário (declarado):** outcome de ritual `irons_spellbooks:rotten_spell_book` (craft/convert conforme `ritual_type=goety:craft`).
+- **Secundários/runtime:** **NÃO VERIFICADO**.
 
-Goety controla infraestrutura de rituais, Soul Energy e servant lifecycle; Iron's fornece entidades/spell substrate quando usado; Goety Iron controla a adaptação e este pacote de receitas. O Black Arcana não duplica somas de custos, owner de servant, execução do ritual ou efeitos de outcome. Na ausência de API/evento provider-native comprovado para a versão física, qualquer bridge permanece **⛔ fail-closed**.
+## 4. Parâmetros e fórmulas
 
-**NÃO VERIFICADOS individualmente** nesta catalogação: entradas e catalisadores da recipe, quantidades, custos, tempos, gating, criatura de origem/estado anterior, condições externas/configs, chunk/dimensão, multiplicidade, XP/Mastery, câmbio de owner e comportamento em servidor dedicado real/Survival.
+Campos de runtime (dano, efeitos aplicados, targeting fino, settlement real) **NÃO VERIFICADOS individualmente** por esta ficha; apenas o contrato de ritual estático foi extraído.
 
-## Referências
+| Parâmetro | Valor | Fonte |
+|---|---:|---|
+| ritual_type | `goety:craft` | `rotten_spell_book.json` |
+| craftType | `magic` | `rotten_spell_book.json` |
+| activation_item | `irons_spellbooks:diamond_spell_book` | `rotten_spell_book.json` |
+| soulCost | `12` | `rotten_spell_book.json` |
+| duration | `12` | `rotten_spell_book.json` |
+| research | `None` | `rotten_spell_book.json` |
+| ingredients | `minecraft:skeleton_skull, irons_spellbooks:arcane_essence, irons_spellbooks:tarnished_helmet, minecraft:clock, minecraft:clock, minecraft:netherrack` | `rotten_spell_book.json` |
+| entity_to_convert | `N/A` | `rotten_spell_book.json` |
+| entity_to_convert_tag | `N/A` | `rotten_spell_book.json` |
+| result | `irons_spellbooks:rotten_spell_book` | `rotten_spell_book.json` |
 
-- [Matriz nominal do JAR exato](../RITUAL-INVENTORY-EXACT-3.1.md).
-- [Inventário semântico original](../EXACT-3.1-ARTIFACT-AUDIT.md).
-- [Contrato do provider](../README.md).
+## 5. Grafos técnicos e consumidores
 
-Clean-room factual: nenhum corpo de receita, classe, assets ou código de terceiros incluído.
+- **IDs:** recipe `goetyiron:rotten_spell_book`; outcome `irons_spellbooks:rotten_spell_book`.
+- **Consumidores:** framework de rituais Goety; outcome referencia entidade/item conforme result.
+- **Hooks Black Arcana:** nenhum.
+
+## 6. Autoria, estado e persistência
+
+- **Autoria:** Goety Iron (k1saki), clean-room restritivo por divergência de licença.
+- **Estado:** estático delimitado; não certificado.
+- **Persistência:** **NÃO VERIFICADO**.
+
+## 7. Interoperabilidade e design de perks
+
+- **Superfície segura:** identidade/contrato de ritual estático. Sem mutação.
+- **Riscos:** conversão/summon runtime não verificado; não assumir comportamento.
+
+## 8. Validação e pendências
+
+- Ver também: [RITUAL-INVENTORY-EXACT-3.1.md](../RITUAL-INVENTORY-EXACT-3.1.md), [EXACT-3.1-ARTIFACT-AUDIT.md](../EXACT-3.1-ARTIFACT-AUDIT.md).
+
+- **Validado:** JSON extraído do JAR hash-matched (`c8529867e798661ed01fb2948abda23735888fc6`).
+- **Não verificado:** comportamento runtime, settlement, compat, QA Survival.
+- **Próximo passo seguro:** bytecode da classe ritual/spell relacionada se necessário para certificação.

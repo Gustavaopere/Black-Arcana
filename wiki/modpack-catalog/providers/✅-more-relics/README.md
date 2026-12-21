@@ -1,3 +1,25 @@
+# More Relics — drift note (installed 1.8.0-forRelics-0.12.13 vs catalog 1.7.7-forRelics-0.12.8)
+
+Status: `VERSION DRIFT (installed 1.8.0-forRelics-0.12.13 vs catalog 1.7.7-forRelics-0.12.8) / 56/56 CATALOG ABILITY-ROOT STRINGS STRUCTURALLY PRESENT IN 1.8.0 BYTECODE / CATALOG CLOSURE PRESERVED AS DOCUMENTARY FOR 1.7.7 / CURRENT PHYSICAL IDENTITY NOT RE-VERIFIED / NOT RE-CERTIFIED / FAIL-CLOSED`
+
+## Installed physical authority (local modpack, this pass — 2026-12-19)
+
+- Installed JAR: `morerelics-1.8.0-forRelics-0.12.13-1.0-1.21.1.jar`, size `983.056` bytes, physical SHA-1 `59488d85803ac3516f4d21a7f9db7eda62bc3f77`;
+- Installed base Relics: `relics-1.21.1-0.12.13.jar`, physical SHA-1 `04a167c548332404bacf9355f197cb84a8107804`, `5.377.570` bytes;
+- `jar tf` structural inventory: `501` entries, `108` top-level `.class` files (413 files total in extraction incl. inner classes);
+- a byte-literal scan of all 56 unique ability-root strings from the 1.7.7 catalog pin (`mend_moisturize`, `cyberpsychosis`, `suspension`, `seeker`, `convergence`, `never_die`, `pig_king`, `restoration`, `nope`, `persistent`, `ripen`, `all_in`, `bonk`, `elevated_steps`, `leap`, `guts`, `epitaph`, `talk_to_the_wind`, `the_court`, `as_one`, `condemn`, `divine_judgement`, `zenith`, `heavy_hitter`, `moody`, `tranquillity`, `bubble_shield`, `blood_bond`, `head_start`, `peaceland`, `corrosive`, `dynamic_thread`, `impact_shield`, `awakening_potential`, `odd_aura`, `modal_soul`, `pyromania`, `thermal_discharge`, `blindside`, `two_fold`, `futility`, `monotony`, `regrets`, `revenge`, `acquired_immunity`, `fortification`, `inoculation`, `bind`, `soar`, `unravel`, `weaver`, `just_one_more`, `ascend_heaven`, `entropy`, `event_horizon`, `flow_of_calamity`) against the extracted 1.8.0 bytecode found **56/56 present** — the ability root identifiers of the 1.7.7 pin survive structurally in 1.8.0;
+- this is observation-only evidence: no formulas, parameters, producer/consumer contracts or counts of 1.8.0 have been re-verified or re-certified;
+- structural evidence kept at `scratch/morerelics_180.txt` (jar inventory), `scratch/morerelics_180/` (bytecode extraction) and `scratch/scan_morerelics.py` + scan output (session scratch, not versioned).
+
+## Drift from prior catalog (1.7.7-forRelics-0.12.8)
+
+- Prior catalog pin: `morerelics-1.7.7-forRelics-0.12.8-1.0-1.21.1.jar` (SHA-1 `bc220ed291187c97bd1896f1fdd29b2377879ae1`, exact publisher artifact closure — see below);
+- Installed identity is now `1.8.0-forRelics-0.12.13` (and base Relics `0.12.13` vs catalog `0.12.8`) — version/hash drift, so the 1.7.7 closure is **not** re-certified against the installed 1.8.0 artifact (fail-closed protocol, same as providers 102 / 104 / 105 / 106 / 107 / 108 / 112 / 113 / 114 / 116);
+- the structural 1.8.0 scan is observation-only: all 56 ability-root identifiers remain present as byte literals, but no new certification is recorded for 1.8.0;
+- the existing 1.7.7 closure remains valid **only for the 1.7.7 artifact**; the current physical 1.8.0 identity is **NOT re-verified / NÃO revalidada**.
+
+## Prior 1.7.7 catalog (kept below as historical; current physical identity not re-verified)
+
 # More Relics — 1.7.7-forRelics-0.12.8-1.0
 
 Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / 29 RELIC OWNERS / 61 OWNER-SCOPED ABILITY ROOTS / COUNTED_EXACT / +61 STRICT / RUNTIME QA SEPARATE`
