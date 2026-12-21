@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ **DRIFT VERSÃO (2026-12-19):** instância atual = `ironsable-1.3.0.jar` (SHA-1 `319dbc28fd5ffc2c29b8e2e79c701e43a23bbd53`, 274.437 B) vs catálogo `1.2.0` (SHA-1 `6ea9ce03144ec741a1e8d322f06985366d9ecc9e`, 130.973 B); roster das 7 classes de spell estruturalmente inalterado na 1.3.0; fechamento 7/7 exact-binary 1.2.0 preservado como documental; identidade física corrente **NÃO revalidada / NÃO re-certificada / FAIL-CLOSED**. Ver nota de drift no topo do `README.md`.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
 **Fichas catalogadas (somente fichas detectadas): 0/7.**
 

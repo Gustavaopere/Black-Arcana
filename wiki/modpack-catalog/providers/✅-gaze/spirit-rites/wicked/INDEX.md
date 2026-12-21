@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ 4/4 objetos catalogados (100%).
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
 **Fichas catalogadas (somente fichas detectadas): 4/4.**
 
@@ -16,14 +16,14 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ 4/4 — TODOS COM CONTRATO ESTÁTICO COMPLETO (COMPLETE_PERK_READY).
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Gaze Greater Wicked Corrupt Rite | [gaze-greater-wicked-corrupt-rite.md](gaze-greater-wicked-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Wicked Rite | [gaze-greater-wicked-rite.md](gaze-greater-wicked-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Wicked Corrupt Rite | [gaze-lesser-wicked-corrupt-rite.md](gaze-lesser-wicked-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Wicked Rite | [gaze-lesser-wicked-rite.md](gaze-lesser-wicked-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Wicked Corrupt Rite | [ficha/gaze-greater-wicked-corrupt-rite.md](gaze-greater-wicked-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Wicked Rite | [ficha/gaze-greater-wicked-rite.md](gaze-greater-wicked-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Wicked Corrupt Rite | [ficha/gaze-lesser-wicked-corrupt-rite.md](gaze-lesser-wicked-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Wicked Rite | [ficha/gaze-lesser-wicked-rite.md](gaze-lesser-wicked-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

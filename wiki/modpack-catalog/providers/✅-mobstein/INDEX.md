@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ **DRIFT VERSÃO (2026-12-19):** instância atual = `mobstein-5.4.5-neoforge-1.21.1.jar` (SHA-1 `d0406756cb703df0f8a939309c725b82ba9d9b0a`, 11.473.427 B) vs catálogo `5.4.4` (SHA-1 `3672d88f940ddd474a5429d7066b099cd0ce0c29`); varredura estrutural 5.4.5 sem família própria spell/rite/ritual/magic (apenas falsos positivos de substring em nomes `…Item`); propriedade zero-semantic preservada como observação; fechamento 5.4.4 preservado como documental; identidade física corrente **NÃO revalidada / NÃO re-certificada / FAIL-CLOSED**. Ver nota de drift no topo do `README.md`.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
 **Fichas catalogadas (somente fichas detectadas): 0/61.**
 

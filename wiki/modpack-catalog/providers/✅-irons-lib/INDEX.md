@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** identidade física 1.21.1-2.4.0 confirmada (SHA-1 de1eda4fd210ac622ef8df8e3245366ca0da5491, 490515 bytes); catálogo anterior 1.21.1-2.1.0 é histórico e NÃO revalidado para 2.4.0; perfil ZERO_SEMANTIC_LIBRARY_INFRA preservado estruturalmente (140 classes, 7 superfícies de atributos javap, trans-mog/statue infra, 0 caminhos/classes semânticos); +0 STRICT; NÃO certificado COMPLETE_PERK_READY.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
 **Fichas catalogadas (somente fichas detectadas): 0/0.**
 

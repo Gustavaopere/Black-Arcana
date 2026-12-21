@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ **DRIFT VERSÃO (2026-12-19):** instância atual = `legendary_spellbooks-neo-1.21.1-0.4.0.jar` (SHA-1 `b25e711442bd6c7754c6c57dbc153b84fd61910a`, 527.104 B) vs catálogo `0.3.2` (SHA-1 `bda5b1fbe50ad834a6a76ad36789743c1057ebf5`, 510.127 B); roster estrutural das 30 spells ativas inalterado na 0.4.0 (30 classes de spell + 1 inativa documentada); fechamento 30/30 `COUNTED_EXACT` 0.3.2 e matriz causal source-pinned preservados como documentais; identidade física corrente **NÃO revalidada / NÃO re-certificada / FAIL-CLOSED**. Ver nota de drift no topo do `README.md`.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
 **Fichas catalogadas (somente fichas detectadas): 0/30.**
 
