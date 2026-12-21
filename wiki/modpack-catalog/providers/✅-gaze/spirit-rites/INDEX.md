@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ 26/26 objetos catalogados (100%).
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
 **Fichas catalogadas (somente fichas detectadas): 26/26.**
 
@@ -16,36 +16,36 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ 26/26 — TODOS COM CONTRATO ESTÁTICO COMPLETO (COMPLETE_PERK_READY).
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Gaze Greater Aerial Corrupt Rite | [aerial/gaze-greater-aerial-corrupt-rite.md](aerial/gaze-greater-aerial-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Aerial Rite | [aerial/gaze-greater-aerial-rite.md](aerial/gaze-greater-aerial-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Aerial Corrupt Rite | [aerial/gaze-lesser-aerial-corrupt-rite.md](aerial/gaze-lesser-aerial-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Aerial Rite | [aerial/gaze-lesser-aerial-rite.md](aerial/gaze-lesser-aerial-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Aqueous Corrupt Rite | [aqueous/gaze-greater-aqueous-corrupt-rite.md](aqueous/gaze-greater-aqueous-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Aqueous Rite | [aqueous/gaze-greater-aqueous-rite.md](aqueous/gaze-greater-aqueous-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Aqueous Corrupt Rite | [aqueous/gaze-lesser-aqueous-corrupt-rite.md](aqueous/gaze-lesser-aqueous-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Aqueous Rite | [aqueous/gaze-lesser-aqueous-rite.md](aqueous/gaze-lesser-aqueous-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Arcane Rite | [arcane/gaze-greater-arcane-rite.md](arcane/gaze-greater-arcane-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Arcane Rite | [arcane/gaze-lesser-arcane-rite.md](arcane/gaze-lesser-arcane-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Earthen Corrupt Rite | [earthen/gaze-greater-earthen-corrupt-rite.md](earthen/gaze-greater-earthen-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Earthen Rite | [earthen/gaze-greater-earthen-rite.md](earthen/gaze-greater-earthen-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Earthen Corrupt Rite | [earthen/gaze-lesser-earthen-corrupt-rite.md](earthen/gaze-lesser-earthen-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Earthen Rite | [earthen/gaze-lesser-earthen-rite.md](earthen/gaze-lesser-earthen-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Infernal Corrupt Rite | [infernal/gaze-greater-infernal-corrupt-rite.md](infernal/gaze-greater-infernal-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Infernal Rite | [infernal/gaze-greater-infernal-rite.md](infernal/gaze-greater-infernal-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Infernal Corrupt Rite | [infernal/gaze-lesser-infernal-corrupt-rite.md](infernal/gaze-lesser-infernal-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚂️ não testado |
-| ✅ | Gaze Lesser Infernal Rite | [infernal/gaze-lesser-infernal-rite.md](infernal/gaze-lesser-infernal-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Sacred Corrupt Rite | [sacred/gaze-greater-sacred-corrupt-rite.md](sacred/gaze-greater-sacred-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Sacred Rite | [sacred/gaze-greater-sacred-rite.md](sacred/gaze-greater-sacred-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Sacred Corrupt Rite | [sacred/gaze-lesser-sacred-corrupt-rite.md](sacred/gaze-lesser-sacred-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Sacred Rite | [sacred/gaze-lesser-sacred-rite.md](sacred/gaze-lesser-sacred-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Wicked Corrupt Rite | [wicked/gaze-greater-wicked-corrupt-rite.md](wicked/gaze-greater-wicked-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Wicked Rite | [wicked/gaze-greater-wicked-rite.md](wicked/gaze-greater-wicked-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Wicked Corrupt Rite | [wicked/gaze-lesser-wicked-corrupt-rite.md](wicked/gaze-lesser-wicked-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Wicked Rite | [wicked/gaze-lesser-wicked-rite.md](wicked/gaze-lesser-wicked-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Aerial Corrupt Rite | [aerial/gaze-greater-aerial-corrupt-rite.md](aerial/gaze-greater-aerial-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Aerial Rite | [aerial/gaze-greater-aerial-rite.md](aerial/gaze-greater-aerial-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Aerial Corrupt Rite | [aerial/gaze-lesser-aerial-corrupt-rite.md](aerial/gaze-lesser-aerial-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Aerial Rite | [aerial/gaze-lesser-aerial-rite.md](aerial/gaze-lesser-aerial-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Aqueous Corrupt Rite | [aqueous/gaze-greater-aqueous-corrupt-rite.md](aqueous/gaze-greater-aqueous-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Aqueous Rite | [aqueous/gaze-greater-aqueous-rite.md](aqueous/gaze-greater-aqueous-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Aqueous Corrupt Rite | [aqueous/gaze-lesser-aqueous-corrupt-rite.md](aqueous/gaze-lesser-aqueous-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Aqueous Rite | [aqueous/gaze-lesser-aqueous-rite.md](aqueous/gaze-lesser-aqueous-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Arcane Rite | [arcane/gaze-greater-arcane-rite.md](arcane/gaze-greater-arcane-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Arcane Rite | [arcane/gaze-lesser-arcane-rite.md](arcane/gaze-lesser-arcane-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Earthen Corrupt Rite | [earthen/gaze-greater-earthen-corrupt-rite.md](earthen/gaze-greater-earthen-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Earthen Rite | [earthen/gaze-greater-earthen-rite.md](earthen/gaze-greater-earthen-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Earthen Corrupt Rite | [earthen/gaze-lesser-earthen-corrupt-rite.md](earthen/gaze-lesser-earthen-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Earthen Rite | [earthen/gaze-lesser-earthen-rite.md](earthen/gaze-lesser-earthen-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Infernal Corrupt Rite | [infernal/gaze-greater-infernal-corrupt-rite.md](infernal/gaze-greater-infernal-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Infernal Rite | [infernal/gaze-greater-infernal-rite.md](infernal/gaze-greater-infernal-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Infernal Corrupt Rite | [infernal/gaze-lesser-infernal-corrupt-rite.md](infernal/gaze-lesser-infernal-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Infernal Rite | [infernal/gaze-lesser-infernal-rite.md](infernal/gaze-lesser-infernal-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Sacred Corrupt Rite | [sacred/gaze-greater-sacred-corrupt-rite.md](sacred/gaze-greater-sacred-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Sacred Rite | [sacred/gaze-greater-sacred-rite.md](sacred/gaze-greater-sacred-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Sacred Corrupt Rite | [sacred/gaze-lesser-sacred-corrupt-rite.md](sacred/gaze-lesser-sacred-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Sacred Rite | [sacred/gaze-lesser-sacred-rite.md](sacred/gaze-lesser-sacred-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Wicked Corrupt Rite | [wicked/gaze-greater-wicked-corrupt-rite.md](wicked/gaze-greater-wicked-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Wicked Rite | [wicked/gaze-greater-wicked-rite.md](wicked/gaze-greater-wicked-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Wicked Corrupt Rite | [wicked/gaze-lesser-wicked-corrupt-rite.md](wicked/gaze-lesser-wicked-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Wicked Rite | [wicked/gaze-lesser-wicked-rite.md](wicked/gaze-lesser-wicked-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 

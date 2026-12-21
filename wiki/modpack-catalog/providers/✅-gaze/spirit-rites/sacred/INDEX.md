@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ 4/4 objetos catalogados (100%).
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
 **Fichas catalogadas (somente fichas detectadas): 4/4.**
 
@@ -16,14 +16,14 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ 4/4 — TODOS COM CONTRATO ESTÁTICO COMPLETO (COMPLETE_PERK_READY).
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Gaze Greater Sacred Corrupt Rite | [gaze-greater-sacred-corrupt-rite.md](gaze-greater-sacred-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Greater Sacred Rite | [gaze-greater-sacred-rite.md](gaze-greater-sacred-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gaze Lesser Sacred Corrupt Rite | [gaze-lesser-sacred-corrupt-rite.md](gaze-lesser-sacred-corrupt-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚂️ não testado |
-| ✅ | Gaze Lesser Sacred Rite | [gaze-lesser-sacred-rite.md](gaze-lesser-sacred-rite.md) | ✅ COMPLETE_PERK_READY | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Sacred Corrupt Rite | [ficha/gaze-greater-sacred-corrupt-rite.md](gaze-greater-sacred-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Greater Sacred Rite | [ficha/gaze-greater-sacred-rite.md](gaze-greater-sacred-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Sacred Corrupt Rite | [ficha/gaze-lesser-sacred-corrupt-rite.md](gaze-lesser-sacred-corrupt-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gaze Lesser Sacred Rite | [ficha/gaze-lesser-sacred-rite.md](gaze-lesser-sacred-rite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

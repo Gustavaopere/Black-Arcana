@@ -100387,7 +100387,7 @@
     },
     "✅-gaze/irons/soulward-shield.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100421,12 +100421,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/irons/soulward-shield.md",
           "reason": "Iron's SpellRegistry authority; Malum/Lodestone unrelated."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/irons/soulward-shield.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/arcane/gaze-lesser-arcane-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100460,12 +100464,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/arcane/gaze-lesser-arcane-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/arcane/gaze-lesser-arcane-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/arcane/gaze-greater-arcane-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100499,12 +100507,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/arcane/gaze-greater-arcane-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/arcane/gaze-greater-arcane-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100538,12 +100550,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100577,12 +100593,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-lesser-aerial-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/aerial/gaze-greater-aerial-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100616,12 +100636,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-greater-aerial-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-greater-aerial-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/aerial/gaze-greater-aerial-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100655,12 +100679,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-greater-aerial-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aerial/gaze-greater-aerial-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100694,12 +100722,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100733,12 +100765,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-lesser-aqueous-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100772,12 +100808,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100811,12 +100851,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/aqueous/gaze-greater-aqueous-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100850,12 +100894,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100889,12 +100937,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-lesser-earthen-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/earthen/gaze-greater-earthen-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100928,12 +100980,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-greater-earthen-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-greater-earthen-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/earthen/gaze-greater-earthen-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -100967,12 +101023,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-greater-earthen-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/earthen/gaze-greater-earthen-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101006,12 +101066,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101045,12 +101109,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-lesser-infernal-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/infernal/gaze-greater-infernal-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101084,12 +101152,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-greater-infernal-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-greater-infernal-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/infernal/gaze-greater-infernal-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101123,12 +101195,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-greater-infernal-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/infernal/gaze-greater-infernal-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101162,12 +101238,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101201,12 +101281,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-lesser-sacred-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/sacred/gaze-greater-sacred-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101240,12 +101324,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-greater-sacred-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-greater-sacred-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/sacred/gaze-greater-sacred-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101279,12 +101367,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-greater-sacred-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/sacred/gaze-greater-sacred-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101318,12 +101410,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101357,12 +101453,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-lesser-wicked-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/wicked/gaze-greater-wicked-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101396,12 +101496,16 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-greater-wicked-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-greater-wicked-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     },
     "✅-gaze/spirit-rites/wicked/gaze-greater-wicked-corrupt-rite.md": {
       "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "EXACT_HASH_MATCHED_ARTIFACT_STRUCTURAL_REGISTRY_AUDIT_CLOSED",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
       "version": "1.1.7.1",
       "artifact_sha1": "a8cb3190bde157f78160ce65c202ce2d47fb2041",
       "artifact_sha256": "EF9D7EA7A56F1BA5547F4C7B90BF36C87807B9BB5A18C43B1F6C370D5B7E6C06",
@@ -101435,6 +101539,10 @@
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-greater-wicked-corrupt-rite.md",
           "reason": "Malum Spirit Rite framework authority; Gaze owns effect payload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-gaze/spirit-rites/wicked/gaze-greater-wicked-corrupt-rite.md",
+          "reason": "Seção 8 da ficha registra os comandos de verificação bytecode, o alcance auditado e as pendências fail-closed (hook/QA não verificados)."
         }
       }
     }

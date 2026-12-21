@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ **DRIFT VERSÃO (2026-12-19):** instância atual = `leylines-1.1.2.jar` (SHA-1 `ecac2f64caf1846d142bc711a82cf40290ba27eb`, 1.834.066 B) vs catálogo `1.0.3` (SHA-1 `dfa6908731f432905caaaa1e53b4aedeaa26ed59`); 14 nomes catalogados presentes na 1.1.2 em nível classe/asset **mais +1 raiz nova observada** (`SummonNightbornSpell`, só observação estrutural); fechamento 14/14 `COUNTED_EXACT` 1.0.3 preservado como documental; identidade física corrente **NÃO revalidada / NÃO re-certificada / FAIL-CLOSED**. Ver nota de drift no topo do `README.md`.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
 **Fichas catalogadas (somente fichas detectadas): 0/14.**
 

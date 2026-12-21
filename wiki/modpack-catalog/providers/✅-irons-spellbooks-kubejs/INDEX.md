@@ -2,7 +2,7 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** JAR provider `irons_spells_js-4.0.3` ausente na instância atual (apenas rastro de cache histórico do crash-assistant); fechamento source-pin 4.0.3 preservado como evidência documental; superfície de scripts KubeJS: 0 definições pack-authored de spell/school/attribute (boilerplate only); identidade física CORRENTE não revalidada; NÃO re-certificado; FAIL-CLOSED; NÃO certificado COMPLETE_PERK_READY.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
 **Fichas catalogadas (somente fichas detectadas): 0/0.**
 
