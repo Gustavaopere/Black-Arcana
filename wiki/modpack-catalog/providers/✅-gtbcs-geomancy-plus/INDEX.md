@@ -4,22 +4,40 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/0.**
+**Fichas catalogadas (somente fichas detectadas): 0/12.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/0.**
+**Homologadas para perks (somente fichas detectadas): 0/12.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
-*Nenhuma ficha individual detectada nesta árvore pelas regras conservadoras.* Isso **não significa zero** magias/habilidades: podem existir inventários agregados, JSONs, classes ou registros ainda não desmembrados.
+| Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
+|---|---|---|---|---|---|
+| ⚠️ | Chunker | [spells/chunker.md](spells/chunker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Dripstone Bolt | [spells/dripstone-bolt.md](spells/dripstone-bolt.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Eroding Boulder | [spells/eroding-boulder.md](spells/eroding-boulder.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Fissure | [spells/fissure.md](spells/fissure.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Geo Conductor | [spells/geo-conductor.md](spells/geo-conductor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Petrivise | [spells/petrivise.md](spells/petrivise.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Pillar Of The Resounding Earth | [spells/pillar-of-the-resounding-earth.md](spells/pillar-of-the-resounding-earth.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Seismic Surf | [spells/seismic-surf.md](spells/seismic-surf.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Solar Beam | [spells/solar-beam.md](spells/solar-beam.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Solar Storm | [spells/solar-storm.md](spells/solar-storm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tremor Spike | [spells/tremor-spike.md](spells/tremor-spike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tremor Step | [spells/tremor-step.md](spells/tremor-step.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
+## Subpastas
+
+| Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
+|---|---|---:|---:|---|
+| ⚠️ | Spells | 0/12 (0.0%) | 0 | [Abrir índice](spells/INDEX.md) |
 
 ## Critério do ✅
 

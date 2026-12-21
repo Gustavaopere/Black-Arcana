@@ -37,7 +37,7 @@ Estado: **✅ ESTRUTURA ESTÁTICA DOCUMENTADA (nível 2 delimitado) / `COUNTED_E
 
 ## 5. Grafos técnicos e consumidores
 
-- **Registry/ID:** `gtbcs_geomancy_plus:solar_storm` (owner GTBC's Geomancy Plus). 
+- **Registry/ID:** `gtbcs_geomancy_plus:solar_storm` (owner GTBC's Geomancy Plus).
 - **Consumidores/dependências:** Iron's Spells 'n Spellbooks (casting pipeline/mana/cooldown/scroll infra); GTBC SpellLib (dependência declarada); possível integração de loot/foco Mowzie's Mobs para Geo conforme docs.
 - **Hooks Black Arcana:** nenhum. NO_MUTATION.
 
