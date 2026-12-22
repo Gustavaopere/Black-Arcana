@@ -1,78 +1,44 @@
-# GTBC's SpellLib/API 2.2.0 — provider catalog
+# GTBC's SpellLib - 3.1.2-1.21.1 (physical installed) — provider catalog
 
-Status: `EXACT PHYSICAL=PUBLISHER HASH / PUBLISHER-BOUNDED LIBRARY SURFACE / 0 INDEPENDENT SEMANTIC MAGICS / INTERNALS FAIL-CLOSED`
+Status: ⚠️ PHYSICAL_ID_CONFIRMED / PUBLISHER_EQUIVALENCE_NOT_VERIFIED / SEMANTIC_DELTA_NOT_VERIFIED / CLEAN_ROOM_FAIL_CLOSED
 
-## Installed authority
+## Installed physical authority (local modpack)
 
-- Current JAR: `gtbcs_spell_lib-2.2.0-1.21.1.jar`
-- Mod id: `gtbcs_spell_lib`
-- Runtime version: `2.2.0-1.21.1`
-- Minecraft / loader: `1.21.1` / NeoForge
-- Physical SHA-1: `36cce8ab3117e89ae992a84a566d596709db2ffe`
-- Physical CurseForge package fingerprint: `1996449855`
-- CurseForge project ID: `1194714`
-- Exact current CurseForge file ID: `8824651`
-- Uploaded: `2026-09-06`
-- License: `All Rights Reserved`
-- Provider class: `LIBRARY / API / SHARED IRON'S-ADDON INFRASTRUCTURE`
+- Current JAR (installed): gtbcs_spell_lib-3.1.2-1.21.1.jar
+- Mod id (mods.toml): gtbcs_spell_lib
+- Runtime version (mods.toml): 3.1.2-1.21.1
+- Minecraft / loader: 1.21.1 / NeoForge (loaderVersion [4,), neoforge dep [21.0.0-beta,))
+- Physical SHA-1: c5a996ee83d7d59d46acad4f811f8ceb44822bb8
+- Physical size: 628332 bytes
+- License (mods.toml): All rights reserved
+- Declared deps (mods.toml): irons_spellbooks [1.21-3.8.9,), geckolib [4.7,)
+- Mixins declared: mixins.gtbcs_spell_lib.json; access transformer: META-INF/accesstransformer.cfg
 
-The physical Black Arcana modlist is authority for installed identity. Clean-room hash-only audit PR **#568**, HEAD `5c80949df8b0fb0a2a0075296e3fcde6389f4718`, run `37175197430` proves CurseForge File `8824651` is byte-identical to the installed artifact by SHA-1. The publisher artifact SHA-256 is `a2a020b85abe9e5ad2ce9e760db57e9c79aa57cf6dae56bbfd4eb0ed5d5928f9` and size is `308,353` bytes.
+The physical Black Arcana modlist/mods folder is authority for installed identity. Hash/size computed locally (read-only) from the installed JAR.
 
-## Publisher-defined role
+## Divergence from prior catalog (2.2.0)
 
-The author describes this project as a common library/API for the author's Iron's Spells add-ons and explicitly states that it does not provide standalone gameplay on its own. The publisher-facing surface is developer infrastructure rather than an independent spell catalog.
+The previous repo catalog documented gtbcs_spell_lib-2.2.0-1.21.1.jar (SHA-1 36cce8ab3117e89ae992a84a566d596709db2ffe, 308353 bytes, CurseForge file 8824651). The installed artifact is **3.1.2-1.21.1** with a different SHA-1/size. Therefore publisher-hash equality, 2.2.0 changelog claims, and the 2.2.0 "+0 semantic" closure **do NOT transfer automatically** to 3.1.2.
 
-The documented library surface includes, at a high level:
+## Publisher-defined role (bounded, carried forward as UNVERIFIED for 3.1.2)
 
-- spell-related attributes;
-- reusable particle managers;
-- helper/base classes for spell-imbuing Curios and armor;
-- trade helpers;
-- GeckoLib armor/magic-weapon bases;
-- multi-attribute Curio helpers;
-- an `AdvancedSpell` base abstraction;
-- Curio lookup helpers;
-- summon-check helpers.
-
-The exact `2.2.0` changelog adds three attributes: Healing Received, Damage Taken and Summon Health.
-
-These are capability/API surfaces. A reusable spell base class, an item capable of being imbued with external spells or a spell-related attribute does not mint a standalone provider-owned spell identity.
+For 2.2.0 the publisher described this project as a common library/API for the author's Iron's Spellbooks add-ons with no standalone gameplay. For 3.1.2 this role is **NÃO VERIFICADO** against the exact publisher page/changelog for file/version 3.1.2 (not fetched in this pass). No standalone provider-owned spell identity is claimed.
 
 ## Semantic magic disposition
 
-For the Black Arcana semantic-magic metric, GTBC's SpellLib contributes:
+- standalone provider-owned spells: **NÃO VERIFICADO** (no claim of +0/+N for 3.1.2)
+- provider-owned rituals/rites: **NÃO VERIFICADO**
+- provider-owned glyph/spell-part primitives: **NÃO VERIFICADO**
+- equivalent discrete supernatural player actions: **NÃO VERIFICADO**
 
-- standalone provider-owned spells: **0**;
-- provider-owned rituals/rites: **0**;
-- provider-owned glyph/spell-part primitives: **0**;
-- equivalent discrete supernatural player actions: **0**.
+Semantic delta: **NÃO VERIFICADO** (fail-closed due to version drift; prior 2.2.0 +0 not reused).
 
-Semantic delta: **+0**.
+## Clean-room / fail-closed boundary
 
-This zero is publisher-bounded, not source-derived: the exact current project is explicitly a library/API with no standalone gameplay, and its current release notes add attributes rather than a spell inventory. Consumer add-ons remain the semantic owners of the spells they register.
-
-## Authority / integration boundary
-
-- Iron's Spells 'n Spellbooks remains authority for Iron's casting, spell identities, mana and school semantics used by consumers.
-- GTBC's SpellLib owns its library/API abstractions and attributes where a consumer actually uses them.
-- Consumer add-ons such as GTBC's Geomancy Plus own their own registered gameplay content.
-- Black Arcana must not mirror GTBC attributes, register a parallel spell ledger, settle a provider cast twice or infer a provider-native hook from a helper class name.
-
-No Black Arcana runtime adapter is authorized by this catalog closure. A future integration may use a documented, exact-version API seam only after that seam is independently verified.
-
-## Clean-room / exactness boundary
-
-The publisher explicitly describes the project as closed-source / All Rights Reserved and forbids extracting, reusing, redistributing or decompiling its code/assets. This audit therefore uses only:
-
-- the physical installed identity/hash;
-- public project/file metadata;
-- publisher-authored public feature/API descriptions;
-- publisher-authored release notes.
-
-No JAR decompilation, archive-content inspection, copied implementation, copied assets or source-derived signatures are used by the accepted evidence path. PR #568 run #1 is explicitly **not used** because that superseded workflow performed bytecode/archive inspection inconsistent with this provider's clean-room boundary; run #2 replaces it with hash-only evidence. Registry internals, exact API signatures and binary implementation details remain `FAIL-CLOSED`.
+Project is All Rights Reserved / closed-source per mods.toml and prior publisher notes. This update uses only: local file hash/size, filename, and mods.toml metadata extracted read-only. No decompilation, no class/method signature inventory, no copied code/assets. Registry internals, API signatures, and runtime behavior remain **NÃO VERIFICADO**.
 
 ## Sources
 
-- CurseForge project: `https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib`
-- Exact NeoForge 1.21.1 release: `https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib/files/8824651`
-- Physical pack authority: current project `modlist.txt`
+- Installed JAR (local, read-only): gtbcs_spell_lib-3.1.2-1.21.1.jar SHA-1 c5a996ee83d7d59d46acad4f811f8ceb44822bb8.
+- Prior catalog (2.2.0, not installed): README.md/EVIDENCE-AND-PROVENANCE.md history in repo.
+- CurseForge project (not re-verified for 3.1.2 in this pass): https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib
