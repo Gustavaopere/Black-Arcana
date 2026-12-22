@@ -15,6 +15,8 @@ Status: `EXACT PHYSICAL+PUBLISHER RELEASE / COMPATIBILITY-BRIDGE COMPONENT / 5 E
 - publisher license: All Rights Reserved
 - provider class: `RELICS 0.10 → 0.12 COMPATIBILITY BRIDGE FOR RELIQUIFIED L_ENDER'S CATACLYSM`
 
+> **⚠️ Divergência binária instalada (verificação 22/12/2026):** a instalação física atual contém `reliquified-lenders-cataclysm-new-relics-fix-1.1.0.jar` (SHA-1 `ef9f85f2727b27d1160e5c88a78ac0dceefc4f63`, 74.237 B), divergente do artefato 1.0.2 documentado acima (`9d4710e6…`). O binário 1.1.0 é `NÃO VERIFICADO` — o escopo publicado 1.0.2 catalogado permanece válido apenas para o artefato SHA-exato 1.0.2; a família 1.0.2 → 1.1.0 não é transferida sem reaudit.
+
 Physical modlist/JAR metadata is authority for installed presence, mod id, runtime version and hash. CurseForge release metadata independently matches the physical filename/version and provides the public compatibility scope.
 
 ## What this component is

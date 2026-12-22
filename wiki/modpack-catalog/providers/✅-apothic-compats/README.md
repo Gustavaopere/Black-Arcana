@@ -16,6 +16,8 @@ Status: `EXACT PHYSICAL ARTIFACT + EXACT 0.2.4.2 OFFICIAL SOURCE / APOTHEOSIS CO
 - physical pack loader: NeoForge `21.1.248`
 - physical modlist: 595 top-level entries, SHA-1 `7aaece7acbfb07ba4d0c66029042f36c50d046f0`
 
+> **⚠️ Divergência binária instalada (verificação 22/12/2026):** a instalação física atual contém `apothic_compats-0.2.6.1.jar` (SHA-1 `712652d33f3c9d7263de6d8ca0a7e2b2394f7ff3`, 1.207.732 B), divergente do artefato documentado 0.2.4.2 acima. Escopo catalogado permanece 0.2.4.2; o binário 0.2.6.1 é `NÃO VERIFICADO` — certificados e fichas existentes não são transferidos à 0.2.6.1 sem reaudit. Identidade de comportamento da nova versão não inferida.
+
 The provider is an Apotheosis/Apothic compatibility layer. It must not be treated as a second spell system merely because some compatibility definitions consume Ars Nouveau or Malum attributes/effects.
 
 ## Exact official source

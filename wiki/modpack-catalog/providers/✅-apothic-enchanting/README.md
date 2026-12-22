@@ -2,6 +2,8 @@
 
 **Nível 2 · 1.6.2** — [83 fichas e índices](INDEX.md) · [Escopo e reprodução](EXACT-1.6.2-N2-SCOPE.md) · [Selo do JAR](EXACT-1.6.2-N2-EVIDENCE.json). O SHA-1 da distribuição confere com o inventário físico histórico. Os dados da instalação atual vêm da modlist. Hooks mutadores e QA em jogo continuam sem homologação.
 
+> **⚠️ Divergência binária instalada (verificação 22/12/2026):** a instalação física atual contém `ApothicEnchanting-1.21.1-1.6.4.jar` (SHA-1 `d88e75b60e97dae8054ee10f3a92aa2bb812b8b9`, 5.422.885 B), divergente do artefato 1.6.2 documentado acima (`2623af25…`). A identidade física 1.6.4 é registrada em [../✅-apotheosis/EVIDENCE-8.9.0-PHYSICAL-DRIFT.md](../✅-apotheosis/EVIDENCE-8.9.0-PHYSICAL-DRIFT.md). O binário 1.6.4 é `NÃO VERIFICADO` neste provider — os certificados 1.6.2 não são transferidos sem reaudit; comportamento não inferido.
+
 Status: `EXACT PHYSICAL + EXACT PUBLISHER + EXACT OFFICIAL 1.6.2 SOURCE / ENCHANTING AUTHORITY / 20 ENCHANTMENT KEYS / ETERNA+QUANTA+ARCANA / MAX_ETERNA / INFUSION / RAVEN PERSISTENCE / 4 PLAY PAYLOADS / 20 MIXINS / ENCHANTABILITY DISCREPANCY QA / BYTE+FULL-PACK FAIL-CLOSED`
 
 ## Installed identity in the historical inventory
