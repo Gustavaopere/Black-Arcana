@@ -13,6 +13,7 @@ The current physical Project Library modlist captured on 2026-09-16 records:
 - mixin config: `specs_irons_spellbooks.mixins.json`;
 - physical SHA-1: `05349ae05cf7119bf46f45621ee578b3651563e6`;
 - Minecraft / loader: 1.21.1 / NeoForge.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `specs_irons_spellbooks-1.6.14-neoforge-1.21.1.jar` (SHA-1 `9a1b3f7138fc0d5054e166cfad35f767705d1023`, 708093 bytes), divergent from the documented 1.6.5 artifact above. The cataloged static contract remains scoped to 1.6.5; the installed 1.6.14 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 The sibling legacy dossier `PROJECT-INSTRUCTIONS/modlist/spell-codex-irons-spells-n-spellbooks-addon.md` documents this same line editorially as Spell Codex and records Spell Actionbar 1.1.4 as a functional dependency.
 

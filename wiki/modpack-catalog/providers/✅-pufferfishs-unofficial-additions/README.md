@@ -12,6 +12,7 @@ Sibling physical authority: current `neoforge-rpg-skilltree` dossier for row **#
 - physical SHA-1: `b273ea691e027b33fb9a19fb966c5f072edfa5c0`;
 - required host: Pufferfish's Skills 0.19.0;
 - optional Iron's Spells integration is physically present in the pack.
+> **⚠️ Installed JAR absent (verification 22/12/2026):** no JAR for mod id `pufferfish_unofficial_additions` is present in the current physical installation; the documented `pufferfish_unofficial_additions-1.21.1-2.2.8.jar` (SHA-1 `b273ea69…`) is not installed. The catalog remains scoped to the documented artifact; runtime presence and behavior are not verified; nothing inferred.
 
 This addon extends the Pufferfish Skills data model with extra experience sources, conditions/prototypes and an effect reward. It does not own a second skill-tree engine and does not register Iron's spells.
 

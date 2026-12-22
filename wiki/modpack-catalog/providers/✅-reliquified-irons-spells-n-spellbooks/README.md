@@ -12,6 +12,7 @@ Current physical Project Library authority (2026-09-16):
 - Minecraft / loader: 1.21.1 / NeoForge;
 - physical SHA-1: `e22fd94c87cb88b3cfa4637c48a1058260d35a9b`;
 - mixin config: `reliquified_irons_spells_and_spellbooks.mixins.json`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `reliquified_irons_spells_and_spellbooks-1.21.1-0.2.8.jar` (SHA-1 `3681e6c817b6710950a3bbacc81dfd7b3c0b8169`, 674880 bytes), divergent from the documented 0.2.7 artifact above. The cataloged static contract remains scoped to 0.2.7; the installed 0.2.8 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 The sibling legacy dossier `PROJECT-INSTRUCTIONS/modlist/reliquified-irons-spells-n-spellbooks.md` identifies the same provider/version but is not used as the newest physical authority.
 

@@ -15,6 +15,7 @@ Current sibling authority at `neoforge-rpg-skilltree@7028524829b5589ee377cd980aa
 - physical SHA-1: `f946eb3a8181e1964279f163f430ccbba6c4edcd`;
 - category: Addons + Magic + Mobs;
 - required host: Iron's Spells 'n Spellbooks `3.16.3`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `shadowsz-2.1.0.jar` (SHA-1 `211f7c7abf545cde063a7034d19b848c1fea0c7b`, 435014 bytes), divergent from the documented 1.1.9 artifact above. The cataloged static contract remains scoped to 1.1.9; the installed 2.1.0 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 The sibling dossier explicitly states that the local ShadowsZ config was not read and that optional systems must not be presumed active.
 

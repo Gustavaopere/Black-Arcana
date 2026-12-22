@@ -19,6 +19,7 @@ Physical identity:
 - runtime: `0.12.8`;
 - Minecraft 1.21.1 / NeoForge;
 - physical SHA-1: `1fe7d57ebfa56ebd0aeecfed01075f8b55b94ef7`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `relics-1.21.1-0.12.13.jar` (SHA-1 `04a167c548332404bacf9355f197cb84a8107804`, 5377570 bytes), divergent from the documented 0.12.8 artifact above. The cataloged static contract remains scoped to 0.12.8; the installed 0.12.13 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred. The direct `relics` candidate was matched by mod id; sibling addons (`morerelics`, `reliquified-lenders-cataclysm-new-relics-fix`) are distinct providers.
 
 ## Exact publisher artifact
 

@@ -11,6 +11,7 @@ Sibling physical authority: current `neoforge-rpg-skilltree` dossier for row **#
 - runtime: `0.8.3`;
 - Minecraft / loader: NeoForge 1.21/1.21.1;
 - physical SHA-1: `9e6a87f790fc9281ea2685f8d4f6435d0d7c6d1f`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `puffish_attributes-0.8.4-1.21-neoforge.jar` (SHA-1 `73d9a053e2644a8a9ded88376599771777673dc5`, 235687 bytes), divergent from the documented 0.8.3 artifact above. The cataloged static contract remains scoped to 0.8.3; the installed 0.8.4 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 Pufferfish's Attributes owns a dynamic-attribute framework used by RPG systems. Attribute names such as Magic Damage, Magic Resistance or Stamina describe numeric/stat surfaces; they are not player-selected spells or supernatural action identities.
 

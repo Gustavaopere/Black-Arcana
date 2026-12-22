@@ -13,6 +13,7 @@ Current sibling authority: `neoforge-rpg-skilltree@de80b186357cad20ba5b81892a868
 - CurseForge File: `8844708`;
 - Minecraft / loader: 1.21.1 / NeoForge;
 - official source: `Astronauts-of-Create/Northstar-Redux`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `Northstar-0.6.6+1.21.1.jar` (SHA-1 `21290951e26b8ca0c73955a13de4aa014f473a11`, 11558948 bytes), divergent from the documented 0.6.5+1.21.1 artifact above. The cataloged static contract remains scoped to 0.6.5+1.21.1; the installed 0.6.6+1.21.1 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred. The README statement that upstream 0.6.6 is not the installed runtime is superseded by this verification.
 
 Upstream 0.6.6 exists but is not the installed runtime and is not projected into this catalog.
 

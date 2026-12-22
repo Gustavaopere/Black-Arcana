@@ -15,6 +15,7 @@ Current sibling physical authority at `neoforge-rpg-skilltree@1bb7c7d6e2e6878248
 - runtime: `21.1.45`;
 - Minecraft / loader: 1.21.1 / NeoForge;
 - physical SHA-1: `6ec1a176a102212db4f6391886db52ed103c830f`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `waystones-neoforge-1.21.1-21.1.48.jar` (SHA-1 `0ae4ae9ae6622e9dfca22cf611f995b0d5468919`, 1254655 bytes), divergent from the documented 21.1.45 artifact above. The cataloged static contract remains scoped to 21.1.45; the installed 21.1.48 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 The older 21.1.44 narrative retained by the sibling dossier is superseded by its current physical override to 21.1.45.
 

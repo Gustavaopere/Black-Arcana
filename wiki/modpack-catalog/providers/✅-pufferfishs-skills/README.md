@@ -12,6 +12,7 @@ Sibling physical authority: `neoforge-rpg-skilltree` dossier for physical row **
 - Minecraft / loader: NeoForge 1.21/1.21.1;
 - physical SHA-1: `fa134a526ab2f098559b7d824269ae36aaac32b3`;
 - installed causal consumer: Pufferfish's Unofficial Additions 2.2.8.
+> **⚠️ Installed JAR absent (verification 22/12/2026):** no JAR for mod id `puffish_skills` is present in the current physical installation; the documented `puffish_skills-0.19.0-1.21-neoforge.jar` (SHA-1 `fa134a52…`) is not installed. The catalog remains scoped to the documented artifact; runtime presence and behavior are not verified; nothing inferred.
 
 Pufferfish's Skills is a data-driven skill-tree framework: categories, nodes, connections, points, experience, exchanges, generic rewards, persistence, UI and API. It is not itself a fixed spell/ritual provider.
 

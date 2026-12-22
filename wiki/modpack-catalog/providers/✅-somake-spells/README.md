@@ -22,6 +22,7 @@ Current sibling modlist authority rechecked at `Gustavaopere/neoforge-rpg-skillt
 - Exact public source revision: **not located**
 - Provider class: `SPELL PROVIDER / CONTENT + PROGRESSION ADDON`
 - Casting substrate: Iron's Spells 'n Spellbooks
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `somakespells-1.1.0-1.21.1.jar` (SHA-1 `4ba6b4be915fcccacb928af2f742253362d57d9a`, 3420321 bytes), divergent from the documented 1.0.9 artifact above. The cataloged static contract remains scoped to 1.0.9; the installed 1.1.0 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred. The documented 1.0.9 physical pin equals exact CurseForge File `8867079`; the installed 1.1.0 is a newer publisher artifact.
 
 The previous exact physical SHA-1 `b0ad94c1504709662bee2d08700375ccecbb5ec7`, File ID `8417850` and 67-registry audit apply to **1.0.8-fix only**. They remain historical checkpoint evidence and must not be presented as the current 1.0.9 registry.
 

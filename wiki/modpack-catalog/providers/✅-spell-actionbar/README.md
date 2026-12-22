@@ -11,6 +11,7 @@ The current physical Project Library modlist captured on 2026-09-16 records:
 - runtime: `1.1.4`;
 - physical SHA-1: `9ce785ff029f3719d1d2f626a0a2f53919b1fb45`;
 - Minecraft / loader: 1.21.1 / NeoForge.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `spell_actionbar-1.1.7-neoforge-1.21.1.jar` (SHA-1 `b812ba5c350a5ba23276d7b9368c164697824d6a`, 139791 bytes), divergent from the documented 1.1.4 artifact above. The cataloged static contract remains scoped to 1.1.4; the installed 1.1.7 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 A legacy sibling dossier, `PROJECT-INSTRUCTIONS/modlist/spell-actionbar.md`, documents the same 1.1.4 line and its Iron's/Curios/Specs integration. The newer physical modlist is authority for continued installation.
 

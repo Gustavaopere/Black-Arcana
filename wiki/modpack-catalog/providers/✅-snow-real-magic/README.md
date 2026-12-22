@@ -11,6 +11,7 @@ Current sibling authority records:
 - runtime metadata: `12.2.2+neoforge`;
 - physical SHA-1: `ba3283e57dae543d69f5017eb5f9a11a30072cc4`;
 - Minecraft / loader: 1.21.1 / NeoForge.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `SnowRealMagic-1.21.1-NeoForge-12.2.8.jar` (SHA-1 `665b4e8130f906f66fbd95c9bc715ab69fc92b76`, 3911534 bytes), divergent from the documented 12.2.2 artifact above. The cataloged static contract remains scoped to 12.2.2; the installed 12.2.8 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 ## Evidence model
 

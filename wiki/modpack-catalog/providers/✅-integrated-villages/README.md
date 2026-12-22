@@ -9,6 +9,7 @@ Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / ZERO_SEMANTIC_WORLD
 - runtime: `1.3.3+1.21.1-neoforge`;
 - physical SHA-1: `4ba7360abf671b1f0f40c43c590977da2048490e`;
 - CurseForge project/file: `661376 / 8161672`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `integrated_villages-1.4.0-1.21.1-neoforge.jar` (SHA-1 `0914c0c8e3ed79b9c79cc17cc14c43d93d9e75e3`, 4882325 bytes), divergent from the documented 1.3.3+1.21.1 artifact above. The cataloged static contract remains scoped to 1.3.3+1.21.1; the installed 1.4.0 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 ## Exact semantic boundary
 

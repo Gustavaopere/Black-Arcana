@@ -10,6 +10,7 @@ Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / ZERO_SEMANTIC_VFX_I
 - Minecraft / loader: 1.21.1 / NeoForge;
 - physical SHA-1: `5b725c08494375b4ae8917fca3f357a85a0fa6d2`;
 - CurseForge project/file: `871522 / 8824095`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `photon-neoforge-1.21.1-2.2.12-all.jar` (SHA-1 `cbd66258f954fa97d9f5283c2adaa52f0401beb8`, 8532364 bytes), divergent from the documented 2.2.6.a artifact above. The cataloged static contract remains scoped to 2.2.6.a; the installed 2.2.12 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 Exact NON-MERGE audit branch `audit/photon-runiclib-zero-semantic-2026-09-27` materialized File `8824095` and hard-verified the same SHA-1. Physical↔publisher identity is closed.
 

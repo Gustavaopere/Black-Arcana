@@ -15,6 +15,7 @@ Current physical Project Library modlist authority records:
 - Minecraft / loader: 1.21.1 / NeoForge;
 - mixin config: `reliquified_ars_nouveau.mixins.json`;
 - physical SHA-1: `4be1f4b0fd7fbec6618596e2e7c3705db88a7579`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `reliquified_ars_nouveau-1.21.1-0.8.2.jar` (SHA-1 `b9587f72152f7dd59c3ca20420e0f2262e51c98c`, 1185673 bytes), divergent from the documented 0.8.1 artifact above. The cataloged static contract remains scoped to 0.8.1; the installed 0.8.2 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 ## Exact-version source pin
 

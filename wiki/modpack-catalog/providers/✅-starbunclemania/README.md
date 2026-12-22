@@ -15,6 +15,7 @@ Current sibling authority: `neoforge-rpg-skilltree@d1659e7abadcf03c386d17b1886a4
 - CurseForge project/file: `746215 / 8778598`;
 - exact publisher SHA-1: `6af8bc4f9dc24c9ff4d49367ca37fd914822ceb6`;
 - exact publisher SHA-256: `1a16c26278a047daba8dde122eb82def0dacdca3b4cdc4c0bd008e4ef664ac1e`.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `starbunclemania-1.21.1-1.5.9.jar` (SHA-1 `20c56011923ca409da8ad11e2fd9b284f28d8009`, 726370 bytes), divergent from the documented 1.5.8 artifact above. The cataloged static contract remains scoped to 1.5.8; the installed 1.5.9 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred. The two-glyph `COUNTED_EXACT` scope remains pinned to exact publisher File `8778598` (1.5.8); 1.5.9 glyph scope is not inferred.
 
 Physical SHA-1 equals exact publisher File `8778598`. This provider is therefore cataloged from an **exact current artifact**, not from a newer source branch.
 

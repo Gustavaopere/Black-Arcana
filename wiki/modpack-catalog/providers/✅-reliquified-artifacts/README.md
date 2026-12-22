@@ -12,6 +12,7 @@ Current physical Project Library authority records:
 - mixin config: `reliquified_artifacts.mixins.json`;
 - physical SHA-1: `00ad43d5a1aa287fd0084bc3b48546821494ff80`;
 - Minecraft / loader: 1.21.1 / NeoForge.
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `reliquified_artifacts-1.21.1-1.0.13.jar` (SHA-1 `6d274b92961be45fb389bd0379a654e50bb8754d`, 735913 bytes), divergent from the documented 1.0.8 artifact above. The cataloged static contract remains scoped to 1.0.8; the installed 1.0.13 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 Official CurseForge identifies the 1.21.1 `1.0.8` build as the current Beta release published 2026-08-22. The project is All Rights Reserved; this catalog is clean-room factual inspection only.
 
