@@ -4,23 +4,25 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 118/118.**
+**Fichas catalogadas (somente fichas detectadas): 122/122.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 118/118 fichas do escopo documentado; versão 1.2.7.2-1.21.1. [Fechamento e limites](SOURCE-CATALOG-CLOSURE-1.2.7.2.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 122/122 fichas do escopo documentado; versão 1.2.7.5-1.21.1. [Fechamento e limites](SOURCE-CATALOG-CLOSURE-1.2.7.5.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo da versão-fonte:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 118/118.**
+**Homologadas para perks (somente fichas detectadas): 122/122.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
 **Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
+
+**Delta de versão 1.2.7.2 → 1.2.7.5:** Artefato instalado `aces_spell_utils-1.2.7.5-1.21.1.jar`, SHA-1 `1890b948a0e4456b8d4df6c501170be03130759a`. A varredura de classes passou de 132 classes externas (v1.2.7.2) para 164 (v1.2.7.5): +32 classes, das quais 12 internas/anonimas/sintéticas ($1, $2, $Dispatcher, $Phase, $Attached, $Provider, Easing$1-6), 1 removida (ExampleSummonSpell movido para examples/), 131 comuns. Quatro objetos semanticamente independentes foram adicionados ao catálogo: config `Impact Frame Toggle` (AcesSpellUtilsClientConfig.impactFrameToggle), sistemas `AdvancedTeleportSpell` (nova base abstrata de teleport), `ExtendedAbstractSpell` (nova base abstrata com overrides de animação) e `MerchantTradeUtils` (utilitário de trocas do wandering trader). As demais classes novas são detalhes de implementação de sistemas já catalogados (Mace Casting Family, Emissive Geo Armor Rendering, Active Passive Swords), conteúdo example/devMode-only depreciado, ou renderização/cliente-only.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -149,7 +151,7 @@
 |---|---|---:|---:|---|
 | ✅ | Attachments | 1/1 (100.0%) | 1 | [Abrir índice](attachments/INDEX.md) |
 | ✅ | Attributes | 19/19 (100.0%) | 19 | [Abrir índice](attributes/INDEX.md) |
-| ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
+| ✅ | Config | 6/6 (100.0%) | 6 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Examples | 28/28 (100.0%) | 28 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
@@ -157,7 +159,7 @@
 | ✅ | Payloads | 8/8 (100.0%) | 8 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Systems | 21/21 (100.0%) | 21 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 24/24 (100.0%) | 24 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 5 | [Abrir índice](vfx-runtime/INDEX.md) |
 
