@@ -1,0 +1,26 @@
+# Impact Frame Toggle — config cliente de Ace's Spell Utils 1.2.7.5
+
+**TOML key exata:** `impact_frame_toggle` · **field runtime:** `AcesSpellUtilsClientConfig.IMPACT_FRAME_ENABLED` · **default:** `true` · **config type:** `CLIENT` · **Estado:** ✅ contrato estático source-pinned; hook e QA não homologados.
+
+## Registro, carregamento e efeito
+
+- [`AcesSpellUtilsClientConfig.java`](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/main/src/main/java/net/acetheeldritchking/aces_spell_utils/utils/AcesSpellUtilsClientConfig.java) usa `ModConfigSpec.Builder.define("impact_frame_toggle", true)` sob categoria `VFX/Shaders`, cria `SPEC` e expõe `IMPACT_FRAME_ENABLED` como `BooleanValue`.
+- [`AcesSpellUtils.java`](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/main/src/main/java/net/acetheeldritchking/aces_spell_utils/AcesSpellUtils.java) registra configuração `CLIENT` em arquivo `aces_spell_utils-client.toml` via `modContainer.registerConfig(Type.CLIENT, ...)`.
+- **Consumidor:** [`TriggerImpactFramePacket.handle`](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/main/src/main/java/net/acetheeldritchking/aces_spell_utils/network/TriggerImpactFramePacket.java#L60) — lê `IMPACT_FRAME_ENABLED.get()` antes de enfileirar `ImpactFrameEffect.trigger(...)`. **Semântica:** Gate de apresentação visual (shader/post-processing de impact frames). Não altera dano, mana, cooldown, targeting, spawn de entidades nem qualquer mecânica de gameplay; apenas suprime a renderização do efeito client-side quando `false`.
+
+## API, escopo e QA
+
+É uma **opção de configuração cliente**, não feitiço nem registry de atributo. Não possui mana, cooldown, range, área, duração, projetil nem efeito autônomo de combate. O payload S2C `aces_spell_utils:trigger_impact_frame` continua sendo enviado pelo servidor; o cliente decide se renderiza. Não criar mirror de lógica de render ou pipeline de shader no Black Arcana.
+
+Fonte `AceTheEldritchKing/Aces_Spell_Utils@main` (revisão correspondente ao artefato instalado); JAR físico `aces_spell_utils-1.2.7.5-1.21.1.jar`, SHA-1 `1890b948a0e4456b8d4df6c501170be03130759a`; Iron's source dependency 3.16.2 versus pack 3.16.4. Config atual e side/lifecycle no modpack devem ser medidos. `physical_qa=NOT_TESTED`, `mutating_hook=NOT_VERIFIED`, `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutation=NO_MUTATION`.
+
+## Contrato técnico estático — revisão 22/12/2026
+
+- **Identidade e parâmetros de registro:** `AcesSpellUtilsClientConfig.IMPACT_FRAME_ENABLED` BooleanValue; chave TOML `impact_frame_toggle` (categoria `VFX/Shaders`); campo estático `boolean`; arquivo `aces_spell_utils-client.toml`, tipo `CLIENT`.
+- **Causalidade e consumidor:** Builder.define com default `true`; `AcesSpellUtils` registra SPEC no ModContainer tipo CLIENT. O consumidor único observado é `TriggerImpactFramePacket.handle(IPayloadContext)`: `if ((Boolean)IMPACT_FRAME_ENABLED.get()) context.enqueueWork(() -> ImpactFrameEffect.trigger(...))`. O payload S2C chega independentemente; a flag apenas suprime o callback de render.
+- **Cálculo:** Boolean `true/false`; não é escala numérica. Valor `true` = renderiza impact frames normalmente; `false` = ignora o trigger visual. Não há interpolação, easing ou parâmetros derivados.
+- **Targeting:** Escopo de configuração cliente, sem seleção de caster, alvo, raio ou projétil. O efeito suprimido é puramente visual (shader full-screen com cores, intensidade, threshold, duração, flicker e aberration strength passados no pacote).
+- **Custos:** N/A mana, cooldown, duração de spell ou charges; flag não executa proc, bônus ou débito de recurso por si.
+- **Estado e autoria:** Campo estático atualizado por evento de config (`ModConfigEvent` implícito via NeoForge), persistência via arquivo de configuração cliente do host; valor efetivo instalado não lido neste fechamento.
+- **Integração:** Observar flag como gate de apresentação; não habilitar/desabilitar por perk, nem deduzir efeitos de gameplay do shader. `NO_MUTATION`, fail-closed.
+- **Reprodução:** fontes oficiais da revisão correspondente ao JAR instalado: [AcesSpellUtilsClientConfig.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/main/src/main/java/net/acetheeldritchking/aces_spell_utils/utils/AcesSpellUtilsClientConfig.java), [AcesSpellUtils.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/main/src/main/java/net/acetheeldritchking/aces_spell_utils/AcesSpellUtils.java), [TriggerImpactFramePacket.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/main/src/main/java/net/acetheeldritchking/aces_spell_utils/network/TriggerImpactFramePacket.java), [ImpactFrameEffect.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/main/src/main/java/net/acetheeldritchking/aces_spell_utils/client/impactframe/ImpactFrameEffect.java). JAR `aces_spell_utils-1.2.7.5-1.21.1.jar`, SHA-1 `1890b948a0e4456b8d4df6c501170be03130759a`. Grau `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; Iron's instalado 3.16.4 versus build Ace 3.16.2; não inferir equivalência binária, linkage ou QA. `physical_qa=NOT_TESTED`, `mutating_hook=NOT_VERIFIED`.

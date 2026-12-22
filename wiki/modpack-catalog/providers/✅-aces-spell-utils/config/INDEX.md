@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 5/5.**
+**Fichas catalogadas (somente fichas detectadas): 6/6.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 5/5 fichas do escopo documentado; versão 1.2.7.2-1.21.1. [Fechamento e limites](../SOURCE-CATALOG-CLOSURE-1.2.7.2.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 6/6 fichas do escopo documentado; versão 1.2.7.5-1.21.1. [Fechamento e limites](../SOURCE-CATALOG-CLOSURE-1.2.7.5.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo da versão-fonte:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 5/5.**
+**Homologadas para perks (somente fichas detectadas): 6/6.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -25,6 +25,7 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Enable Dev Mode | [ficha/enable-dev-mode.md](enable-dev-mode.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Impact Frame Toggle | [ficha/impact-frame-toggle.md](impact-frame-toggle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Rend Entity Blacklist | [ficha/mana-rend-entity-blacklist.md](mana-rend-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Drains Mana | [ficha/mana-steal-drains-mana.md](mana-steal-drains-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Entity Blacklist | [ficha/mana-steal-entity-blacklist.md](mana-steal-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
