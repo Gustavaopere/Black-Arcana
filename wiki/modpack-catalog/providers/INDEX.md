@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
-**Fichas catalogadas (somente fichas detectadas): 2357/4289.**
+**Fichas catalogadas (somente fichas detectadas): 2455/4387.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 55.0%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.0%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2347/4289.**
+**Fichas com contrato técnico estático certificado: 2347/4387.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 54.7%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.5%`
 
 **Mods com escopo integral certificado: 26/164.**
 
@@ -146,7 +146,7 @@
 | ⚠️ | Leyline Spellbooks | 0/14 (0.0%) | 0 | ⚠️ | ⚠️ 0/14 verificados | ⚠️ 0/14 testados | [Ver fichas](✅-leyline-spellbooks/INDEX.md) |
 | ⚠️ | Malum | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-malum/INDEX.md) |
 | ⚠️ | Mobstein | 0/61 (0.0%) | 0 | ⚠️ | ⚠️ 0/61 verificados | ⚠️ 0/61 testados | [Ver fichas](✅-mobstein/INDEX.md) |
-| ⚠️ | Monsters Spellbooks | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-monsters-spellbooks/INDEX.md) |
+| 🟡 | Monsters Spellbooks | 98/98 (100.0%) | 0 | 🟡 | ⚠️ 0/98 verificados | ⚠️ 0/98 testados | [Ver fichas](✅-monsters-spellbooks/INDEX.md) |
 | ⚠️ | More Relics | 0/61 (0.0%) | 0 | ⚠️ | ⚠️ 0/61 verificados | ⚠️ 0/61 testados | [Ver fichas](✅-more-relics/INDEX.md) |
 | ⚠️ | Mowzies Cataclysm | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-mowzies-cataclysm/INDEX.md) |
 | ⚠️ | Mowzies Mobs | 0/11 (0.0%) | 0 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-mowzies-mobs/INDEX.md) |

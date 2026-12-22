@@ -1,30 +1,38 @@
-# Índice do catálogo — Monsters Spellbooks
+# Índice do catálogo - Monsters Spellbooks
 
-> Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
+> Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** 🟡 catálogo parcial/condicionado (identidades estáticas das spells registradas documentadas; universo integral do provider e homologação de comportamento permanecem não verificados).
 
-**Fichas catalogadas (somente fichas detectadas): 0/0.**
+**Fichas catalogadas (somente fichas detectadas): 98/98 (spells individuais detectadas nesta árvore).**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra das fichas catalogadas:** `████████████████████ - 100.0%` (apenas fichas de spell individuais detectadas nesta subárvore; não encerra universo integral do provider).
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** as fichas cobrem identidades estáticas de registry/classes observadas para 98 spells no JAR SHA-exato 0.0.16.3; comportamento, parâmetros, targeting, custos, cooldown, dano, summons, perks e QA permanecem NÃO VERIFICADO salvo evidência adicional por objeto. O universo integral do provider (além das 98 spells registradas) continua não verificado.
 
-**Homologadas para perks (somente fichas detectadas): 0/0.**
+**Homologadas para perks (somente fichas detectadas): 0/98.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ - 0.0%`
 
-**Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
+**Limite da homologação:** identidade estática COUNTED_EXACT não promove contrato técnico estático completo, hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ⛔ NÃO HOMOLOGADO como 100%; sem API/hook mutador real e sem QA físico.
 
-*Nenhuma ficha individual detectada nesta árvore pelas regras conservadoras.* Isso **não significa zero** magias/habilidades: podem existir inventários agregados, JSONs, classes ou registros ainda não desmembrados.
+## Subpastas
 
+- [spells/](./spells/INDEX.md) — 98 fichas individuais de spell (identidade estática).
 
-## Critério do ✅
+## Evidências / apoio
 
-**Catálogo:** fichas cobertas por fechamento validado de fonte/artefato no manifesto alfabético, ou por certificado técnico individual. O ✅ de uma subpasta cobre apenas seu recorte; o provider exige prova de escopo fechado.
+- [README.md](./README.md)
+- [SPELL-CATALOG.md](./SPELL-CATALOG.md)
+- [SPELL-CARDS-RELEASE-INTERVAL-0.0.16.3.md](./SPELL-CARDS-RELEASE-INTERVAL-0.0.16.3.md)
+- [SCHOOLS-AND-AUTHORITY.md](./SCHOOLS-AND-AUTHORITY.md)
+- [RUNTIME-AND-SAFETY.md](./RUNTIME-AND-SAFETY.md)
+- [EVIDENCE-AND-PROVENANCE.md](./EVIDENCE-AND-PROVENANCE.md)
 
-**Contrato estático:** somente fichas individualmente auditadas no manifesto [PERK-READY-CERTIFICATIONS.json](../../meta/PERK-READY-CERTIFICATIONS.json) recebem ✅ nessa coluna, exigindo identidade, comportamento, parâmetros, targeting, custos, boundary de integração e validação documentados. Hook inseguro ou desconhecido nunca é presumido. Hooks e QA exigem seus próprios estados verificados no certificado, sem promoção a partir do catálogo.
+## Nota de correção (2026-12-22, auditoria OpenCode)
 
-Arquivos técnicos de apoio e inventários agregados continuam relevantes, mas não são contabilizados como objetos concluídos. O algoritmo deve ser revisado por provider antes de declarar universo fechado.
+- Corrigido índice que reportava incorretamente `0/0` / "nenhuma ficha individual detectada" apesar da presença de 98 fichas em `spells/` e da evidência README/CI já mergeada (PR #1440, main `bedb6dc73`).
+- Contagem baseada em arquivos `spells/*.md` excluindo `spells/INDEX.md` (98 arquivos).
+- Nenhuma promoção de comportamento/QA/hook mutador; status permanece parcial/condicionado.

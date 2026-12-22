@@ -27,6 +27,8 @@ O build efetivo da fonte usa NeoForge `21.1.230` e Iron's `3.16.2`; a propriedad
 
 Os exemplos são registrados independentemente de dev mode; apenas a aba criativa é condicionada ao ambiente de desenvolvimento. Dois handlers de spellbooks e um handler de sheath executam procs próprios; chamar um objeto de exemplo não o torna código morto. Os 27 `AnimationHolder` também não são 27 magias.
 
+> ⚠️ **Drift do binário instalado (registrado em 2026-12-22).** O catálogo permanece intencionalmente fixado à versão-fonte 1.2.7.2 (`8cbcd535…`), compatível com a declaração 1.2.7.2 da modlist física; o JAR instalado é `aces_spell_utils-1.2.7.5-1.21.1.jar` (SHA-1 `1890b948a0e4456b8d4df6c501170be03130759a`, 401499 B, verificado em 2026-12-22). O contrato estático do binário instalado permanece **condicional / NÃO VERIFICADO**: o escopo-fonte 1.2.7.2 não demonstra equivalência de métodos, constantes ou fluxo com o JAR 1.2.7.5. Sem re-certificação ou nova auditoria do binário instalado, nenhuma afirmação de comportamento da versão 1.2.7.5 é publicada; a identidade do binário instalado não é inferida.
+
 ## Fechamento e progresso
 
 O [manifesto da versão-fonte](SOURCE-CATALOG-MANIFEST-1.2.7.2.json) associa cada arquivo rastreado da fonte a fichas ou a uma disposição de suporte justificada, e fixa os hashes das fichas. A [prova de fechamento](SOURCE-CATALOG-CLOSURE-1.2.7.2.md) define o escopo e as exclusões. O [índice](INDEX.md) apresenta as barras de documentação e certificação separadamente.
