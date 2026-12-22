@@ -10,6 +10,7 @@
 - Source pin: `jo-devnull/woodwalkers-spellbooks@fd52733f6ba6e00028492ba1fa945f6a851de1fd` (`1.21.1`, `mod_version=0.3.1-BETA`)
 - Catálogo: **1/1 spell ativo documentado**
 - Estado de evidência: `SOURCE-PINNED 0.3.1-BETA / CATÁLOGO 1/1 COMPLETO / RUNTIME QA PENDENTE`
+> **⚠️ JAR instalado ausente (verificação 22/12/2026):** nenhum JAR do mod id `woodwalkers_spellbooks` está presente na instalação física atual; o artefato documentado `woodwalkers_spellbooks-0.3.1-BETA.jar` (source-pinned `jo-devnull/woodwalkers-spellbooks@fd52733…`) não está instalado. O catálogo permanece com escopo no artefato documentado; presença de runtime e comportamento não verificados; nada inferido.
 
 A release pública de 1.21.1 corresponde ao artefato instalado e o branch `1.21.1` do source declara a mesma versão. `SpellRegistry` contém exatamente um registration ativo.
 

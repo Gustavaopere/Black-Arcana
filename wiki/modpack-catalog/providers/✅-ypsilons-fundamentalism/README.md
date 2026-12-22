@@ -12,6 +12,7 @@
 - source pin exato: `ypsilonM/FundamentalPrinciples-1.21.1@a9b8f8222fb2a800edece8c1568984bd2a764fc2` (`final 1.1.7.1`)
 - source dependency: Iron's `3.16.2`; pack: Iron's `3.16.3` → runtime QA obrigatório para delta de API/comportamento.
 - catálogo de spells: **15/15 ATIVOS — COMPLETO**.
+> **⚠️ Divergência binária instalada (verificação 22/12/2026):** a instalação física atual contém `ypfundamentals-1.1.8.jar` (SHA-1 `2dc5aa45c84caf8efd6f69e79593f99a2bcc4308`, 1.186.381 B), divergente do artefato documentado 1.1.7.1 (CurseForge file 8558503, 858.749 B) acima. O escopo catalogado permanece 1.1.7.1; o binário instalado 1.1.8 é `NÃO VERIFICADO` — certificados e fichas existentes não são transferidos à 1.1.8 sem reaudit. Identidade de comportamento da nova versão não inferida.
 
 ## Spells ativos por escola
 

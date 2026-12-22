@@ -14,6 +14,7 @@ Status: `EXACT-RELEASE SOURCE-PINNED / BRIDGE SEMANTICS CATALOGED / IRON'S 3.16.
 - release/tag auditada: `1.21.1-0.0.9`
 - source pin exato da release: `2d36e94e67611a316b7311b11e4574b499025580`
 - SHA-256 do asset NeoForge publicado: `8997f71035f29e4d2fe9e37dd76ca5f4b574906d1aed0914df6c119111570fed`
+> **⚠️ Divergência binária instalada (verificação 22/12/2026):** a instalação física atual contém `vampire_spells_addon-neoforge-1.21.1-0.0.10.jar` (SHA-1 `3d3ce2c37f1de80dfb6c7762ead65652cf104f72`, 101.106 B), divergente do artefato documentado 1.21.1-0.0.9 acima. O escopo catalogado permanece 1.21.1-0.0.9; o binário instalado 0.0.10 é `NÃO VERIFICADO` — certificados e fichas existentes não são transferidos à 0.0.10 sem reaudit. Identidade de comportamento da nova versão não inferida.
 
 A release oficial `1.21.1-0.0.9` aponta para o commit acima e publica exatamente o asset NeoForge de Minecraft 1.21.1. Esta auditoria usa esse commit como autoridade de comportamento do addon.
 

@@ -17,6 +17,7 @@ Status: `✅ CATALOGED / CURRENT PHYSICAL 4.6.2 / PHYSICAL SHA-1 = EXACT PUBLISH
 - Loader/game: NeoForge 1.21.1
 - Phase 2 class: `ARS GLYPH / FALLBACK-COMPAT / CAST-DEVICE / PERK PROVIDER`
 - Exact current source-semver pin: `Alexthw46/NotEnoughGlyphs@45604dd18d9d2e3e7ca80a2c616b3309f42aca77`
+> **⚠️ Installed binary drift (verification 22/12/2026):** the current physical installation contains `not_enough_glyphs-1.21.1-4.6.4.jar` (SHA-1 `2f2daf0305317cd640015489c8762775b4d07307`, 621309 bytes), divergent from the documented 4.6.2 artifact above. The cataloged static contract remains scoped to 4.6.2; the installed 4.6.4 binary is `NOT VERIFIED` — no re-certification without re-audit; new-version behavior not inferred.
 
 The current source commit declares `mod_version=4.6.2`. Exact comparison against the previous 4.6.1 pin proves that `ArsNouveauRegistry.java` and `EffectMomentum.java` retain identical Git blobs, so the source-level 40/39 matrix remains valid for 4.6.2. This is a source-semver revalidation, not a claim of byte-for-byte equality with the installed JAR.
 

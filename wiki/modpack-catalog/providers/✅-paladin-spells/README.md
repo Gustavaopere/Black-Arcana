@@ -11,6 +11,7 @@ Status: `INSTALLED 1.1.1 / SOURCE-PINNED / 5/5 SPELLS CATALOGED / UPSTREAM QA BL
 - **Native school used:** Iron's `Holy`
 - **Source authority:** upstream branch `1.21@31f64ccdb39d062b21cc25d434cb62d6463b486e`
 - **Source version pin:** `gradle.properties` declares Minecraft `1.21.1` and mod version `1.21.1-1.1.1`.
+> **⚠️ Divergência binária instalada (verificação 22/12/2026):** a instalação física atual contém `paladin_spells-1.21.1-1.1.4.jar` (SHA-1 `534697473b265e6daf4692bdefeb2df3d2608b08`, 1.864.377 B), divergente do artefato documentado 1.21.1-1.1.1 acima. O escopo catalogado permanece 1.21.1-1.1.1; o binário instalado 1.1.4 é `NÃO VERIFICADO` — certificados e fichas existentes não são transferidos à 1.1.4 sem reaudit. Identidade de comportamento da nova versão não inferida.
 
 The current CurseForge page describes the addon as a tank-oriented Iron's spell pack whose five spells scale with Holy spell power. The current 1.1.1 changelog fixes Sworn Protector duration, Bulwark cooldown to 45 s, a client-only-class server crash, removes WIP from two released spells and nerfs Bulwark duration.
 

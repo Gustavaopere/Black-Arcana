@@ -13,6 +13,7 @@
 - Source license at that exact revision: GNU LGPL v3.
 - Black Arcana provenance records: `docs/provenance/REFERENCE_LEDGER.md`, `SOURCES.md`, `THIRD_PARTY_NOTICES.md`.
 - That source declares `major_version=2`, `minor_version=3`, `patch_version=3` and Vampirism range `[1.10.0-beta.2,1.11.0)`, compatible with installed Vampirism 1.10.13.
+> **⚠️ Installed JAR absent (verification 22/12/2026):** no Werewolves JAR is present in the current physical installation; the documented `Werewolves-1.21-2.0.3.3.jar` (source-pinned `TeamLapen/Werewolves@b72635b3…`) is not installed. The catalog remains scoped to the documented artifact; runtime presence and behavior are not verified; nothing inferred.
 
 The source audit is read-only evidence for this compatibility/catalog layer. No Werewolves code or assets are copied/adapted into Black Arcana by these documents.
 
