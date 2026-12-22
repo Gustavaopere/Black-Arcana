@@ -37,7 +37,8 @@ The exact artifact contains **4,236 archive entries / 1,313 classes / 2,923 non-
 
 See [`EXACT-3.33-ARTIFACT-AUDIT.md`](EXACT-3.33-ARTIFACT-AUDIT.md).
 
-## Release-correlated source checkpoint
+> ⚠️ **Installed-binary drift (logged 2026-12-22).** The catalog closure remains pinned to the exact audited publisher artifact 3.33 (SHA-1 `5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce`, 73,375,661 B, CurseForge `551586 / 8706841`). The JAR now installed in the pack is `L_Ender's Cataclysm 1.21.1-3.33.jar` (SHA-1 `f0310277167c82fd16a5c2bab220b5c5c262f133`, 73,375,667 B, verified 2026-12-22); the container-repackaging divergence is already noted in the provider ledger and fichas. The static contract against the installed binary therefore remains **conditional / NOT VERIFIED**: no method, constant or flow equivalence is demonstrated for the installed file. Without re-certification or a fresh audit of the installed binary, no behavior claim for the current installation is published; installed-binary identity is not inferred.
+
 
 Official source repository: `lender544/new1.20.1`, branch `1.21`.
 

@@ -4,8 +4,8 @@
 
 ✅ [Dossiê de 22/22 IDs/classes físicos](EXACT-BINARY-SPELLS-1.4.4-1.21.md): [Java 21 #38455449207](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38455449207) **SUCCESS**. CurseForge file `8816497`, JAR **22.098.930 bytes**, SHA-1 `cf35c225aced23b705d1e0fd1bc5c62d96540e0c` = modlist física #220. `DiscerningTheEldritch → SpellRegistries` com **22/22** instâncias `AbstractSpell` registradas incondicionalmente, 9 Eldritch / 1 Blood / 2 Evocation / 2 Fire / 1 Holy / 2 Ice / 5 Ritual. IDs e escolas padrão verificados em cada classe. `COUNTED_EXACT` apenas quanto ao registro estático, campanha **22/39 exatos / 17/39 pendentes**, +0 raízes, mínimos **1857/1855** inalterados. Insanity/Exorcism, gates Ritual, config, Survival e compatibilidade runtime ⚠️.
 
+> ⚠️ **Drift do binário instalado (registrado em 2026-12-22).** O fechamento do catálogo permanece fixado no artefato exato auditado 1.4.4-1.21 (JAR `discerning_the_eldritch-1.4.4-1.21.jar`, SHA-1 `cf35c225aced23b705d1e0fd1bc5c62d96540e0c`, 22.098.930 B). O JAR atualmente instalado é `discerning_the_eldritch-1.4.6-1.21.jar` (SHA-1 `b4b611922a735fea2c1aeef0cab5273e0577bcdf`, 22.181.246 B, verificado em 2026-12-22), que difere em versão e em bytes do artefato auditado. O contrato estático do binário instalado permanece **condicional / NÃO VERIFICADO**: nenhuma equivalência de métodos, constantes ou fluxo é demonstrada para 1.4.6. Sem re-certificação ou nova auditoria do binário instalado, nenhuma afirmação de comportamento da 1.4.6 é publicada; a identidade do binário instalado não é inferida.
 
-Status: `INSTALLED 1.4.4-1.21 / COUNTED_EXACT 22/22 STATIC REGISTRY / RUNTIME QA PENDING`
 
 - **JAR do pack:** `discerning_the_eldritch-1.4.4-1.21.jar`
 - **Mod ID:** `discerning_the_eldritch`

@@ -17,7 +17,8 @@
 
 A Phase 2BL substitui o antigo limite publisher-only por evidência do JAR exato hash-matched. O source público antigo da linha 1.20 não é tratado como authority de implementação da build física 1.21.1. O JAR não é redistribuído.
 
-## Inventário semântico exato
+> ⚠️ **Drift do binário instalado (registrado em 2026-12-22).** O fechamento do catálogo permanece fixado no artefato exato auditado 1.21.1-1.8.2 (JAR `goety_cataclysm-1.21.1-1.8.2.jar`, SHA-1 `4e3052a082200371b36e1a88fdce05e294d82757`, CurseForge `1224214 / 8518940`). O JAR atualmente instalado é `goety_cataclysm-1.21.1-1.8.4.jar` (SHA-1 `b8b066f0ee12099505306043455cdc879e2d3949`, 1.826.641 B, verificado em 2026-12-22), que difere em versão e em bytes do artefato auditado. O contrato estático do binário instalado permanece **condicional / NÃO VERIFICADO**: nenhuma equivalência de métodos, constantes ou fluxo é demonstrada para 1.8.4. Sem re-certificação ou nova auditoria do binário instalado, nenhuma afirmação de comportamento da 1.8.4 é publicada; a identidade do binário instalado não é inferida.
+
 
 O provider registra exatamente **28 Focuses próprios**:
 
