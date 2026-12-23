@@ -16,6 +16,12 @@ public interface RpgSkillTreeBridge extends ArcanaIntegration {
      */
     RpgProgressionQuery queryHazardProgression(UUID playerId);
 
+    /**
+     * Read-only progression projection including Mastery experience, for spell gates.
+     *
+     * <p>Implementations must not bootstrap, persist, migrate, synchronize or award progression
+     * while serving this query, so merely consulting a gate cannot change RPG state.</p>
+     */
     RpgProgressionQuery query(UUID playerId);
 
     ArcanaDecision awardMastery(UUID playerId, RpgMasteryAwardSpec award);
