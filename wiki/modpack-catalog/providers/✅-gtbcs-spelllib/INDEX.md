@@ -1,17 +1,30 @@
-# Índice do catálogo - Gtbcs Spelllib
+# Índice do catálogo — Gtbcs Spelllib
 
-> Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes.
+> Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ identidade física instalada confirmada (3.1.2-1.21.1, SHA-1 c5a996ee83d7d59d46acad4f811f8ceb44822bb8); equivalência publisher/changelog 3.1.2 e delta semântico **NÃO VERIFICADOS** (drift em relação ao catálogo 2.2.0). Não há fichas de objeto certificadas.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
 **Fichas catalogadas (somente fichas detectadas): 0/0.**
-**Barra das fichas catalogadas:** ░░░░░░░░░░░░░░░░░░░░ - não determinado
+
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+
+**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Homologadas para perks (somente fichas detectadas): 0/0.**
-**Barra dos contratos técnicos estáticos:** ░░░░░░░░░░░░░░░░░░░░ - não determinado
 
-**Limite:** ARR/clean-room; sem decompilação. Universo/objetos semânticos do 3.1.2 não fechados. O +0 anterior era para 2.2.0 e não foi revalidado.
+**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
 
-| Catálogo | Objeto / superfície | Ficha | Contrato estático | Hooks mutadores | QA físico |
-|---|---|---|---|---|---|
-| ⚠️ | (nenhum objeto semanticamente fechado para 3.1.2) | - | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+**Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
+
+**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+
+*Nenhuma ficha individual detectada nesta árvore pelas regras conservadoras.* Isso **não significa zero** magias/habilidades: podem existir inventários agregados, JSONs, classes ou registros ainda não desmembrados.
+
+
+## Critério do ✅
+
+**Catálogo:** fichas cobertas por fechamento validado de fonte/artefato no manifesto alfabético, ou por certificado técnico individual. O ✅ de uma subpasta cobre apenas seu recorte; o provider exige prova de escopo fechado.
+
+**Contrato estático:** somente fichas individualmente auditadas no manifesto [PERK-READY-CERTIFICATIONS.json](../../meta/PERK-READY-CERTIFICATIONS.json) recebem ✅ nessa coluna, exigindo identidade, comportamento, parâmetros, targeting, custos, boundary de integração e validação documentados. Hook inseguro ou desconhecido nunca é presumido. Hooks e QA exigem seus próprios estados verificados no certificado, sem promoção a partir do catálogo.
+
+Arquivos técnicos de apoio e inventários agregados continuam relevantes, mas não são contabilizados como objetos concluídos. O algoritmo deve ser revisado por provider antes de declarar universo fechado.

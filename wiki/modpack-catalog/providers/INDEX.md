@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
-**Fichas catalogadas (somente fichas detectadas): 2357/4289.**
+**Fichas catalogadas (somente fichas detectadas): 2361/4391.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 55.0%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.8%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,20 +18,20 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2347/4289.**
+**Fichas com contrato técnico estático certificado: 2347/4391.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 54.7%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.5%`
 
-**Mods com escopo integral certificado: 26/164.**
+**Mods com escopo integral certificado: 25/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 15.9%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 15.2%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
 | Catálogo | Mod/provider | Fichas catalogadas / observadas | Contratos estáticos | Homologação integral para perks | Hooks mutadores | QA físico | Índice |
 |---|---|---:|---:|---|---|---|---|
 | ✅ | A Good Place — ✅ escopo semântico encerrado (0 ações mágicas) | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-a-good-place/INDEX.md) |
-| ✅ | Aces Spell Utils — ✅ catálogo da versão-fonte documentado | 118/118 (100.0%) | 118 | ✅ | ⚠️ 0/118 verificados | ⚠️ 0/118 testados | [Ver fichas](✅-aces-spell-utils/INDEX.md) |
+| ✅ | Aces Spell Utils — ✅ catálogo da versão-fonte documentado | 122/122 (100.0%) | 118 | ⚠️ | ⚠️ 0/122 verificados | ⚠️ 0/122 testados | [Ver fichas](✅-aces-spell-utils/INDEX.md) |
 | ✅ | Acolyte — ✅ catálogo do artefato publisher documentado | 74/74 (100.0%) | 74 | ✅ | ⚠️ 0/74 verificados | ⚠️ 0/74 testados | [Ver fichas](✅-acolyte/INDEX.md) |
 | ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 58 | ✅ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
 | ✅ | Alexs Caves Continued — ✅ catálogo do artefato publisher documentado | 196/196 (100.0%) | 196 | ✅ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
@@ -146,7 +146,7 @@
 | ⚠️ | Leyline Spellbooks | 0/14 (0.0%) | 0 | ⚠️ | ⚠️ 0/14 verificados | ⚠️ 0/14 testados | [Ver fichas](✅-leyline-spellbooks/INDEX.md) |
 | ⚠️ | Malum | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-malum/INDEX.md) |
 | ⚠️ | Mobstein | 0/61 (0.0%) | 0 | ⚠️ | ⚠️ 0/61 verificados | ⚠️ 0/61 testados | [Ver fichas](✅-mobstein/INDEX.md) |
-| ⚠️ | Monsters Spellbooks | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-monsters-spellbooks/INDEX.md) |
+| ⚠️ | Monsters Spellbooks | 0/98 (0.0%) | 0 | ⚠️ | ⚠️ 0/98 verificados | ⚠️ 0/98 testados | [Ver fichas](✅-monsters-spellbooks/INDEX.md) |
 | ⚠️ | More Relics | 0/61 (0.0%) | 0 | ⚠️ | ⚠️ 0/61 verificados | ⚠️ 0/61 testados | [Ver fichas](✅-more-relics/INDEX.md) |
 | ⚠️ | Mowzies Cataclysm | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-mowzies-cataclysm/INDEX.md) |
 | ⚠️ | Mowzies Mobs | 0/11 (0.0%) | 0 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-mowzies-mobs/INDEX.md) |
