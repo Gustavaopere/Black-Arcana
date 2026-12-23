@@ -14,18 +14,18 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 6/6.**
+**Homologadas para perks (somente fichas detectadas): 5/6.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Enable Dev Mode | [ficha/enable-dev-mode.md](enable-dev-mode.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Impact Frame Toggle | [ficha/impact-frame-toggle.md](impact-frame-toggle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Impact Frame Toggle | [ficha/impact-frame-toggle.md](impact-frame-toggle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Rend Entity Blacklist | [ficha/mana-rend-entity-blacklist.md](mana-rend-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Drains Mana | [ficha/mana-steal-drains-mana.md](mana-steal-drains-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Entity Blacklist | [ficha/mana-steal-entity-blacklist.md](mana-steal-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

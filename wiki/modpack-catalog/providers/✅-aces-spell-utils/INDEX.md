@@ -14,15 +14,13 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 122/122.**
+**Homologadas para perks (somente fichas detectadas): 118/122.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
-
-**Delta de versão 1.2.7.2 → 1.2.7.5:** Artefato instalado `aces_spell_utils-1.2.7.5-1.21.1.jar`, SHA-1 `1890b948a0e4456b8d4df6c501170be03130759a`. A varredura de classes passou de 132 classes externas (v1.2.7.2) para 164 (v1.2.7.5): +32 classes, das quais 12 internas/anonimas/sintéticas ($1, $2, $Dispatcher, $Phase, $Attached, $Provider, Easing$1-6), 1 removida (ExampleSummonSpell movido para examples/), 131 comuns. Quatro objetos semanticamente independentes foram adicionados ao catálogo: config `Impact Frame Toggle` (AcesSpellUtilsClientConfig.impactFrameToggle), sistemas `AdvancedTeleportSpell` (nova base abstrata de teleport), `ExtendedAbstractSpell` (nova base abstrata com overrides de animação) e `MerchantTradeUtils` (utilitário de trocas do wandering trader). As demais classes novas são detalhes de implementação de sistemas já catalogados (Mace Casting Family, Emissive Geo Armor Rendering, Active Passive Swords), conteúdo example/devMode-only depreciado, ou renderização/cliente-only.
+**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -47,6 +45,7 @@
 | ✅ | Technomancy Spell Power | [attributes/technomancy_spell_power.md](attributes/technomancy_spell_power.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vigor Reap | [attributes/vigor_reap.md](attributes/vigor_reap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enable Dev Mode | [config/enable-dev-mode.md](config/enable-dev-mode.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Impact Frame Toggle | [config/impact-frame-toggle.md](config/impact-frame-toggle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Rend Entity Blacklist | [config/mana-rend-entity-blacklist.md](config/mana-rend-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Drains Mana | [config/mana-steal-drains-mana.md](config/mana-steal-drains-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Entity Blacklist | [config/mana-steal-entity-blacklist.md](config/mana-steal-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -105,11 +104,13 @@
 | ✅ | Ritual | [schools/ritual.md](schools/ritual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Technomancy | [schools/technomancy.md](schools/technomancy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Active Passive Swords | [systems/active-passive-swords.md](systems/active-passive-swords.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Advanced Teleport Spell | [systems/advanced-teleport-spell.md](systems/advanced-teleport-spell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Animated Spellcasting Mobs | [systems/animated-spellcasting-mobs.md](systems/animated-spellcasting-mobs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Asutils Casting Unlock Helpers | [systems/asutils-casting-unlock-helpers.md](systems/asutils-casting-unlock-helpers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Phases Music | [systems/boss-phases-music.md](systems/boss-phases-music.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Domain Entity Runtime | [systems/domain-entity-runtime.md](systems/domain-entity-runtime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emissive Geo Armor Rendering | [systems/emissive-geo-armor-rendering.md](systems/emissive-geo-armor-rendering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extended Abstract Spell | [systems/extended-abstract-spell.md](systems/extended-abstract-spell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Geo Armor Attribute Helper | [systems/geo-armor-attribute-helper.md](systems/geo-armor-attribute-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Curios | [systems/imbue-curios.md](systems/imbue-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Staves | [systems/imbue-staves.md](systems/imbue-staves.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -117,6 +118,7 @@
 | ✅ | Loot Bag Helper | [systems/loot-bag-helper.md](systems/loot-bag-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mace Casting Family | [systems/mace-casting-family.md](systems/mace-casting-family.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Gun Casting | [systems/magic-gun-casting.md](systems/magic-gun-casting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Merchant Trade Utils | [systems/merchant-trade-utils.md](systems/merchant-trade-utils.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Ability Spellbooks | [systems/passive-ability-spellbooks.md](systems/passive-ability-spellbooks.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Cooldown Curios | [systems/passive-cooldown-curios.md](systems/passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Command Visual Triggers | [systems/roar-command-visual-triggers.md](systems/roar-command-visual-triggers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -151,7 +153,7 @@
 |---|---|---:|---:|---|
 | ✅ | Attachments | 1/1 (100.0%) | 1 | [Abrir índice](attachments/INDEX.md) |
 | ✅ | Attributes | 19/19 (100.0%) | 19 | [Abrir índice](attributes/INDEX.md) |
-| ✅ | Config | 6/6 (100.0%) | 6 | [Abrir índice](config/INDEX.md) |
+| ✅ | Config | 6/6 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Examples | 28/28 (100.0%) | 28 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
@@ -159,7 +161,7 @@
 | ✅ | Payloads | 8/8 (100.0%) | 8 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Systems | 24/24 (100.0%) | 24 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 24/24 (100.0%) | 21 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 5 | [Abrir índice](vfx-runtime/INDEX.md) |
 
