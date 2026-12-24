@@ -23,10 +23,10 @@
 
 ## Integração, estado e autoria
 
-- Fonte `AceTheEldritchKing/Aces_Spell_Utils@main` (revisão correspondente ao artefato instalado); JAR físico `aces_spell_utils-1.2.7.5-1.21.1.jar`, SHA-1 `1890b948a0e4456b8d4df6c501170be03130759a`; Iron's source dependency 3.16.2 versus pack 3.16.4.
+- Fonte `AceTheEldritchKing/Aces_Spell_Utils@main` (branch móvel, não fixada; instalação desta versão não demonstrada); JAR publicado `aces_spell_utils-1.2.7.5-1.21.1.jar`, SHA-1 `1890b948a0e4456b8d4df6c501170be03130759a`; Iron's source dependency 3.16.2 versus pack 3.16.4.
 - `physical_qa=NOT_TESTED`, `mutating_hook=NOT_VERIFIED`, `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutation=NO_MUTATION`.
 - Não homologar como hook mutador; o registro efetivo das trocas no comerciante ambulante depende de datapack/registry do Iron's ou do pack. Observar apenas como utilitário de economia para contratos downstream.
 
 ## Reprodução
 
-Fontes oficiais da revisão correspondente ao JAR instalado: [MerchantTradeUtils.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/main/src/main/java/net/acetheeldritchking/aces_spell_utils/entity/mobs/trading/MerchantTradeUtils.java). JAR `aces_spell_utils-1.2.7.5-1.21.1.jar`, SHA-1 `1890b948a0e4456b8d4df6c501170be03130759a`. Grau `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; Iron's instalado 3.16.4 versus build Ace 3.16.2; não inferir equivalência binária, linkage ou QA.
+Fontes oficiais da revisão correspondente ao JAR publicado 1.2.7.5: [MerchantTradeUtils.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/main/src/main/java/net/acetheeldritchking/aces_spell_utils/entity/mobs/trading/MerchantTradeUtils.java). JAR `aces_spell_utils-1.2.7.5-1.21.1.jar`, SHA-1 `1890b948a0e4456b8d4df6c501170be03130759a`. Grau `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; Iron's instalado 3.16.4 versus build Ace 3.16.2; não inferir equivalência binária, linkage ou QA.

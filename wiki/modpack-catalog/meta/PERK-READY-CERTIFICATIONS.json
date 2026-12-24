@@ -104993,8 +104993,8 @@
     },
     "✅-aces-spell-utils": {
       "universe_closed": true,
-      "evidence": "wiki/modpack-catalog/providers/✅-aces-spell-utils/SOURCE-CATALOG-CLOSURE-1.2.7.5.md",
-      "scope_note": "122 objetos de catálogo na versão-fonte 1.2.7.5 (revisão df7f5d4): 254 arquivos rastreados, 143 Java; inventário publisher com 143 classes externas e 164 classfiles (SHA-1 1890b948a0e4456b8d4df6c501170be03130759a). 118 certificações estáticas congeladas na revisão 1.2.7.2 (a0b2f4c2) como prova histórica daquela versão; o delta 1.2.7.2→1.2.7.5 alterou 18 arquivos existentes, portanto as 118 não são reafirmadas para 1.2.7.5 sem nova auditoria. Os 4 novos contratos de 1.2.7.5 (Impact Frame Toggle, Advanced Teleport Spell, Extended Abstract Spell, Merchant Trade Utils) aguardam certificação estática. Sem paridade integral de corpos, sem homologação de hook mutador e sem QA física."
+      "evidence": "wiki/modpack-catalog/providers/✅-aces-spell-utils/SOURCE-CATALOG-CLOSURE-1.2.7.2.md",
+      "scope_note": "118 objetos no universo source-pinned, 245 arquivos/132 Java e inventário publisher 132 classes externas, 150 classfiles; todos 118 certificados estáticos. Sem paridade integral de corpos, mutação ou QA física."
     },
     "✅-apothic-attributes": {
       "universe_closed": true,

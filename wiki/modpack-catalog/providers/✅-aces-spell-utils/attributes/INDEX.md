@@ -8,7 +8,7 @@
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 19/19 fichas do escopo documentado; versão 1.2.7.5-1.21.1. [Fechamento e limites](../SOURCE-CATALOG-CLOSURE-1.2.7.5.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 19/19 fichas do escopo documentado; versão 1.2.7.2-1.21.1. [Fechamento e limites](../SOURCE-CATALOG-CLOSURE-1.2.7.2.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo da versão-fonte:** `████████████████████ 100.0%`
 
