@@ -72116,11 +72116,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:glyph_mark` = `EffectMark`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:glyph_mark` = `EffectMark`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/mark.md",
@@ -72157,11 +72157,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:glyph_recall` = `MethodRecall`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:glyph_recall` = `MethodRecall`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/recall.md",
@@ -72198,11 +72198,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:glyph_retaliate` = `MethodRetaliate`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:glyph_retaliate` = `MethodRetaliate`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/retaliate.md",
@@ -72561,11 +72561,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:ritual_chunk_loading` = `RitualChunkLoading`. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:ritual_chunk_loading` = `RitualChunkLoading`. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/arcane-permanence.md",
@@ -72602,11 +72602,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:ritual_locate_structure` = `RitualLocateStructure`. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:ritual_locate_structure` = `RitualLocateStructure`. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/locate-structure.md",
@@ -92930,7 +92930,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Arcane Library; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de arcane-library com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/arcane-library.md",
@@ -92957,8 +92957,8 @@
           "reason": "Worldgen e host são authorities; não repetir loot nem inferir autorização de mutação."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Tag oficial e NBT direto com CRC; fonte host e recursos pinados, DFU/placement/QA não testados."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -92977,7 +92977,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Experience Gem Dispenser; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de experience-gem-dispenser com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/experience-gem-dispenser.md",
@@ -93004,8 +93004,8 @@
           "reason": "Dispenser/vanilla controlam spawn e coleta; sem duplicação XP e NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Fonte tag e host 5.13.1 fixados, digest publisher concordante; sem nova prova binária ou QA."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -93024,7 +93024,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Magelight Lantern; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de magelight-lantern com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/magelight-lantern.md",
@@ -93051,8 +93051,8 @@
           "reason": "Autoridade de glyph/settlement host, estado tile addon; sem hook mutador."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Tag oficial, recipes, NBT worldgen e host source fixados; sem bytecode/QA nova."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -93071,7 +93071,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Nexus Tower; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de nexus-tower com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/nexus-tower.md",
@@ -93098,8 +93098,8 @@
           "reason": "Worldgen não é caster; autoridade host/addon sobre Nexus e helpers."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Tag oficial + oito blobs NBT parseados com CRC; placement/DFU e QA não testados."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -93118,7 +93118,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Ruined Warp Portals; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de ruined-warp-portals com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ruined-warp-portals.md",
@@ -93145,8 +93145,8 @@
           "reason": "Worldgen, scroll e host com authorities distintas; sem force-load ou crédito de cast."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Tag oficial + 16 NBT com CRC, source/recursos e consumidor host fixados; sem placement/QA."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -93165,7 +93165,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Source Spawner; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de source-spawner com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/source-spawner.md",
@@ -93192,8 +93192,8 @@
           "reason": "Addon controla spawn e Source host; preservar settlement e fail-closed."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Fonte tag/JSON gerado e host fixados; sem afirmar resultado de reload, runtime ou QA."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -105357,7 +105357,7 @@
       "artifact_size_bytes": 1458261,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "object_count": 42,
-      "scope_note": "Fechamento do universo semântico estático da versão publisher 21.3.0: 36 contratos binários históricos + 6 contratos da fonte oficial com SHA de release; host 5.13.1 source-bounded para os seis. Disposições, registros, 25 templates e consumidores em RELEASE-PROVENANCE e WORLDGEN. Config implantada, identidade local binária e QA não promovidas; NO_MUTATION."
+      "scope_note": "42 contratos estáticos de Ars Additions 21.3.0. Três glifos e dois rituais com prefixos conferidos no host 5.14.0. As seis fichas por fonte mantêm o grau original e têm conferência complementar de consumidores e recursos do JAR. NO_MUTATION."
     },
     "✅-ars-elemental": {
       "universe_closed": true,

@@ -1,0 +1,813 @@
+{
+  "template_git_blobs": {
+    "data/ars_additions/structure/arcane_library.nbt": "a2d2be7d120456e657439403e7f649a8163661c1",
+    "data/ars_additions/structure/nexus_tower/blue.nbt": "406d0562155585ece4bac29ce63c73225908d94e",
+    "data/ars_additions/structure/nexus_tower/blue_empty.nbt": "ed58aa52d8c84e14afcab982453d5ea3ec930c32",
+    "data/ars_additions/structure/nexus_tower/green.nbt": "97fa7df293f84bd29b9525b29a61a22fc93633ba",
+    "data/ars_additions/structure/nexus_tower/green_empty.nbt": "aa9cd76566ecbf037b228ee2bb4299dc0a0be20c",
+    "data/ars_additions/structure/nexus_tower/purple.nbt": "9c18a8e535d1e94ac9c109570c7d7cdeb9c6a0a3",
+    "data/ars_additions/structure/nexus_tower/purple_empty.nbt": "aa08f6c1f7fd0130b385bb9ef8b1b316c32832af",
+    "data/ars_additions/structure/nexus_tower/red.nbt": "84a468813ddafdc572c366b37c49da071939b8d6",
+    "data/ars_additions/structure/nexus_tower/red_empty.nbt": "393e37dd1c8ac869e3386d0e5be34078878a2b57",
+    "data/ars_additions/structure/ruined_portal/large/blue.nbt": "e911f74f2acfaee2fdfd509d56f5cac637fcbc22",
+    "data/ars_additions/structure/ruined_portal/large/blue_horizontal.nbt": "3a91c44030a682674041091da411c5774e3d1e36",
+    "data/ars_additions/structure/ruined_portal/large/green.nbt": "0f17e724fc745f2d74c480ef20c4eed1e6d3c0ec",
+    "data/ars_additions/structure/ruined_portal/large/green_horizontal.nbt": "123c892e9629603d2cf7a00b2ea117ed73658e70",
+    "data/ars_additions/structure/ruined_portal/large/purple.nbt": "303027a49a5dbe9a28aaadbb19fb5c1e72591e18",
+    "data/ars_additions/structure/ruined_portal/large/purple_horizontal.nbt": "0e24e79666b6ce27b5cd19180d89d3c9657a0245",
+    "data/ars_additions/structure/ruined_portal/large/red.nbt": "f5d944437c250cd50d432f921f600085ff830702",
+    "data/ars_additions/structure/ruined_portal/large/red_horizontal.nbt": "9d6f9f6723c09bb7bb3eb30a538c98d39b24d542",
+    "data/ars_additions/structure/ruined_portal/small/blue.nbt": "c5045d282cb1dc2b87940253736dc0ca100fb71f",
+    "data/ars_additions/structure/ruined_portal/small/blue_horizontal.nbt": "997311ff94db7d0077fdad66b481829e5874ee46",
+    "data/ars_additions/structure/ruined_portal/small/green.nbt": "8ebf946236c19c602272317278bc2fea71dd877e",
+    "data/ars_additions/structure/ruined_portal/small/green_horizontal.nbt": "8fe50109aa0cfc631b0270b09dff0dda6863e781",
+    "data/ars_additions/structure/ruined_portal/small/purple.nbt": "634b162b9a6298eec0bff0412f444161d670717f",
+    "data/ars_additions/structure/ruined_portal/small/purple_horizontal.nbt": "8908b7c6a5f60a77dce41e96128ba6d7c8bd0a7c",
+    "data/ars_additions/structure/ruined_portal/small/red.nbt": "275352c277004c1fca5d3fe149547b04b344b184",
+    "data/ars_additions/structure/ruined_portal/small/red_horizontal.nbt": "fe419dafc1112b8356e1878ecf38a5a70d616087"
+  },
+  "ars_additions": {
+    "url": "https://mediafilez.forgecdn.net/files/7646/325/ars_additions-1.21.1-21.3.0.jar",
+    "size_bytes": 1458261,
+    "sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+    "sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+    "entries_sha256": {
+      "com/github/jarva/arsadditions/ArsAdditions.class": "8cfc632f1043be9e308787ad02f94e07e0f23868c666e1674f383ebeecccf6f8",
+      "com/github/jarva/arsadditions/common/block/MagelightLantern.class": "e11bc7133b8d7ce7a43c38f783d8d1a83a8bb35d795527c124450b573dfe9fb2",
+      "com/github/jarva/arsadditions/common/block/SourceSpawner.class": "c640cf863be93bec8cca55c9e3d63227d9ffdef54511807a8988b523006cced9",
+      "com/github/jarva/arsadditions/common/block/tile/MagelightLanternTile.class": "65407f8f01b7266492ae9bc6fd53ddbcf9fa88a560e560dfcd72ec4d34f8b662",
+      "com/github/jarva/arsadditions/common/block/tile/SourceSpawnerTile.class": "c22ba7788b8cb965d594a3591691a6243906454ef75bb846ce2064aa1e7cd38e",
+      "com/github/jarva/arsadditions/common/block/tile/WarpNexusTile.class": "33a16e937af8a6910c778a943915593e4c2efe7a7b8b0e731546ab32178b58e3",
+      "com/github/jarva/arsadditions/common/glyph/EffectMark.class": "df78aebb8bc37b76fb02815bbf3a3c5125fca2131a71900c2328bd4c06a14b72",
+      "com/github/jarva/arsadditions/common/glyph/MethodRecall.class": "f58e156983fc480cfa6eb66406f630f32e622b2d217c1f5a2e43ccc27091fb8e",
+      "com/github/jarva/arsadditions/common/glyph/MethodRetaliate.class": "b9a57da388d216e395132682580e38ec02504a4258b8f06f434bfe07b7b25e4a",
+      "com/github/jarva/arsadditions/common/item/HandyHaversack.class": "8ae34ccbabc3393277b84084e6007db56ac3111154c6154800b669d0c87473f4",
+      "com/github/jarva/arsadditions/common/item/UnstableReliquary.class": "4c748d59993cfd9304d79d17002c45b8d23da05b23843681bd633fa07d6c02fe",
+      "com/github/jarva/arsadditions/common/item/data/mark/LocationMarkData.class": "6eafe99093a6ca5107b933b6b2a0e2c16ced83cda49e2092d5da92086ce04c29",
+      "com/github/jarva/arsadditions/common/recipe/SourceSpawnerRecipe.class": "4235e1eb516fe35efb3f81f161f9f10724cab3b26c0de0d58a7800bc0c260819",
+      "com/github/jarva/arsadditions/common/ritual/RitualChunkLoading.class": "454b301e0bedc85ce51a99d9610f880c9a1cecf63fbb84a185f605ec8e432c10",
+      "com/github/jarva/arsadditions/common/ritual/RitualLocateStructure.class": "7675d08a9f791ada9bf9692a3ddb0dca8f617904ccec835d80527741830d63b9",
+      "com/github/jarva/arsadditions/common/util/AddonSourceUtil.class": "dfb64f5272c658a649af6d310eee3f0590b07e99e75f0d5f659a34f99c7adc18",
+      "com/github/jarva/arsadditions/common/util/DispenserExperienceGemBehavior.class": "4e1ee7ecff3672471b56d60265aa7de3c56ddef092f381e6051a7b5deb9e980a",
+      "com/github/jarva/arsadditions/common/util/SourceSpawner.class": "b04d9dca9c99da34b81143d225cdf639c1ef1ee9b31d85721d707f93b613dd5a",
+      "com/github/jarva/arsadditions/mixin/wixie/CraftingManagerMixin.class": "d11432a19648de307e1d3d2f6af48ddbf073bf22c6841bc85b008041aa2d6ee7",
+      "com/github/jarva/arsadditions/setup/registry/AddonBlockRegistry.class": "ef664729cc5758ab2ff8dfaa420ef8d09cac253b9f057e7999c5b971fe96be4f",
+      "com/github/jarva/arsadditions/setup/registry/ArsNouveauRegistry.class": "c678060374b2bceeb522357bb8bcb51fae1b888371f9d7ceb3bc2ccbd90e638c",
+      "com/github/jarva/arsadditions/setup/registry/names/AddonGlyphNames.class": "58a4d3284cedcb79524ff00facc71849559e5159863f763376fcab2e60bae81e",
+      "com/github/jarva/arsadditions/setup/registry/recipes/SourceSpawnerRegistry.class": "8c428c6f9504070856aa3f77186a5a6a87ba58ffe3b8c0cc6949afb59facce28",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/archwood_lantern.json": "462b65db5442544ba2d6992773f0bdaa16dfa1c7b1073baed99c6923025aacbf",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/archwood_magelight_lantern.json": "2b3955b5acf8875e22e293be1d52fb3e530f46e8d9dbceec1889169ef94539c2",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/golden_lantern.json": "5036dc46942477fb3623390d9b9bfa78f2597b70afa01cab206eaf10223d5399",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/golden_magelight_lantern.json": "e3156137a88b0376357ece03793bf3220cad40773598c2c017b22cce3efb842c",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/magelight_lantern.json": "d2a43a6cfc57c5b0e7b89a709768a473433dfe636a1975a3710f3443384a6032",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/reversed_polished_sourcestone_lantern.json": "820fb4c079d11e9a47a5f0b82e0c260603010170d5bd402fd78a8e276f448f72",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/reversed_polished_sourcestone_magelight_lantern.json": "ff4507cd6791c974f010c0a50564a68aaa3552724697cc0b22a14e222d34bdf4",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/reversed_sourcestone_lantern.json": "1efbb98fc6dbb4eb9984a2ee34e42937df7ec264cc268928622c4f46b009c4a1",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/reversed_sourcestone_magelight_lantern.json": "ab0680a84dee3e5accca721880bc9112974e5ec2fcfc5b7ff53a0fb31cdaf754",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/soul_magelight_lantern.json": "297be3cb6d15588dc4e6672d65ccb510986cfd8be80e6c9d1230b891f4efecd7",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/sourcestone_lantern.json": "462c0d69b9a32ef58e8069308cb6cb5a953fac8ddbc7075888c0a8795ce03841",
+      "data/ars_additions/advancement/recipes/misc/crafting/lanterns/sourcestone_magelight_lantern.json": "0d24d46258da98190d1d95fcd53dbad84c8ae8db9b1d4d30fde74456bb89e53a",
+      "data/ars_additions/loot_modifiers/arcane_library.json": "47ec8c9f0770fe5041752d904319ceb094dd1bd3103ebd58842d171655e2e297",
+      "data/ars_additions/loot_modifiers/nexus_tower.json": "7d56c45599159417f22538128cc22273d58fb3940874882d7b2f9091baad5c48",
+      "data/ars_additions/loot_modifiers/ruined_portal.json": "573750fd8ce74014717b7a9125028e934d432eb4b5e08d747305766e8eaaf022",
+      "data/ars_additions/loot_table/blocks/archwood_lantern.json": "f138110cb219124f2633d194004bcac9ac39c7db2ffa04f583699a97e39a9fd2",
+      "data/ars_additions/loot_table/blocks/archwood_magelight_lantern.json": "cd14e7d43295cb8cdce1785e85c9a856c4601a5f1d2b2a269eca2bc2245dfc24",
+      "data/ars_additions/loot_table/blocks/golden_lantern.json": "f7d969730ac54c189e3f369c617569e10a86b7bbfef097713a5a272fcfabd26c",
+      "data/ars_additions/loot_table/blocks/golden_magelight_lantern.json": "4f13a49c9c11c646d7de232f75e3fc860837919cca18d685d360f94b86da8b88",
+      "data/ars_additions/loot_table/blocks/magelight_lantern.json": "7b50025f9f36e0ececb213d128fc0f43837d95bf747da0345cd866be4d786a14",
+      "data/ars_additions/loot_table/blocks/polished_sourcestone_lantern.json": "cf267a97a175fd8c23b1710065e018309fe87cef819acc7f35a8c51bda8fa1d5",
+      "data/ars_additions/loot_table/blocks/polished_sourcestone_magelight_lantern.json": "1a4af94f6d654c2ed1e2da32f9f2d6034302674b18c36f49b330a47d15dab653",
+      "data/ars_additions/loot_table/blocks/soul_magelight_lantern.json": "6da44767eb53c0f7c3a9caa2059870a6a61662c33860068ce74e67321eee2de0",
+      "data/ars_additions/loot_table/blocks/source_spawner.json": "da993ebc5142f4efcb3c7452bbb9b38c02b89b1c6e0308ddba1aa5a551bb1de8",
+      "data/ars_additions/loot_table/blocks/sourcestone_lantern.json": "c042b17efc5cffe28f60f57a8129959f37eebdb045df79a5fc18a481379995aa",
+      "data/ars_additions/loot_table/blocks/sourcestone_magelight_lantern.json": "f44100fe7cfdd16d3a9b050fa4008f8522a2f9de0ca0464653bef9f84aa62f5e",
+      "data/ars_additions/recipe/apparatus/source_spawner.json": "e60d0e7605eee40bd1ee66ea51cbe4869e3de96dfd8e10979b9fcba58817167c",
+      "data/ars_additions/recipe/crafting/lanterns/archwood_lantern.json": "7b5b2cf40681aa5b5c979467afaf62a5902e0660bac32730c34561d609956e5f",
+      "data/ars_additions/recipe/crafting/lanterns/archwood_magelight_lantern.json": "e1eb13d44c8894e298d0a625fe26ae38c3d98b77d9e36f776c00e8fb3552b8a2",
+      "data/ars_additions/recipe/crafting/lanterns/golden_lantern.json": "761e2a333c628b2e16590f653a543c0869617cf2da6726422b29be04cec4e53c",
+      "data/ars_additions/recipe/crafting/lanterns/golden_magelight_lantern.json": "3c759a8ce6444e1723ceee58c936e3f34bcf1054b58373bf69166e95d6053097",
+      "data/ars_additions/recipe/crafting/lanterns/magelight_lantern.json": "61b3a111962e6418759625a22b65f25dacbc3a27d6855fbd47aa2bfcdd3eba84",
+      "data/ars_additions/recipe/crafting/lanterns/reversed_polished_sourcestone_lantern.json": "a559fc27bb781f51dd2f88c7d32d4713f5f05ce847a2ad32f53aafd986de2f00",
+      "data/ars_additions/recipe/crafting/lanterns/reversed_polished_sourcestone_magelight_lantern.json": "a78bf50e0cb7e04e14678081680700d084b84a13cc9d4cdf8f00462c31329a92",
+      "data/ars_additions/recipe/crafting/lanterns/reversed_sourcestone_lantern.json": "5c3feaacab309edee5a4f520310ee7e0de13d11948c01055315a52f7f99a2703",
+      "data/ars_additions/recipe/crafting/lanterns/reversed_sourcestone_magelight_lantern.json": "1b1f7f7c6cdd65913050012b87e4459fd54cb2fe585adff9194ece6013d5c6cf",
+      "data/ars_additions/recipe/crafting/lanterns/soul_magelight_lantern.json": "4fb0e06da29fc7ac232eb792555a14fdf352664ad5c006f71b0e77f269434dca",
+      "data/ars_additions/recipe/crafting/lanterns/sourcestone_lantern.json": "313219dcdba643e2393c37f268a65396247901126cc604a7f857c93af7cb4291",
+      "data/ars_additions/recipe/crafting/lanterns/sourcestone_magelight_lantern.json": "9e5954aeca5668ee20e32345a767927628d124759c824a299083ddac7901838b",
+      "data/ars_additions/recipe/source_spawner/source_spawner.json": "bbd880e10489b93f66eb0e25ab11c06edf34b811f6e5b56d8576272ac7914835",
+      "data/ars_additions/structure/arcane_library.nbt": "8a53b4fc7482eb7ee20fa3a486c2e7bdc36e398761c551a0241f88335f451d11",
+      "data/ars_additions/structure/nexus_tower/blue.nbt": "9b79e872a7a5c15a2610ef13ed6abf81e373e2f2eeedfb8c0288348d5063ca4f",
+      "data/ars_additions/structure/nexus_tower/blue_empty.nbt": "783f00db11a79b568bbbc9b7dd7edf19c2763f3c1bbf033fbd3c022cc132b38e",
+      "data/ars_additions/structure/nexus_tower/green.nbt": "e4d9f37f64a0d55a6ef6f493e37346375f9ad2caba8785a18b2c8fb0752a10db",
+      "data/ars_additions/structure/nexus_tower/green_empty.nbt": "462cd7ee3888245e7e3c57bd92dd0b27d4ea212d9e17791ab6a42eda233805f7",
+      "data/ars_additions/structure/nexus_tower/purple.nbt": "97aea30f53b7a7f5737863230c1e5172491c5ee4fdd1c6d7ecf0312727533e34",
+      "data/ars_additions/structure/nexus_tower/purple_empty.nbt": "3497dbebe64ff60943ae7739bdb5f7ebefb98196fef1d96c00f0ba3309f79a00",
+      "data/ars_additions/structure/nexus_tower/red.nbt": "06fc2eaf5eaaa504c4ded728bf3691e73437fc6e6ec8f15d6700a7389846baf7",
+      "data/ars_additions/structure/nexus_tower/red_empty.nbt": "65afdb20c303a8b347c23363b0ffddc646d7377b5e6361f242d00cedecdb2d47",
+      "data/ars_additions/structure/ruined_portal/large/blue.nbt": "1df773cb8cb3024944f9a2f2f4e09c5a53fe7466bb61d4fe39f7c611a6750a6b",
+      "data/ars_additions/structure/ruined_portal/large/blue_horizontal.nbt": "43c5fd8b16b885e29104507ac05cd28cdc8b8e18130acf5a61ed2ab16a5ba495",
+      "data/ars_additions/structure/ruined_portal/large/green.nbt": "b33b89501000e550453f63e25a631d5dfc0ae0fcd0f8082a65878efef28b5238",
+      "data/ars_additions/structure/ruined_portal/large/green_horizontal.nbt": "3620a734431ec509c810fe895944cde0b42107e49bf0090e44cee4ad2ac77b6e",
+      "data/ars_additions/structure/ruined_portal/large/purple.nbt": "808ecfa49c8fa4e88f4bef4b378522d638a9429b3eeaf8ab4a4bc00ea64803ac",
+      "data/ars_additions/structure/ruined_portal/large/purple_horizontal.nbt": "caf01f974c32bb28aac1e878fb8ae286ff0f1caa25e877b6387e8357928f080b",
+      "data/ars_additions/structure/ruined_portal/large/red.nbt": "0a43a7326d76b62795783801232bff55d01054241617442c9efb8fef05e7c630",
+      "data/ars_additions/structure/ruined_portal/large/red_horizontal.nbt": "526c76a1bf04126f6e31184d57080970497c9a9eb4c0d57bb3b1ed53977484ec",
+      "data/ars_additions/structure/ruined_portal/small/blue.nbt": "63899a7a170fa862387da5d1dd1049dd6e4b9d0e552a9e3222d911ff785f058d",
+      "data/ars_additions/structure/ruined_portal/small/blue_horizontal.nbt": "80cfd66e58f289704542519f18cbafeb7d95ccf7665ead657f0d6761874c110b",
+      "data/ars_additions/structure/ruined_portal/small/green.nbt": "7edb32e84d0a5dca4ed81e4242b1edbc8650130f1bac719816a9d354ae3bf1f1",
+      "data/ars_additions/structure/ruined_portal/small/green_horizontal.nbt": "5ea60804577c62d0fe13744bf54a5be71816a6a77e447c8b1919f0021a3a808e",
+      "data/ars_additions/structure/ruined_portal/small/purple.nbt": "78ddf328dfa2a72b7a57dda9cd7d09006c52d7bb0bfc8404df293b9e3fe7bf01",
+      "data/ars_additions/structure/ruined_portal/small/purple_horizontal.nbt": "99ed8a6e84e3b66c2dad33de5d6e372b0489c2c7c046d5589ff5976a7d152bc8",
+      "data/ars_additions/structure/ruined_portal/small/red.nbt": "b4b7e7314d8229a15b7c85acd4b400d980822670d14d76aaeb458f93413b09f5",
+      "data/ars_additions/structure/ruined_portal/small/red_horizontal.nbt": "26037ae68048d4fa2ef9da96db35216f5603c6b8636c425cad16c6fcb3a948b7",
+      "data/ars_additions/tags/entity_type/source_spawner_denylist.json": "7c7e07f1cc1c8e53061c7e1a4763e03bc8c9412ed89294e18ffc67843240ade6",
+      "data/ars_additions/tags/entity_type/source_spawner_nbt_blacklist.json": "b83114c23eeec820ce7eca52011f13013fb6c64002254be7aebe1e4b36244d48",
+      "data/ars_additions/tags/worldgen/biome/has_structure/arcane_library.json": "aa7dfff850253ce71cc84e74eac5883ab4804e3f3726637419645cab12234d66",
+      "data/ars_additions/tags/worldgen/biome/has_structure/nexus_tower.json": "992ac6a445c4562155c1f8c8898fd8fe36433808f0cd8dc86b074b78c6563013",
+      "data/ars_additions/tags/worldgen/biome/has_structure/ruined_portal.json": "c02b7b633e19f87197f01c69f6cad5aad68ec821d07df754f9d8c65f69e76bdb",
+      "data/ars_additions/tags/worldgen/biome/has_structure/ruined_portal_large.json": "625ea573aa03cf33b631ac0b507e34762ab64b7a3d8fe731d20065d5c84bfa27",
+      "data/ars_additions/tags/worldgen/structure/ancient_city.json": "01d395cc25b50dc823f4e756cf94ac2f6c342ad8bdd41a1e2e634fe7c0cb2334",
+      "data/ars_additions/tags/worldgen/structure/bastion.json": "3e7f4b0a54dde4c1802739d0b93cf143eb7b96b88f6b5fa59cbddd2e98475399",
+      "data/ars_additions/tags/worldgen/structure/desert_temple.json": "41a4bebd4ee38c280dc5940fadc94ccd80bcc8ef228521bfb0937fdb1edba546",
+      "data/ars_additions/tags/worldgen/structure/end_city.json": "6c7f1698d9767e615ec2ec765b51ed544a261a4f1bb5160a0687210f7a828477",
+      "data/ars_additions/tags/worldgen/structure/igloo.json": "d377208dafc64b6cf2ae5be7ae1fd00758c8447d0ad375f46f02c58f3b8f89c6",
+      "data/ars_additions/tags/worldgen/structure/jungle_temple.json": "38fe0c9f3ea4fb7ca8005cac1423f688a92b07af4b384d2207502193f80bb11b",
+      "data/ars_additions/tags/worldgen/structure/monument.json": "85fcf43e6f437ac9aac32a096d3e751d25efdceb381c141b5ee4edc9b508d3fa",
+      "data/ars_additions/tags/worldgen/structure/nether_fortress.json": "0ceaf1be6e39514abd890df4c2e850ae86f88bfe6fc2e194e057ba2584c17af3",
+      "data/ars_additions/tags/worldgen/structure/on_explorer_warp_scroll.json": "cebec8973e063d7a2703159076e8d7bf6df4807b691ccf1037ca8705f82e6ef2",
+      "data/ars_additions/tags/worldgen/structure/pillager_outpost.json": "d3fe7f0e5944c7a6a1881c5334e4da63546efc2adbe08e4e0f622b5ddcdd3e48",
+      "data/ars_additions/tags/worldgen/structure/ruined_portals.json": "9f785c8f03c08820408a5d282c13edf103a8f79198ac82b5725f51750da3bcca",
+      "data/ars_additions/tags/worldgen/structure/stronghold.json": "e7bd11365bbe28941db6867930f496ebb3c169abc260cb5e0726aff65d88b3b2",
+      "data/ars_additions/tags/worldgen/structure/trail_ruins.json": "c198bfcca6360c1dd9667d7d03cdccf786800c98fb0cf4b8978a604429c89d86",
+      "data/ars_additions/tags/worldgen/structure/trial_chambers.json": "93d609d20217acc404136002ebd05407246df8149df26fe3411a0e7820f48d31",
+      "data/ars_additions/tags/worldgen/structure/witch_hut.json": "93f37f47d697dd4390c1007a3a4c5327b9aa441019dba69c4020688001c4e0dc",
+      "data/ars_additions/tags/worldgen/structure/woodland_mansion.json": "91c391bcba949c11c038d6d75ff5afb55aab8d046280fe84c53a101383c19c85",
+      "data/ars_additions/worldgen/processor_list/arcane_library.json": "b04be6586daa300c2babd1303f61e0dfa781cf0865693a0af0d9ac5ea19e1a58",
+      "data/ars_additions/worldgen/processor_list/nexus_tower.json": "70141a581d6ac9f1e62ebf41924fa2c9164b907d4c43c8ba578065a77548bfc4",
+      "data/ars_additions/worldgen/processor_list/ruined_portal.json": "3d30fbc623bbcedf37618e7da36a5c25621da4c8925ce5c037522c15d1107940",
+      "data/ars_additions/worldgen/structure/arcane_library.json": "ce0e822940fafbcabe549e87109940cd9b19e34d3eb4d8ba2e6d783a4f23edd5",
+      "data/ars_additions/worldgen/structure/nexus_tower.json": "61b87816ebb6050543ef9ae5c7c05bc1f271db037ffb162d28ee18892734a40d",
+      "data/ars_additions/worldgen/structure/ruined_portal.json": "62220ad1faece3785639851e10c719bb3b97a38fcc0f97593d8b415e6f9eb7e1",
+      "data/ars_additions/worldgen/structure/ruined_portal_large.json": "7099bfee23e59eb037d07fdb2dc8fa143d7b1be546cb4231d944ba11b34e3208",
+      "data/ars_additions/worldgen/structure_set/arcane_library.json": "362876dca24b357f65c2f306c4f0f4a37082ffcd103d15af63e0d2e40f1ea779",
+      "data/ars_additions/worldgen/structure_set/nexus_tower.json": "a2c18508380aa3d6081460760b67239d226cded56398ab8467bff143eeda28ae",
+      "data/ars_additions/worldgen/structure_set/ruined_portal.json": "32485fead5125fe022d340b9f97527db0d0e915704c2a001a7af45cdf7837423",
+      "data/ars_additions/worldgen/template_pool/arcane_library.json": "09e0a4fd09458b81929c8ea194ec4bf9eea6501a59105534999eeb2c90b95169",
+      "data/ars_additions/worldgen/template_pool/nexus_tower.json": "e9ca5a8ff4bd06d8e341ff6bdc9f160316eaf26e44d4b75687ca096f2c580661",
+      "data/ars_additions/worldgen/template_pool/ruined_portal.json": "6d716780b45d88dc50cf8cad1d4ec42a57b8290ce05e10cd44430996e34b6ef3",
+      "data/ars_additions/worldgen/template_pool/ruined_portal_large.json": "c65fd6ca7859c4384d23c7e0e8577095b7f7091026d9a24efa24f639f7080087",
+      "data/neoforge/loot_modifiers/global_loot_modifiers.json": "aaccb586bb84845eab9deb0675dd747e55dae39c624121b329a92224cc434200"
+    }
+  },
+  "ars_nouveau": {
+    "url": "https://mediafilez.forgecdn.net/files/9924/713/ars_nouveau-1.21.1-5.14.0.jar",
+    "size_bytes": 19964709,
+    "sha1": "34172009aa3bdef9449e863c4223fdbe947a891d",
+    "sha256": "24cb2ec429f830428fb7d133c6240605431d3ea6dfa0a0e5dc513a0f52b22092",
+    "entries_sha256": {
+      "com/hollingsworth/arsnouveau/api/item/inv/InventoryManager.class": "a5d16270d40020adbb1f359cb9a976c44b31ced951233d83517e5a4e7c30ced8",
+      "com/hollingsworth/arsnouveau/api/loot/DungeonLootEnhancerModifier.class": "4a4a9d65f6ec9f0cdf27a9fb6eff5141c7930f00e0193efe194d7e268e199f0d",
+      "com/hollingsworth/arsnouveau/api/loot/DungeonLootTables.class": "d3dc72c6e5520249ef5920314521cb78e06e8f1a6b28d0c039a9fb2f68fb27c9",
+      "com/hollingsworth/arsnouveau/api/registry/GlyphRegistry.class": "d60b7fde36ca6d5f49927f96515897b778c45a5309e9651bfcad83cafe495b43",
+      "com/hollingsworth/arsnouveau/api/registry/ParticleColorRegistry.class": "a922bbf92d2186c90a880d4667491623cacd8cad43ee69797c67378d82c8378d",
+      "com/hollingsworth/arsnouveau/api/registry/RitualRegistry.class": "5cc6ae7e99227b511bb414e65dfa5f8f12412da222835ac26c80f9ed96372a5a",
+      "com/hollingsworth/arsnouveau/api/spell/wrapped_caster/IWrappedCaster.class": "9001215b04033c515936d32997c958f004411747d1bceda0a90f64ace34c7287",
+      "com/hollingsworth/arsnouveau/api/spell/wrapped_caster/TileCaster.class": "1d9282fde60bfc6d36b96d688df94c38a9afc7983262978c996bb04336738880",
+      "com/hollingsworth/arsnouveau/api/util/SourceUtil.class": "5eb16f0b3ccf948d40877efc15e726c6b30a4dd7d7cac8655160aacd50ba93d8",
+      "com/hollingsworth/arsnouveau/client/particle/ParticleColor.class": "49e59a5984b13aaf8d9f6eed60ae5a359a5c07942ab69727ebfac3ac1bdba33e",
+      "com/hollingsworth/arsnouveau/common/block/ITickable.class": "feaa09abb672329aa10df5fb76b528934adf0d21dd61897427815b48479d8d17",
+      "com/hollingsworth/arsnouveau/common/block/SconceBlock.class": "c803bf0c6968249fd16ceca5ee39c771a222ef6cf315e9b86b6e03c01d251434",
+      "com/hollingsworth/arsnouveau/common/block/tile/SconceTile.class": "68911556d7a1369fdc7ba1dbfedd98f7009e87cb52bcbf64f6746e25a1b3e0bb",
+      "com/hollingsworth/arsnouveau/common/items/ExperienceGem.class": "a3ab01d88705c28776211d1c751639aba8b849115a3eb381b00ed49b0375e38a",
+      "com/hollingsworth/arsnouveau/common/lib/GlyphLib.class": "af248b2692d230e2dc1328008738dfaf32e0f03cc702ed48317c66724069262d",
+      "com/hollingsworth/arsnouveau/common/spell/effect/EffectLight.class": "3fbad4edc5ef6df223bfabb169ac91feca136a33cc7ca99d5ff6e0e96c392135",
+      "com/hollingsworth/arsnouveau/setup/registry/ItemsRegistry$8.class": "c21923b12410a487335374e7c91f29b52d27e6a773e9fb9f95858589f7986e04",
+      "com/hollingsworth/arsnouveau/setup/registry/ItemsRegistry$9.class": "76c377a810b89d2895f427697787c3f9e33d624e5a08ad1effe8915e13413336",
+      "com/hollingsworth/arsnouveau/setup/registry/ItemsRegistry.class": "d34bb9dc4c52019e3443686115199d4c9b5549c8685c52f51b1ef239d5045901"
+    }
+  },
+  "host_comparison": {
+    "columns": [
+      "5.13.1",
+      "5.14.0"
+    ],
+    "entries_sha256": {
+      "com/hollingsworth/arsnouveau/ArsNouveau.class": [
+        "58e8f494c281e24af8c15cd8c1b87362135d3186167f3cafee9d6f7b4bf3d579",
+        "9f8b96b566f0b1ab205bb197fbafa50030c6d2322d4899c9184852fc7c750c1d"
+      ],
+      "com/hollingsworth/arsnouveau/api/ANFakePlayer.class": [
+        "98e40ed62ffa25106ad8f975a2be07d308941a81eb5ee73d318a3bb414c076de",
+        "98e40ed62ffa25106ad8f975a2be07d308941a81eb5ee73d318a3bb414c076de"
+      ],
+      "com/hollingsworth/arsnouveau/api/client/ITooltipProvider.class": [
+        "7e8a4f189c326ad9cd9abb041d139ff20c4a6db2a90f107d2491505377bfdb83",
+        "7e8a4f189c326ad9cd9abb041d139ff20c4a6db2a90f107d2491505377bfdb83"
+      ],
+      "com/hollingsworth/arsnouveau/api/documentation/DocCategory.class": [
+        "730e23355a9c81430cfe67150cb68f4abaf1f07be83f50e61c8efdf2ea050fd6",
+        "730e23355a9c81430cfe67150cb68f4abaf1f07be83f50e61c8efdf2ea050fd6"
+      ],
+      "com/hollingsworth/arsnouveau/api/documentation/ReloadDocumentationEvent.class": [
+        "5ada3058f996f52850f14442d95e44298794368943e5fc236d795238410cfeb5",
+        "5ada3058f996f52850f14442d95e44298794368943e5fc236d795238410cfeb5"
+      ],
+      "com/hollingsworth/arsnouveau/api/documentation/ReloadDocumentationEvent$AddEntries.class": [
+        "b57cc8de603f1aac5e360c9da719ec319c861463ba95388bedd9e128d0d5c1b7",
+        "b57cc8de603f1aac5e360c9da719ec319c861463ba95388bedd9e128d0d5c1b7"
+      ],
+      "com/hollingsworth/arsnouveau/api/documentation/ReloadDocumentationEvent$Post.class": [
+        "43881cbc1794ce23fd0fcc845d097ea6c8943437fa1518ac2156e96d1c6e9455",
+        "43881cbc1794ce23fd0fcc845d097ea6c8943437fa1518ac2156e96d1c6e9455"
+      ],
+      "com/hollingsworth/arsnouveau/api/documentation/SinglePageCtor.class": [
+        "c713685db1d709bea233efb03593747707d7def9d2f08e3cf77c6679f98bebad",
+        "c713685db1d709bea233efb03593747707d7def9d2f08e3cf77c6679f98bebad"
+      ],
+      "com/hollingsworth/arsnouveau/api/documentation/builder/DocEntryBuilder.class": [
+        "602660bad451b3cd697cfbbb28c23f8a2e02d4c34ec7e95f746e16f8e6dc5531",
+        "602660bad451b3cd697cfbbb28c23f8a2e02d4c34ec7e95f746e16f8e6dc5531"
+      ],
+      "com/hollingsworth/arsnouveau/api/documentation/entry/DocEntry.class": [
+        "2c8751638fb83ba4b8760eff3e9a119c3e991c53182b517feca8c8b3f74d3c71",
+        "2c8751638fb83ba4b8760eff3e9a119c3e991c53182b517feca8c8b3f74d3c71"
+      ],
+      "com/hollingsworth/arsnouveau/api/documentation/entry/GlyphEntry.class": [
+        "79eaf112b308fbab4677f8ab644d4887ad2a10a8c0a5e9d33c88679c9cf499a8",
+        "79eaf112b308fbab4677f8ab644d4887ad2a10a8c0a5e9d33c88679c9cf499a8"
+      ],
+      "com/hollingsworth/arsnouveau/api/documentation/entry/TextEntry.class": [
+        "4b057ad7b186ec96a2ecab6fc00d2bb1ad04c54744d41087f620d8836cf7540d",
+        "4b057ad7b186ec96a2ecab6fc00d2bb1ad04c54744d41087f620d8836cf7540d"
+      ],
+      "com/hollingsworth/arsnouveau/api/event/DispelEvent.class": [
+        "7fa6bdf7597f209e942b11e9973edfc9eb3e62fb6c00152f6d8ea3a893c3fffe",
+        "7fa6bdf7597f209e942b11e9973edfc9eb3e62fb6c00152f6d8ea3a893c3fffe"
+      ],
+      "com/hollingsworth/arsnouveau/api/event/DispelEvent$Pre.class": [
+        "23220ba3d0de4fa4573c4b1e42c69b0ac8f683b2b4cedf5caeae6a207f90abf0",
+        "23220ba3d0de4fa4573c4b1e42c69b0ac8f683b2b4cedf5caeae6a207f90abf0"
+      ],
+      "com/hollingsworth/arsnouveau/api/event/EventQueue.class": [
+        "f49983eb3e23ec7c6faa09d7edf0b9f9164fddfaf4d38b5ea7df80456d1396b7",
+        "f49983eb3e23ec7c6faa09d7edf0b9f9164fddfaf4d38b5ea7df80456d1396b7"
+      ],
+      "com/hollingsworth/arsnouveau/api/event/ITimedEvent.class": [
+        "573a65471d9445e1c91765071d866129b1853dc49913a3df82ea9703fd86bb3f",
+        "573a65471d9445e1c91765071d866129b1853dc49913a3df82ea9703fd86bb3f"
+      ],
+      "com/hollingsworth/arsnouveau/api/event/SpellCostCalcEvent.class": [
+        "5e263d0ec75aca183600ea9ea154b0362026df5ad0e201c64ba01137348faa24",
+        "5e263d0ec75aca183600ea9ea154b0362026df5ad0e201c64ba01137348faa24"
+      ],
+      "com/hollingsworth/arsnouveau/api/imbuement_chamber/IImbuementRecipe.class": [
+        "605e9f554a94ae851e954e1360169e6da975d2cf4540d7ce449cb57bb646e908",
+        "605e9f554a94ae851e954e1360169e6da975d2cf4540d7ce449cb57bb646e908"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/ArsNouveauCurio.class": [
+        "ab50f33be5beb4cd4a4a60c8832eb8b646b9cd09a608a47dc368d07e3fa301e8",
+        "ab50f33be5beb4cd4a4a60c8832eb8b646b9cd09a608a47dc368d07e3fa301e8"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/IRadialProvider.class": [
+        "e8b3783db244c6658ab4d6f6279e3670c013f10b6e454e5d1f28b9bc41b719ec",
+        "e8b3783db244c6658ab4d6f6279e3670c013f10b6e454e5d1f28b9bc41b719ec"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/IScribeable.class": [
+        "a2883f8b51276fbf3e6569f023a8d5f8705ddf106c2a8a515c8789d763bc906a",
+        "a2883f8b51276fbf3e6569f023a8d5f8705ddf106c2a8a515c8789d763bc906a"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/IWandable.class": [
+        "8eb1c1b93fc9a50c6480db0035b420055d0050dd5f6a478fe9c8975451083d47",
+        "8eb1c1b93fc9a50c6480db0035b420055d0050dd5f6a478fe9c8975451083d47"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/NBTComponent.class": [
+        "492382b6b84e56c7058579b9ff04551495c3f618143e85209c082a9fd6358b65",
+        "492382b6b84e56c7058579b9ff04551495c3f618143e85209c082a9fd6358b65"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/inv/FilterSet.class": [
+        "d4dcb81394de2616d41149b25b57b04125903a7ffaac55c9f5e75a5ba0e7dbaf",
+        "d4dcb81394de2616d41149b25b57b04125903a7ffaac55c9f5e75a5ba0e7dbaf"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/inv/FilterableItemHandler.class": [
+        "285ba553610f63dd96d31017080b756d8b080495bd022a13dda75c3db7762b38",
+        "04d0f4a0760083c1a20ca4d3014bbab9de9ae6d07359c49d2ca6611707ce9da0"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/inv/InteractType.class": [
+        "7f8aa8f7ee1a4cf6461e6bd70197e9c3ed69ac893ac274ed919f94322c82fa91",
+        "7f8aa8f7ee1a4cf6461e6bd70197e9c3ed69ac893ac274ed919f94322c82fa91"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/inv/InventoryManager.class": [
+        "2f4a6cd69e87a52b2c473300f82413d4c80b41fa3268deac866b4e116a2acd54",
+        "a5d16270d40020adbb1f359cb9a976c44b31ced951233d83517e5a4e7c30ced8"
+      ],
+      "com/hollingsworth/arsnouveau/api/item/inv/SlotReference.class": [
+        "3ca8b1cad33609053f534e3564187196be3fbbec9ed61b7ba0b613ef6c8f98c7",
+        "3ca8b1cad33609053f534e3564187196be3fbbec9ed61b7ba0b613ef6c8f98c7"
+      ],
+      "com/hollingsworth/arsnouveau/api/loot/DungeonLootTables.class": [
+        "d3dc72c6e5520249ef5920314521cb78e06e8f1a6b28d0c039a9fb2f68fb27c9",
+        "d3dc72c6e5520249ef5920314521cb78e06e8f1a6b28d0c039a9fb2f68fb27c9"
+      ],
+      "com/hollingsworth/arsnouveau/api/perk/IPerk.class": [
+        "a34f41a168dfc7850a9a0819fbf513e9b94dbe3d8160cc9d96c98ba5d8bfb789",
+        "a34f41a168dfc7850a9a0819fbf513e9b94dbe3d8160cc9d96c98ba5d8bfb789"
+      ],
+      "com/hollingsworth/arsnouveau/api/perk/ITickablePerk.class": [
+        "1cd31ce6bcd3146aee8f0ad9c92220757a63429375e4d523c2886db3149cb044",
+        "1cd31ce6bcd3146aee8f0ad9c92220757a63429375e4d523c2886db3149cb044"
+      ],
+      "com/hollingsworth/arsnouveau/api/perk/Perk.class": [
+        "028199a55739115a27e83a563dc27aa216d2e019391b506165fe47b8229d2f35",
+        "028199a55739115a27e83a563dc27aa216d2e019391b506165fe47b8229d2f35"
+      ],
+      "com/hollingsworth/arsnouveau/api/perk/PerkInstance.class": [
+        "137d222cc1d485061143af6b7f4097cec2663e37ce633a216c4ceffaf6b8c8fd",
+        "137d222cc1d485061143af6b7f4097cec2663e37ce633a216c4ceffaf6b8c8fd"
+      ],
+      "com/hollingsworth/arsnouveau/api/perk/PerkSlot.class": [
+        "09f00b2599758f41e9912759e01c5168692e499ce085f8e508fa3b77ab631473",
+        "09f00b2599758f41e9912759e01c5168692e499ce085f8e508fa3b77ab631473"
+      ],
+      "com/hollingsworth/arsnouveau/api/recipe/CraftingManager.class": [
+        "06fd3c7631544e62601bf18c10a5e82052bd6bf28ee29bf691c3834142e35b83",
+        "06fd3c7631544e62601bf18c10a5e82052bd6bf28ee29bf691c3834142e35b83"
+      ],
+      "com/hollingsworth/arsnouveau/api/recipe/MultiRecipeWrapper.class": [
+        "3854fda90afc7f09186384f0dc22892e5044ca1fbbe3792d9bbbdcc2bb4a2299",
+        "3854fda90afc7f09186384f0dc22892e5044ca1fbbe3792d9bbbdcc2bb4a2299"
+      ],
+      "com/hollingsworth/arsnouveau/api/recipe/SingleRecipe.class": [
+        "dbd94d544a50f3d1db607d994cdc73d5bb3ab66f9c359eadcf515f55610a960d",
+        "dbd94d544a50f3d1db607d994cdc73d5bb3ab66f9c359eadcf515f55610a960d"
+      ],
+      "com/hollingsworth/arsnouveau/api/registry/CasterTomeRegistry.class": [
+        "2cd005b92bed0c26f52f6a4c3b00b2222dc40a3a66b095137ec028a2605bb39f",
+        "2cd005b92bed0c26f52f6a4c3b00b2222dc40a3a66b095137ec028a2605bb39f"
+      ],
+      "com/hollingsworth/arsnouveau/api/registry/DocumentationRegistry.class": [
+        "d8d821f4b821eb52361cd0d63e274b1caa49d868ed4eac4c6574c8d96c49696e",
+        "d8d821f4b821eb52361cd0d63e274b1caa49d868ed4eac4c6574c8d96c49696e"
+      ],
+      "com/hollingsworth/arsnouveau/api/registry/GenericRecipeRegistry.class": [
+        "fa42367fc8ba5a5cfb1317a5dcbd5468ab9fa0d09e480832773d46c521611127",
+        "fa42367fc8ba5a5cfb1317a5dcbd5468ab9fa0d09e480832773d46c521611127"
+      ],
+      "com/hollingsworth/arsnouveau/api/registry/GlyphRegistry.class": [
+        "d60b7fde36ca6d5f49927f96515897b778c45a5309e9651bfcad83cafe495b43",
+        "d60b7fde36ca6d5f49927f96515897b778c45a5309e9651bfcad83cafe495b43"
+      ],
+      "com/hollingsworth/arsnouveau/api/registry/ImbuementRecipeRegistry.class": [
+        "5f532ceeb7a988b655f9d2c8db58d06f5a2f9d3a86dd795dfde1413db90e517f",
+        "5f532ceeb7a988b655f9d2c8db58d06f5a2f9d3a86dd795dfde1413db90e517f"
+      ],
+      "com/hollingsworth/arsnouveau/api/registry/ParticleColorRegistry.class": [
+        "090a959336d0e8297ef011d3f33e530a2a9b47dfb6e181832eda610d08658dde",
+        "a922bbf92d2186c90a880d4667491623cacd8cad43ee69797c67378d82c8378d"
+      ],
+      "com/hollingsworth/arsnouveau/api/registry/PerkRegistry.class": [
+        "61e93f4792b085d1e2eb348f8edb4a184292e30e1a4d62aa14d00159661b7bd3",
+        "61e93f4792b085d1e2eb348f8edb4a184292e30e1a4d62aa14d00159661b7bd3"
+      ],
+      "com/hollingsworth/arsnouveau/api/registry/RitualRegistry.class": [
+        "5cc6ae7e99227b511bb414e65dfa5f8f12412da222835ac26c80f9ed96372a5a",
+        "5cc6ae7e99227b511bb414e65dfa5f8f12412da222835ac26c80f9ed96372a5a"
+      ],
+      "com/hollingsworth/arsnouveau/api/ritual/AbstractRitual.class": [
+        "3f01a6f7dfd6654d5dfdf1b406b7d30d3e09bc7027264ab9212b7ab8a1af7a91",
+        "3f01a6f7dfd6654d5dfdf1b406b7d30d3e09bc7027264ab9212b7ab8a1af7a91"
+      ],
+      "com/hollingsworth/arsnouveau/api/source/ISourceTile.class": [
+        "734a2f553ba93a9480cfe38d6a48f2ca8a934b52b180e010f73e02de0b8529d2",
+        "734a2f553ba93a9480cfe38d6a48f2ca8a934b52b180e010f73e02de0b8529d2"
+      ],
+      "com/hollingsworth/arsnouveau/api/source/ISpecialSourceProvider.class": [
+        "63ca03df8a0d03101e1610b27630de0d4c7479ee596804136ecd85ebda11f80a",
+        "63ca03df8a0d03101e1610b27630de0d4c7479ee596804136ecd85ebda11f80a"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/AbstractAugment.class": [
+        "c25043eed849ec3aea3bd7afe078bcd56c995241a8e822680f6d95a002c9bf9d",
+        "702feb5dff4e7193bce94a0b0667b01621f8e4206e059fc62c2c29b9da004b2b"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/AbstractCastMethod.class": [
+        "d1b53fa0cbf039270598fbdfb4caf1e717b30cb0222d0fb0c30b9deedb485dd5",
+        "d1b53fa0cbf039270598fbdfb4caf1e717b30cb0222d0fb0c30b9deedb485dd5"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/AbstractCaster.class": [
+        "e801612c9b28bf796996005b324f2b2654c806e5806bc07e606da14db9531be5",
+        "e801612c9b28bf796996005b324f2b2654c806e5806bc07e606da14db9531be5"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/AbstractEffect.class": [
+        "e3f3b13585d49905c9318012863a9596b11ebdb797b5587768c5295d6b845769",
+        "a6e633d43d84f7e5f449d1178566d2dd2d78b42628f5bd77cd4c9b2b16cbaa68"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/AbstractSpellPart.class": [
+        "3bf9f19ed90164544ba48cfe65123dc17d019d73821ea3e82d57a8f8c61f78d9",
+        "3bf9f19ed90164544ba48cfe65123dc17d019d73821ea3e82d57a8f8c61f78d9"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/CastResolveType.class": [
+        "a73b09c297330c9e89a8ccbf61f239f5fff383f7122f3fa83ac104914148d3d4",
+        "a73b09c297330c9e89a8ccbf61f239f5fff383f7122f3fa83ac104914148d3d4"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/ITurretBehavior.class": [
+        "f353ed32cc9ef64d89ae200e0d05674d5c3e5e3ee4d2616047dd6caccd874aa3",
+        "f353ed32cc9ef64d89ae200e0d05674d5c3e5e3ee4d2616047dd6caccd874aa3"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/ItemCasterProvider.class": [
+        "4a3a5247d729e0ad906ebd2164cec0eceac1789c77e746ddd7db55ee2f05c983",
+        "4a3a5247d729e0ad906ebd2164cec0eceac1789c77e746ddd7db55ee2f05c983"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/Spell.class": [
+        "bc4aaaeb54a96294f8f5843a3411046a0ee3cec3ea6333f4ac2d81ebc573d2c5",
+        "27f02726e9855c28ad1e9f51f7ed5db69d80e14d2d2df6b4405e06610a8f7a74"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/SpellCaster.class": [
+        "1ff65c80b57c479076d4681fedfaa6d6f14630747b89074dbe06f98eac4b00e0",
+        "1ff65c80b57c479076d4681fedfaa6d6f14630747b89074dbe06f98eac4b00e0"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/SpellContext.class": [
+        "faa36f38802c3bda8eee6fe528495762a905598d682d87b7930053e677b80961",
+        "faa36f38802c3bda8eee6fe528495762a905598d682d87b7930053e677b80961"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/SpellResolver.class": [
+        "00884e42aa03e087871de96d32426fd771fba6a85f6479cff9679a09d9a13311",
+        "00884e42aa03e087871de96d32426fd771fba6a85f6479cff9679a09d9a13311"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/SpellSchool.class": [
+        "fd458304539eebfa26afdbb89dc24c8a2253f4242276f414568bc928a9dac1c7",
+        "fd458304539eebfa26afdbb89dc24c8a2253f4242276f414568bc928a9dac1c7"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/SpellStats.class": [
+        "8166888b0f61e41c3b015fd8a7621e36dd0447cccc8efc5ae73990d598621568",
+        "8166888b0f61e41c3b015fd8a7621e36dd0447cccc8efc5ae73990d598621568"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/SpellTier.class": [
+        "2aafd437be583bea43bd2fcc2ce60d20f8b49ce24bbd543a689e881caadd30f9",
+        "2aafd437be583bea43bd2fcc2ce60d20f8b49ce24bbd543a689e881caadd30f9"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/wrapped_caster/IWrappedCaster.class": [
+        "02016d0f0df26572510894ea40be27882479858a5b59b9c70ff38f1072b42c15",
+        "9001215b04033c515936d32997c958f004411747d1bceda0a90f64ace34c7287"
+      ],
+      "com/hollingsworth/arsnouveau/api/spell/wrapped_caster/TileCaster.class": [
+        "408fb5286762de01b837a9756f5471673e085377a0790913e4a94dbcc809bc8d",
+        "1d9282fde60bfc6d36b96d688df94c38a9afc7983262978c996bb04336738880"
+      ],
+      "com/hollingsworth/arsnouveau/api/util/BlockUtil.class": [
+        "49dbc4459b3613bc856cd8199c2c5844d2d2af2258dbc757ddc026e35a54b0fe",
+        "49dbc4459b3613bc856cd8199c2c5844d2d2af2258dbc757ddc026e35a54b0fe"
+      ],
+      "com/hollingsworth/arsnouveau/api/util/IWololoable.class": [
+        "62d9c197744bcbbafac746dfa107da980559a8fd3a58104317890f46148439ed",
+        "62d9c197744bcbbafac746dfa107da980559a8fd3a58104317890f46148439ed"
+      ],
+      "com/hollingsworth/arsnouveau/api/util/InvUtil.class": [
+        "bab18f2a1c4cdce6a9b8433b4b08a5ec1d364866b46bb3543c660dc9ea276463",
+        "bab18f2a1c4cdce6a9b8433b4b08a5ec1d364866b46bb3543c660dc9ea276463"
+      ],
+      "com/hollingsworth/arsnouveau/api/util/NearbyPlayerCache.class": [
+        "8cbbd7fbe2820f3f17b4af7aab2ec49a6dafab52e31ce871de67315986ab8fb3",
+        "8cbbd7fbe2820f3f17b4af7aab2ec49a6dafab52e31ce871de67315986ab8fb3"
+      ],
+      "com/hollingsworth/arsnouveau/api/util/PerkUtil.class": [
+        "eee16d3e7910cbecea6a456babacc01ca8d31c9b17254e99fb5fae902a36859e",
+        "eee16d3e7910cbecea6a456babacc01ca8d31c9b17254e99fb5fae902a36859e"
+      ],
+      "com/hollingsworth/arsnouveau/api/util/SourceUtil.class": [
+        "5eb16f0b3ccf948d40877efc15e726c6b30a4dd7d7cac8655160aacd50ba93d8",
+        "5eb16f0b3ccf948d40877efc15e726c6b30a4dd7d7cac8655160aacd50ba93d8"
+      ],
+      "com/hollingsworth/arsnouveau/client/ClientInfo.class": [
+        "1262ff4e8d041bc6173e1c385b6c7130a3e978c888d78f73c4cfc6745f75c62c",
+        "1262ff4e8d041bc6173e1c385b6c7130a3e978c888d78f73c4cfc6745f75c62c"
+      ],
+      "com/hollingsworth/arsnouveau/client/gui/Color.class": [
+        "a16d5ed145aaeec1cfa8ec82cdf778bb655b3a22268c26a16fa308b51413ddea",
+        "a16d5ed145aaeec1cfa8ec82cdf778bb655b3a22268c26a16fa308b51413ddea"
+      ],
+      "com/hollingsworth/arsnouveau/client/gui/radial_menu/DrawCallback.class": [
+        "f164c353519846894c4a0e4e5eee0aba8df54d70186d631c9d89eef407766fa2",
+        "f164c353519846894c4a0e4e5eee0aba8df54d70186d631c9d89eef407766fa2"
+      ],
+      "com/hollingsworth/arsnouveau/client/gui/radial_menu/GuiRadialMenu.class": [
+        "08c68fa96cf762decde18c414466767be118ff876debd46040c82e60b80f82aa",
+        "08c68fa96cf762decde18c414466767be118ff876debd46040c82e60b80f82aa"
+      ],
+      "com/hollingsworth/arsnouveau/client/gui/radial_menu/RadialMenu.class": [
+        "3952e791b29f43f2f69b8c550a03f85318e24023f5ab482b34a23544d841b1ca",
+        "3952e791b29f43f2f69b8c550a03f85318e24023f5ab482b34a23544d841b1ca"
+      ],
+      "com/hollingsworth/arsnouveau/client/gui/radial_menu/RadialMenuSlot.class": [
+        "f8c2eb671437a4b672af27f955ffbca1a187baf345210a5f94358e385c0a5f2c",
+        "f8c2eb671437a4b672af27f955ffbca1a187baf345210a5f94358e385c0a5f2c"
+      ],
+      "com/hollingsworth/arsnouveau/client/gui/utils/RenderUtils.class": [
+        "14af6bb2e791e92b76f21a45004012bbc13c9ad726bc13a07296b7415b4bfe60",
+        "14af6bb2e791e92b76f21a45004012bbc13c9ad726bc13a07296b7415b4bfe60"
+      ],
+      "com/hollingsworth/arsnouveau/client/jei/MultiInputCategory.class": [
+        "52e1a0bdb4ccb2e521fa97378db6f1f67b3b2ac2963e977b44984ff8fb69f1d9",
+        "7e8fd6daf5266fc146c547b48280eeb90c1f7945da5a324dae2e63a1c49d773f"
+      ],
+      "com/hollingsworth/arsnouveau/client/jei/MultiInputCategory$MultiProvider.class": [
+        "ae0a91f068120c8db31669ba2e6ff3d7b55adfb65ae180ba8f994983f19d2dcc",
+        "c7972706af19b93522634675f27f14f8f9948e9c7605382cda7bc38cd573af78"
+      ],
+      "com/hollingsworth/arsnouveau/client/particle/ColorPos.class": [
+        "51965e799a0e2837f165f1f15fb8f2263bb698273dd0a6175ba28beceb9b766e",
+        "6852eced143958c977b60b78204d0a003b3260e28d61fec586a201847dddf46e"
+      ],
+      "com/hollingsworth/arsnouveau/client/particle/GlowParticleData.class": [
+        "436f55e0c3f849cd77096b648e853b54ffa7ee85e50c1921ebd3a79f866c4b92",
+        "436f55e0c3f849cd77096b648e853b54ffa7ee85e50c1921ebd3a79f866c4b92"
+      ],
+      "com/hollingsworth/arsnouveau/client/particle/ParticleColor.class": [
+        "5193506bc5e2f4fadf93e7982189e9bae0584122aaf6b809a00c617780fed32c",
+        "49e59a5984b13aaf8d9f6eed60ae5a359a5c07942ab69727ebfac3ac1bdba33e"
+      ],
+      "com/hollingsworth/arsnouveau/client/particle/ParticleUtil.class": [
+        "f84a920b749c4ad52fe003c216e26750674ecf4622d063e3cf982a9c54210bfc",
+        "f84a920b749c4ad52fe003c216e26750674ecf4622d063e3cf982a9c54210bfc"
+      ],
+      "com/hollingsworth/arsnouveau/client/renderer/item/GenericItemBlockRenderer.class": [
+        "7e6a1a906924c7d42ba3aeecffb461ec88476b9fb9e570bdd23401db2ab0e2e3",
+        "7e6a1a906924c7d42ba3aeecffb461ec88476b9fb9e570bdd23401db2ab0e2e3"
+      ],
+      "com/hollingsworth/arsnouveau/client/renderer/tile/ArsGeoBlockRenderer.class": [
+        "1c8396f48f0f63677aab5a429b89dacf73ebed3f01f8c538a5026c45ccd8d305",
+        "1c8396f48f0f63677aab5a429b89dacf73ebed3f01f8c538a5026c45ccd8d305"
+      ],
+      "com/hollingsworth/arsnouveau/client/renderer/tile/GenericModel.class": [
+        "c50df8089da9566284e1ae1bbf1cf40cecd98be2a8c5c1ae7f3e69c2e9af81e8",
+        "c50df8089da9566284e1ae1bbf1cf40cecd98be2a8c5c1ae7f3e69c2e9af81e8"
+      ],
+      "com/hollingsworth/arsnouveau/client/renderer/tile/GenericTileRenderer.class": [
+        "e5d8083728eb90c94a162a1681d37ad8f516703790ddd3107e4681bbd156c5ab",
+        "e5d8083728eb90c94a162a1681d37ad8f516703790ddd3107e4681bbd156c5ab"
+      ],
+      "com/hollingsworth/arsnouveau/common/advancement/ANCriteriaTriggers.class": [
+        "e749502f82a95aa09e1b9b5f9dcda2fe938e94584a59450ae39fc5b45b784135",
+        "e749502f82a95aa09e1b9b5f9dcda2fe938e94584a59450ae39fc5b45b784135"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/AlterationTable.class": [
+        "f2000238b8904c71e6b8e49dcdafaf38be2911ff6c1e78cf4afdaa1903eb8899",
+        "f2000238b8904c71e6b8e49dcdafaf38be2911ff6c1e78cf4afdaa1903eb8899"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/BasicSpellTurret.class": [
+        "8d7aa429084ce7ed74a5874df760e0f48eef7c9c665e87fc7c8520b96b4f24c3",
+        "5d6623efaea560180dbb62f0449579440da05af2afe8ef6cc865436eab532520"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/EnchantingApparatusBlock.class": [
+        "29977a8ecfe0a2a65038c29e0636691da163fa3248dda9ae65d5f05638fdcc09",
+        "29977a8ecfe0a2a65038c29e0636691da163fa3248dda9ae65d5f05638fdcc09"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/ITickable.class": [
+        "feaa09abb672329aa10df5fb76b528934adf0d21dd61897427815b48479d8d17",
+        "feaa09abb672329aa10df5fb76b528934adf0d21dd61897427815b48479d8d17"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/ITickableBlock.class": [
+        "3e3577109133df865e21a60482df4176521dd846870b9134dc3a95ced0d5d424",
+        "3e3577109133df865e21a60482df4176521dd846870b9134dc3a95ced0d5d424"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/PortalBlock.class": [
+        "6a850d8fbd4709ee8dd012b66c28230d3d704b555187dae383b61d0c62cbf051",
+        "6a850d8fbd4709ee8dd012b66c28230d3d704b555187dae383b61d0c62cbf051"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/SconceBlock.class": [
+        "c803bf0c6968249fd16ceca5ee39c771a222ef6cf315e9b86b6e03c01d251434",
+        "c803bf0c6968249fd16ceca5ee39c771a222ef6cf315e9b86b6e03c01d251434"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/SourceJar.class": [
+        "34c5906f4511eea8c68f56567a87d9dd8e0410f08282abdb160414bb94fe2877",
+        "34c5906f4511eea8c68f56567a87d9dd8e0410f08282abdb160414bb94fe2877"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/TickableModBlock.class": [
+        "5b390a1a19ce19c3315c02798ab1c0facdd4141cc51bda9742df1c4dc0e691cd",
+        "5b390a1a19ce19c3315c02798ab1c0facdd4141cc51bda9742df1c4dc0e691cd"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/WixieCauldron.class": [
+        "6d7e7960195ca689507cc4e9c4a92ea5b22ba2bae2eb636c9b6314c71cdf9522",
+        "6d7e7960195ca689507cc4e9c4a92ea5b22ba2bae2eb636c9b6314c71cdf9522"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/BasicSpellTurretTile.class": [
+        "8854dacb7b0f9497c79d8ebe14821e2b7631d169914f766269787ada2d4000de",
+        "8854dacb7b0f9497c79d8ebe14821e2b7631d169914f766269787ada2d4000de"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/CreativeSourceJarTile.class": [
+        "a237b8b0608c7ba53e766c5c04f365b61c0dc3884a0a83e668b8b135b0f494aa",
+        "a237b8b0608c7ba53e766c5c04f365b61c0dc3884a0a83e668b8b135b0f494aa"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/ImbuementTile.class": [
+        "621b9beffe783a6f7611fa210a0a1b7fb94bb27b8716baca174a48ebe1427c1f",
+        "621b9beffe783a6f7611fa210a0a1b7fb94bb27b8716baca174a48ebe1427c1f"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/ItemDetectorTile.class": [
+        "d6d9a704ed8d90a28fd6948fff4bf79883b38e92598e5cd3f452fa4222be20b8",
+        "d6d9a704ed8d90a28fd6948fff4bf79883b38e92598e5cd3f452fa4222be20b8"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/MobJarTile.class": [
+        "81c4852af40a0b868bed09bf99e50d508b60910d1cfd7e82d29965f8d8a3eddd",
+        "81c4852af40a0b868bed09bf99e50d508b60910d1cfd7e82d29965f8d8a3eddd"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/PortalTile.class": [
+        "3d99ecd50d81bd32524dfff958124385dab82576218cd33a719eb4ac87455e49",
+        "3d99ecd50d81bd32524dfff958124385dab82576218cd33a719eb4ac87455e49"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/RuneTile.class": [
+        "03254338208c9a8f308992d8ceb835b842df6ceeec70c6e358bee5de7d747521",
+        "03254338208c9a8f308992d8ceb835b842df6ceeec70c6e358bee5de7d747521"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/SconceTile.class": [
+        "31440a44f8078f62a46dfa896fed5af136220bd35a1e3937cf7ee3bc683f420b",
+        "68911556d7a1369fdc7ba1dbfedd98f7009e87cb52bcbf64f6746e25a1b3e0bb"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/SingleItemTile.class": [
+        "83915659d2439037b4e4c2170838a85e4161cd8cf7f5051371a04c19ae68e9f4",
+        "83915659d2439037b4e4c2170838a85e4161cd8cf7f5051371a04c19ae68e9f4"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/SourceJarTile.class": [
+        "205feae404507a8b1ed9fce5f2090dc30fd509c0c6003fadcf0a112b94b222ab",
+        "205feae404507a8b1ed9fce5f2090dc30fd509c0c6003fadcf0a112b94b222ab"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/SpellSensorTile.class": [
+        "136d69819934d7f82ba45d79668b44c2e40269c3897cc674b5a3272b95700cc5",
+        "136d69819934d7f82ba45d79668b44c2e40269c3897cc674b5a3272b95700cc5"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/SummoningTile.class": [
+        "51b04ee869e24e8cb669ef04c60904147d9fb27a1407d4fa30b8bb33b4b9cc88",
+        "51b04ee869e24e8cb669ef04c60904147d9fb27a1407d4fa30b8bb33b4b9cc88"
+      ],
+      "com/hollingsworth/arsnouveau/common/block/tile/WixieCauldronTile.class": [
+        "b66fa0055bc0ba0ea55c1ead42e7fa6468a9f25150963a4a7184375639f9bfcb",
+        "b66fa0055bc0ba0ea55c1ead42e7fa6468a9f25150963a4a7184375639f9bfcb"
+      ],
+      "com/hollingsworth/arsnouveau/common/capability/ANPlayerDataCap.class": [
+        "af78fa43a6ad8b890cc2fd3d6253b1b3dffcc24889db565ff955c1131cde692b",
+        "af78fa43a6ad8b890cc2fd3d6253b1b3dffcc24889db565ff955c1131cde692b"
+      ],
+      "com/hollingsworth/arsnouveau/common/capability/IPlayerCap.class": [
+        "7ffc40de15ac6fa330c9ad57a8d472a027b9358991fb75e5048e244da56deb36",
+        "7ffc40de15ac6fa330c9ad57a8d472a027b9358991fb75e5048e244da56deb36"
+      ],
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/ApparatusRecipeInput.class": [
+        "98510e041e48df2cbf829c29ce9b0fa7308dc97cbf4b5cfba60c3ca20f527be4",
+        "98510e041e48df2cbf829c29ce9b0fa7308dc97cbf4b5cfba60c3ca20f527be4"
+      ],
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/CasterTomeData.class": [
+        "9389d642fa073e3bd43a1df01ebe375f1b1144f282b2610a6f25830c39065db9",
+        "9389d642fa073e3bd43a1df01ebe375f1b1144f282b2610a6f25830c39065db9"
+      ],
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/CheatSerializer.class": [
+        "fcc3f971ac66acaa3def91fbaf0e9bec39943f681a364c1a9ed38dc6d944b8ff",
+        "fcc3f971ac66acaa3def91fbaf0e9bec39943f681a364c1a9ed38dc6d944b8ff"
+      ],
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/EnchantingApparatusRecipe.class": [
+        "aeca15d17a62049d5c8ef2b7296b4de89a7ad4a88194f3418e1dab7e2c145066",
+        "aeca15d17a62049d5c8ef2b7296b4de89a7ad4a88194f3418e1dab7e2c145066"
+      ],
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/EnchantmentRecipe.class": [
+        "90a2159e68be9e21d1ea24dfdb3251851cd20d140835df20c320c7640333c517",
+        "90a2159e68be9e21d1ea24dfdb3251851cd20d140835df20c320c7640333c517"
+      ],
+      "com/hollingsworth/arsnouveau/common/entity/EntityFlyingItem.class": [
+        "ef8b2fd25210f4186051a71f9a1915c4e6f99df9095f88fd0d0b50adf59cd1d3",
+        "ef8b2fd25210f4186051a71f9a1915c4e6f99df9095f88fd0d0b50adf59cd1d3"
+      ],
+      "com/hollingsworth/arsnouveau/common/entity/Starbuncle.class": [
+        "1e659986ce4c12f5a6611769a6b7e65cedb4add7102253ceeca72559480f4e29",
+        "cb8b7a5fee3a502ab0590acd3b05ee649a5a21922e6e04fba0d4f17c2bd5e286"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/ExperienceGem.class": [
+        "a3ab01d88705c28776211d1c751639aba8b849115a3eb381b00ed49b0375e38a",
+        "a3ab01d88705c28776211d1c751639aba8b849115a3eb381b00ed49b0375e38a"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/Glyph.class": [
+        "768dbf375211bc6d4719f55e27720a94dc48c9e750c607f311b15e6e2d4d2064",
+        "ed05a141c9acd255c4b59471feeceb9fc0802ac5111a28275eb80e8824457345"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/ManipulationEssence.class": [
+        "76a8ed52bfcf64abd6d5e25ca8be63c5697e8135ea40b4b64ce852d114449106",
+        "76a8ed52bfcf64abd6d5e25ca8be63c5697e8135ea40b4b64ce852d114449106"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/RendererBlockItem.class": [
+        "c0ba355524b186f510373867855baeff8039f71f6bbc6fc5e1634de0bcd4d1e2",
+        "c0ba355524b186f510373867855baeff8039f71f6bbc6fc5e1634de0bcd4d1e2"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/RitualTablet.class": [
+        "24fb5586291bca48b2a370c4fdbd29ad67729c1e80ca69ec58acb5210fc59eb8",
+        "24fb5586291bca48b2a370c4fdbd29ad67729c1e80ca69ec58acb5210fc59eb8"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/SpellBook.class": [
+        "3bdc44ebffe227207a750f292bd9ef45e0dd768575d3e217275d22f88df55f10",
+        "7b88a7f70d84e48b5455f76eb9a5b6705db948c02cb0f4b3613705ee87b1e62b"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/SpellParchment.class": [
+        "37c98dc696edfd9b233e9da3361af6f60c36e21acd74d3619ee1dd5989736795",
+        "37c98dc696edfd9b233e9da3361af6f60c36e21acd74d3619ee1dd5989736795"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/StableWarpScroll.class": [
+        "415b3c90b0307b36c6dfb83f14ecbf4df4d097d7bc9107f944af7ee114f573c1",
+        "415b3c90b0307b36c6dfb83f14ecbf4df4d097d7bc9107f944af7ee114f573c1"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/VoidJar.class": [
+        "2e501e80b8398e517a52e82724381d087fd3a9d8a828dd1cfd0e223e1e2ec051",
+        "245f01afd9f64569027f20eed19906fb3c0106447a6f8f237cea42be4029b584"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/data/ArmorPerkHolder.class": [
+        "ea7531013ad4c0eb244e90ecb658a8f3349d8511e6792753de2f7da8776535f3",
+        "ea7531013ad4c0eb244e90ecb658a8f3349d8511e6792753de2f7da8776535f3"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/data/BlockFillContents.class": [
+        "ce33370d30ba8a94a06393a5c2c1e280f393ba32eefb86d0dd97912b25838c71",
+        "ce33370d30ba8a94a06393a5c2c1e280f393ba32eefb86d0dd97912b25838c71"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/data/StarbuncleCharmData.class": [
+        "2395573c8b842da0cfde23f793ccb9f0279ad7c5b2f5aeddd38acd2d4475d3d8",
+        "2395573c8b842da0cfde23f793ccb9f0279ad7c5b2f5aeddd38acd2d4475d3d8"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/data/WarpScrollData.class": [
+        "ad96c8a810c4c240292e8fbece97628637f075cfaf2a971b62c618601ac6a7e5",
+        "ad96c8a810c4c240292e8fbece97628637f075cfaf2a971b62c618601ac6a7e5"
+      ],
+      "com/hollingsworth/arsnouveau/common/items/summon_charms/WixieCharm.class": [
+        "bdc95e9b33e09b2bbc3f1c580df8b9b783ce788a7cc1d1e201e77ee0dea6eaeb",
+        "bdc95e9b33e09b2bbc3f1c580df8b9b783ce788a7cc1d1e201e77ee0dea6eaeb"
+      ],
+      "com/hollingsworth/arsnouveau/common/lib/GlyphLib.class": [
+        "af248b2692d230e2dc1328008738dfaf32e0f03cc702ed48317c66724069262d",
+        "af248b2692d230e2dc1328008738dfaf32e0f03cc702ed48317c66724069262d"
+      ],
+      "com/hollingsworth/arsnouveau/common/lib/LibBlockNames.class": [
+        "39bcd126e56bec07355914a06c34ecd441688dcd474a5d9a3a0c14b1cd432b27",
+        "39bcd126e56bec07355914a06c34ecd441688dcd474a5d9a3a0c14b1cd432b27"
+      ],
+      "com/hollingsworth/arsnouveau/common/network/HighlightAreaPacket.class": [
+        "cda116e75e564a04f3ab52938eb31375d27e678a0cc112a752b6e408eafd2c01",
+        "cda116e75e564a04f3ab52938eb31375d27e678a0cc112a752b6e408eafd2c01"
+      ],
+      "com/hollingsworth/arsnouveau/common/network/Networking.class": [
+        "00b5135909536321fb4bb7325214afd06659cfdc42027155b26f45b875322081",
+        "00b5135909536321fb4bb7325214afd06659cfdc42027155b26f45b875322081"
+      ],
+      "com/hollingsworth/arsnouveau/common/spell/effect/EffectBlink.class": [
+        "b1da1df4bf64a6e3c6c13297fa144cfd5139068316c2de92d239ab85ede5f17d",
+        "b1da1df4bf64a6e3c6c13297fa144cfd5139068316c2de92d239ab85ede5f17d"
+      ],
+      "com/hollingsworth/arsnouveau/common/util/ANCodecs.class": [
+        "9d1f25e38aa9170150b16ccfcb2a58f24f5f8dd46b0d09f1b6cb5a4331116186",
+        "9d1f25e38aa9170150b16ccfcb2a58f24f5f8dd46b0d09f1b6cb5a4331116186"
+      ],
+      "com/hollingsworth/arsnouveau/common/util/PortUtil.class": [
+        "6c57b5f768a77f54e7f1fff0da4165ad9fcf60a2e8685fff7fc066c6948dd42d",
+        "6c57b5f768a77f54e7f1fff0da4165ad9fcf60a2e8685fff7fc066c6948dd42d"
+      ],
+      "com/hollingsworth/arsnouveau/setup/config/Config.class": [
+        "39028670b9b718de21fc9fe538fe0826a13e613faa03abcae1a19432994451f8",
+        "10a689d6044bdbbc4dac6b38c5def38885f7d6f6092a1bc9e2b9a361d67395fa"
+      ],
+      "com/hollingsworth/arsnouveau/setup/proxy/IProxy.class": [
+        "baf806f1b91254ce760c2911c0d149d0d4061013c2e6d1addfdcd9a6a1bd080a",
+        "baf806f1b91254ce760c2911c0d149d0d4061013c2e6d1addfdcd9a6a1bd080a"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/BlockEntityTypeRegistryWrapper.class": [
+        "26c73af33822570055e1d0e29938425703a049da5acb373458b4d9551c6b0476",
+        "26c73af33822570055e1d0e29938425703a049da5acb373458b4d9551c6b0476"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/BlockRegistry.class": [
+        "37324a6d452a57a31dd7cfc75c6470c4c9a52126b64ea6f2b970b9bcc9fb2600",
+        "37324a6d452a57a31dd7cfc75c6470c4c9a52126b64ea6f2b970b9bcc9fb2600"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/BlockRegistryWrapper.class": [
+        "a36cb41902d11c558439653cb1a62b3e1e6c01efdb9dcf4cd460ca4325d8e4ca",
+        "a36cb41902d11c558439653cb1a62b3e1e6c01efdb9dcf4cd460ca4325d8e4ca"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/CapabilityRegistry.class": [
+        "162fb2dbabfbf7cc6696b30d1b284d0917790f81c1e18cda203e70115bb96e45",
+        "162fb2dbabfbf7cc6696b30d1b284d0917790f81c1e18cda203e70115bb96e45"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/CapabilityRegistry$EventHandler.class": [
+        "cddd497122cb23187c90aa02143d61f1ea61899ab77b8e2817341cdb6d2062aa",
+        "cddd497122cb23187c90aa02143d61f1ea61899ab77b8e2817341cdb6d2062aa"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/CreativeTabRegistry.class": [
+        "9bcaefae7e0c1742646b67583828bd1f56dcaa44a6c0c0fba96c8c360b1f1c2c",
+        "9bcaefae7e0c1742646b67583828bd1f56dcaa44a6c0c0fba96c8c360b1f1c2c"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/DataComponentRegistry.class": [
+        "2f5289d703be65db559ed4f7be6f6252e65e354e708d80cbcc8ede77780d1069",
+        "2f5289d703be65db559ed4f7be6f6252e65e354e708d80cbcc8ede77780d1069"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/Documentation.class": [
+        "fcec8e6fb401c08bd7fa76282481683bf6cc072334ea7136ce93aa28322db1ed",
+        "fcec8e6fb401c08bd7fa76282481683bf6cc072334ea7136ce93aa28322db1ed"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/ItemRegistryWrapper.class": [
+        "a213d1e5118ae9c509d42b4a936d87816d804587014709176c1f0e59693be499",
+        "a213d1e5118ae9c509d42b4a936d87816d804587014709176c1f0e59693be499"
+      ],
+      "com/hollingsworth/arsnouveau/setup/registry/ItemsRegistry.class": [
+        "d34bb9dc4c52019e3443686115199d4c9b5549c8685c52f51b1ef239d5045901",
+        "d34bb9dc4c52019e3443686115199d4c9b5549c8685c52f51b1ef239d5045901"
+      ]
+    }
+  }
+}
