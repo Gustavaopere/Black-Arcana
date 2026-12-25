@@ -940,6 +940,9 @@
       "com/alexthw/sauce/mixin/ManaDiscountMixin.class": "b207a97d880b367c030a4fdd96cb22a6aef425c2cee4ef57a0ba5d35cec01f45",
       "com/alexthw/sauce/event/AttributeEventHandler.class": "1c2c8f1c2772cb1cbea5c5fc105a2cd717be03b0a627f306ffdf39e8e1678c72",
       "com/alexthw/sauce/event/DamageEventHandler.class": "b126d541e237021637e0b514441b17726d8a878d7fc7a5d1307d0ee6a0697c8c",
+      "com/alexthw/sauce/common/entity/EnthrallUtil.class": "c8db036871bca05ec17954c5d20c514932a26ebd942c15829341a8273795c89f",
+      "com/alexthw/sauce/util/EntityCarryMEI.class": "66afbb348513dd5e2ec9f5e5e7368fd119fa8f50ebc097e03eba052372ab86e7",
+      "com/alexthw/sauce/util/PosCarryMEI.class": "2d14850664e75dd9259044567bf3fd6c17493771092c5c2872ef48a6e6d01d6d",
       "com/alexthw/sauce/api/item/IElementalArmor.class": "68119185776753d6f63cc7eb896d849432988070bc3e095eeb8c48b6c51c3bc2",
       "com/alexthw/sauce/api/item/ISchoolBangle.class": "8ecc847650108f16766e71bd7289f1bc635df8eb7fcd74e8e5545fcd8b2539a2"
     }

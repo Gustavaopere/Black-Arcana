@@ -77087,6 +77087,1064 @@
         }
       }
     },
+    "✅-ars-elemental/damage/beheading.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Beheading — `ars_elemental:beheading` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/beheading.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. beheading."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/beheading.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. beheading."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/beheading.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. beheading."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/beheading.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. beheading."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/beheading.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. beheading."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/beheading.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. beheading."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. beheading."
+        }
+      }
+    },
+    "✅-ars-elemental/damage/cavitation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Cavitation — `ars_elemental:cavitation` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/cavitation.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. cavitation."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/cavitation.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. cavitation."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/cavitation.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. cavitation."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/cavitation.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. cavitation."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/cavitation.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. cavitation."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/cavitation.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. cavitation."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. cavitation."
+        }
+      }
+    },
+    "✅-ars-elemental/damage/hellfire.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Hellfire — `ars_elemental:hellfire` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/hellfire.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. hellfire."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/hellfire.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. hellfire."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/hellfire.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. hellfire."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/hellfire.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. hellfire."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/hellfire.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. hellfire."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/hellfire.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. hellfire."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. hellfire."
+        }
+      }
+    },
+    "✅-ars-elemental/damage/poison.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Poison — `ars_elemental:poison` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/poison.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. poison."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/poison.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. poison."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/poison.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. poison."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/poison.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. poison."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/poison.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. poison."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/poison.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. poison."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. poison."
+        }
+      }
+    },
+    "✅-ars-elemental/damage/spark.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Spark — `ars_elemental:spark` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/spark.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. spark."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/spark.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. spark."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/spark.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. spark."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/spark.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. spark."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/spark.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. spark."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/spark.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. spark."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. spark."
+        }
+      }
+    },
+    "✅-ars-elemental/damage/water-jet.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Water_Jet — `ars_elemental:water_jet` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/water-jet.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. water-jet."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/water-jet.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. water-jet."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/water-jet.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. water-jet."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/water-jet.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. water-jet."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/water-jet.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. water-jet."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/damage/water-jet.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. water-jet."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. water-jet."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/enderference.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "EnderferenceEffect — `ars_elemental:enderference` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enderference.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. enderference."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enderference.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. enderference."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enderference.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. enderference."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enderference.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. enderference."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enderference.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. enderference."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enderference.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. enderference."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. enderference."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/enthralled.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "EnthrallEffect — `ars_elemental:enthralled` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enthralled.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. enthralled."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enthralled.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. enthralled."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enthralled.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. enthralled."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enthralled.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. enthralled."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enthralled.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. enthralled."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/enthralled.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. enthralled."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. enthralled."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/frozen.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "FrozenEffect — `ars_elemental:frozen` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/frozen.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. frozen."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/frozen.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. frozen."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/frozen.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. frozen."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/frozen.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. frozen."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/frozen.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. frozen."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/frozen.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. frozen."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. frozen."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/hellfire.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "MagicFireEffect — `ars_elemental:hellfire` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hellfire.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. hellfire."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hellfire.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. hellfire."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hellfire.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. hellfire."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hellfire.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. hellfire."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hellfire.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. hellfire."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hellfire.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. hellfire."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. hellfire."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/hymn-of-order.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "OrderEffect — `ars_elemental:hymn_of_order` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hymn-of-order.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. hymn-of-order."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hymn-of-order.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. hymn-of-order."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hymn-of-order.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. hymn-of-order."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hymn-of-order.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. hymn-of-order."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hymn-of-order.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. hymn-of-order."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/hymn-of-order.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. hymn-of-order."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. hymn-of-order."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/life-link.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "LifeLinkEffect — `ars_elemental:life_link` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/life-link.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. life-link."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/life-link.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. life-link."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/life-link.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. life-link."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/life-link.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. life-link."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/life-link.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. life-link."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/life-link.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. life-link."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. life-link."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/mana-shield.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "BubbleShieldEffect — `ars_elemental:mana_shield` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mana-shield.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. mana-shield."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mana-shield.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. mana-shield."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mana-shield.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. mana-shield."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mana-shield.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. mana-shield."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mana-shield.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. mana-shield."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mana-shield.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. mana-shield."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. mana-shield."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/mist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "MistEffect — `ars_elemental:mist` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mist.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. mist."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mist.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. mist."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mist.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. mist."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mist.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. mist."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mist.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. mist."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/mist.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. mist."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. mist."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/repel.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "RepelEffect — `ars_elemental:repel` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/repel.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. repel."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/repel.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. repel."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/repel.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. repel."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/repel.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. repel."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/repel.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. repel."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/repel.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. repel."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. repel."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/rust.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "RustEffect — `ars_elemental:rust` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/rust.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. rust."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/rust.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. rust."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/rust.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. rust."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/rust.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. rust."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/rust.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. rust."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/rust.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. rust."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. rust."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/slip-feet.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "SlipFeetEffect — `ars_elemental:slip_feet` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/slip-feet.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. slip-feet."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/slip-feet.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. slip-feet."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/slip-feet.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. slip-feet."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/slip-feet.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. slip-feet."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/slip-feet.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. slip-feet."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/slip-feet.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. slip-feet."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. slip-feet."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/static-charged.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "LightningLureEffect — `ars_elemental:static_charged` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/static-charged.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. static-charged."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/static-charged.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. static-charged."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/static-charged.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. static-charged."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/static-charged.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. static-charged."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/static-charged.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. static-charged."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/static-charged.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. static-charged."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. static-charged."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/venom.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "VenomEffect — `ars_elemental:venom` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/venom.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. venom."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/venom.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. venom."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/venom.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. venom."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/venom.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. venom."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/venom.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. venom."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/venom.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. venom."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. venom."
+        }
+      }
+    },
+    "✅-ars-elemental/effects/watery-grave.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "WaterGraveEffect — `ars_elemental:watery_grave` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/watery-grave.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. watery-grave."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/watery-grave.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. watery-grave."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/watery-grave.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. watery-grave."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/watery-grave.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. watery-grave."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/watery-grave.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. watery-grave."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/effects/watery-grave.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. watery-grave."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. watery-grave."
+        }
+      }
+    },
+    "✅-ars-elemental/enchantments/curse-mana.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Curse_Mana — `ars_elemental:curse_mana` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/curse-mana.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. curse-mana."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/curse-mana.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. curse-mana."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/curse-mana.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. curse-mana."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/curse-mana.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. curse-mana."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/curse-mana.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. curse-mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/curse-mana.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. curse-mana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. curse-mana."
+        }
+      }
+    },
+    "✅-ars-elemental/enchantments/mirror-shield.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Mirror_Shield — `ars_elemental:mirror_shield` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/mirror-shield.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. mirror-shield."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/mirror-shield.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. mirror-shield."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/mirror-shield.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. mirror-shield."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/mirror-shield.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. mirror-shield."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/mirror-shield.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. mirror-shield."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/mirror-shield.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. mirror-shield."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. mirror-shield."
+        }
+      }
+    },
+    "✅-ars-elemental/enchantments/soulbound.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.12.1",
+      "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+      "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+      "artifact_size_bytes": 2508450,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Soulbound — `ars_elemental:soulbound` — contrato estático por JAR publicado e dependências de referência. Sem homologação de mutação ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/soulbound.md",
+          "reason": "ID e classe no registro ou nos recursos de Ars Elemental 0.7.12.1. soulbound."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/soulbound.md",
+          "reason": "Gatilho, filtros e consequências nativos no caminho registrado. soulbound."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/soulbound.md",
+          "reason": "Valores, unidades, escalonamento e condições aplicáveis no bytecode. soulbound."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/soulbound.md",
+          "reason": "Seleção de alvo, portador ou estado alterado e limites do efeito. soulbound."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/soulbound.md",
+          "reason": "Requisitos, obtenção ou custo nativo e limites de aplicação. soulbound."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/enchantments/soulbound.md",
+          "reason": "Produtor e consumidor observáveis para interoperabilidade sem alteração. soulbound."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
+          "reason": "Identidade da publicação, hashes de classes, reprodução e limites de QA. soulbound."
+        }
+      }
+    },
     "✅-ars-elemental/familiars/firenando-familiar.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -108817,8 +109875,8 @@
       "artifact_sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
       "artifact_size_bytes": 2508450,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "object_count": 123,
-      "scope_note": "Contratos técnicos 0.7.12.1, CF 10042550. armor 48, bangles 7, charms 4, familiars 4, foci 9, glyphs 40, perks 3, rituals 8. Em reconciliação. Ainda falta completar a revisão de status, encantamentos, entidades, sistemas e ferramentas. Sem fechamento do provider neste checkpoint. NO_MUTATION."
+      "object_count": 146,
+      "scope_note": "Contratos técnicos 0.7.12.1, CF 10042550. armor 48, bangles 7, charms 4, damage 6, effects 14, enchantments 3, familiars 4, foci 9, glyphs 40, perks 3, rituals 8. Em reconciliação. Ainda falta completar a revisão de status, encantamentos, entidades, sistemas e ferramentas. Sem fechamento do provider neste checkpoint. NO_MUTATION."
     },
     "✅-ars-hex": {
       "universe_closed": true,

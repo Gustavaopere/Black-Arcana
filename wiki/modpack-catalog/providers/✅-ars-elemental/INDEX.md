@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 123/123.**
+**Fichas catalogadas (somente fichas detectadas): 146/146.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 123/123.**
+**Homologadas para perks (somente fichas detectadas): 146/146.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -79,6 +79,29 @@
 | ✅ | Flashjack Charm | [charms/flashjack-charm.md](charms/flashjack-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Siren Charm | [charms/siren-charm.md](charms/siren-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wraith Charm | [charms/wraith-charm.md](charms/wraith-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Beheading | [damage/beheading.md](damage/beheading.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cavitation | [damage/cavitation.md](damage/cavitation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hellfire | [damage/hellfire.md](damage/hellfire.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Poison | [damage/poison.md](damage/poison.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spark | [damage/spark.md](damage/spark.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Water Jet | [damage/water-jet.md](damage/water-jet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enderference | [effects/enderference.md](effects/enderference.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enthralled | [effects/enthralled.md](effects/enthralled.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frozen | [effects/frozen.md](effects/frozen.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hellfire | [effects/hellfire.md](effects/hellfire.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hymn Of Order | [effects/hymn-of-order.md](effects/hymn-of-order.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Life Link | [effects/life-link.md](effects/life-link.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Shield | [effects/mana-shield.md](effects/mana-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mist | [effects/mist.md](effects/mist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Repel | [effects/repel.md](effects/repel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rust | [effects/rust.md](effects/rust.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Slip Feet | [effects/slip-feet.md](effects/slip-feet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Static Charged | [effects/static-charged.md](effects/static-charged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Venom | [effects/venom.md](effects/venom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Watery Grave | [effects/watery-grave.md](effects/watery-grave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Curse Mana | [enchantments/curse-mana.md](enchantments/curse-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mirror Shield | [enchantments/mirror-shield.md](enchantments/mirror-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soulbound | [enchantments/soulbound.md](enchantments/soulbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Firenando Familiar | [familiars/firenando-familiar.md](familiars/firenando-familiar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flashjack Familiar | [familiars/flashjack-familiar.md](familiars/flashjack-familiar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Siren Familiar | [familiars/siren-familiar.md](familiars/siren-familiar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -151,6 +174,9 @@
 | ✅ | Armor | 48/48 (100.0%) | 48 | [Abrir índice](armor/INDEX.md) |
 | ✅ | Bangles | 7/7 (100.0%) | 7 | [Abrir índice](bangles/INDEX.md) |
 | ✅ | Charms | 4/4 (100.0%) | 4 | [Abrir índice](charms/INDEX.md) |
+| ✅ | Damage | 6/6 (100.0%) | 6 | [Abrir índice](damage/INDEX.md) |
+| ✅ | Effects | 14/14 (100.0%) | 14 | [Abrir índice](effects/INDEX.md) |
+| ✅ | Enchantments | 3/3 (100.0%) | 3 | [Abrir índice](enchantments/INDEX.md) |
 | ✅ | Familiars | 4/4 (100.0%) | 4 | [Abrir índice](familiars/INDEX.md) |
 | ✅ | Foci | 9/9 (100.0%) | 9 | [Abrir índice](foci/INDEX.md) |
 | ✅ | Glyphs | 40/40 (100.0%) | 40 | [Abrir índice](glyphs/INDEX.md) |

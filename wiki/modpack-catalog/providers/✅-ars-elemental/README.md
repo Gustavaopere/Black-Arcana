@@ -11,6 +11,9 @@ Em reconciliação. Ainda falta completar a revisão de status, encantamentos, e
 | [armor](armor/INDEX.md) | 48 |
 | [bangles](bangles/INDEX.md) | 7 |
 | [charms](charms/INDEX.md) | 4 |
+| [damage](damage/INDEX.md) | 6 |
+| [effects](effects/INDEX.md) | 14 |
+| [enchantments](enchantments/INDEX.md) | 3 |
 | [familiars](familiars/INDEX.md) | 4 |
 | [foci](foci/INDEX.md) | 9 |
 | [glyphs](glyphs/INDEX.md) | 40 |

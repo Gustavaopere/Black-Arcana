@@ -4,13 +4,16 @@ Ars Elemental `ars_elemental-1.21.1-0.7.12.1.jar` · SHA-256 `ce7e41209140c260e9
 
 ✅ `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · fail-closed.
 
-Em reconciliação. Ainda falta completar a revisão de status, encantamentos, entidades, sistemas e ferramentas. Sem fechamento do provider neste checkpoint. **123 fichas individuais**. Os arquivos de dano e as reações herdadas têm atribuição do efeito, sem contar uma segunda magia.
+Em reconciliação. Ainda falta completar a revisão de status, encantamentos, entidades, sistemas e ferramentas. Sem fechamento do provider neste checkpoint. **146 fichas individuais**. Os arquivos de dano e as reações herdadas têm atribuição do efeito, sem contar uma segunda magia.
 
 | Grupo | Contratos |
 | --- | ---: |
 | [armor](armor/INDEX.md) | 48 |
 | [bangles](bangles/INDEX.md) | 7 |
 | [charms](charms/INDEX.md) | 4 |
+| [damage](damage/INDEX.md) | 6 |
+| [effects](effects/INDEX.md) | 14 |
+| [enchantments](enchantments/INDEX.md) | 3 |
 | [familiars](familiars/INDEX.md) | 4 |
 | [foci](foci/INDEX.md) | 9 |
 | [glyphs](glyphs/INDEX.md) | 40 |
