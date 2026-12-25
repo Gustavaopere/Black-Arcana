@@ -1,10 +1,10 @@
 # Ars Hex 5.0.4b — Registries
 
-Status: `SOURCE REGISTRY SURFACE CLOSED / ACTIVE-vs-DORMANT SEPARATED / INSTALLED QA OPEN`
+Status: `PUBLISHER REGISTRY SURFACE CLOSED / ACTIVE-vs-DORMANT SEPARATED / INSTALLED QA OPEN`
 
 ## Nova prova binária física do único glifo — 2026-10-12
 
-[EXACT-BINARY-GLYPH-5.0.4b.md](EXACT-BINARY-GLYPH-5.0.4b.md) + [workflow #38291974275](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38291974275) fecham o caminho `ArsHex → ArsNouveauRegistry.init → registerCompatGlyphs` com gate `malum` e uma chamada `GlyphRegistry.registerSpell(EffectSoulShatter.INSTANCE)`, construída a partir do literal `glyph_soul_shatter` e namespace `ars_hex`. **1/1 ID `COUNTED_EXACT` para glifo**, três perks condicionais excluídas; os outros registries listados neste inventário **continuam source-pinned**, sem provas binárias integradas. **+0** ao ledger.
+[EXACT-BINARY-GLYPH-5.0.4b.md](EXACT-BINARY-GLYPH-5.0.4b.md) + [workflow #38291974275](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38291974275) fecham o caminho `ArsHex → ArsNouveauRegistry.init → registerCompatGlyphs` com gate `malum` e uma chamada `GlyphRegistry.registerSpell(EffectSoulShatter.INSTANCE)`, construída a partir do literal `glyph_soul_shatter` e namespace `ars_hex`. **1/1 ID `COUNTED_EXACT` para glifo**, as três perks condicionais ficam fora da contagem de glifos. [Contratos atuais e artefatos](README.md).
 
 ## Base DeferredRegisters
 
@@ -113,4 +113,4 @@ For the currently installed optional-provider set, the source eligibility surfac
 - 0 Ars Hex entity types identified from active modules;
 - 0 Ars Hex sound events identified.
 
-These are source-derived eligibility counts, not a claim that the physical JAR/runtime registries were enumerated live. JAR extraction/runtime registry QA remains open.
+These are source-derived eligibility counts, not a claim that the physical JAR/runtime registries were enumerated live. The [manifest](EXACT-5.0.4b-N2-EVIDENCE.json) and linked [contracts](INDEX.md) verify shipped registrations statically. Live registry QA is pending.

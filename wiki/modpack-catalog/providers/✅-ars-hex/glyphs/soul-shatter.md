@@ -1,50 +1,31 @@
-# Ars Hex 5.0.6 — Soul Shatter
+# Soul Shatter — Ars Hex Unity 5.0.4b
 
-Estado: **✅ `SHA_EXACT_BINARY_BEHAVIOR` — identidade de registry, parâmetros, escola, danos, augments e gate condicional comprovados no classfile do JAR físico**; **⚠️ execução/configuração/recipe/Survival condicionados**.
+✅ **Glifo `ars_hex:glyph_soul_shatter`** · `ars_hex` · `ars_hex-1.21.1-5.0.4b.jar` · SHA-1 `2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4` · Minecraft 1.21.1, NeoForge 21.1.250, Java 21.
 
-## Identidade e condicionamento
+Descrição técnica própria. [Manifesto de classes e dados](../EXACT-5.0.4b-N2-EVIDENCE.json) · [Reprodução e dependências](../README.md) · [Registros](../REGISTRIES.md). Classe de referência `com/alexthw/ars_hex/glyphs/EffectSoulShatter.class`, SHA-256 `56dede09ae3091f058fd7948cd31b4170fe809ebad990b7df0ac58397ff34d81`. Offsets decimais de `javap -p -c` antes das transformações do modpack.
 
-- **Identidade de registry no JAR físico 5.0.6:** `ars_hex:glyph_soul_shatter` (literal `glyph_soul_shatter` no constant pool #1/#2 de `EffectSoulShatter.class`).
-- **Nome do glyph:** Soul Shatter.
-- **Mod ID:** `ars_hex`; JAR instalado `ars_hex-1.21.1-5.0.6.jar`; SHA-256 físico `C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4`; SHA-1 `C29A6E3C883BD2F74C08BA06BF92BC88B0407B78`; 374.913 bytes.
-- **Classfile auditado:** `com.alexthw.ars_hex.glyphs.EffectSoulShatter`; SHA-256 do classfile `0e4f6e499d57b81385bd8f13012efc8b9e7ec7421bc10eacc1a2e0f78b5ef8a3`; major version 65 (Java 21); flags `ACC_PUBLIC, ACC_SUPER`.
-- **Registration:** exatamente um glyph provider-owned em `ArsNouveauRegistry.registerCompatGlyphs()`, condicionado a `ModList.isLoaded("malum")` (bytecode: invokestatic `ModList.isLoaded` + ifeq guard). Malum **está na modlist física**; logo o ramo de registro é elegível.
-- **Tipo no bytecode:** `extends AbstractEffect implements IDamageEffect`. Tier II (`SpellTier.TWO` no constant pool). Mana base 30 (`ldc 30.0f` em `getManaCost`).
-- **Dano source-default (constante de classfile):** `DAMAGE = 5.0` (constant pool `ldc2_w 5.0`); incremento de Amplify **Amplify +3.0** `AMP_VALUE = 3.0` (constant pool `ldc2_w 3.0`); **limite explícito de Amplify 2** (`iconst_2` + `if_icmpgt` em `getMaxAmplify`); augments compatíveis **Amplify e Dampen** (`getCompatibleAugments` retorna bits `1 | 2`).
-- **Fórmula observada no bytecode (`applyEffect`):** `damage = DAMAGE + AMP_VALUE * spellStats.getAmpMultiplier()` antes do processamento host Ars/Malum; usa `SpellStats.getAmpMultiplier()` + `dmul` + `dadd`.
-- **Dano e escola:** resolução por helper Ars `attemptDamage(...)` usando `VOODOO` de Malum (constant pool `MalumDamageTypes.VOODOO`). Enquanto Ars Elemental estiver carregado (como no pack), a escola bytecode-selecionada é **Necromancy** (`SpellSchools.NECROMANCY` no constant pool; `getSchool` retorna `NECROMANCY` condicional a `ArsElemental.isLoaded()`). Se Ars Elemental estiver ausente, a escola herdada não foi redefinida artificialmente.
-- **Target exclusion:** o efeito não aplica sua resolução de dano a `ItemEntity` (`instanceof ItemEntity` guard em `applyEffect`).
-- **Receita de aprendizado gerada no source e condicionada a Malum:** `ars_nouveau:glyph`, XP 55, insumos `ars_nouveau:manipulation_essence`, `malum:wicked_spirit` e `malum:soul_stained_steel_sword`. **Não** equivale a prova de receita disponível/funcional sob os datapacks e configs efetivos do pack.
-- **Contagem:** **1/1 `SHA_EXACT_BINARY_BEHAVIOR` no registry binário**; **`COUNTED_EXACT`**; o objeto já estava contabilizado: **+0 novas identidades**.
+## Identidade e aprendizagem
 
-## Fechamento de identidade (2026-12-14)
+`ArsNouveauRegistry.registerCompatGlyphs` @0–11 testa `ModList.isLoaded("malum")`. `registerMalumGlyphs` e `register` encaminham o singleton ao `GlyphRegistry`. `EffectSoulShatter.<init>` @1–8 usa `ArsHex.prefix`. Único glifo do provider, `COUNTED_EXACT` e **+0 novas identidades** em relação ao [registro anterior](../EXACT-BINARY-GLYPH-5.0.4b.md). Fonte auxiliar `Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227`.
 
-A auditoria binária física do classfile `EffectSoulShatter.class` (SHA-256 `0e4f6e499d57b81385bd8f13012efc8b9e7ec7421bc10eacc1a2e0f78b5ef8a3`) comprova:
-- `EffectSoulShatter.INSTANCE` singleton (`static final` field #20)
-- Literal `glyph_soul_shatter` no constant pool (#1/#2)
-- `ArsHex.prefix("glyph_soul_shatter")` para `ResourceLocation` (invokestatic #3)
-- `GlyphRegistry.registerSpell` com `SpellBuilder` tier II, mana 30, escola Necromancy condicional, `IDamageEffect` (invokedynamic + method handles)
-- Gate `ModList.isLoaded("malum")` no registro (invokestatic + branch)
+`data/ars_hex/recipe/glyph_soul_shatter.json` exige Malum e usa `ars_nouveau:glyph`, XP 55, `ars_nouveau:manipulation_essence`, `malum:wicked_spirit` e `malum:soul_stained_steel_sword`. [Aquisição](../ACQUISITION.md) condicionada aos dados efetivos.
 
-O claim histórico de "inspeção do JAR pendente" na ficha anterior referia-se ao checkpoint source-pinned 5.0.4b; não se aplica mais à **identificação estática 5.0.6**. Continua válida a pendência de execução física e aquisição.
+## Resolução, alvo e custo
 
-**Rastreabilidade histórica 5.0.4b:** `COUNTED_EXACT` no ledger binário 5.0.4b ([EXACT-BINARY-GLYPH-5.0.4b.md](../EXACT-BINARY-GLYPH-5.0.4b.md)); SHA-1 físico 5.0.4b `2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4`; source retarget `Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227`; ficha consolidada histórica em [GLYPH-CARDS-5.0.4b.md](../GLYPH-CARDS-5.0.4b.md).
+**Tier II**. **Mana base 30**. **Amplify +3.0** no padrão, **limite explícito de Amplify 2**. `getCompatibleAugments` @1–17 aceita Amplify e Dampen. `getSchools` @0–19 retorna somente `SpellSchools.NECROMANCY` com Ars Elemental presente, como na modlist. Sem ele, delega ao pai, com conjunto vazio em `AbstractSpellPart.getSchools`. A escola habilita [desconto da foice](../equipment/enchanters-scythe.md) e não é uma das cinco mapeadas pela [compatibilidade com Iron’s](../systems/irons-spell-damage.md).
 
-## Limites causais
+- `onResolveEntity` @1–7 ignora `ItemEntity`. A entidade vem do `EntityHitResult` do resolver. Sem busca, área, raio, projétil, duração ou cooldown próprios. O método de cast fornece alcance e geometria.
+- `buildConfig` @7–18 usa `AbstractEffect.addDamageConfig/addAmpConfig`, com `damage=5` e `amplify=3`, ambos em [0, 2 147 483 647]. @11–67 pede `float(damage + amplify × SpellStats.getAmpMultiplier())`. `AugmentAmplify` soma 1 e `AugmentDampen` subtrai 1 ao builder. Com demais fatores neutros, pedidos 5/8/11 para 0/1/2 Amplify, 2 com um Dampen. O limite de augments não satura contribuições externas do builder.
+- O preço final é do Ars Nouveau. `Spell.getCost` soma as partes com custo contextual dos augments. `SpellResolver.getExpendedCost` @7–61 desconta os equipamentos, publica `SpellCostCalcEvent$Post` e aplica piso zero. O valor 30 não inclui o método de cast.
+- `buildDamageSource` @1–12 usa `MalumDamageTypes.VOODOO` e `DamageUtil.source` com `ServerLevel`. `ANFakePlayer.getOrFakePlayer` preserva jogador ou fornece o representante do nível. O caster passado ao cálculo de atributos pode diferir da autoria dessa fonte. Não atribuir Mastery ao representante.
 
-A descrição pública associa Soul Shatter a liberação eventual de espíritos. Porém, a classe `EffectSoulShatter` auditada **não implementa fórmula/RNG explícito de spirit-release**: apenas solicita dano Voodoo ao host. Não inventar chance de drop, recurso entregue ou transação espiritual de Malum sem evidência de execução host-native.
+## Dano e efeito posterior
 
-**⚠️ NÃO VERIFICADO no runtime físico:** compatibilidade com Ars Nouveau 5.13.1, Ars Elemental 0.7.10.1, Iron's 3.16.3 e Lodestone 1.8.2, recipe/research efetiva, custo final, alcance, protections, Spirit Spoils, lifecycle, balance, no-server duplicate processing, scripts datapack e sucesso em Survival.
+Em Ars Nouveau 5.14.0, `IDamageEffect.canDamage` exclui aliados e alvos vivos com saúde ≤ 0. `attemptDamage` @9–107 soma modificador do `SpellStats` e `SPELL_DAMAGE_BONUS` do caster se presente. Pode usar `randomRolls` no ramo randomizado e repassar Fortune à fonte Ars. @110–219 publica `SpellDamageEvent$Pre`, relê fonte e valor, recusa cancelamento ou pedido não positivo e chama `Entity.hurt`. Só no sucesso registra a vítima e publica `Post`. O glifo descarta o booleano. Não considerar o pedido dano líquido.
 
-Ars Nouveau mantém autoridade sobre custos de mana, casting, resolver/context e dano Ars; Malum mantém tipo Voodoo, espíritos e eventual liquidação de recompensas. Ars Hex mantém o efeito de compatibilidade. Black Arcana não aplica segundo dano, segunda resolução de espíritos, novo mana ledger ou proc chain paralela. Qualquer bridge deve ser provider-causal, server-authoritative e **⛔ fail-closed** até hook/API comprovados.
+O glifo **não implementa fórmula/RNG explícito de spirit-release**. Malum 1.8.2 inclui `malum:voodoo` em `#malum:can_soul_shatter`. `SoulDataHandler.exposeSoul` em dano posterior com dano original positivo pode abrir janela de 200 ticks. Uma morte elegível durante a janela passa pelo fluxo de [Spirit Spoils](../perks/spirit-spoils.md). Trocar a fonte pode perder a exposição ou alterar a [classificação de magia](../systems/damage-tags.md). Preservar o processamento único da morte.
 
-## Evidência e proveniência
+**⚠️ NÃO VERIFICADO no runtime físico:** testar Amplify, Dampen, anulador em Pre, caster de máquina, aliado, janela expirada e mudança de dono do golpe letal. Medir débito, dano aceito, estado da vítima e recompensa separadamente.
 
-- Classfile SHA-256: `0e4f6e499d57b81385bd8f13012efc8b9e7ec7421bc10eacc1a2e0f78b5ef8a3` (extraído de `ars_hex-1.21.1-5.0.6.jar`)
-- `javap -cp scratch/ars-hex-506 -p -c -v com.alexthw.ars_hex.glyphs.EffectSoulShatter` → `scratch/effect-soul-shatter-bytecode.txt`
-- [Auditoria source do glyph e limite spirit-release](../GLYPHS.md) — histórico 5.0.4b
-- [Registro condicional versus dormant](../REGISTRIES.md)
-- [Aquisição exata no source](../ACQUISITION.md)
-- [Riscos de integração e versões](../README.md)
 
-**Clean-room:** somente identidades e parâmetros factuais da auditoria técnica de bytecode do JAR físico 5.0.6. Sem implementação, código, assets, tooltips ou prosa criativa copiados.
+**Escopo** — `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED`. Black Arcana preserva um único processamento no servidor. RPG Skill Tree e Enshrouded não devem atribuir progressão, custo ou perigo a um callback sem confirmar sua origem e resultado. Manter a integração desativada se faltar o contrato.

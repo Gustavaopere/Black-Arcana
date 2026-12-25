@@ -93197,55 +93197,13 @@
         }
       }
     },
-    "✅-ars-hex/glyphs/soul-shatter.md": {
-      "status": "COMPLETE_PERK_READY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "5.0.6",
-      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
-      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
-      "artifact_size_bytes": 374913,
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "mutation": "NO_MUTATION",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
-          "reason": "Identidade de registry glyph_soul_shatter, escola, dano, augments, gate Malum comprovados no classfile."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
-          "reason": "Ativacao, condicoes, efeito de dano Voodoo e target exclusion em applyEffect."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
-          "reason": "DAMAGE=5.0, AMP_VALUE=3.0, maxAmplify=2, augments compativeis, mana=30, tier=II."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
-          "reason": "Target entity, exclusao de ItemEntity, resolucao via attemptDamage host."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
-          "reason": "Mana base 30, formula de amplify, custo delegado ao host Ars/Malum."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
-          "reason": "Autoridade Ars/Malum/Ars Elemental, boundary fail-closed, sem hook mutador."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
-          "reason": "Evidencia SHA-exata do classfile EffectSoulShatter, bytecode reproduzivel."
-        }
-      }
-    },
     "✅-ars-hex/equipment/enchanters-scythe.md": {
       "status": "COMPLETE_PERK_READY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "5.0.6",
-      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
-      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
-      "artifact_size_bytes": 374913,
+      "version": "5.0.4b",
+      "artifact_sha1": "2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4",
+      "artifact_sha256": "c87f061e964c2027ee6e5096b00e56421a336c8fd9ccbec35ed4fb435f4a8db5",
+      "artifact_size_bytes": 273389,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -93253,41 +93211,85 @@
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
-          "reason": "Registro item enchanter_scythe, factory Netherite, gate Malum, implements ICasterTool/IManaDiscountEquipment."
+          "reason": "Foice em Ars Hex 5.0.4b e classe compilada com SHA-256."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
-          "reason": "hurtEnemy spell-on-hit, scribing com MethodTouch, boomerang/Reactive seam, repair via RepairingPerk."
+          "reason": "Gravação e resolução no ataque e retorno pelo bumerangue."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
-          "reason": "Mana discount formula: ceil(SUM NECROMANCY parts 0.2 * castingCost); constructor floats -4, 0, 3.0."
+          "reason": "Desconto Necromancy, desgaste e recargas de Rebound e Ascension."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
-          "reason": "Target entity atingida, EntityHitResult, SpellContext MAIN_HAND, boomerang owner LivingEntity."
+          "reason": "Vítima do golpe e filtros de área e colisão da foice."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
-          "reason": "Desconto de mana via IManaDiscountEquipment; cobranca/fracasso delegados ao resolver host."
+          "reason": "Receita, débito efetivo pelo resolver e reparo de vinte de mana."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
-          "reason": "SpellResolver host autoridade; boomerang/Reactive riscos; fail-closed para adapter/Mastery."
+          "reason": "Consumidores e critérios de interoperabilidade de Foice. NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
-          "reason": "Evidencia SHA-exata do classfile EnchanterScythe, bytecode reproduzivel."
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
+          "reason": "Publicação 7404679, manifesto de classes e recursos e comandos de reprodução com JDK 21."
         }
-      }
+      },
+      "source_revision": "Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227"
+    },
+    "✅-ars-hex/glyphs/soul-shatter.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.0.4b",
+      "artifact_sha1": "2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4",
+      "artifact_sha256": "c87f061e964c2027ee6e5096b00e56421a336c8fd9ccbec35ed4fb435f4a8db5",
+      "artifact_size_bytes": 273389,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Glifo em Ars Hex 5.0.4b e classe compilada com SHA-256."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Dano Voodoo, evento de Ars e exposição da alma em Malum."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Base cinco, três por amplificação e limite de Amplify dois."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Entidade atingida, exclusão de item e filtros do helper de Ars."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Receita XP 55, mana 30 e cálculo do custo final pelo resolver."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Consumidores e critérios de interoperabilidade de Glifo. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
+          "reason": "Publicação 7404679, manifesto de classes e recursos e comandos de reprodução com JDK 21."
+        }
+      },
+      "source_revision": "Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227"
     },
     "✅-ars-hex/perks/magic-proficiency.md": {
       "status": "COMPLETE_PERK_READY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "5.0.6",
-      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
-      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
-      "artifact_size_bytes": 374913,
+      "version": "5.0.4b",
+      "artifact_sha1": "2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4",
+      "artifact_sha256": "c87f061e964c2027ee6e5096b00e56421a336c8fd9ccbec35ed4fb435f4a8db5",
+      "artifact_size_bytes": 273389,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -93295,41 +93297,42 @@
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
-          "reason": "Registry ID thread_magic_proficiency, classe MagicProficencyPerk, gate Malum, atributo Lodestone MAGIC_PROFICIENCY."
+          "reason": "Thread de proficiência em Ars Hex 5.0.4b e classe compilada com SHA-256."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
-          "reason": "applyAttributeModifiers adiciona modifier ADD_MULTIPLIED_BASE 0.1 * slotValue ao atributo."
+          "reason": "Consumidor do atributo em dano mágico de fonte viva."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
-          "reason": "Formula: proficiency_base_multiplier = 0.1 x slotValue; operation ADD_MULTIPLIED_BASE; modifier ID from registryName."
+          "reason": "Multiplicação da base por parcela de 0,1 por valor de slot."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
-          "reason": "EquipmentSlotGroup retransmitido; sem selecao ativa de alvo, raycast ou AOE (perk de atributo)."
+          "reason": "Portador como causador, vítima e filtro pela tag mágica."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
-          "reason": "Sem custo proprio; preparacao de atributo delegada a Lodestone/Ars."
+          "reason": "Blank Thread e pedestais no aparato, sem custo próprio de cast."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
-          "reason": "Lodestone atributo; Ars thread; RPG Skill Tree somente gate; fail-closed adapter/Mastery."
+          "reason": "Consumidores e critérios de interoperabilidade de Thread de proficiência. NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
-          "reason": "Evidencia SHA-exata do classfile MagicProficencyPerk, bytecode reproduzivel."
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
+          "reason": "Publicação 7404679, manifesto de classes e recursos e comandos de reprodução com JDK 21."
         }
-      }
+      },
+      "source_revision": "Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227"
     },
     "✅-ars-hex/perks/soul-ward.md": {
       "status": "COMPLETE_PERK_READY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "5.0.6",
-      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
-      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
-      "artifact_size_bytes": 374913,
+      "version": "5.0.4b",
+      "artifact_sha1": "2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4",
+      "artifact_sha256": "c87f061e964c2027ee6e5096b00e56421a336c8fd9ccbec35ed4fb435f4a8db5",
+      "artifact_size_bytes": 273389,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -93337,41 +93340,42 @@
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
-          "reason": "Registry ID thread_soul_ward, classe SoulWardPerk, gate Malum, dois atributos Malum SOUL_WARD_CAPACITY/INTEGRITY."
+          "reason": "Thread de Soul Ward em Ars Hex 5.0.4b e classe compilada com SHA-256."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
-          "reason": "applyAttributeModifiers adiciona dois modifiers: CAPACITY ADD_VALUE 2*slotValue, INTEGRITY ADD_MULTIPLIED_BASE 0.5*slotValue."
+          "reason": "Capacidade, integridade, mitigação, saldo e recuperação da proteção."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
-          "reason": "capacity_delta = 2 x slotValue (ADD_VALUE); integrity_base_multiplier = 0.5 x slotValue (ADD_MULTIPLIED_BASE); modifier ID from registryName."
+          "reason": "Deltas por slot, piso do saldo e recarga dependente da taxa."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
-          "reason": "EquipmentSlotGroup passado a ambos modifiers; sem target ativo (perk de atributo)."
+          "reason": "Proteção do portador no servidor com filtros de bypass."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
-          "reason": "Sem custo proprio; preparacao de atributos delegada a Malum."
+          "reason": "Receita sem Source e consumo de saldo calculado pelo Malum."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
-          "reason": "Malum atributos; Ars thread; risco amplificacao dupla; fail-closed adapter."
+          "reason": "Consumidores e critérios de interoperabilidade de Thread de Soul Ward. NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
-          "reason": "Evidencia SHA-exata do classfile SoulWardPerk, bytecode reproduzivel."
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
+          "reason": "Publicação 7404679, manifesto de classes e recursos e comandos de reprodução com JDK 21."
         }
-      }
+      },
+      "source_revision": "Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227"
     },
     "✅-ars-hex/perks/spirit-spoils.md": {
       "status": "COMPLETE_PERK_READY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "5.0.6",
-      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
-      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
-      "artifact_size_bytes": 374913,
+      "version": "5.0.4b",
+      "artifact_sha1": "2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4",
+      "artifact_sha256": "c87f061e964c2027ee6e5096b00e56421a336c8fd9ccbec35ed4fb435f4a8db5",
+      "artifact_size_bytes": 273389,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
@@ -93379,33 +93383,163 @@
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
-          "reason": "Registry ID thread_soul_spoils, classe SpiritSpoilsPerk, gate Malum, atributo Malum SPIRIT_SPOILS."
+          "reason": "Thread de espólios em Ars Hex 5.0.4b e classe compilada com SHA-256."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
-          "reason": "applyAttributeModifiers adiciona modifier ADD_VALUE slotValue ao atributo SPIRIT_SPOILS."
+          "reason": "Exposição, morte, escolha do coletor e sorteio de pilhas."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
-          "reason": "spirit_spoils_attribute_delta = slotValue (linear, ADD_VALUE); modifier ID from registryName."
+          "reason": "Adição por slot, janela de exposição e bônus inteiro após evento."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
-          "reason": "EquipmentSlotGroup passado ao modifier; sem target ativo, kill event ou spell (perk de atributo)."
+          "reason": "Vítima elegível e coletor, incluindo a atribuição alternativa."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
-          "reason": "Sem custo proprio; payout de espiritos delegado a Malum."
+          "reason": "Receita sem Source e nenhum débito próprio na morte."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
-          "reason": "Malum atributo e liquidacao; Ars thread; sem segundo payout; fail-closed reward hook."
+          "reason": "Consumidores e critérios de interoperabilidade de Thread de espólios. NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
-          "reason": "Evidencia SHA-exata do classfile SpiritSpoilsPerk, bytecode reproduzivel."
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
+          "reason": "Publicação 7404679, manifesto de classes e recursos e comandos de reprodução com JDK 21."
         }
-      }
+      },
+      "source_revision": "Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227"
+    },
+    "✅-ars-hex/systems/irons-armor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.0.4b",
+      "artifact_sha1": "2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4",
+      "artifact_sha256": "c87f061e964c2027ee6e5096b00e56421a336c8fd9ccbec35ed4fb435f4a8db5",
+      "artifact_size_bytes": 273389,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-armor.md",
+          "reason": "Compatibilidade de armadura em Ars Hex 5.0.4b e classe compilada com SHA-256."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-armor.md",
+          "reason": "Caminhos por escola, interrupção antecipada e modificador opcional."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-armor.md",
+          "reason": "Parcelas de poder por slot e operação própria do valor global."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-armor.md",
+          "reason": "Pilha de armadura que implementa a interface de Sauce e portador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-armor.md",
+          "reason": "Alteração da lista consultada sem custo ou cooldown autônomo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-armor.md",
+          "reason": "Consumidores e critérios de interoperabilidade de Compatibilidade de armadura. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
+          "reason": "Publicação 7404679, manifesto de classes e recursos e comandos de reprodução com JDK 21."
+        }
+      },
+      "source_revision": "Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227"
+    },
+    "✅-ars-hex/systems/irons-spell-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.0.4b",
+      "artifact_sha1": "2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4",
+      "artifact_sha256": "c87f061e964c2027ee6e5096b00e56421a336c8fd9ccbec35ed4fb435f4a8db5",
+      "artifact_size_bytes": 273389,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-spell-damage.md",
+          "reason": "Compatibilidade de dano em Ars Hex 5.0.4b e classe compilada com SHA-256."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-spell-damage.md",
+          "reason": "Ajuste sequencial no evento Pre conforme escolas da parte anterior."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-spell-damage.md",
+          "reason": "Potência, resistência e opção global que usa a vítima."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-spell-damage.md",
+          "reason": "Guardas sobre entidade viva e índice do contexto de Ars."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-spell-damage.md",
+          "reason": "Mana cabe ao cast original, sem segundo lançamento de Iron’s."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/irons-spell-damage.md",
+          "reason": "Consumidores e critérios de interoperabilidade de Compatibilidade de dano. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
+          "reason": "Publicação 7404679, manifesto de classes e recursos e comandos de reprodução com JDK 21."
+        }
+      },
+      "source_revision": "Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227"
+    },
+    "✅-ars-hex/systems/damage-tags.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.0.4b",
+      "artifact_sha1": "2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4",
+      "artifact_sha256": "c87f061e964c2027ee6e5096b00e56421a336c8fd9ccbec35ed4fb435f4a8db5",
+      "artifact_size_bytes": 273389,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/damage-tags.md",
+          "reason": "Sistema de tags em Ars Hex 5.0.4b e classe compilada com SHA-256."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/damage-tags.md",
+          "reason": "Mapas de tipos nos recursos e respectivos consumidores de combate."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/damage-tags.md",
+          "reason": "Nove JSON, efeitos sobre defesa, magia e alvos com status."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/damage-tags.md",
+          "reason": "Fonte original, tags da vítima e condições de cada evento."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/damage-tags.md",
+          "reason": "Recarga de dados sem custo ou magia independente."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/systems/damage-tags.md",
+          "reason": "Consumidores e critérios de interoperabilidade de Sistema de tags. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
+          "reason": "Publicação 7404679, manifesto de classes e recursos e comandos de reprodução com JDK 21."
+        }
+      },
+      "source_revision": "Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227"
     },
     "✅-bosses-rise/actions/helvar-sword-wave.md": {
       "status": "COMPLETE_PERK_READY",
@@ -105373,15 +105507,16 @@
     "✅-ars-hex": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
-      "version": "5.0.6",
-      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
-      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
-      "artifact_size_bytes": 374913,
+      "version": "5.0.4b",
+      "artifact_sha1": "2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4",
+      "artifact_sha256": "c87f061e964c2027ee6e5096b00e56421a336c8fd9ccbec35ed4fb435f4a8db5",
+      "artifact_size_bytes": 273389,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "object_count": 5,
+      "object_count": 8,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Universo semantico estatico comprovado: 1 glyph (Soul Shatter), 1 equipment (Enchanter's Scythe), 3 perks (Magic Proficiency, Soul Ward, Spirit Spoils). Todos com evidencia SHA_EXACT_BINARY_BEHAVIOR do JAR fisico 5.0.6. Registro condicionado a Malum (presente); Hexerei/hexcasting ausentes. NO_MUTATION, QA NOT_TESTED."
+      "scope_note": "Ars Hex Unity 5.0.4b, modlist #045. Um glifo, uma foice e três threads condicionadas a Malum. Três sistemas adicionais com efeitos próprios sobre dano, atributos de armadura e classificação por tags. Hexerei e Hex Casting ausentes. NO_MUTATION, QA NOT_TESTED.",
+      "source_revision": "Alexthw46/Ars-Unity@b25528adf8c0135585cd6d654582efa147e0a227"
     },
     "✅-ars-elemancy": {
       "universe_closed": true,

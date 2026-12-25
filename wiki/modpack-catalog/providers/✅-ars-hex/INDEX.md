@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 5/5.**
+**Fichas catalogadas (somente fichas detectadas): 8/8.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
-**Homologadas para perks (somente fichas detectadas): 5/5.**
+**Homologadas para perks (somente fichas detectadas): 8/8.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -25,6 +25,9 @@
 | ✅ | Magic Proficiency | [perks/magic-proficiency.md](perks/magic-proficiency.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Soul Ward | [perks/soul-ward.md](perks/soul-ward.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spirit Spoils | [perks/spirit-spoils.md](perks/spirit-spoils.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Damage Tags | [systems/damage-tags.md](systems/damage-tags.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Irons Armor | [systems/irons-armor.md](systems/irons-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Irons Spell Damage | [systems/irons-spell-damage.md](systems/irons-spell-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -33,6 +36,7 @@
 | ✅ | Equipment | 1/1 (100.0%) | 1 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Glyphs | 1/1 (100.0%) | 1 | [Abrir índice](glyphs/INDEX.md) |
 | ✅ | Perks | 3/3 (100.0%) | 3 | [Abrir índice](perks/INDEX.md) |
+| ✅ | Systems | 3/3 (100.0%) | 3 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
