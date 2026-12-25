@@ -70,3 +70,9 @@ Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-SYSTEMS-PERSISTENCE-
 | Grau de validação | Bytecode/JSON SHA-exatos; runtime, inserção efetiva e QA pendentes. | [dossiê](../EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md) §1, §4 |
 
 `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
+
+## Consumidor em Ars Nouveau 5.14.0
+
+`HandyHaversack.transportItem` @64–85 passa uma cópia ao gerenciador, entrega a sobra ao callback e retorna verdadeiro nesse caminho. `InventoryManager.insertStack` @2–9 em 5.14.0 chama `insertStackWithReference(stack,false)` e lê `getRemainder()`. Conferir espaço parcial e destino cheio pelo remanescente, sem creditar o tamanho inicial pelo retorno booleano.
+
+[Conferência do JAR 21.3.0 e do host Ars Nouveau 5.14.0](../HOST-GLYPH-IDS-EXACT-5.14.0.md). `STATIC_TECHNICAL_CATALOG_ONLY` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `NO_MUTATION`.

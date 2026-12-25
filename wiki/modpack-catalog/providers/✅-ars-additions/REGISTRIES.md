@@ -84,6 +84,8 @@ No additional block-entity DeferredRegister was found in the exact setup. Older 
 
 ## Ars-facing magic registries — JAR+host exatos
 
+O [cotejo com Ars Nouveau 5.14.0](HOST-GLYPH-IDS-EXACT-5.14.0.md) confirma os cinco IDs. A auditoria anterior usou 5.13.1.
+
 O [audit com ambos os JARs hash-matched](HOST-GLYPH-IDS-EXACT-5.13.1.md) e o [workflow #38266741543](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38266741543) comprovam os **cinco IDs finais** de registry de glifos/rituais. A enumeração abaixo está **`COUNTED_EXACT`** apenas nesse subconjunto. Os contadores source-pinned de demais registries **não são promovidos**.
 
 ## Ars-facing magic registries

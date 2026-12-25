@@ -67,3 +67,9 @@ Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-CORE8-BYTECODE-CONTR
 | Grau de validação | Bytecode/JSON SHA-exatos; config/QA pendentes. | [dossiê](../EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md) §1, §2 |
 
 `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
+
+## Consumidor em Ars Nouveau 5.14.0
+
+`UnstableReliquary.getReliquaryFromCaster` @9–61 resolve `TileCaster.getInvManager` pelo contrato de `IWrappedCaster`, que cria o gerenciador a partir de `getInventory()`. A pesquisa usa `InteractType.EXTRACT`. Retorna nulo com referência vazia ou lê a pilha do slot encontrado, sem retirar o item nesse trecho. Para outros casters @62–109 tenta a mão principal antes da secundária. A direção de [Recall](../glyphs/recall.md) é resolvida depois. Testar slot válido sem marca e marca em outra dimensão sem transferir autoria para o bloco.
+
+[Conferência do JAR 21.3.0 e do host Ars Nouveau 5.14.0](../HOST-GLYPH-IDS-EXACT-5.14.0.md). `STATIC_TECHNICAL_CATALOG_ONLY` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `NO_MUTATION`.

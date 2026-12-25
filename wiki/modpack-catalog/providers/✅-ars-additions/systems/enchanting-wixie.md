@@ -67,3 +67,9 @@ Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-B
 | Grau de validação | Bytecode SHA-exato; runtime, filtros e QA pendentes. | [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §1, §3 |
 
 `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
+
+## Consumidor em Ars Nouveau 5.14.0
+
+`CraftingManagerMixin.onCompleteCraft` @194–211 chama `InventoryManager.insertStack`. O host @2–9 passa `false` para `insertStackWithReference` e devolve a sobra. Quando não vazia, ela volta à entidade por `ItemEntity.setItem`. Validar destino parcialmente ocupado antes de computar produção. A tentativa de inserção não prova que toda a pilha chegou.
+
+[Conferência do JAR 21.3.0 e do host Ars Nouveau 5.14.0](../HOST-GLYPH-IDS-EXACT-5.14.0.md). `STATIC_TECHNICAL_CATALOG_ONLY` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `NO_MUTATION`.
