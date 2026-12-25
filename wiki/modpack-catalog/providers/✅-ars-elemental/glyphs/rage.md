@@ -1,4 +1,27 @@
-# Ars Elemental 0.7.10.1 — Rage
+# Ars Elemental 0.7.12.1 — Rage
+
+Ars Elemental `ars_elemental-1.21.1-0.7.12.1.jar` · SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2` · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21.
+
+✅ `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · fail-closed.
+
+[Registro e custo inicial](../EXACT-STATIC-CONTRACTS-0.7.12.1.md) · [Reprodução](../ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md). `registerGlyphs` @78, `EffectRage.INSTANCE`, mana padrão 100, tier THREE. `data/ars_elemental/recipe/glyph_rage.json` · `ars_nouveau:glyph`. Inscrição com `exp=160` e `ars_nouveau:fire_essence` + `sauce:anima_essence` + `ars_nouveau:wilden_horn` + `minecraft:red_carpet` + `minecraft:fermented_spider_eye`.
+
+## Contrato vigente 0.7.12.1
+
+1. **Identidade e proveniência:** efeito; ID `ars_elemental:glyph_rage`; classe `alexthw.ars_elemental.common.glyphs.EffectRage`, construtor `(String,String)` offsets 0–3 delega a `ElementalAbstractEffect.<init>`; literais `rage`/`Rage` no init estático offsets 4–6; `INSTANCE` no offset 11; registro incondicional em `registerGlyphs()` offsets 78–81 via `register(INSTANCE)`. JAR `ars_elemental-1.21.1-0.7.12.1.jar`, SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2`, SHA-1 `adfe386f02b4e09fa495e60f5f96374d9fdef2e0`, 2.508.450 bytes; `ars_elemental`, MC 1.21.1 / NeoForge / Java 21.
+2. **Ativação, causalidade e condições:** `onResolveEntity` obtém a entidade do hit (offsets 0–4), exige `instanceof Mob` (offsets 6–11) e aplica `applyConfigPotion((LivingEntity) mob, com.alexthw.sauce.registry.ModRegistry.RAGE, stats)` (offsets 12–26). Não afeta jogadores nem entidades não-`Mob`; não há gate de dano.
+3. **Efeitos primários e secundários:** efeito único: aplicação do potion `RAGE` (registrado no módulo sauce) ao mob alvo via helper `applyConfigPotion`. Nenhum dano, cura ou movimento é resolvido por esta classe; comportamento do `RAGE` nos mobs pertence ao módulo sauce e **não foi auditado neste lote**.
+4. **Parâmetros e fórmulas exatos:** mana default `100`; `SpellTier.THREE`; escolas `ELEMENTAL_FIRE` + `NECROMANCY` (`Set.of` de 2 elementos, offset 6); `getCompatibleAugments()` vazio. Sem `buildConfig` próprio. `getBaseDuration()` retorna literal `60` (offset 2) e `getExtendTimeDuration()` retorna literal `120` (offset 2) — constantes declaradas, não config medida.
+5. **Grafo técnico e consumidores:** produtor `registerGlyphs` → `EffectRage.onResolveEntity` → `applyConfigPotion(ModRegistry.RAGE)` → `LivingEntity.addEffect`. Nenhum consumidor Black Arcana é criado.
+6. **Autoria, estado e persistência:** autor Alexthw; alvo é o `Mob` do hit. Classe declara apenas `INSTANCE`; `N/A` para NBT/sincronização/reload próprios, com justificativa. Estado do potion pertence ao mob.
+7. **Interoperabilidade e design de perks:** observáveis são o gate `Mob`, as durações literais 60/120, as escolas Fire+Necromancy, mana/tier e a ausência de augments. Um perk não deve aplicar `RAGE` a jogadores nem duplicar `addEffect`. Sem hook homologado. `NO_MUTATION`/fail-closed.
+8. **Validação e pendências:** comandos e hashes no [dossiê](../EXACT-STATIC-CONTRACTS-0.7.12.1.md); `javap -classpath $jar -p -s -c <classe>` no artefato SHA-exato. Implementação de `ModRegistry.RAGE` no JAR aninhado sauce, config efetiva, C2S e QA física: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`.
+
+---
+
+## Evidência anterior preservada para comparação, sem vigência
+
+### Ars Elemental 0.7.10.1 — Rage
 
 **✅ Revalidação binária exata (2026-10-13):** `ars_elemental:glyph_rage` é ID de registro estático provado no JAR 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`) por [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para identidade; já contado, **+0**. Afirmações antigas de ID não verificado / `COUNTED_SOURCE_PINNED` abaixo são checkpoints superados. Mana/config/Survival ⚠️. [Dossiê](../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
 
@@ -39,14 +62,3 @@ O Tier, a mana e os parâmetros acima são defaults do source, não medidas do c
 - **Status:** ✅ objeto com ID de JAR física comprovada e source observado; ⚠️ runtime, API host, config deploy e controle de claims ainda condicionados; ⛔ nenhum adapter RPG implementado, sem duplicação de settle/hit/Source/mana.
 
 ---
-
-## Contrato vigente 0.7.11.3
-
-1. **Identidade e proveniência:** efeito; ID `ars_elemental:glyph_rage`; classe `alexthw.ars_elemental.common.glyphs.EffectRage`, construtor `(String,String)` offsets 0–3 delega a `ElementalAbstractEffect.<init>`; literais `rage`/`Rage` no init estático offsets 4–6; `INSTANCE` no offset 11; registro incondicional em `registerGlyphs()` offsets 78–81 via `register(INSTANCE)`. JAR `ars_elemental-1.21.1-0.7.11.3.jar`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, 2.383.221 bytes; `ars_elemental`, MC 1.21.1 / NeoForge / Java 21.
-2. **Ativação, causalidade e condições:** `onResolveEntity` obtém a entidade do hit (offsets 0–4), exige `instanceof Mob` (offsets 6–11) e aplica `applyConfigPotion((LivingEntity) mob, com.alexthw.sauce.registry.ModRegistry.RAGE, stats)` (offsets 12–26). Não afeta jogadores nem entidades não-`Mob`; não há gate de dano.
-3. **Efeitos primários e secundários:** efeito único: aplicação do potion `RAGE` (registrado no módulo sauce) ao mob alvo via helper `applyConfigPotion`. Nenhum dano, cura ou movimento é resolvido por esta classe; comportamento do `RAGE` nos mobs pertence ao módulo sauce e **não foi auditado neste lote**.
-4. **Parâmetros e fórmulas exatos:** mana default `100`; `SpellTier.THREE`; escolas `ELEMENTAL_FIRE` + `NECROMANCY` (`Set.of` de 2 elementos, offset 6); `getCompatibleAugments()` vazio. Sem `buildConfig` próprio. `getBaseDuration()` retorna literal `60` (offset 2) e `getExtendTimeDuration()` retorna literal `120` (offset 2) — constantes declaradas, não config medida.
-5. **Grafo técnico e consumidores:** produtor `registerGlyphs` → `EffectRage.onResolveEntity` → `applyConfigPotion(ModRegistry.RAGE)` → `LivingEntity.addEffect`. Nenhum consumidor Black Arcana é criado.
-6. **Autoria, estado e persistência:** autor Alexthw; alvo é o `Mob` do hit. Classe declara apenas `INSTANCE`; `N/A` para NBT/sincronização/reload próprios, com justificativa. Estado do potion pertence ao mob.
-7. **Interoperabilidade e design de perks:** observáveis são o gate `Mob`, as durações literais 60/120, as escolas Fire+Necromancy, mana/tier e a ausência de augments. Um perk não deve aplicar `RAGE` a jogadores nem duplicar `addEffect`. Sem hook homologado. `NO_MUTATION`/fail-closed.
-8. **Validação e pendências:** comandos e hashes no [dossiê](../EXACT-STATIC-CONTRACTS-0.7.11.3.md); `javap -classpath $jar -p -s -c <classe>` no artefato SHA-exato. Implementação de `ModRegistry.RAGE` no JAR aninhado sauce, config efetiva, C2S e QA física: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`.
