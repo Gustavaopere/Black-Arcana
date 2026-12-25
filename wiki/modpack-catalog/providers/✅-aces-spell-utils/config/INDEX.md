@@ -4,28 +4,27 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 6/6.**
+**Fichas catalogadas (somente fichas detectadas): 5/5.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 6/6 fichas do escopo documentado; versão 1.2.7.5-1.21.1. [Fechamento e limites](../SOURCE-CATALOG-CLOSURE-1.2.7.5.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 5/5 fichas do escopo documentado; versão 1.2.7.2-1.21.1. [Fechamento e limites](../SOURCE-CATALOG-CLOSURE-1.2.7.2.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo da versão-fonte:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 5/6.**
+**Homologadas para perks (somente fichas detectadas): 5/5.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.3%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Enable Dev Mode | [ficha/enable-dev-mode.md](enable-dev-mode.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Impact Frame Toggle | [ficha/impact-frame-toggle.md](impact-frame-toggle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Rend Entity Blacklist | [ficha/mana-rend-entity-blacklist.md](mana-rend-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Drains Mana | [ficha/mana-steal-drains-mana.md](mana-steal-drains-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Entity Blacklist | [ficha/mana-steal-entity-blacklist.md](mana-steal-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
