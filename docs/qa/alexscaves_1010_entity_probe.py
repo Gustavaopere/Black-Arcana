@@ -80,6 +80,12 @@ def methods(text):
             item = op + " " + short(note.removeprefix("class "))
         elif op.startswith("if") or op == "goto":
             item = f"{op}>{arg}"
+        elif re.match(r"^[ilfda](load|store)(_\d)?$", op):
+            slot = op.rsplit("_", 1)[1] if "_" in op else arg
+            if not (op.startswith("a") and slot == "0"):
+                item = ("=$" if "store" in op else "$") + slot
+        elif op == "iinc":
+            item = "iinc $" + arg.replace(" ", "")
         elif op.endswith("switch"):
             item = op
         elif op in ARITH or op.endswith("return") or op == "athrow":
@@ -144,10 +150,11 @@ def main():
         queue, seen = [], set()
         for entity in wanted:
             stem = "".join(p.capitalize() for p in entity.split("_")) + "Entity"
-            member = LIVING + stem + ".class"
-            if member not in names:
-                sys.exit("missing entity class " + member)
-            queue.append(member)
+            found = [n for n in sorted(names) if n.startswith(PKG + "server/entity/")
+                     and n.endswith("/" + stem + ".class")]
+            if len(found) != 1:
+                sys.exit("missing or ambiguous entity class " + stem)
+            queue.append(found[0])
         while queue:
             member = queue.pop(0)
             if member in seen or member not in names:
