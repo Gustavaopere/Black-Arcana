@@ -1,41 +1,51 @@
-# tempest — Ars Elemancy 1.18.3 · família de equipamentos e perks
+# Foco e família Tempest — Ars Elemancy 1.18.3
 
-**Status: ✅ materialização de família, ⚠️ SOURCE_CAUSALITY / execução no pack pendente / ⛔ adapter não homologado.** O mod `ars_elemancy` está registrado na modlist como `ars_elemancy-1.21.1-1.18.3.jar`, SHA-1 físico documentado `f7e01437c86fc74e2abb2ad93554dc20c30b214b`. Source pin: `Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751`. O pin declara 1.18.3, não é prova de que cada método corresponde byte a byte ao JAR instalado. Hosts: Ars Nouveau 5.13.1, Ars Elemental 0.7.10.1, Sauce/Curios (QA exato pendente).
+✅ **`ars_elemancy:tempest_focus`** · `ars_elemancy-1.21.1-1.18.3.jar` · SHA-1 `f7e01437c86fc74e2abb2ad93554dc20c30b214b` · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21.
 
-## Identidades do provider e escola
+Descrição técnica própria. [Registro, hashes e reprodução](../EXACT-BINARY-EQUIPMENT-1.18.3.md) · [Consumidores do host](../HOST-CONSUMERS.md) · [Família Tempest](../EQUIPMENT-CATALOG.md).
 
-- Família: **tempest**, escola **Air + Water**, subescolas registradas `air` + `water`.
-- Foco: `ars_elemancy:tempest_focus`; essência: `ars_elemancy:tempest_essence`; bangle: `ars_elemancy:tempest_bangle`.
-- 12 armaduras desta família: light `tempest_hood`, `tempest_tunic`, `tempest_pants`, `tempest_shoes`; medium `tempest_hat`, `tempest_robes`, `tempest_leggings`, `tempest_boots`; heavy `tempest_helmet`, `tempest_chestplate`, `tempest_leggings_heavy`, `tempest_boots_heavy` — prefixo `ars_elemancy:` para todos. Cada classe por peso é compartilhada entre as sete famílias; NÃO são 12 skills mágicas novas.
-- Mapeamento source de fraquezas: air→earth; water→air.
+## O que o foco altera
 
-## Matriz causal para perks (efeitos e fonte)
+`ModItems.<clinit>` @19 registra o foco de `ModRegistry`, Air + Water na tag `curios:an_focus`. A identidade híbrida aceita cada uma dessas bases. Pilha única épica resistente ao fogo. A escola filtra as partes já escolhidas pelo caster. Os efeitos do foco acompanham a execução de Ars Nouveau.
 
-| Fase/eixo | Observação no código exato fixado | Integração |
-|---|---|---|
-| Foco / spell assembly | `ElemancyFocus.applyItemModifiers` aplica `builder.addAmplification(getBoostMultiplier()×2)` somente quando `element.isPartOfSchool(spellPart)`; buff default `1.0` para tempest, logo adição nominal **2.0 unidades de amplificação ao builder**, não +200% de dano automaticamente. `getDiscount()` retorna config `elemental_maj_focus_discount` default 0.25. | `NATIVE_FOCUS` e Ars assembly: não recriar desconto, multiplicador ou settlement na Black Arcana/RPG. |
-| Ambiental / Curios | Cada 20 ticks no **servidor**, se `regen_bonus=true`, foco percorre condições da escola/subescolas. Air: efeito SHOCKED → Mana Regen e Spell Damage (60 ticks, amplifier 1); sem SHOCKED, Y>200 → Mana Regen (120 ticks, amp 0). Water: chuva/água/bolhas → Mana Regen (120 ticks, amp 0 ou 1 durante natação); durante natação também Dolphin's Grace (200 ticks, amp 1). | Renovação do status não é cast nem proc de Mastery. Em efeitos simultâneos, prioridade/stack é host-owned. |
-| Foco / atributos | Sem o atributo de knockback resistance +0.2, reservado a foci com Earth. | Não reaplicar modifier com mesmo ResourceLocation via RPG. |
-| Bangle / atributos | `ElemancyBangle.getAttributeModifiers` percorre subescolas. Air: MOVEMENT_SPEED +0.06 e ATTACK_KNOCKBACK +1.2 ADD_VALUE. Water: NeoForge SWIM_SPEED +0.5; na água/chuva MOVEMENT_SPEED +0.035 ADD_VALUE. | Operações `ADD_VALUE` em Curios. Dependência ambiental e recomputação/requipar são QA, sem hook per-player validado. |
-| Armor / score | Por peça e por subescola: light defesa +12.5 e poder +2 e defesa weaknessMap −25; medium +25/+1 e fraqueza −12.5; heavy +50/+0.5 e defesa weaknessMap **+25** (positiva, exatamente como implementada). Os valores ADD_VALUE dependem do atributo registrado por Ars Elemental/Sauce. | Exigir conferência de atributos físicos, conflitos de ID e defesa efetiva. Não converter 'fraqueza' para sinal negativo na heavy. |
-| Armadura / mana | Cada peça `ElemancyArmor.getDefaultAttributeModifiers` acrescenta Ars MAX_MANA `+100 ADD_VALUE` e MANA_REGEN_BONUS `+4 ADD_VALUE` conforme defaults; getManaDiscount delega para a implementação Sauce/Ars e usa `Mth.ceil`. | Não criar mana paralela ou cobrar desconto duas vezes. |
-| Ars perk slots | Sem perks próprias registradas. Slots em equipamentos no caminho atual sem `allthearcanistgear`: medium `[1,2,3]` todo slot; light cabeça/pés `[1,2,3]`, peito/pernas `[2,2,3]`; heavy cabeça/pés `[1,2,2]`, peito/pernas `[1,2,3]`. | Slots pertencem à UI/perk carrier de Ars, **não** nós RPG Skill Tree nem autorização para editar árvore RPG. |
-| DamageType / target / AOE | Sem glyph próprio ou hit neste conjunto. `ars_elemancy:fire_damage/water_damage/earth_damage/air_damage` são TagKeys declaradas, não provas de dano gerado pelo equipamento. | `N/A` projectile, target, cast range, AOE e damage type de spell própria. |
+- **Parte a parte**, `SpellStats$Builder.build` reúne os modificadores do caster, inclusive equipamentos e Curios. `ElemancyFocus.applyItemModifiers` @5–20 acrescenta `2 × tempest_focus_buff` por parte compatível, padrão +2 de amplificação. Uma parte de duas bases elegíveis recebe uma contribuição desta unidade. Dano, alcance, duração e geometria resultantes dependem do consumidor do glifo.
+- **Custo da magia**, `Events.focusDiscount` @0–107 usa o primeiro foco das mãos ou o primeiro Curio elegível do jogador no servidor. Basta uma parte compatível. Se esse for o foco escolhido, pede `int(custoAtual − elemental_maj_focus_discount × Spell.getCost())` com truncamento para zero, padrão 0,25 em [0, 0,99]. Há consultas de prévia e de pagamento, com piso zero no resolver. Não promover cada consulta a gasto ou Mastery.
+- **Ambiente**, `curioTick` @7–68 exige jogador no servidor, `regen_bonus` ativo por padrão e `tickCount % 20 == 0`. `applyEnvironmentalEffects` visita subescolas. A aplicação pode ser recusada ou substituída. A retirada interrompe a renovação sem apagar o tempo residual.
 
-## Fontes técnicas fixadas
+| Base | Pedido ambiental no portador | Outros consumidores condicionais |
+| --- | --- | --- |
+| Air | Sob Shocked, solicita Mana Regen e Spell Damage por 60 ticks, amplificador 1. Sem Shocked, Y > 200 dá Mana Regen por 120 ticks, amplificador 0. | Queda com Levitation ×1,25 nos alvos elegíveis, teste de imunidade a queda, colisão com parede ×0,2 e lobo com Shocked 100/1. |
+| Water | Em água, chuva ou coluna de bolhas, Mana Regen 120 ticks. Nadando, amplificador 1 e Dolphin’s Grace 200/1. Sem nadar, amplificador 0. | Com congelamento > 75%, dano de congelamento ×1,25 nos alvos elegíveis. Montaria Dolphin e lobo com Freezing 100/1. |
+
+Os eventos de dano e de invocação seguem filtros independentes do tick. `DamageEvents` exige causador vivo e vítima jogador ou `EntityMageBase` para os multiplicadores ofensivos, com testes próprios para cada fonte. `SummonEvents` usa o dono nas rotas de lobo e pode substituir uma montaria uma vez, sem ordem garantida entre escolas. Consulte [os predicados e limites](../HOST-CONSUMERS.md) e [o reconhecimento por glifo, inclusive foco adicional](../MIXIN.md). Os alvos pertencem ao cast ou evento original. N/A para projétil, AOE, cooldown ou recurso próprio.
+
+## Demais itens de Tempest
+
+| Papel | Fichas individuais |
+| --- | --- |
+| Aquisição e acessório | [`tempest_essence`](essences/tempest-essence.md) · [`tempest_bangle`](bangles/tempest-bangle.md) |
+| Leve | [`tempest_hood`](armor/tempest-hood.md) · [`tempest_tunic`](armor/tempest-tunic.md) · [`tempest_pants`](armor/tempest-pants.md) · [`tempest_shoes`](armor/tempest-shoes.md) |
+| Média | [`tempest_hat`](armor/tempest-hat.md) · [`tempest_robes`](armor/tempest-robes.md) · [`tempest_leggings`](armor/tempest-leggings.md) · [`tempest_boots`](armor/tempest-boots.md) |
+| Pesada | [`tempest_helmet`](armor/tempest-helmet.md) · [`tempest_chestplate`](armor/tempest-chestplate.md) · [`tempest_leggings_heavy`](armor/tempest-leggings-heavy.md) · [`tempest_boots_heavy`](armor/tempest-boots-heavy.md) |
+
+[Slots e atributos](../CURIOS.md) · [Armaduras](../ARMOR.md) · [Braceletes](../BANGLES.md). Os itens têm contratos separados. Não atribuir a um foco o bônus da armadura ou a reação do bracelete.
+
+### Fonte fixada complementar
 
 [ModItems / foci](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/registry/ModItems.java#L24-L31) · [ModItems / bangles](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/registry/ModItems.java#L68-L75) · [ArmorSet / IDs](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/common/items/armor/ArmorSet.java#L40-L72); [ModRegistry / escolas](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/registry/ModRegistry.java#L42-L54); [ElemancyFocus / amplify, ambiente e knockback](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/common/items/foci/ElemancyFocus.java#L34-L116); [ElemancyBangle / atributos e clima](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/common/items/bangles/ElemancyBangle.java#L30-L68); [ArmorSet / weaknessMap](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/common/items/armor/ArmorSet.java#L20-L32); [LightArmorE](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/common/items/armor/LightArmorE.java#L24-L43); [MediumArmorE](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/common/items/armor/MediumArmorE.java#L23-L37); [HeavyArmorE](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/common/items/armor/HeavyArmorE.java#L28-L42); [ElemancyArmor / mana](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/common/items/armor/ElemancyArmor.java#L209-L212); [ConfigHandler](https://github.com/Lyrellion/Ars-Elemancy/blob/dfb18286106aca1ca39a9b0053d64a1ef5041751/src/main/java/lyrellion/ars_elemancy/ConfigHandler.java#L26-L47).
 
-**QA de aceitação:** equipar/despregar Curios, comparar `AttributeInstance` antes/depois, Y<0/Y>200, chuva/lava/bioma quente, duas condições ambientais simultâneas, refazer login/morte/respawn, stacking de armaduras em quatro slots, dano real por escola e `SpellStats.Builder` do Ars Nouveau 5.13.1. Para Elemancer, provar árvore real de `SpellSchools.ELEMENTAL` no host; para todos, validar compatibilidade com Ars Elemental 0.7.10.1 e Epic Fight. **+0 novas magias, +0 adapters.**
+## Obtenção de `ars_elemancy:tempest_focus`
 
+| JSON em `data/ars_elemancy/recipe/` | Tipo | Reagente central | Pedestais | Source |
+| --- | --- | --- | --- | ---: |
+| `tempest_focus.json` | `ars_nouveau:enchanting_apparatus` | `ars_elemancy:tempest_essence` | `ars_elemental:water_focus` + `ars_elemental:air_focus` | 0 |
 
-## Certificação técnica estática — 29/11/2026
+A essência no centro e os dois focos dos pedestais dão uma unidade. O aparato não copia os componentes do reagente. [Máquina, geometria, custo e recarga de dados](../ACQUISITION.md).
 
-**Estado:** ✅ contrato técnico estático concluído para o recorte desta família; ⚠️ runtime/QA físico pendente.
+## Integração e validação
 
-- **Grau:** `PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY`.
-- **Artefato:** `ars_elemancy-1.21.1-1.18.3.jar`, mod ID `ars_elemancy`, v1.18.3, SHA-1 `f7e01437c86fc74e2abb2ad93554dc20c30b214b`, SHA-256 `502366f85dfde7bf13ceef571cc3c2ba9c7960d35fa54d5e2cdf6e8f407fc9cf`; source `Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751`. Escola da família: `Air + Water`.
-- **Evidência reproduzível:** [EXACT-BINARY-EQUIPMENT-1.18.3.md](../EXACT-BINARY-EQUIPMENT-1.18.3.md) registra classes, métodos, offsets `javap`, comandos e limites; a cadeia causal permanece ancorada na [matriz](../PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md) e no [checkpoint histórico](../../../meta/PHASE2T-ARS-ELEMANCY-CHECKPOINT.md).
-- **Ledger:** entrada `✅-ars-elemancy/equipment/tempest.md` em [PERK-READY-CERTIFICATIONS.json](../../../meta/PERK-READY-CERTIFICATIONS.json).
-- **Limites:** `mutating_hook=NOT_VERIFIED`, `mutation=NO_MUTATION`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`; config efetiva, hosts Ars Nouveau 5.13.1/Ars Elemental 0.7.10.1/Sauce/Curios e Survival não testados. Universo integral do provider não fechado: +0 glyphs, +0 feitiços e +0 perks próprios.
-- **Limite material específico:** Tempest combina `SHOCKED`/`Y>200` com `isInWaterRainOrBubble`; nadar concede `DOLPHINS_GRACE` 200 ticks amp 1 e `MANA_REGEN` 120 ticks amp 1, sem nadar apenas `MANA_REGEN` 120 ticks amp 0. Renovação de status não é cast nem XP passivo.
+O builder, o evento de custo e os testes do resolver permitem observar amplitude, preço e transmutação de efeitos em pontos distintos. Conservar o caster e a atribuição do dano inclusive com invocações. [Limites das três integrações](../INTEGRATION-RULES.md). O servidor resolve o estado. Na ausência do contrato, manter a integração desativada.
+
+**Teste físico pendente.** Comparar uma parte compatível e uma externa, duas bases na mesma parte, foco secundário na mão e em Curios, antes e após a retirada no tick 20. Registrar a prévia, o débito final e os efeitos aceitos.
+
+`STATIC_TECHNICAL_CATALOG_ONLY` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `NO_MUTATION`.
