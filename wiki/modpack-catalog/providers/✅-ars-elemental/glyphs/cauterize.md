@@ -1,4 +1,27 @@
-# Ars Elemental 0.7.10.1 — Cauterize
+# Ars Elemental 0.7.12.1 — Cauterize
+
+Ars Elemental `ars_elemental-1.21.1-0.7.12.1.jar` · SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2` · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21.
+
+✅ `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · fail-closed.
+
+[Registro e custo inicial](../EXACT-STATIC-CONTRACTS-0.7.12.1.md) · [Reprodução](../ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md). `registerGlyphs` @72, `EffectCauterize.INSTANCE`, mana padrão 80, tier THREE. `data/ars_elemental/recipe/glyph_cauterize.json` · `ars_nouveau:glyph`. Inscrição com `exp=160` e `ars_nouveau:fire_essence` + `ars_nouveau:abjuration_essence` + `minecraft:blaze_powder` + `minecraft:ghast_tear`.
+
+## Contrato vigente 0.7.12.1
+
+1. **Identidade e proveniência:** efeito; ID `ars_elemental:glyph_cauterize`; classe `alexthw.ars_elemental.common.glyphs.EffectCauterize`, init estático offsets 0–14 com `cauterize` / `Cauterize` → `ElementalAbstractEffect`; recipe `glyph_\u0001`; registro incondicional em `registerGlyphs()` offsets 72–75. JAR `ars_elemental-1.21.1-0.7.12.1.jar`, SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2`, SHA-1 `adfe386f02b4e09fa495e60f5f96374d9fdef2e0`, 2.508.450 bytes; `ars_elemental`, MC 1.21.1 / NeoForge / Java 21.
+2. **Ativação, causalidade e condições:** `onResolveEntity` (offsets 0–290) exige `LivingEntity` (offsets 8–16) e só prossegue para o cleanse se `attemptDamage(...)` retornar verdadeiro (offset 54); sem dano aceito, nada é removido. A descrição do livro declarava explicitamente que apenas efeitos curáveis com leite são alvo.
+3. **Efeitos primários e secundários:** dano primário de fogo via `buildDamageSource` (fonte `DamageTypesRegistry.FLARE`, offset 177 do dump) e `attemptDamage` com `DAMAGE.get()`. Secundariamente, varre `getActiveEffects()` e remove `MobEffectCategory.HARMFUL` cujas curas contêm `EffectCures.MILK` (offsets 163–232), exceto quando o efeito pertence a `PotionEffectTags.DISPEL_DENY`; o ramo seguinte (offsets 241–280) também remove efeitos em `PotionEffectTags.DISPEL_ALLOW`. Dano e cleanse são o mesmo cast, não dois eventos independentes.
+4. **Parâmetros e fórmulas exatos:** mana default `80` (offsets 0–3); `SpellTier.THREE`; escola `ELEMENTAL_FIRE`; `getCompatibleAugments()` = `Set.of()` vazio (offsets 0–3). `buildConfig` offsets 2–13: `addDamageConfig(3.0)`. O dano entregue a `attemptDamage` é `DAMAGE.get()` convertido para `float` (offsets 39–51); o resultado da tentativa é condicionante. Conteúdo das tags `DISPEL_DENY`/`DISPEL_ALLOW` no pack instalado: `NÃO VERIFICADO`.
+5. **Grafo técnico e consumidores:** produtor `registerGlyphs` → `EffectCauterize.onResolveEntity` → `attemptDamage` → `LivingEntity.getActiveEffects` → `Registries.MOB_EFFECT` + tags → `LivingEntity.removeEffect`. Nenhum consumidor Black Arcana é criado.
+6. **Autoria, estado e persistência:** autor Alexthw; alvo é a entidade do `EntityHitResult`, caster vem do resolver. Classe stateless além de `DAMAGE`; `N/A` para NBT/sincronização/reload próprios, com justificativa. Efeitos removidos são estado do alvo, não persistência deste glyph.
+7. **Interoperabilidade e design de perks:** pontos observáveis são mana/tier, dano configurável, a fonte `FLARE`, as duas tags de dispel e o gate de dano aceito. Um perk que conceda cleanse sem dano aceito contradiz o bytecode; duplicar `attemptDamage` duplicaria o settle. Sem hook homologado; `NO_MUTATION`/fail-closed.
+8. **Validação e pendências:** comandos reproduzíveis no [dossiê](../EXACT-STATIC-CONTRACTS-0.7.12.1.md). Config efetiva, tags instaladas, imunidades específicas, C2S e QA física: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`.
+
+---
+
+## Evidência anterior preservada para comparação, sem vigência
+
+### Ars Elemental 0.7.10.1 — Cauterize
 
 **✅ Revalidação binária exata (2026-10-13):** `ars_elemental:glyph_cauterize` é ID de registro estático provado no JAR 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`) por [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para identidade; já contado, **+0**. Afirmações antigas de ID não verificado / `COUNTED_SOURCE_PINNED` abaixo são checkpoints superados. Mana/config/Survival ⚠️. [Dossiê](../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
 
@@ -40,14 +63,3 @@ O Tier, a mana e os parâmetros acima são defaults do source, não medidas do c
 
 
 ---
-
-## Contrato vigente 0.7.11.3
-
-1. **Identidade e proveniência:** efeito; ID `ars_elemental:glyph_cauterize`; classe `alexthw.ars_elemental.common.glyphs.EffectCauterize`, init estático offsets 0–14 com `cauterize` / `Cauterize` → `ElementalAbstractEffect`; recipe `glyph_\u0001`; registro incondicional em `registerGlyphs()` offsets 72–75. JAR `ars_elemental-1.21.1-0.7.11.3.jar`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, 2.383.221 bytes; `ars_elemental`, MC 1.21.1 / NeoForge / Java 21.
-2. **Ativação, causalidade e condições:** `onResolveEntity` (offsets 0–290) exige `LivingEntity` (offsets 8–16) e só prossegue para o cleanse se `attemptDamage(...)` retornar verdadeiro (offset 54); sem dano aceito, nada é removido. A descrição do livro declarava explicitamente que apenas efeitos curáveis com leite são alvo.
-3. **Efeitos primários e secundários:** dano primário de fogo via `buildDamageSource` (fonte `DamageTypesRegistry.FLARE`, offset 177 do dump) e `attemptDamage` com `DAMAGE.get()`. Secundariamente, varre `getActiveEffects()` e remove `MobEffectCategory.HARMFUL` cujas curas contêm `EffectCures.MILK` (offsets 163–232), exceto quando o efeito pertence a `PotionEffectTags.DISPEL_DENY`; o ramo seguinte (offsets 241–280) também remove efeitos em `PotionEffectTags.DISPEL_ALLOW`. Dano e cleanse são o mesmo cast, não dois eventos independentes.
-4. **Parâmetros e fórmulas exatos:** mana default `80` (offsets 0–3); `SpellTier.THREE`; escola `ELEMENTAL_FIRE`; `getCompatibleAugments()` = `Set.of()` vazio (offsets 0–3). `buildConfig` offsets 2–13: `addDamageConfig(3.0)`. O dano entregue a `attemptDamage` é `DAMAGE.get()` convertido para `float` (offsets 39–51); o resultado da tentativa é condicionante. Conteúdo das tags `DISPEL_DENY`/`DISPEL_ALLOW` no pack instalado: `NÃO VERIFICADO`.
-5. **Grafo técnico e consumidores:** produtor `registerGlyphs` → `EffectCauterize.onResolveEntity` → `attemptDamage` → `LivingEntity.getActiveEffects` → `Registries.MOB_EFFECT` + tags → `LivingEntity.removeEffect`. Nenhum consumidor Black Arcana é criado.
-6. **Autoria, estado e persistência:** autor Alexthw; alvo é a entidade do `EntityHitResult`, caster vem do resolver. Classe stateless além de `DAMAGE`; `N/A` para NBT/sincronização/reload próprios, com justificativa. Efeitos removidos são estado do alvo, não persistência deste glyph.
-7. **Interoperabilidade e design de perks:** pontos observáveis são mana/tier, dano configurável, a fonte `FLARE`, as duas tags de dispel e o gate de dano aceito. Um perk que conceda cleanse sem dano aceito contradiz o bytecode; duplicar `attemptDamage` duplicaria o settle. Sem hook homologado; `NO_MUTATION`/fail-closed.
-8. **Validação e pendências:** comandos reproduzíveis no [dossiê](../EXACT-STATIC-CONTRACTS-0.7.11.3.md). Config efetiva, tags instaladas, imunidades específicas, C2S e QA física: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`.

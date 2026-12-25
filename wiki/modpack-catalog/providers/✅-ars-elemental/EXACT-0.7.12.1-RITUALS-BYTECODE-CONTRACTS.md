@@ -10,7 +10,7 @@ Este dossiê é a âncora de evidência das oito fichas em [rituals/cards/INDEX.
 |---|---|
 | Mod ID | `ars_elemental` |
 | Versão exata | `0.7.12.1` (Minecraft 1.21.1 / NeoForge / Java 21) |
-| Modlist física | `C:\Users\gusta\curseforge\minecraft\Instances\Mods\minecraftinstance.json` → `installedAddons` `addonID=561470`, `installedFile.id=9716535`, `fileName=ars_elemental-1.21.1-0.7.12.1.jar`, `fileLength=2508450`, `fileDate=2026-11-20T14:21:38.467Z` |
+| Modlist | [Revisão e JAR oficial CF 10042550](ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md). A instalação foi declarada no RPG e o arquivo local do usuário não foi relido. |
 | Artefato | `ars_elemental-1.21.1-0.7.12.1.jar`, 2.508.450 bytes |
 | SHA-1 | `adfe386f02b4e09fa495e60f5f96374d9fdef2e0` |
 | SHA-256 | `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2` |

@@ -1,11 +1,11 @@
-# Ars Elemental 0.7.11.3 — `ars_elemental:ritual_squirrels`
+# Ars Elemental 0.7.12.1 — `ars_elemental:ritual_squirrels`
 
 Status: `✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / ⛔ HOOK MUTADOR NÃO VERIFICADO / ⚠️ QA FÍSICO NÃO TESTADO`
 
 - Provider: **Ars Elemental** (`ars_elemental`)
-- Versão: `0.7.11.3` (Minecraft 1.21.1 / NeoForge / Java 21)
-- JAR exato: `ars_elemental-1.21.1-0.7.11.3.jar`, 2.383.221 bytes, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`
-- Proveniência: modlist física `minecraftinstance.json` → `addonID=561470`, `installedFile.id=9716535`; [inventário RITUALS.md](../../RITUALS.md); [dossiê SHA-exato](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–2
+- Versão: `0.7.12.1` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `ars_elemental-1.21.1-0.7.12.1.jar`, 2.508.450 bytes, SHA-1 `adfe386f02b4e09fa495e60f5f96374d9fdef2e0`, SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2`
+- [Origem e reprodução](../../ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md) · [Rituais](../../EXACT-0.7.12.1-RITUALS-BYTECODE-CONTRACTS.md). Classe sem alteração binária em relação a 0.7.11.3.
 - Classe: `alexthw.ars_elemental.common.rituals.SquirrelRitual extends AbstractRitual`
 - Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
@@ -44,7 +44,7 @@ Pontos observáveis: o gate de gold block com `getConsumedItems().isEmpty()`, o 
 
 ## 8. Validação e pendências
 
-Comandos e PCs no [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–3.5: `javap -classpath $jar -p -s -c -constants alexthw.ars_elemental.common.rituals.SquirrelRitual` e `javap -classpath $jar -p -s -c -constants alexthw.ars_elemental.ConfigHandler$Common` para o `defineInRange`. Segunda leitura confirmou a posição de `setNeedsSource` dentro do loop e a assinatura `(Holder;IIZZ)V`. `NÃO VERIFICADO`: valor efetivo de `squirrelRefreshRate`, aceitação real de `addEffect`, comportamento de `Starbuncle` em detalhe. `NOT_TESTED`: boot, Survival, QA física. Sem hook homologado, implementação na main ou homologação de perk.
+Comandos e PCs no [dossiê](../../EXACT-0.7.12.1-RITUALS-BYTECODE-CONTRACTS.md) §1–3.5: `javap -classpath $jar -p -s -c -constants alexthw.ars_elemental.common.rituals.SquirrelRitual` e `javap -classpath $jar -p -s -c -constants alexthw.ars_elemental.ConfigHandler$Common` para o `defineInRange`. Segunda leitura confirmou a posição de `setNeedsSource` dentro do loop e a assinatura `(Holder;IIZZ)V`. `NÃO VERIFICADO`: valor efetivo de `squirrelRefreshRate`, aceitação real de `addEffect`, comportamento de `Starbuncle` em detalhe. `NOT_TESTED`: boot, Survival, QA física. Sem hook homologado, implementação na main ou homologação de perk.
 
 ## Certificação técnica estática — PERK-READY
 
@@ -52,12 +52,16 @@ Comandos e PCs no [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) 
 
 | Eixo exigido | Contrato verificado | Evidência / limite |
 |---|---|---|
-| Identidade | ID `ars_elemental:ritual_squirrels`, classe e registro incondicional no JAR SHA-exato. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §2 |
+| Identidade | ID `ars_elemental:ritual_squirrels`, classe e registro incondicional no JAR SHA-exato. | [dossiê](../../EXACT-0.7.12.1-RITUALS-BYTECODE-CONTRACTS.md) §2 |
 | Comportamento | Buff duplo em Starbuncles por cadência de config; augment de gold block. | Esta ficha, seções 2–3 |
 | Parâmetros e escala | Raio 15/30, refresh default 600 (min 1), 2400 ticks, amp 1/0, custo 150. | Esta ficha, seção 4 |
 | Alvo, área, duração | `Starbuncle` em AABB raio 15 ou 30; efeitos por 2400 ticks. | Esta ficha, seções 2–4 |
 | Custos e aprendizagem | `getSourceCost=150` e `setNeedsSource` por iteração; sem XP/Mastery. | Esta ficha, seções 3–4 |
 | Integração e autoridade | Ars Elemental detém efeitos e Source; config é boundary declarado, não hook homologado. | Esta ficha, seções 5–7 |
-| Grau de validação | Bytecode e ZIP SHA-exatos; config efetiva e QA pendentes. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §5 |
+| Grau de validação | Bytecode e ZIP SHA-exatos; config efetiva e QA pendentes. | [dossiê](../../EXACT-0.7.12.1-RITUALS-BYTECODE-CONTRACTS.md) §5 |
 
 `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
+
+### Obtenção da tábua
+
+`data/ars_elemental/recipe/ritual_squirrels.json` · `minecraft:crafting_shapeless`. `ars_elemental:yellow_archwood_log` + `ars_nouveau:starbuncle_shards` + `minecraft:sugar` + `minecraft:rabbit_foot`.
