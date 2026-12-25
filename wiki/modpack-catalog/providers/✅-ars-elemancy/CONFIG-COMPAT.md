@@ -14,7 +14,7 @@ Status: `SOURCE DEFAULTS / EFFECTIVE PACK CONFIG+RUNTIME QA PENDING`
 - GeckoLib 4.8.3;
 - Sauce preferred 0.0.29.73 with jarJar range `[0.0.29,)`.
 
-`neoforge.mods.toml` declares runtime minimums Ars Nouveau `[1.21.1-5.2,)` and Ars Elemental `[0.7.0.9,)`. The physical pack has Ars Nouveau 5.13.1 and Ars Elemental 0.7.10.1, satisfying those metadata ranges. This is not proof of full runtime compatibility.
+`neoforge.mods.toml` declares runtime minimums Ars Nouveau `[1.21.1-5.2,)` and Ars Elemental `[0.7.0.9,)`. The current modlist declares Ars Nouveau 5.14.0 and Ars Elemental 0.7.12.1, satisfying those metadata ranges. This is not proof of full runtime compatibility.
 
 Curios is directly used in source/build but is not separately listed in the audited `neoforge.mods.toml` dependency section. It is present in the physical pack; absence behavior is not assumed safe.
 

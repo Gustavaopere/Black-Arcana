@@ -1,0 +1,1414 @@
+{
+  "elemancy": {
+    "sha1": "f7e01437c86fc74e2abb2ad93554dc20c30b214b",
+    "sha256": "502366f85dfde7bf13ceef571cc3c2ba9c7960d35fa54d5e2cdf6e8f407fc9cf",
+    "size_bytes": 792016,
+    "url": "https://mediafilez.forgecdn.net/files/8349/780/ars_elemancy-1.21.1-1.18.3.jar",
+    "items": {
+      "ars_elemancy:cinder_bangle": {
+        "card": "equipment/bangles/cinder-bangle.md",
+        "recipes": [
+          "cinder_bangle_1",
+          "cinder_bangle_2"
+        ]
+      },
+      "ars_elemancy:cinder_boots": {
+        "card": "equipment/armor/cinder-boots.md",
+        "recipes": [
+          "cinder_boots_1",
+          "cinder_boots_2"
+        ]
+      },
+      "ars_elemancy:cinder_boots_heavy": {
+        "card": "equipment/armor/cinder-boots-heavy.md",
+        "recipes": [
+          "cinder_boots_heavy_1",
+          "cinder_boots_heavy_2"
+        ]
+      },
+      "ars_elemancy:cinder_chestplate": {
+        "card": "equipment/armor/cinder-chestplate.md",
+        "recipes": [
+          "cinder_chestplate_1",
+          "cinder_chestplate_2"
+        ]
+      },
+      "ars_elemancy:cinder_essence": {
+        "card": "equipment/essences/cinder-essence.md",
+        "recipes": [
+          "cinder_essence"
+        ]
+      },
+      "ars_elemancy:cinder_focus": {
+        "card": "equipment/cinder.md",
+        "recipes": [
+          "cinder_focus"
+        ]
+      },
+      "ars_elemancy:cinder_hat": {
+        "card": "equipment/armor/cinder-hat.md",
+        "recipes": [
+          "cinder_hat_1",
+          "cinder_hat_2"
+        ]
+      },
+      "ars_elemancy:cinder_helmet": {
+        "card": "equipment/armor/cinder-helmet.md",
+        "recipes": [
+          "cinder_helmet_1",
+          "cinder_helmet_2"
+        ]
+      },
+      "ars_elemancy:cinder_hood": {
+        "card": "equipment/armor/cinder-hood.md",
+        "recipes": [
+          "cinder_hood_1",
+          "cinder_hood_2"
+        ]
+      },
+      "ars_elemancy:cinder_leggings": {
+        "card": "equipment/armor/cinder-leggings.md",
+        "recipes": [
+          "cinder_leggings_1",
+          "cinder_leggings_2"
+        ]
+      },
+      "ars_elemancy:cinder_leggings_heavy": {
+        "card": "equipment/armor/cinder-leggings-heavy.md",
+        "recipes": [
+          "cinder_leggings_heavy_1",
+          "cinder_leggings_heavy_2"
+        ]
+      },
+      "ars_elemancy:cinder_pants": {
+        "card": "equipment/armor/cinder-pants.md",
+        "recipes": [
+          "cinder_pants_1",
+          "cinder_pants_2"
+        ]
+      },
+      "ars_elemancy:cinder_robes": {
+        "card": "equipment/armor/cinder-robes.md",
+        "recipes": [
+          "cinder_robes_1",
+          "cinder_robes_2"
+        ]
+      },
+      "ars_elemancy:cinder_shoes": {
+        "card": "equipment/armor/cinder-shoes.md",
+        "recipes": [
+          "cinder_shoes_1",
+          "cinder_shoes_2"
+        ]
+      },
+      "ars_elemancy:cinder_tunic": {
+        "card": "equipment/armor/cinder-tunic.md",
+        "recipes": [
+          "cinder_tunic_1",
+          "cinder_tunic_2"
+        ]
+      },
+      "ars_elemancy:elemancer_bangle": {
+        "card": "equipment/bangles/elemancer-bangle.md",
+        "recipes": [
+          "elemancer_bangle_1",
+          "elemancer_bangle_2",
+          "elemancer_bangle_3",
+          "elemancer_bangle_4",
+          "elemancer_bangle_5",
+          "elemancer_bangle_6"
+        ]
+      },
+      "ars_elemancy:elemancer_boots": {
+        "card": "equipment/armor/elemancer-boots.md",
+        "recipes": [
+          "elemancer_boots_1",
+          "elemancer_boots_2",
+          "elemancer_boots_3",
+          "elemancer_boots_4",
+          "elemancer_boots_5",
+          "elemancer_boots_6"
+        ]
+      },
+      "ars_elemancy:elemancer_boots_heavy": {
+        "card": "equipment/armor/elemancer-boots-heavy.md",
+        "recipes": [
+          "elemancer_boots_heavy_1",
+          "elemancer_boots_heavy_2",
+          "elemancer_boots_heavy_3",
+          "elemancer_boots_heavy_4",
+          "elemancer_boots_heavy_5",
+          "elemancer_boots_heavy_6"
+        ]
+      },
+      "ars_elemancy:elemancer_chestplate": {
+        "card": "equipment/armor/elemancer-chestplate.md",
+        "recipes": [
+          "elemancer_chestplate_1",
+          "elemancer_chestplate_2",
+          "elemancer_chestplate_3",
+          "elemancer_chestplate_4",
+          "elemancer_chestplate_5",
+          "elemancer_chestplate_6"
+        ]
+      },
+      "ars_elemancy:elemancer_essence": {
+        "card": "equipment/essences/elemancer-essence.md",
+        "recipes": [
+          "elemancer_essence"
+        ]
+      },
+      "ars_elemancy:elemancer_focus": {
+        "card": "equipment/elemancer.md",
+        "recipes": [
+          "elemancer_focus_1",
+          "elemancer_focus_2",
+          "elemancer_focus_3"
+        ]
+      },
+      "ars_elemancy:elemancer_hat": {
+        "card": "equipment/armor/elemancer-hat.md",
+        "recipes": [
+          "elemancer_hat_1",
+          "elemancer_hat_2",
+          "elemancer_hat_3",
+          "elemancer_hat_4",
+          "elemancer_hat_5",
+          "elemancer_hat_6"
+        ]
+      },
+      "ars_elemancy:elemancer_helmet": {
+        "card": "equipment/armor/elemancer-helmet.md",
+        "recipes": [
+          "elemancer_helmet_1",
+          "elemancer_helmet_2",
+          "elemancer_helmet_3",
+          "elemancer_helmet_4",
+          "elemancer_helmet_5",
+          "elemancer_helmet_6"
+        ]
+      },
+      "ars_elemancy:elemancer_hood": {
+        "card": "equipment/armor/elemancer-hood.md",
+        "recipes": [
+          "elemancer_hood_1",
+          "elemancer_hood_2",
+          "elemancer_hood_3",
+          "elemancer_hood_4",
+          "elemancer_hood_5",
+          "elemancer_hood_6"
+        ]
+      },
+      "ars_elemancy:elemancer_leggings": {
+        "card": "equipment/armor/elemancer-leggings.md",
+        "recipes": [
+          "elemancer_leggings_1",
+          "elemancer_leggings_2",
+          "elemancer_leggings_3",
+          "elemancer_leggings_4",
+          "elemancer_leggings_5",
+          "elemancer_leggings_6"
+        ]
+      },
+      "ars_elemancy:elemancer_leggings_heavy": {
+        "card": "equipment/armor/elemancer-leggings-heavy.md",
+        "recipes": [
+          "elemancer_leggings_heavy_1",
+          "elemancer_leggings_heavy_2",
+          "elemancer_leggings_heavy_3",
+          "elemancer_leggings_heavy_4",
+          "elemancer_leggings_heavy_5",
+          "elemancer_leggings_heavy_6"
+        ]
+      },
+      "ars_elemancy:elemancer_pants": {
+        "card": "equipment/armor/elemancer-pants.md",
+        "recipes": [
+          "elemancer_pants",
+          "elemancer_pants_1",
+          "elemancer_pants_2",
+          "elemancer_pants_3",
+          "elemancer_pants_4",
+          "elemancer_pants_5"
+        ]
+      },
+      "ars_elemancy:elemancer_robes": {
+        "card": "equipment/armor/elemancer-robes.md",
+        "recipes": [
+          "elemancer_robes_1",
+          "elemancer_robes_2",
+          "elemancer_robes_3",
+          "elemancer_robes_4",
+          "elemancer_robes_5",
+          "elemancer_robes_6"
+        ]
+      },
+      "ars_elemancy:elemancer_shoes": {
+        "card": "equipment/armor/elemancer-shoes.md",
+        "recipes": [
+          "elemancer_shoes_1",
+          "elemancer_shoes_2",
+          "elemancer_shoes_3",
+          "elemancer_shoes_4",
+          "elemancer_shoes_5",
+          "elemancer_shoes_6"
+        ]
+      },
+      "ars_elemancy:elemancer_tunic": {
+        "card": "equipment/armor/elemancer-tunic.md",
+        "recipes": [
+          "elemancer_tunic_1",
+          "elemancer_tunic_2",
+          "elemancer_tunic_3",
+          "elemancer_tunic_4",
+          "elemancer_tunic_5",
+          "elemancer_tunic_6"
+        ]
+      },
+      "ars_elemancy:lava_bangle": {
+        "card": "equipment/bangles/lava-bangle.md",
+        "recipes": [
+          "lava_bangle_1",
+          "lava_bangle_2"
+        ]
+      },
+      "ars_elemancy:lava_boots": {
+        "card": "equipment/armor/lava-boots.md",
+        "recipes": [
+          "lava_boots_1",
+          "lava_boots_2"
+        ]
+      },
+      "ars_elemancy:lava_boots_heavy": {
+        "card": "equipment/armor/lava-boots-heavy.md",
+        "recipes": [
+          "lava_boots_heavy_1",
+          "lava_boots_heavy_2"
+        ]
+      },
+      "ars_elemancy:lava_chestplate": {
+        "card": "equipment/armor/lava-chestplate.md",
+        "recipes": [
+          "lava_chestplate_1",
+          "lava_chestplate_2"
+        ]
+      },
+      "ars_elemancy:lava_essence": {
+        "card": "equipment/essences/lava-essence.md",
+        "recipes": [
+          "lava_essence"
+        ]
+      },
+      "ars_elemancy:lava_focus": {
+        "card": "equipment/lava.md",
+        "recipes": [
+          "lava_focus"
+        ]
+      },
+      "ars_elemancy:lava_hat": {
+        "card": "equipment/armor/lava-hat.md",
+        "recipes": [
+          "lava_hat_1",
+          "lava_hat_2",
+          "lava_hood_1"
+        ]
+      },
+      "ars_elemancy:lava_helmet": {
+        "card": "equipment/armor/lava-helmet.md",
+        "recipes": [
+          "lava_helmet_1",
+          "lava_helmet_2"
+        ]
+      },
+      "ars_elemancy:lava_hood": {
+        "card": "equipment/armor/lava-hood.md",
+        "recipes": [
+          "lava_hood_2"
+        ]
+      },
+      "ars_elemancy:lava_leggings": {
+        "card": "equipment/armor/lava-leggings.md",
+        "recipes": [
+          "lava_leggings_1",
+          "lava_leggings_2"
+        ]
+      },
+      "ars_elemancy:lava_leggings_heavy": {
+        "card": "equipment/armor/lava-leggings-heavy.md",
+        "recipes": [
+          "lava_leggings_heavy_1",
+          "lava_leggings_heavy_2"
+        ]
+      },
+      "ars_elemancy:lava_pants": {
+        "card": "equipment/armor/lava-pants.md",
+        "recipes": [
+          "lava_pants_1",
+          "lava_pants_2"
+        ]
+      },
+      "ars_elemancy:lava_robes": {
+        "card": "equipment/armor/lava-robes.md",
+        "recipes": [
+          "lava_robes_1",
+          "lava_robes_2"
+        ]
+      },
+      "ars_elemancy:lava_shoes": {
+        "card": "equipment/armor/lava-shoes.md",
+        "recipes": [
+          "lava_shoes_1",
+          "lava_shoes_2"
+        ]
+      },
+      "ars_elemancy:lava_tunic": {
+        "card": "equipment/armor/lava-tunic.md",
+        "recipes": [
+          "lava_tunic_1",
+          "lava_tunic_2"
+        ]
+      },
+      "ars_elemancy:mire_bangle": {
+        "card": "equipment/bangles/mire-bangle.md",
+        "recipes": [
+          "mire_bangle_1",
+          "mire_bangle_2"
+        ]
+      },
+      "ars_elemancy:mire_boots": {
+        "card": "equipment/armor/mire-boots.md",
+        "recipes": [
+          "mire_boots_1",
+          "mire_boots_2"
+        ]
+      },
+      "ars_elemancy:mire_boots_heavy": {
+        "card": "equipment/armor/mire-boots-heavy.md",
+        "recipes": [
+          "mire_boots_heavy_1",
+          "mire_boots_heavy_2"
+        ]
+      },
+      "ars_elemancy:mire_chestplate": {
+        "card": "equipment/armor/mire-chestplate.md",
+        "recipes": [
+          "mire_chestplate_1",
+          "mire_chestplate_2"
+        ]
+      },
+      "ars_elemancy:mire_essence": {
+        "card": "equipment/essences/mire-essence.md",
+        "recipes": [
+          "mire_essence"
+        ]
+      },
+      "ars_elemancy:mire_focus": {
+        "card": "equipment/mire.md",
+        "recipes": [
+          "mire_focus"
+        ]
+      },
+      "ars_elemancy:mire_hat": {
+        "card": "equipment/armor/mire-hat.md",
+        "recipes": [
+          "mire_hat_1",
+          "mire_hat_2"
+        ]
+      },
+      "ars_elemancy:mire_helmet": {
+        "card": "equipment/armor/mire-helmet.md",
+        "recipes": [
+          "mire_helmet_1",
+          "mire_helmet_2"
+        ]
+      },
+      "ars_elemancy:mire_hood": {
+        "card": "equipment/armor/mire-hood.md",
+        "recipes": [
+          "mire_hood_1",
+          "mire_hood_2"
+        ]
+      },
+      "ars_elemancy:mire_leggings": {
+        "card": "equipment/armor/mire-leggings.md",
+        "recipes": [
+          "mire_leggings_1",
+          "mire_leggings_2"
+        ]
+      },
+      "ars_elemancy:mire_leggings_heavy": {
+        "card": "equipment/armor/mire-leggings-heavy.md",
+        "recipes": [
+          "mire_leggings_heavy_1",
+          "mire_leggings_heavy_2"
+        ]
+      },
+      "ars_elemancy:mire_pants": {
+        "card": "equipment/armor/mire-pants.md",
+        "recipes": [
+          "mire_pants_1",
+          "mire_pants_2"
+        ]
+      },
+      "ars_elemancy:mire_robes": {
+        "card": "equipment/armor/mire-robes.md",
+        "recipes": [
+          "mire_robes_1",
+          "mire_robes_2"
+        ]
+      },
+      "ars_elemancy:mire_shoes": {
+        "card": "equipment/armor/mire-shoes.md",
+        "recipes": [
+          "mire_shoes_1",
+          "mire_shoes_2"
+        ]
+      },
+      "ars_elemancy:mire_tunic": {
+        "card": "equipment/armor/mire-tunic.md",
+        "recipes": [
+          "mire_tunic_1",
+          "mire_tunic_2"
+        ]
+      },
+      "ars_elemancy:silt_bangle": {
+        "card": "equipment/bangles/silt-bangle.md",
+        "recipes": [
+          "silt_bangle_1",
+          "silt_bangle_2"
+        ]
+      },
+      "ars_elemancy:silt_boots": {
+        "card": "equipment/armor/silt-boots.md",
+        "recipes": [
+          "silt_boots_1",
+          "silt_boots_2"
+        ]
+      },
+      "ars_elemancy:silt_boots_heavy": {
+        "card": "equipment/armor/silt-boots-heavy.md",
+        "recipes": [
+          "silt_boots_heavy_1",
+          "silt_boots_heavy_2"
+        ]
+      },
+      "ars_elemancy:silt_chestplate": {
+        "card": "equipment/armor/silt-chestplate.md",
+        "recipes": [
+          "silt_chestplate_1",
+          "silt_chestplate_2"
+        ]
+      },
+      "ars_elemancy:silt_essence": {
+        "card": "equipment/essences/silt-essence.md",
+        "recipes": [
+          "silt_essence"
+        ]
+      },
+      "ars_elemancy:silt_focus": {
+        "card": "equipment/silt.md",
+        "recipes": [
+          "silt_focus"
+        ]
+      },
+      "ars_elemancy:silt_hat": {
+        "card": "equipment/armor/silt-hat.md",
+        "recipes": [
+          "silt_hat_1",
+          "silt_hat_2"
+        ]
+      },
+      "ars_elemancy:silt_helmet": {
+        "card": "equipment/armor/silt-helmet.md",
+        "recipes": [
+          "silt_helmet_1",
+          "silt_helmet_2"
+        ]
+      },
+      "ars_elemancy:silt_hood": {
+        "card": "equipment/armor/silt-hood.md",
+        "recipes": [
+          "silt_hood_1",
+          "silt_hood_2"
+        ]
+      },
+      "ars_elemancy:silt_leggings": {
+        "card": "equipment/armor/silt-leggings.md",
+        "recipes": [
+          "silt_leggings_1",
+          "silt_leggings_2"
+        ]
+      },
+      "ars_elemancy:silt_leggings_heavy": {
+        "card": "equipment/armor/silt-leggings-heavy.md",
+        "recipes": [
+          "silt_leggings_heavy_1",
+          "silt_leggings_heavy_2"
+        ]
+      },
+      "ars_elemancy:silt_pants": {
+        "card": "equipment/armor/silt-pants.md",
+        "recipes": [
+          "silt_pants_1",
+          "silt_pants_2"
+        ]
+      },
+      "ars_elemancy:silt_robes": {
+        "card": "equipment/armor/silt-robes.md",
+        "recipes": [
+          "silt_robes_1",
+          "silt_robes_2"
+        ]
+      },
+      "ars_elemancy:silt_shoes": {
+        "card": "equipment/armor/silt-shoes.md",
+        "recipes": [
+          "silt_shoes_1",
+          "silt_shoes_2"
+        ]
+      },
+      "ars_elemancy:silt_tunic": {
+        "card": "equipment/armor/silt-tunic.md",
+        "recipes": [
+          "silt_tunic_1",
+          "silt_tunic_2"
+        ]
+      },
+      "ars_elemancy:tempest_bangle": {
+        "card": "equipment/bangles/tempest-bangle.md",
+        "recipes": [
+          "tempest_bangle_1",
+          "tempest_bangle_2"
+        ]
+      },
+      "ars_elemancy:tempest_boots": {
+        "card": "equipment/armor/tempest-boots.md",
+        "recipes": [
+          "tempest_boots_1",
+          "tempest_boots_2"
+        ]
+      },
+      "ars_elemancy:tempest_boots_heavy": {
+        "card": "equipment/armor/tempest-boots-heavy.md",
+        "recipes": [
+          "tempest_boots_heavy_1",
+          "tempest_boots_heavy_2"
+        ]
+      },
+      "ars_elemancy:tempest_chestplate": {
+        "card": "equipment/armor/tempest-chestplate.md",
+        "recipes": [
+          "tempest_chestplate_1",
+          "tempest_chestplate_2"
+        ]
+      },
+      "ars_elemancy:tempest_essence": {
+        "card": "equipment/essences/tempest-essence.md",
+        "recipes": [
+          "tempest_essence"
+        ]
+      },
+      "ars_elemancy:tempest_focus": {
+        "card": "equipment/tempest.md",
+        "recipes": [
+          "tempest_focus"
+        ]
+      },
+      "ars_elemancy:tempest_hat": {
+        "card": "equipment/armor/tempest-hat.md",
+        "recipes": [
+          "tempest_hat_1",
+          "tempest_hat_2"
+        ]
+      },
+      "ars_elemancy:tempest_helmet": {
+        "card": "equipment/armor/tempest-helmet.md",
+        "recipes": [
+          "tempest_helmet_1",
+          "tempest_helmet_2"
+        ]
+      },
+      "ars_elemancy:tempest_hood": {
+        "card": "equipment/armor/tempest-hood.md",
+        "recipes": [
+          "tempest_hood_1",
+          "tempest_hood_2"
+        ]
+      },
+      "ars_elemancy:tempest_leggings": {
+        "card": "equipment/armor/tempest-leggings.md",
+        "recipes": [
+          "tempest_leggings_1",
+          "tempest_leggings_2"
+        ]
+      },
+      "ars_elemancy:tempest_leggings_heavy": {
+        "card": "equipment/armor/tempest-leggings-heavy.md",
+        "recipes": [
+          "tempest_leggings_heavy_1",
+          "tempest_leggings_heavy_2"
+        ]
+      },
+      "ars_elemancy:tempest_pants": {
+        "card": "equipment/armor/tempest-pants.md",
+        "recipes": [
+          "tempest_pants_1",
+          "tempest_pants_2"
+        ]
+      },
+      "ars_elemancy:tempest_robes": {
+        "card": "equipment/armor/tempest-robes.md",
+        "recipes": [
+          "tempest_robes_1",
+          "tempest_robes_2"
+        ]
+      },
+      "ars_elemancy:tempest_shoes": {
+        "card": "equipment/armor/tempest-shoes.md",
+        "recipes": [
+          "tempest_shoes_1",
+          "tempest_shoes_2"
+        ]
+      },
+      "ars_elemancy:tempest_tunic": {
+        "card": "equipment/armor/tempest-tunic.md",
+        "recipes": [
+          "tempest_tunic_1",
+          "tempest_tunic_2"
+        ]
+      },
+      "ars_elemancy:vapor_bangle": {
+        "card": "equipment/bangles/vapor-bangle.md",
+        "recipes": [
+          "vapor_bangle_1",
+          "vapor_bangle_2"
+        ]
+      },
+      "ars_elemancy:vapor_boots": {
+        "card": "equipment/armor/vapor-boots.md",
+        "recipes": [
+          "vapor_boots_1",
+          "vapor_boots_2"
+        ]
+      },
+      "ars_elemancy:vapor_boots_heavy": {
+        "card": "equipment/armor/vapor-boots-heavy.md",
+        "recipes": [
+          "vapor_boots_heavy_1",
+          "vapor_boots_heavy_2"
+        ]
+      },
+      "ars_elemancy:vapor_chestplate": {
+        "card": "equipment/armor/vapor-chestplate.md",
+        "recipes": [
+          "vapor_chestplate_1",
+          "vapor_chestplate_2"
+        ]
+      },
+      "ars_elemancy:vapor_essence": {
+        "card": "equipment/essences/vapor-essence.md",
+        "recipes": [
+          "vapor_essence"
+        ]
+      },
+      "ars_elemancy:vapor_focus": {
+        "card": "equipment/vapor.md",
+        "recipes": [
+          "vapor_focus"
+        ]
+      },
+      "ars_elemancy:vapor_hat": {
+        "card": "equipment/armor/vapor-hat.md",
+        "recipes": [
+          "vapor_hat_1",
+          "vapor_hat_2"
+        ]
+      },
+      "ars_elemancy:vapor_helmet": {
+        "card": "equipment/armor/vapor-helmet.md",
+        "recipes": [
+          "vapor_helmet_1",
+          "vapor_helmet_2"
+        ]
+      },
+      "ars_elemancy:vapor_hood": {
+        "card": "equipment/armor/vapor-hood.md",
+        "recipes": [
+          "vapor_hood_1",
+          "vapor_hood_2"
+        ]
+      },
+      "ars_elemancy:vapor_leggings": {
+        "card": "equipment/armor/vapor-leggings.md",
+        "recipes": [
+          "vapor_leggings_1",
+          "vapor_leggings_2"
+        ]
+      },
+      "ars_elemancy:vapor_leggings_heavy": {
+        "card": "equipment/armor/vapor-leggings-heavy.md",
+        "recipes": [
+          "vapor_leggings_heavy_1",
+          "vapor_leggings_heavy_2"
+        ]
+      },
+      "ars_elemancy:vapor_pants": {
+        "card": "equipment/armor/vapor-pants.md",
+        "recipes": [
+          "vapor_pants_1",
+          "vapor_pants_2"
+        ]
+      },
+      "ars_elemancy:vapor_robes": {
+        "card": "equipment/armor/vapor-robes.md",
+        "recipes": [
+          "vapor_robes_1",
+          "vapor_robes_2"
+        ]
+      },
+      "ars_elemancy:vapor_shoes": {
+        "card": "equipment/armor/vapor-shoes.md",
+        "recipes": [
+          "vapor_shoes_1",
+          "vapor_shoes_2"
+        ]
+      },
+      "ars_elemancy:vapor_tunic": {
+        "card": "equipment/armor/vapor-tunic.md",
+        "recipes": [
+          "vapor_tunic_1",
+          "vapor_tunic_2"
+        ]
+      }
+    },
+    "entries_sha256": {
+      "META-INF/MANIFEST.MF": "368b5a14218f71dc5207bcc052445555f674884939372c93946df05183b5cfc7",
+      "META-INF/jarjar/metadata.json": "8b50064fd9e47ae2dc8cc71b540d702b5c0c41b6fdcf00e5eeff7eedf0eb826e",
+      "META-INF/neoforge.mods.toml": "5be855c1571b088badae169dd377bb197b93c9600932a9b56e874b452ac0c9fa",
+      "ars_elemancy.mixins.json": "f5490b3424523382650eea99d76cae823cb09224887c0c9c0121cf882013a0fb",
+      "data/ars_elemancy/recipe/cinder_bangle_1.json": "e99e86f3ab6d7627e72b68108e7187cb614d95f51fa25c5f0770fa0dc8012610",
+      "data/ars_elemancy/recipe/cinder_bangle_2.json": "383206b249ac852b4c904260673a46f2a9505bec683dbc67bbafeb3fd7368128",
+      "data/ars_elemancy/recipe/cinder_boots_1.json": "bde51997a74bc7705ff1fa1b7429e79b50663637d2958ad417d0521fa314a8c2",
+      "data/ars_elemancy/recipe/cinder_boots_2.json": "8926870a090b90086f5a6cf92a85e1a2dbe66bc779d05e39072343eb15318378",
+      "data/ars_elemancy/recipe/cinder_boots_heavy_1.json": "0ccd4784831cd3b5d8247f44706b150e15c9cd557ce82829d85f0bed36f864aa",
+      "data/ars_elemancy/recipe/cinder_boots_heavy_2.json": "fb381c437002a27529e64663b426fdbac00149368e4bf9cfee371002bbea8ab6",
+      "data/ars_elemancy/recipe/cinder_chestplate_1.json": "d9e26b5c3714c88b3602655203ad6cb2fd04709f322ea96c65f797331a7b8611",
+      "data/ars_elemancy/recipe/cinder_chestplate_2.json": "8dbbc911c9721627fd2543a6390a589d31f6509e62c2548ab2607b376d70e715",
+      "data/ars_elemancy/recipe/cinder_essence.json": "5625a337785ce672264cf078a35c353d94b53e46b1e26d07d49b7cbb359d4fe3",
+      "data/ars_elemancy/recipe/cinder_focus.json": "7f9bf43882d3f72c5f5ed7d9da435088f28d068d8256b8cf5e68b740ae72bb1f",
+      "data/ars_elemancy/recipe/cinder_hat_1.json": "a29ce3125841ef876746f8759c535031fad962a5fd6648791c927252b4dbf060",
+      "data/ars_elemancy/recipe/cinder_hat_2.json": "99f2120098e96702d3fa76ba5f6774f24e350ec60f27906130e4cdfe27dc1d58",
+      "data/ars_elemancy/recipe/cinder_helmet_1.json": "940e61f28994bccb630aef78ccd772ef45625963184cbb461546a281497a2cd1",
+      "data/ars_elemancy/recipe/cinder_helmet_2.json": "4d4294c11e4fb4449cb1ef95b0e3eb4ff86dcee2bc5cb5bc2ed4f15b91a6f969",
+      "data/ars_elemancy/recipe/cinder_hood_1.json": "3988d99c2a6879ecd6b0d7bdb94b9e28a96bb17fda634f6ad40e30aae7995501",
+      "data/ars_elemancy/recipe/cinder_hood_2.json": "47ea751e39391ddbb26683d810878d0321cba9c02497c901019e58d3fa9336d2",
+      "data/ars_elemancy/recipe/cinder_leggings_1.json": "0e5983c161ac3d681a239e1ae27ba26ad254a0e5f94351ec9be65db66e388280",
+      "data/ars_elemancy/recipe/cinder_leggings_2.json": "a86feee7ba3c0f40d389af9abf93a0254c6358b34aa27fced342bf9e65f8687b",
+      "data/ars_elemancy/recipe/cinder_leggings_heavy_1.json": "690f98468c7cc95c3c82a1d7b167a51d221b40de2c8f29dd60cfdad311dbf874",
+      "data/ars_elemancy/recipe/cinder_leggings_heavy_2.json": "655f5cf602f208c4ab09af40395a77efbaf7d4fa8e908d9fb0221905ae000fed",
+      "data/ars_elemancy/recipe/cinder_pants_1.json": "dc065cd438c0bf3b8b347559382e037281ac66c0c5dd776a795e9b8ef6bd9ec8",
+      "data/ars_elemancy/recipe/cinder_pants_2.json": "d98e01cb46b622e4e500581c2b1fa2df66a48b92e4ec18b910970ef0b0a7acec",
+      "data/ars_elemancy/recipe/cinder_robes_1.json": "b12b0b4f84c634b969592c28647ebcb6e3d3379c0aafe2cc19ed501967036af7",
+      "data/ars_elemancy/recipe/cinder_robes_2.json": "34e46358a15cba67df1a51a6adffe4d0ef837b4fc680a07cbb38d94ce33d8da1",
+      "data/ars_elemancy/recipe/cinder_shoes_1.json": "0da383727ee83e1812755c044a1f6ab194318b5cef57eca474e0c1fb216e7765",
+      "data/ars_elemancy/recipe/cinder_shoes_2.json": "fbe69c2a13e0d78667d0f2e01e2559561c2c32b314a7d1219433b39a07ef5e0f",
+      "data/ars_elemancy/recipe/cinder_tunic_1.json": "c768a75d20a1caa366f3a55403b8a91293db81cae7bd52701088a8aef43ffa76",
+      "data/ars_elemancy/recipe/cinder_tunic_2.json": "fb90b44357d5fe27d55323af704c18ef7aa8f3671dec0497e118c5754f899d38",
+      "data/ars_elemancy/recipe/elemancer_bangle_1.json": "8091787086d1521bd5f616837f3934b5a6c52bd7a6262629c2ae292816f41580",
+      "data/ars_elemancy/recipe/elemancer_bangle_2.json": "27cb3d10f00b57f6d1fa34c2f70f91d9633577d74d855dde7695eacbeb090440",
+      "data/ars_elemancy/recipe/elemancer_bangle_3.json": "a26a961b08ca29dc43ff8090be45f6ee98a5b7c7e004032b5e9cb075423878cf",
+      "data/ars_elemancy/recipe/elemancer_bangle_4.json": "6acf671da1df707c516dde541cc8589930e94c547ad493dd05352d49a4c61724",
+      "data/ars_elemancy/recipe/elemancer_bangle_5.json": "1f72f296f469c7c2a2ba028d336d8221fdf40a5cd90b7e2ea99887e6f9721ce6",
+      "data/ars_elemancy/recipe/elemancer_bangle_6.json": "fe546fb98f34bd89ae754abdba1fcb0fa8377db1aa18cf0b6293905999c6f095",
+      "data/ars_elemancy/recipe/elemancer_boots_1.json": "ad6f444ed1d7a7b8fcd5241279e5032e3652047ccfc1c27d4d6043e50866b2b8",
+      "data/ars_elemancy/recipe/elemancer_boots_2.json": "76d312be9fa68f99fe223dcd5065e79f5df6fd7a250fcf30cf8aae26ee23beb6",
+      "data/ars_elemancy/recipe/elemancer_boots_3.json": "4b9e7b27895800ff70aa43ec4f48e7a07af69d351bfcc172e0cf7b9b096fa50f",
+      "data/ars_elemancy/recipe/elemancer_boots_4.json": "5cebeb3a13e530f66f222ebb5459af6507b2471d8e59ec7cb86d32851dcd8252",
+      "data/ars_elemancy/recipe/elemancer_boots_5.json": "362f4b9757b751fb6815d10d22cd3d753ac53a6dcef788a05e5c30b8f00d0f99",
+      "data/ars_elemancy/recipe/elemancer_boots_6.json": "a099d51cfbd65f79098de887a86f7c518410bdf56a7ee932c3a6569a71f05c8f",
+      "data/ars_elemancy/recipe/elemancer_boots_heavy_1.json": "5acd8e9a2171206c929bbd4fa4b4b78c1973b9b3beb2a97caf5ed21a03cd6edf",
+      "data/ars_elemancy/recipe/elemancer_boots_heavy_2.json": "b9988dbe5753948e03edf36971e24efa84e1a71f14c04e058400ce53d4252836",
+      "data/ars_elemancy/recipe/elemancer_boots_heavy_3.json": "3c40ec4e8bcf6cc99e16dd74b84b72901af36806c26244abc749a2443a781d6d",
+      "data/ars_elemancy/recipe/elemancer_boots_heavy_4.json": "66f8d43e8519ca53666ce0b39ad57018ecd043d9ea492c777514d0b830a30384",
+      "data/ars_elemancy/recipe/elemancer_boots_heavy_5.json": "a582d4e61b71718c619c0611bd8dc6a2f0b1d096eab9104fa9edd5b5e5b33f11",
+      "data/ars_elemancy/recipe/elemancer_boots_heavy_6.json": "661dd9f9b8998531ecb636f8d6d3fdf69ea5c2d04cefed0c9a5e237ef6bf2631",
+      "data/ars_elemancy/recipe/elemancer_chestplate_1.json": "f24e91977335a53aa14a800a514fedba779049d6eada53ab508040aca14e7855",
+      "data/ars_elemancy/recipe/elemancer_chestplate_2.json": "fecd0c04df3db06ebf50c9488d5f26d26eac757788b744a6b25556f0dc993c9a",
+      "data/ars_elemancy/recipe/elemancer_chestplate_3.json": "5099316d8616aca55f3df29e294b45d4623d4ca866481fe37b24f2f300c5d9bf",
+      "data/ars_elemancy/recipe/elemancer_chestplate_4.json": "101755929921413e034211dfaf7dca18e3d95280f6e31effae3e36e517e49148",
+      "data/ars_elemancy/recipe/elemancer_chestplate_5.json": "7e2e77bb07823b7ed687ca2bda310cfd619e643fc92a4798f9c49debfc39f65f",
+      "data/ars_elemancy/recipe/elemancer_chestplate_6.json": "22acbc592c1ca091868cea709fe2a8daf46119d6a564c35e2bfe765e49bbd6e5",
+      "data/ars_elemancy/recipe/elemancer_essence.json": "3a45de8e76c38c681c1b63ecbd0220f9d7077cb5950c26fb64def63ab319ca82",
+      "data/ars_elemancy/recipe/elemancer_focus_1.json": "b5ecdafb540a954fac0d6a16d76a5bff252a2405fd140a5da7aacd769c396e75",
+      "data/ars_elemancy/recipe/elemancer_focus_2.json": "4d89120049c15cf5561a600bc04211022c9cb4af2e401c26a73c40acebd5de8c",
+      "data/ars_elemancy/recipe/elemancer_focus_3.json": "8d21cfd8fd515d4492dc36dea1c9d97e74090a4217c3fff00d93034ae00f3203",
+      "data/ars_elemancy/recipe/elemancer_hat_1.json": "24594a919be138f8d795c1bd36588c4885d27bb917fb2134248a0281aa1186f0",
+      "data/ars_elemancy/recipe/elemancer_hat_2.json": "29e7cef6d1495fbc625ba7f9b6a7f5f6af96768773952ec38e415d5209d6f47c",
+      "data/ars_elemancy/recipe/elemancer_hat_3.json": "833c862d6dc89f98197873261385406f9a5adf8d107e12bb48ab04a2ac4bb15d",
+      "data/ars_elemancy/recipe/elemancer_hat_4.json": "caae65c861b58ef202151d443ed06c4326784b185b517f9ba04b25f4b23f90b3",
+      "data/ars_elemancy/recipe/elemancer_hat_5.json": "1c53ee246fa58c408002866f8f307855c6c53ec63f96096ca7e81b96ae4152d4",
+      "data/ars_elemancy/recipe/elemancer_hat_6.json": "285b0844b916b6b2e39d900cff30a103d0bc9749061e08310699d08e0579ace2",
+      "data/ars_elemancy/recipe/elemancer_helmet_1.json": "b2a8be2827484efd796456c36e7d885fec60acdafbbaf8924c6da59a8a9d55f5",
+      "data/ars_elemancy/recipe/elemancer_helmet_2.json": "e3b133cb5797d29513f6101ad15afd100614e46b420f35523c41bb9daa8c8f9c",
+      "data/ars_elemancy/recipe/elemancer_helmet_3.json": "e82d659523e6d186783b1c1c4b0d679344847d6fd1a5f498451356b1b61c847e",
+      "data/ars_elemancy/recipe/elemancer_helmet_4.json": "5132c2c4d316e1bf853859f76e454ce9c84a7ad955fbf583bb2fa3e12b40c1b2",
+      "data/ars_elemancy/recipe/elemancer_helmet_5.json": "fbe72c17d345c1f64fd5f436a0808de3f957a6121f25dd34a78fac0499a1724e",
+      "data/ars_elemancy/recipe/elemancer_helmet_6.json": "c0949c385974fce8f93d9725e1cbffdd959bde7f46dfb6f7601d01c0beb5237a",
+      "data/ars_elemancy/recipe/elemancer_hood_1.json": "01d49dcf6b8da12bebe61d48fe5eb2d935aa5c92acf7c33689297e6ea2eac326",
+      "data/ars_elemancy/recipe/elemancer_hood_2.json": "c85fcfeac0d6e9280329ac5d313462d34dd03f3f19a623315939679af560f760",
+      "data/ars_elemancy/recipe/elemancer_hood_3.json": "374214d56ab58983825401506298347a04cb2058a2427389276546adbba779da",
+      "data/ars_elemancy/recipe/elemancer_hood_4.json": "1be7a8f9f0d04631190d71ebbbb7e60298a7801228b796d09f99f598f390021a",
+      "data/ars_elemancy/recipe/elemancer_hood_5.json": "d5c0c56ae9b437910dba3a184a5507c911e0f00d36f06788dfaca573384133ed",
+      "data/ars_elemancy/recipe/elemancer_hood_6.json": "37d10c7b53742326033ff7fbb063494a6e27bbe359afcb0dc3dd8ffc66a07d8a",
+      "data/ars_elemancy/recipe/elemancer_leggings_1.json": "f70917da1ac21357110eb462b46f14e0ffaa2fb17a16ff962bbe472163303597",
+      "data/ars_elemancy/recipe/elemancer_leggings_2.json": "b13dcdf6c6e996c37aaefb31a9b51ba13ed4bf10c78055330030c3e6b3d7f1fd",
+      "data/ars_elemancy/recipe/elemancer_leggings_3.json": "0e57d4d8e4847ea6dd8b4e7684cda3f1e669f2b0bac77f011e94e1ae0ee50190",
+      "data/ars_elemancy/recipe/elemancer_leggings_4.json": "06964ce91371222ff3472fbb9b91e8140a33a9381e8dc2a20f4480d4292d9f9d",
+      "data/ars_elemancy/recipe/elemancer_leggings_5.json": "e11583eed11e737bae3fe9a7b20a97718848f015fd6e017ee0df4ac4cce6d0d9",
+      "data/ars_elemancy/recipe/elemancer_leggings_6.json": "453ba17ee578433ef6da950bb2a64e112c1a91a3d45875c28ddc51648b453987",
+      "data/ars_elemancy/recipe/elemancer_leggings_heavy_1.json": "7043d58e0e33fdcffdc99e1c60aaaaae406e6ec49b0a7c48d9340ec5103ada43",
+      "data/ars_elemancy/recipe/elemancer_leggings_heavy_2.json": "21ece4b4b0619320c54f598a77859cafa12a44d1c477e6bf8afac28ebc471190",
+      "data/ars_elemancy/recipe/elemancer_leggings_heavy_3.json": "802af5f5082c16f4c31e142e28ce4d2b926c476c0647f8227adab60c7fd6d3d0",
+      "data/ars_elemancy/recipe/elemancer_leggings_heavy_4.json": "5791a1c329d829aa40096d008ead5fee14cc3832b6ebde42d0537a69ee51f675",
+      "data/ars_elemancy/recipe/elemancer_leggings_heavy_5.json": "f45925ceb0bc8868498b81fa9a7d31fb8831a22d8a96f557d1092855e5a04b53",
+      "data/ars_elemancy/recipe/elemancer_leggings_heavy_6.json": "404c38249281e4431a6ec1daa6dc9cc5313fe38464e37df5596e6e5301e1d199",
+      "data/ars_elemancy/recipe/elemancer_pants.json": "3d5c0924c140f32227bcb1d7ba11bd448a2dd4e8e090b487e1216a9a8106e8f2",
+      "data/ars_elemancy/recipe/elemancer_pants_1.json": "f7a7793965cbfb769f39a25f5b9866f558a619c81bd5aed251d064a3e0e98e4c",
+      "data/ars_elemancy/recipe/elemancer_pants_2.json": "d360afafc0ba5f4e6b5076289f6aa381f6b283a80c3116890fb669686c7b01fe",
+      "data/ars_elemancy/recipe/elemancer_pants_3.json": "ebe4e54d4268ca8869105ad085854ecfcdeac4560aeb89bc7f9b109aeb1e3eed",
+      "data/ars_elemancy/recipe/elemancer_pants_4.json": "ef9877038f4b6002413ce6dfee35193ad811ab6c01329e70d500522ea1effa34",
+      "data/ars_elemancy/recipe/elemancer_pants_5.json": "3e846d1844200b19c12f48b96aa0aeb45a698ad901a6f5c5c0976919ed216859",
+      "data/ars_elemancy/recipe/elemancer_robes_1.json": "51f179e915677074286f079ac1f34c4c596db8e6d79d71eb08d36bd5c9f95fc3",
+      "data/ars_elemancy/recipe/elemancer_robes_2.json": "1ba127527d50b1db42fdff0b0bb32a405dc3eb2706327c160bc232c041152aff",
+      "data/ars_elemancy/recipe/elemancer_robes_3.json": "9eff231eb1181bc9ca44510e7581a13e991eb852f700dd3d7aa1414b92c14b09",
+      "data/ars_elemancy/recipe/elemancer_robes_4.json": "9e73c45dbf063d74b605330f083ee6476181200aa3fb16cbc2749d8f8bbc230f",
+      "data/ars_elemancy/recipe/elemancer_robes_5.json": "96c961ebc747f81ed46a5336f1009d80ff891eee5acb0940e316efccc5140e6b",
+      "data/ars_elemancy/recipe/elemancer_robes_6.json": "51c762d53938a5531837f29eca04d152bc588f2b20a2ff5efd3c8087950bd563",
+      "data/ars_elemancy/recipe/elemancer_shoes_1.json": "7795f97f9065cd378b1979b52b5365d49a823d52f65e0df0382b5509468dede6",
+      "data/ars_elemancy/recipe/elemancer_shoes_2.json": "4e0bfe4827b2f57db66eca664a599bf07b4e7c3c8d1964694ba38b2b57155ba9",
+      "data/ars_elemancy/recipe/elemancer_shoes_3.json": "e7199ee93616740647a3fb669df704176442b3a392b4d1244692daadb365e746",
+      "data/ars_elemancy/recipe/elemancer_shoes_4.json": "7ebdb3570527efd88b0c230b35bdd304520e16c4f3d6b7ae59029dff3dfe99d1",
+      "data/ars_elemancy/recipe/elemancer_shoes_5.json": "57e966a312be056a0fd9549eef32d8b49752ab7d7bf9b271ba3539a39e1cf416",
+      "data/ars_elemancy/recipe/elemancer_shoes_6.json": "d6be58ba88d3b99b345b5371c58c50912021c08f8a3d4deea0bcbfaca0dd25ef",
+      "data/ars_elemancy/recipe/elemancer_tunic_1.json": "7fba75982f11ef49d3cb074bac1bf6d7b3c9090c609c4f735d63a90d1b0f39b9",
+      "data/ars_elemancy/recipe/elemancer_tunic_2.json": "c777a35eaa87c9aef55cc451ca78ce31b62e23dc3d82af63db4be3da567fa1c9",
+      "data/ars_elemancy/recipe/elemancer_tunic_3.json": "a005373d2afd9eb863a80840a6364cff0352e814a018033b0cc70d606b2806f0",
+      "data/ars_elemancy/recipe/elemancer_tunic_4.json": "7d692d0ab395bd850f9cc44ea88e8d587d5db7c4b3e5628240b0d9c34c047e68",
+      "data/ars_elemancy/recipe/elemancer_tunic_5.json": "e385a30beddf1297827ca58d85211eab5cf7b650906c4c2a130dbb8f76c180cd",
+      "data/ars_elemancy/recipe/elemancer_tunic_6.json": "58bfd4d9c75284b27e279b20fcbcab5feb5b702773907f7219099e3f1ce875ed",
+      "data/ars_elemancy/recipe/lava_bangle_1.json": "28caa8b04248fe4eb57b988c820a75b8e8d6ed26e945a1df8cab0e59f644cb5d",
+      "data/ars_elemancy/recipe/lava_bangle_2.json": "b69bd98fd43b84bf2ff3bdb5f6cc494699efd239a0924c921047ee2aafe7510c",
+      "data/ars_elemancy/recipe/lava_boots_1.json": "f928441801323f1d827b16f791766fdffcecdee3770e5def7e32972758674ed3",
+      "data/ars_elemancy/recipe/lava_boots_2.json": "b4fcf5d0999f677566e398c6b035702847ca9b0c3742e9597569f0ddd9b3ccd3",
+      "data/ars_elemancy/recipe/lava_boots_heavy_1.json": "2b6169e436c808888b54738401167cb8c2e8224571b009bb42d6ae67c36cceea",
+      "data/ars_elemancy/recipe/lava_boots_heavy_2.json": "a0a5a8a9e1c68988b67ad4d48abefb8e7287e2f2d7c23587534e0fb86c5f0ed1",
+      "data/ars_elemancy/recipe/lava_chestplate_1.json": "cfe2bd7c4abfba8b6ce6759cabc0ebd9b99d325b572413af2d384518b0b58104",
+      "data/ars_elemancy/recipe/lava_chestplate_2.json": "31befb465ffc62cd3d1a23cfee332eb935ac2f4b9a5843c7bb756d6b45ffa83f",
+      "data/ars_elemancy/recipe/lava_essence.json": "0448cbb35093b47d478a13168ebf8191e979521b9d1c8b17f9518d45892646a2",
+      "data/ars_elemancy/recipe/lava_focus.json": "01bf2d3773d27b62603caae590293ddf5c0d7d5c2ccaaad309840d94456e41ca",
+      "data/ars_elemancy/recipe/lava_hat_1.json": "a2e2c61b852d20d2cbe8f345826994e173d4c520241c5fbfb7b82788e9a2137f",
+      "data/ars_elemancy/recipe/lava_hat_2.json": "120fbb13e21172c681aa4d86e7aefcc38ce39276e715932a7d2be749dd8927c2",
+      "data/ars_elemancy/recipe/lava_helmet_1.json": "11409f12a9ed4ea8a933a8ca66ab384f332996407a2698774a5e8f17072fdb54",
+      "data/ars_elemancy/recipe/lava_helmet_2.json": "6c3bf9a29eb074e47ebb8a271aa802754928bb52295da3885f037faa1450c68c",
+      "data/ars_elemancy/recipe/lava_hood_1.json": "a2e2c61b852d20d2cbe8f345826994e173d4c520241c5fbfb7b82788e9a2137f",
+      "data/ars_elemancy/recipe/lava_hood_2.json": "93b6dc83365d7d3c2059d80c8b8035c6e63239a8ca29258c9d62f3b5339cb5e9",
+      "data/ars_elemancy/recipe/lava_leggings_1.json": "67a201ddb2a20427475202b77b9b55de5b5009b31dd34d5dcc4b30612449f1ca",
+      "data/ars_elemancy/recipe/lava_leggings_2.json": "95be7a8d8ec367049036e8e9ac3d02a91b45bec1db7f7e130e154ec72e56fd7d",
+      "data/ars_elemancy/recipe/lava_leggings_heavy_1.json": "dc902bbf651e2bae9f91fbd0a1203718a710cd1db102cde08b2170311319ab42",
+      "data/ars_elemancy/recipe/lava_leggings_heavy_2.json": "33772fffbce66e82fd5cd3f5df26472eb211fb539d5f1354db89efcb96fbaa2e",
+      "data/ars_elemancy/recipe/lava_pants_1.json": "3409c25362ec269852a75f86b60752563ed09ac27f22abd99573b955746d2ae7",
+      "data/ars_elemancy/recipe/lava_pants_2.json": "ba5a07ab78318f5a4c4dc987983357395f6f2a2a5c9823d9e4740b60cc3ec48f",
+      "data/ars_elemancy/recipe/lava_robes_1.json": "b186afca42048763668d582babf76cdf93e3a2ea2a0c44028ea3880f5fce6d4d",
+      "data/ars_elemancy/recipe/lava_robes_2.json": "8ce2e056b20a16f46b2411c85d432bdb95641d440992d04182841fbc8fbf1995",
+      "data/ars_elemancy/recipe/lava_shoes_1.json": "c6572fb01bd9586e7d55b781edceb5f703dd6b3246c3cdf0b8b44c86b79cad25",
+      "data/ars_elemancy/recipe/lava_shoes_2.json": "ce4e64d8892442c667e0ef5e8fd2d28cfd4665ea7b6fe9fd2da4530a868aef49",
+      "data/ars_elemancy/recipe/lava_tunic_1.json": "865b0f09d49afff3357edfa3b856b7d6583818beffa915739afd3e9ce89b8ab2",
+      "data/ars_elemancy/recipe/lava_tunic_2.json": "0843330ffe24121a8089d0c59f2b27a360a7503c22c5e4aaa8d35dcdae691856",
+      "data/ars_elemancy/recipe/mire_bangle_1.json": "3ee2a8b7e8dc93671b20dea7e15b6768664988801c6d27694f877ba5ba12997c",
+      "data/ars_elemancy/recipe/mire_bangle_2.json": "d8042f66825874bba6032780afeeb848920bfaf7859620c011668de7545bbf72",
+      "data/ars_elemancy/recipe/mire_boots_1.json": "f21f190c5c6952f2521b7df109068c8437ee53237203f45a95f3df58980cf1f2",
+      "data/ars_elemancy/recipe/mire_boots_2.json": "e541c8cb8985054ea62e790743fbb88971ad5dd75ab75865c7b9dca3c1e1cb60",
+      "data/ars_elemancy/recipe/mire_boots_heavy_1.json": "7a82dd654180ec7e411e5b5776ffde80b847a4c7be5992906825c1554c490b0b",
+      "data/ars_elemancy/recipe/mire_boots_heavy_2.json": "ce57268759d9bb714a4c4429dd46e147f0c7671ecb66d9711432089956a1bffd",
+      "data/ars_elemancy/recipe/mire_chestplate_1.json": "0f1c93ea03444fe52a7a7eca6f79d7ad172ad0204bf29934f44b6c44e5c87d9d",
+      "data/ars_elemancy/recipe/mire_chestplate_2.json": "cef53f4260cc73501bcc667cfa5a69f96826196271ca2d4fd1ff36f451b34621",
+      "data/ars_elemancy/recipe/mire_essence.json": "8dd34cc2c93d0fab4b304541d96b23419778f9026f5723df9e762e25d7a507d7",
+      "data/ars_elemancy/recipe/mire_focus.json": "dc3be6229314e9e0ed3e8b9d1f8818c95b30c58b18c8cc6ec8dad92d092690e9",
+      "data/ars_elemancy/recipe/mire_hat_1.json": "0f597ec38f85c744a7f7e27f47005f781b0c6fd4ecd56cdca7fc3ce25b6b9df4",
+      "data/ars_elemancy/recipe/mire_hat_2.json": "5bb4cc1011c00350debabd27572b8c94875ce1a1ffd0ef4b7a32403ca59ed042",
+      "data/ars_elemancy/recipe/mire_helmet_1.json": "4a5fc0a2cb79aec174d32e384216f777278fe34d44ff6360a0acf9525ad6678a",
+      "data/ars_elemancy/recipe/mire_helmet_2.json": "5cee3f37d13ee41ad891cdae23246b9451c7823a87278980145ced2f4df60404",
+      "data/ars_elemancy/recipe/mire_hood_1.json": "91f38d90b171970620902c23149e4d937a4bc2c341bac608766c9013854d8187",
+      "data/ars_elemancy/recipe/mire_hood_2.json": "78b52e89739f2434180f02c43770dc0fb3ee0af411b83f41bdab36aae062c097",
+      "data/ars_elemancy/recipe/mire_leggings_1.json": "66edb1a0101c2323851c27c0915ee5ebb64de62793937a24cea9f454faeca745",
+      "data/ars_elemancy/recipe/mire_leggings_2.json": "0a0f5bdc5834ed8a7bb91b08f2ff453e07e25c941a811a79231fa3bcb493d7dd",
+      "data/ars_elemancy/recipe/mire_leggings_heavy_1.json": "b48c61d20eca00725e5eee2f6cc5aea918a60ab86bc475c7ee37880ee8ca65b1",
+      "data/ars_elemancy/recipe/mire_leggings_heavy_2.json": "e48bfde38b006297267729a0db831894bacbb1131b752a4b57d469567bc8f318",
+      "data/ars_elemancy/recipe/mire_pants_1.json": "43f4c934efa1cc3b9afe8ca6502e758443f7305e58d1082022ba3558ed9c407e",
+      "data/ars_elemancy/recipe/mire_pants_2.json": "50d6b1c74bc94589227a1771ad0d0112ac95cba39503a47f89f33f8f99b29a9b",
+      "data/ars_elemancy/recipe/mire_robes_1.json": "3434c8f9797cba506322afa9482d587012f9de65d5f2df4ee58e2545b70da5c1",
+      "data/ars_elemancy/recipe/mire_robes_2.json": "351c41e83beb72ceb3a3f23aeb092e04ca33fadad1748efc18d4d80358b51c1d",
+      "data/ars_elemancy/recipe/mire_shoes_1.json": "3db6514a32afdd1a8ace41ce5c37cbbf362cb67cc696efe83a76dc5e9dc0f33c",
+      "data/ars_elemancy/recipe/mire_shoes_2.json": "5e5b754b233e56b3c62d4f63b207772b5a6b4a4e2c380073eec0042a8614f1bf",
+      "data/ars_elemancy/recipe/mire_tunic_1.json": "01311fd0f16de12e7f2ecce13c9ca2995d97cde489c84932a7427efc0755635c",
+      "data/ars_elemancy/recipe/mire_tunic_2.json": "7e2ba8545bb39e17315e5ea42eae024cff6bafc0565a136d144deb9dfaf335d4",
+      "data/ars_elemancy/recipe/silt_bangle_1.json": "56aee52ad2f6ecbaf2bce7b9eb1ebb90d45842b0a5f8d2c50855485817df1043",
+      "data/ars_elemancy/recipe/silt_bangle_2.json": "b3c0446088a7a72e096b1cd7b14fb56a5304d946476f8d417da41b7425f8bf04",
+      "data/ars_elemancy/recipe/silt_boots_1.json": "aea00c722ec5bc4fa370a46b40b6141613cf552d2068e716c2f702a4bceb748f",
+      "data/ars_elemancy/recipe/silt_boots_2.json": "1cc0b05c8be78912d26702dca7b5025243e5ed3984cd4fe5ec9919eb64f782a0",
+      "data/ars_elemancy/recipe/silt_boots_heavy_1.json": "394205dac55fd9684f2881ca8ddf4dd9893c0740d7392b6b1be851fdd5df87ee",
+      "data/ars_elemancy/recipe/silt_boots_heavy_2.json": "277245c2d41ac17f5729d3287a23f0ac011844670c4c1c752ac9b02b9bf6074a",
+      "data/ars_elemancy/recipe/silt_chestplate_1.json": "ff7bf8056d49e206f473e8f9f5bcde894d04d13e0b68113cab098f2ac79c15bb",
+      "data/ars_elemancy/recipe/silt_chestplate_2.json": "317008010cc5d03476fb424556275f1fc7709c1407e5f0c8d0b75b55897be945",
+      "data/ars_elemancy/recipe/silt_essence.json": "4d7435f47be925e9cfff8ac8b1cc06bc276967d4b04255d3bf079c34da438a92",
+      "data/ars_elemancy/recipe/silt_focus.json": "fa29edfd4447ec3881ab7decc85cd264e58bd00f743282e410056829e9e1051f",
+      "data/ars_elemancy/recipe/silt_hat_1.json": "ea2d1d05cde4ed8c8e57b3614803c4856564b7006cd007a698ab675bee52dde4",
+      "data/ars_elemancy/recipe/silt_hat_2.json": "522e3a276b2ca241828d8fc9eaad29b995db01458230398464054ca17d0b1096",
+      "data/ars_elemancy/recipe/silt_helmet_1.json": "77f5982272208fcfb9b89c0323f4ebee4583a070ffa083c72873c4fe9edd0ac3",
+      "data/ars_elemancy/recipe/silt_helmet_2.json": "59abdbf294443f68f8648c982d31344db544d6ce835ef578ea0a68b928de7b9f",
+      "data/ars_elemancy/recipe/silt_hood_1.json": "28d82fe6b9092e18ff0c44c4c2c3d5e1f958643a86542a6c80d3120b115c4af7",
+      "data/ars_elemancy/recipe/silt_hood_2.json": "874d6e9dfdccd976446d152fa8130e7bc4949f3eaab15fb74987d19f1bbaf0db",
+      "data/ars_elemancy/recipe/silt_leggings_1.json": "6592f5962325a537b12fdf8ae3f3907e2c16e214bdc33e2daaa0f1a84b784cfe",
+      "data/ars_elemancy/recipe/silt_leggings_2.json": "685075b1d9b4c642986adfa3f9b3f8522dcb195053e0cc03cb21c23c9d79e207",
+      "data/ars_elemancy/recipe/silt_leggings_heavy_1.json": "ab1bb5bd37e32b87b14f5d45bf22152f1249fdf1a69ab04ed15032f00129fca3",
+      "data/ars_elemancy/recipe/silt_leggings_heavy_2.json": "beddb3954cf96aff35c32baf2a867217ac08567cd1f717c40618ef3740748fe7",
+      "data/ars_elemancy/recipe/silt_pants_1.json": "2b6e35256d868db6736bfc816142d5fc03db2e09f0d93b8e709c2b21ce3bf775",
+      "data/ars_elemancy/recipe/silt_pants_2.json": "cf9edab32d5b9cb68e121f98ccec08297f675aa549706477212274665ccf79ba",
+      "data/ars_elemancy/recipe/silt_robes_1.json": "5b708f733ca4d34c914dbbd1e75245a33d25cd736bb1c8627c8ba1cc43008be7",
+      "data/ars_elemancy/recipe/silt_robes_2.json": "752b3106462a1f314b1d8a7dcabf9e051ef28fd068f86b630290ee3e5214b843",
+      "data/ars_elemancy/recipe/silt_shoes_1.json": "4ea6edf2fbdbaff26ccaa9ca976fe02a64dfd9e2d99cc1333090dc988d8e876c",
+      "data/ars_elemancy/recipe/silt_shoes_2.json": "8e43abb0641f97e09e21ad5c3d610ae2ad151eacc5fa46a208b02550cab33a94",
+      "data/ars_elemancy/recipe/silt_tunic_1.json": "2e084681dadea2201e858ba850ac85dfbbc85d8cae27ae0c0eca6741eca17ab3",
+      "data/ars_elemancy/recipe/silt_tunic_2.json": "55c000934894f25c83c4c55fc35b304c786a481bd6afbf0d8296994716cfe07d",
+      "data/ars_elemancy/recipe/tempest_bangle_1.json": "8c871d513084bbf76be061635d386641da664722c2948336026bbdf9765b5b97",
+      "data/ars_elemancy/recipe/tempest_bangle_2.json": "ed0a698ffb54976ba9286ff61a43b1e218d0f06c6a397e687cf849f83c408b76",
+      "data/ars_elemancy/recipe/tempest_boots_1.json": "edb9b6566991d8b6dddb3957e9eeff751ac1b634ce88bad8d399c6cfb6b66649",
+      "data/ars_elemancy/recipe/tempest_boots_2.json": "f4de5a172449143801d8fe4eb5568a6084660ef5ba43ee1060c3894bc0716f97",
+      "data/ars_elemancy/recipe/tempest_boots_heavy_1.json": "e82e499d877763cd03483e28f020dddff69e9365440766f567d27cab660aa694",
+      "data/ars_elemancy/recipe/tempest_boots_heavy_2.json": "4e50f51174561b3c72607afa163c1e11494d11a427b7c77d7ddb47c709d57d77",
+      "data/ars_elemancy/recipe/tempest_chestplate_1.json": "ae9d731416f6719d3d798b1bbd14c1e60cead393a960ce596e95c68d9b8d120c",
+      "data/ars_elemancy/recipe/tempest_chestplate_2.json": "9d513e2e627637e1bf7fb00c947b3d7b6677c46384f6d5661dda74760d4bf789",
+      "data/ars_elemancy/recipe/tempest_essence.json": "a000b11d947f451e5c98c9ed16ce4a22bff2dc75ae805b258a11cb997bbd10bc",
+      "data/ars_elemancy/recipe/tempest_focus.json": "e23651f750f204464a11aabd9d790b364cf6198e7019d5ddc6030d113bfb47ff",
+      "data/ars_elemancy/recipe/tempest_hat_1.json": "e48b14c6060e93c73d5e1950fe98c51d810bdc3af2a08b3d40a47fa5e3678448",
+      "data/ars_elemancy/recipe/tempest_hat_2.json": "06b8abd15ed0aa57642accf4dda4b835c9cf6677f2b09b664904d8791a10eb0e",
+      "data/ars_elemancy/recipe/tempest_helmet_1.json": "689f55f04fb4407a55c19a15725077fda481dd98c77fdfc8085aa830d2980547",
+      "data/ars_elemancy/recipe/tempest_helmet_2.json": "d757b0ddb86baa735fdf65f9017b68d3dedcdfb4d197cfb98ed783b30d51dcc6",
+      "data/ars_elemancy/recipe/tempest_hood_1.json": "dbd368cc089e909385502592250cf24e239d1248d2840736b79f2b913c789b60",
+      "data/ars_elemancy/recipe/tempest_hood_2.json": "8331d4451d3c4fa2466a3f78d70f50c1c153dd5c73ca6df84c55456c2af459e9",
+      "data/ars_elemancy/recipe/tempest_leggings_1.json": "8e46ded5314a26d51cefadd058b021cf321390ec4076e384c9fba4d21585bfc5",
+      "data/ars_elemancy/recipe/tempest_leggings_2.json": "f6af738659137a9e7772adbadb37acea6e8df07d8ac3b2ff0ee4224f0fb4943c",
+      "data/ars_elemancy/recipe/tempest_leggings_heavy_1.json": "b2d32f07d841ffc88f163395cdae19fcad95e22bed12f01127e013c1e5bd89ea",
+      "data/ars_elemancy/recipe/tempest_leggings_heavy_2.json": "cfb5d6edcd4b36caef1d66cd018e3475af58aeb672a40b79a1418a53d6144371",
+      "data/ars_elemancy/recipe/tempest_pants_1.json": "f3d2ea4d122f9038e8e8974062749a3215334467657d33eb1caefaf129bd4b7e",
+      "data/ars_elemancy/recipe/tempest_pants_2.json": "e32146131394b821c18c5b0e12adff6c6e846de70ea8151dd50cf9ecf40f24cd",
+      "data/ars_elemancy/recipe/tempest_robes_1.json": "52daf2458bb8379bec74377cc1461ae8e7e3f3fbcf021c2d3149ed6d519073e9",
+      "data/ars_elemancy/recipe/tempest_robes_2.json": "730f11d9323f25fe7efe12c3acdf4b98a58bf6cf2a095c8f09240a1af8cf321a",
+      "data/ars_elemancy/recipe/tempest_shoes_1.json": "cfdc1d880c8880d3aadcce1ad09d7ad02e2c863c6a67a9c4b76e9ab79406d91e",
+      "data/ars_elemancy/recipe/tempest_shoes_2.json": "02d36a527f153d0372aa36ad067138711564ff7745ea12bada7d18c33a96a819",
+      "data/ars_elemancy/recipe/tempest_tunic_1.json": "161ac1d15fd8fd1ee8ca3a23a4ee30671928c02aa80ad6010a5de70ff3d93c03",
+      "data/ars_elemancy/recipe/tempest_tunic_2.json": "5ec2ca5cdeed5413df9b0c04ea1ad98c9f75832baabc9d83e67175118ee7358b",
+      "data/ars_elemancy/recipe/vapor_bangle_1.json": "a83d4599ffbdf0f6aa9e5ea3eeb3849610cd460b171d5fbcf0ecef46dff3c05c",
+      "data/ars_elemancy/recipe/vapor_bangle_2.json": "e2718ebaa2eb10b1da230ec40a57cda8092b34697321fbb47787b12fc97ed145",
+      "data/ars_elemancy/recipe/vapor_boots_1.json": "d74616e52dfe8736208bfdf896f4d78551f6bef8ebd404f9a811d0ab8844d85b",
+      "data/ars_elemancy/recipe/vapor_boots_2.json": "ac70011d602a78d39b0a1556a41d59c813fea303aa82d18434d9466f6c9395a4",
+      "data/ars_elemancy/recipe/vapor_boots_heavy_1.json": "7e0f9e13cc3d5e082feaa79e2efd63bcdb24c3350630069f7f454175de4b4bcb",
+      "data/ars_elemancy/recipe/vapor_boots_heavy_2.json": "cfbfa3c4835e05a23767b85e4aa8c4b7124679b8f60eeb14390d9e78e1f081dc",
+      "data/ars_elemancy/recipe/vapor_chestplate_1.json": "91ad186aca03668ea97f5c3de3b205e4f50ecfb858c9887322aa3fafde10a886",
+      "data/ars_elemancy/recipe/vapor_chestplate_2.json": "ac1c2d4bbe51cb306723a4e4078c0102bb4df0fbab7c69cd4fb078fa92c673ae",
+      "data/ars_elemancy/recipe/vapor_essence.json": "cd1a764feff9f324d124cce224b5bcfa096bdeff5c94bfda5303c1cabed8f60d",
+      "data/ars_elemancy/recipe/vapor_focus.json": "c64492ba07c591396dd80efc693d4917a111c88f47fac1bd0c10e9ed1a1d3cce",
+      "data/ars_elemancy/recipe/vapor_hat_1.json": "eb71cd7d117b96206e82b9170cca15967b85164534358f29c6c49eda9b9dbb7b",
+      "data/ars_elemancy/recipe/vapor_hat_2.json": "5261a2e8e3db91d516e8432c317cf3428123953e0612e129de7e313f56d5b3fa",
+      "data/ars_elemancy/recipe/vapor_helmet_1.json": "7e3b571338fffab606b9bad86d90c39f734902799b463abf0df11005aecf59b3",
+      "data/ars_elemancy/recipe/vapor_helmet_2.json": "1d19a29dbfb7833fdba799f6ff969710d93c9377c098c5029df5e323c97b05c6",
+      "data/ars_elemancy/recipe/vapor_hood_1.json": "4afc0b05a24f82a1984d64a0755fbdc636676657f1609028d2af79566e3ddb8d",
+      "data/ars_elemancy/recipe/vapor_hood_2.json": "a4fdf998259e3147737508280cf2eea481aa46f0d7d00090039cf5a3e48d7b1f",
+      "data/ars_elemancy/recipe/vapor_leggings_1.json": "3374a34e3f469e352250bbfb02ad42c6338ab100ac7c713c596f7385133aaa28",
+      "data/ars_elemancy/recipe/vapor_leggings_2.json": "1306735fb6c2cdc2c87d80c2ed567d69eecc7128905778d09e5a7510cd1b4411",
+      "data/ars_elemancy/recipe/vapor_leggings_heavy_1.json": "de3084bf5cd76a1b8b81e54c6a645b460dfa36a23cb5995d3b0e7faf2f61e12c",
+      "data/ars_elemancy/recipe/vapor_leggings_heavy_2.json": "6f0e878180395d61d7a6faf0832575730eb6844d7cb61cf81ee83b8038e42d3e",
+      "data/ars_elemancy/recipe/vapor_pants_1.json": "52be9f20a11f46bf8547e64e19de7176120eb2dc485c567f6724439aca39cfc6",
+      "data/ars_elemancy/recipe/vapor_pants_2.json": "3fbd233573c7537fdd4b2351ffa5326d4b52a6faf4d1fb20d1b0f64e61f4d063",
+      "data/ars_elemancy/recipe/vapor_robes_1.json": "19ea6a35a5074ad8d7c5ee61784ad6189524f672c0f198ee9a33afa1381b0053",
+      "data/ars_elemancy/recipe/vapor_robes_2.json": "a8fe20630b9979c97634072b7be8c79e8d0acdb5c28b83a82339a7ff351aa404",
+      "data/ars_elemancy/recipe/vapor_shoes_1.json": "3a0d108ffbcd498d6c458c9fdb87a946cc3e4b00c3c2153268069f625f92f82e",
+      "data/ars_elemancy/recipe/vapor_shoes_2.json": "a77ed1214ce4d3425badb6cd88a19f77ec9a8458a089b0cf05c113ced727f977",
+      "data/ars_elemancy/recipe/vapor_tunic_1.json": "4d23b662a38efed7d8c318b0e778e07690f0b5a1023c588b5eb0276f8a3f3414",
+      "data/ars_elemancy/recipe/vapor_tunic_2.json": "77231f60cb2cf96f489ef0fb2d17abcf67b31d4664dde797022b0c5af1833dcc",
+      "data/curios/tags/item/an_focus.json": "e09c7c268f90c67b9d38b49bcc23e6993dcb4a4afc5f86b3e8d1cee546e4c1ba",
+      "data/curios/tags/item/bracelet.json": "c4df00b609161ebd959cf5bc67a660e5828ca54560e87c9f2a21c254a5aca1b0",
+      "data/minecraft/tags/item/chest_armor.json": "d077f11e13a8d35ffb59aa19bc0da6a7ff503d53770f4195789046bbb204d127",
+      "data/minecraft/tags/item/enchantable/armor.json": "6507a0069c220aa803cf7e768248734178be8ca3571f2dca035df0c0d9796d94",
+      "data/minecraft/tags/item/enchantable/chest_armor.json": "d077f11e13a8d35ffb59aa19bc0da6a7ff503d53770f4195789046bbb204d127",
+      "data/minecraft/tags/item/enchantable/durability.json": "6507a0069c220aa803cf7e768248734178be8ca3571f2dca035df0c0d9796d94",
+      "data/minecraft/tags/item/enchantable/equippable.json": "6507a0069c220aa803cf7e768248734178be8ca3571f2dca035df0c0d9796d94",
+      "data/minecraft/tags/item/enchantable/foot_armor.json": "f9d4bd28f06fc3fe000255c706c980964e8457447487f46e5154ddb0e6a4a47c",
+      "data/minecraft/tags/item/enchantable/head_armor.json": "c0ba9e4605923c7bc746f5c3cc9f4a63fa840a470b53329c138af2139096302c",
+      "data/minecraft/tags/item/enchantable/leg_armor.json": "65c8a8be614925decec022352e644efdca16f6490cd7a1670aae0de6b68df9e9",
+      "data/minecraft/tags/item/foot_armor.json": "f9d4bd28f06fc3fe000255c706c980964e8457447487f46e5154ddb0e6a4a47c",
+      "data/minecraft/tags/item/head_armor.json": "c0ba9e4605923c7bc746f5c3cc9f4a63fa840a470b53329c138af2139096302c",
+      "data/minecraft/tags/item/leg_armor.json": "65c8a8be614925decec022352e644efdca16f6490cd7a1670aae0de6b68df9e9",
+      "lyrellion/ars_elemancy/ArsElemancy.class": "fd415e1e4829c35bf38ff8d2ae817f0974b34fcdcbcfb438ff8de8fd96e9e783",
+      "lyrellion/ars_elemancy/ArsNouveauRegistry.class": "8d59b320f957b2bc14232757137a108cc301e77e82fe281ea6b638cdabaecc8a",
+      "lyrellion/ars_elemancy/ConfigHandler$Client.class": "3b7b7f0b5ed206d416025595b11ef7183526bf6f5c68f8a7929ebd488e9e1d51",
+      "lyrellion/ars_elemancy/ConfigHandler$Common.class": "3251e3962e9a68e36294bf0095e3f808f91b963f62eea212cecf97dcd5b4ad4e",
+      "lyrellion/ars_elemancy/ConfigHandler.class": "1d3a0438bb519d7496c93e0ef1973756d89f5558179d663fded0a804cfc327be",
+      "lyrellion/ars_elemancy/api/IPropagator$1.class": "a3a1af10d315de16c374215a9a1a3af36553a4fa9a5758227eda33b0bc96815f",
+      "lyrellion/ars_elemancy/api/IPropagator.class": "c745a098c82475c3223e5484ea9611e70f2947cca15956760382530002c1a1a5",
+      "lyrellion/ars_elemancy/api/IUndeadSummon.class": "4863b832c9451ccfc1bd9da5d985e4bfdaa4411194440706ec98ea33b2c78995",
+      "lyrellion/ars_elemancy/api/item/IElemancyArmor.class": "972c8b18396d2b1679c736a8d5771efbef17c34e159af3828f91fda0d92f5bf9",
+      "lyrellion/ars_elemancy/api/item/ISchoolProvider.class": "aa7dcaec1ed591b0935f6ceeb8faeb233d586c8888d0c84a1d731b8ed6ebce45",
+      "lyrellion/ars_elemancy/api/item/SpellPrismLens.class": "86d9489773524ff6c8f5d438886c18f947bd386e1bf497347af8cd92fbcfe24c",
+      "lyrellion/ars_elemancy/client/SpellFocusRenderer.class": "b55451c70eadd83c7c0d30769ddefb72f2fc6875293e6e9759bdf08c726b3387",
+      "lyrellion/ars_elemancy/client/TooltipUtils.class": "25fc59422f0bb117804b78e32c312fa331c4286c2266b2d75ce59010b6c2d184",
+      "lyrellion/ars_elemancy/client/armor/ElemancyArmorModel.class": "b74308d363f02a2fb9b5df6476bfb5cfaa82c654cbb6ffed5e08fece3e9fd194",
+      "lyrellion/ars_elemancy/client/armor/ElemancyArmorRenderer.class": "f70c49167044ee9872548e94dd1cef30650f2ce1deaafc5a4de5945c67002df5",
+      "lyrellion/ars_elemancy/common/items/CinderEssence.class": "f60a21d7b72718c653c9cd2ec4e2264ec575ae7f9b5ef172c0cc4679355bdd4d",
+      "lyrellion/ars_elemancy/common/items/ElemancerEssence.class": "4ef1d52aaeff502aaefc41cbe9a632a6d96189dceffe04611c5b5fd8886d2165",
+      "lyrellion/ars_elemancy/common/items/FusedEssence.class": "469b6607cf105479a4adc534aa6ea6bb32a408d69be06d64b475eb3a35cac519",
+      "lyrellion/ars_elemancy/common/items/LavaEssence.class": "daf4172ccf5ac728a5bee50101f5dea27497dccd23a86c2b0bc081b074b27e0b",
+      "lyrellion/ars_elemancy/common/items/MireEssence.class": "39ffde6608b818a66ab586fef903c9e44986f467a1c61646be4b56ababb99bf9",
+      "lyrellion/ars_elemancy/common/items/SiltEssence.class": "ec6c433e8bcf299748579429956726aaab47a422a34818f5dd8971d9f8596ab0",
+      "lyrellion/ars_elemancy/common/items/TempestEssence.class": "5859472a0926cac2932c744f8aaef3b3fa65e5dc24c095ec5b28fab0293d46d5",
+      "lyrellion/ars_elemancy/common/items/VaporEssence.class": "a774b9c5afa4da0c00aeade10a6a14e0849bdf8bcc753c65a09a0da366a50cd2",
+      "lyrellion/ars_elemancy/common/items/armor/AAMaterials.class": "7cee88c2a473f20f66c20aa35d01957eab7e3a3a46ebf1ff7f7a0811583386e4",
+      "lyrellion/ars_elemancy/common/items/armor/ArmorSet$1.class": "c3517c23b6ab3244d35d1e1bb90f29ba4a3522037a4e01cb422fecc04fdc0b48",
+      "lyrellion/ars_elemancy/common/items/armor/ArmorSet$Heavy.class": "e0fb03f2698cc9887087b3060ddaeb995ff453625055ae334618f4b3715bde27",
+      "lyrellion/ars_elemancy/common/items/armor/ArmorSet$Light.class": "a765ba5a10a98b090b11d7cbb5b2b971a00c643ec08a5fa1004c3cbadcfcc35b",
+      "lyrellion/ars_elemancy/common/items/armor/ArmorSet$Medium.class": "8364b3665f8c9fdb4cd5c04ad4d474c8bfd67774382dd260f0080957a00432b2",
+      "lyrellion/ars_elemancy/common/items/armor/ArmorSet.class": "28e4bf9ce19d4ebeba2ff17dda8f42a7a178188e74dfdeb1840139afbbd6fc15",
+      "lyrellion/ars_elemancy/common/items/armor/ElemancyArmor$1.class": "e2d4fcc563a35c30fa92fd217f4da1792120908d74a571e1f437dc361f75691f",
+      "lyrellion/ars_elemancy/common/items/armor/ElemancyArmor$2.class": "7e9b29576a7962a3ce2ec1fe5003b8237074658f0ba47820b777450a8e97b4e5",
+      "lyrellion/ars_elemancy/common/items/armor/ElemancyArmor.class": "a931534e27c2b62e6b9e30be8b4f69b9292be9bcfe989fc7bf091a8fbac0be3a",
+      "lyrellion/ars_elemancy/common/items/armor/HeavyArmorE.class": "cd8861a4cc015c2fac7869c814bf0612d9b6bdcb286c21997922c73bef7f983c",
+      "lyrellion/ars_elemancy/common/items/armor/LightArmorE.class": "b914f348c07c103644be5a0d3dbdef045aa1ad182e6f7f033ba1b83cbafedac3",
+      "lyrellion/ars_elemancy/common/items/armor/MediumArmorE.class": "0d7cc0ac9129004230ba9888350a397f6e9c9b4450cc53eeb4dfc31821aa5a95",
+      "lyrellion/ars_elemancy/common/items/bangles/ElemancyBangle.class": "2946ce202af7de67e662c28e2fed31ef344467a2df92f5a2ba28b9eef50a839a",
+      "lyrellion/ars_elemancy/common/items/foci/ElemancyFocus.class": "a24989b3aef842eb3726ecc4c19c3f04df9e364cc73819e65796921f3876eca1",
+      "lyrellion/ars_elemancy/datagen/AEAdvancementsProvider$AEAdvancements.class": "af1e69c7581a43912601bfe44e537587484c195fd9568c94776fa1119078e6e8",
+      "lyrellion/ars_elemancy/datagen/AEAdvancementsProvider.class": "64c8822160d4a091c8b94cfcd7f75ddc193e7d4549c68e0b5faff5c23925a8f6",
+      "lyrellion/ars_elemancy/datagen/AEApparatusProvider$ArmorBuilder.class": "1eb1d86c922e8022dc46578ff782910a635aa75e288c4653a5a47aae19366e81",
+      "lyrellion/ars_elemancy/datagen/AEApparatusProvider$ArmorSetData.class": "81e5d051a4df26b5693367b593b2b0808707fc47d5fe4e3610fa95ad0a5afbcc",
+      "lyrellion/ars_elemancy/datagen/AEApparatusProvider.class": "5290ca5cf68ffa08184bfdb9dc85a33e6fc0837e17e36cf42ad6f96aacbdd3dc",
+      "lyrellion/ars_elemancy/datagen/AEBlockStateProvider.class": "ee1f346ebb4d33d2af75737d7ffde2d8c61ac737d40aec1a022ba934d9d07343",
+      "lyrellion/ars_elemancy/datagen/AECasterTomeProvider.class": "116425087a5fdf6eaec11bb9ecd77f8050fca42f78d8d905864a5cf2bb63c228",
+      "lyrellion/ars_elemancy/datagen/AECurioProvider.class": "b1e34452cb7fefc412051dec723f7965ae690eebea1b2829f496d537807004af",
+      "lyrellion/ars_elemancy/datagen/AEGlyphProvider.class": "39faac501191634d594be5c0546aa0631ceed433ac6c57711f4b5f822b1d115a",
+      "lyrellion/ars_elemancy/datagen/AEImbuementProvider.class": "2467e41559923dc80c7343f6c09a03e7844c3d8f39c64fef16af9bf05e588daf",
+      "lyrellion/ars_elemancy/datagen/AEItemModelProvider.class": "de87df75eb6c343beff57ed7adf7340eff11a743b1599c71b3d31b21c77f4cd3",
+      "lyrellion/ars_elemancy/datagen/AELootTables$BlockLootTable.class": "edaeb1f700af2d1dc8e41f7151b52b95dca992e959163fa13e7a9ed517f302bc",
+      "lyrellion/ars_elemancy/datagen/AELootTables.class": "d838df825634f56f44b35b6810f2417e0960801c438c95e67b7d91f4f7f96001",
+      "lyrellion/ars_elemancy/datagen/AEPatchouliProvider$AEPage.class": "970ea19a3d90b5e8352e7d64ad95b41cf54e547e73e470689914b64d93b1e9f2",
+      "lyrellion/ars_elemancy/datagen/AEPatchouliProvider.class": "f960dd8afe0397b7b1d9860a9a52e782c9bfb262056fc913443079a88af4b886",
+      "lyrellion/ars_elemancy/datagen/AETagsProvider$AEBlockTagsProvider.class": "6846bae534081204d65112aacefe8ab85f0deccb87a3709462544e06381cfdaf",
+      "lyrellion/ars_elemancy/datagen/AETagsProvider$AEDamageTypeProvider.class": "e87519ec43e3b18f6197af2ba429e02035e7afde864d5adfcede8090f738b0b5",
+      "lyrellion/ars_elemancy/datagen/AETagsProvider$AEEntityTagProvider.class": "b51d1e375cfbadb1caf816cd838c18e917cf49ec8bd9a91500bd981f66029536",
+      "lyrellion/ars_elemancy/datagen/AETagsProvider$AEItemTagsProvider.class": "d12a300c1daf82ccc22205fd417b5c86f79c7bc588aefbdb7cc07436509dc7ff",
+      "lyrellion/ars_elemancy/datagen/AETagsProvider.class": "0455f63371c740fe94fcb1112da535e63e1ed0d7d0e2505628037bb9621bf29e",
+      "lyrellion/ars_elemancy/datagen/Datagen.class": "5decdb660fcef5dab2b0b687722a680a388312f56a3037189e67e5e336f64afc",
+      "lyrellion/ars_elemancy/datagen/ModRecipeProvider.class": "d6694f041c0b16e9ce88a1a40302525fdc3cca25063f87ce4bf1d00d06109280",
+      "lyrellion/ars_elemancy/mixin/SchoolFocusMixin.class": "b41907f7f101e8e16b745064d3e3f98a8b5d082818e51c72452bdec3174c273f",
+      "lyrellion/ars_elemancy/network/NetworkManager$ClientMessageHandler.class": "160702ec78956171a9e7c7bb48907cb26b0d6a6fdfae2afa27d8cefee1e36f6b",
+      "lyrellion/ars_elemancy/network/NetworkManager.class": "0f3bd74a3761c3259760814b8f0de49e904a018a4440d5f36f4c825348f99c43",
+      "lyrellion/ars_elemancy/registry/ModItems.class": "7cc04211739f5a4dcdc440472ce265041d4aa52cf13d4a5f24f0d4b9231c7af9",
+      "lyrellion/ars_elemancy/registry/ModRegistry.class": "21b560ad7f88be84639dfe6e64e311ce1525e5741441dd8527833072c4761c2b",
+      "lyrellion/ars_elemancy/util/FocusHelper.class": "3f775cddf55deb79e960bac036cb3919e4719da8f8eb584bb00555625a797930",
+      "lyrellion/ars_elemancy/util/ParticleUtil$ParticleBuilder.class": "25f8a0a234baaa3044acb228f9db65b93925d4761b5d1e2f2c4c936d3376bb68",
+      "lyrellion/ars_elemancy/util/ParticleUtil.class": "e8122aaa4da2c830cf01359a3ecdb575e7998a77aa4745fe2fe75d96cc65b1c3"
+    }
+  },
+  "elemental": {
+    "sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
+    "sha256": "ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2",
+    "size_bytes": 2508450,
+    "url": "https://mediafilez.forgecdn.net/files/10042/550/ars_elemental-1.21.1-0.7.12.1.jar",
+    "entries_sha256": {
+      "META-INF/jarjar/metadata.json": "8df7017be9f63dbe74bec01e320e281ad56e3661a4973c7df2ef16c8f712f391",
+      "alexthw/ars_elemental/ArsElemental.class": "bedd7021ff128498aa9b4745325b374054b2b1a733bda1578797a33deaac88a8",
+      "alexthw/ars_elemental/ArsNouveauRegistry$1.class": "7be697371942121994bcf0f7904cd79cbc7b9547bfa8a3148e6282b01003c373",
+      "alexthw/ars_elemental/ArsNouveauRegistry$2.class": "dc8d2aed02ea36c6aa9a0c6c074d5f90d4ab0b5d206db1155b9c9634139708d3",
+      "alexthw/ars_elemental/ArsNouveauRegistry$3.class": "eea0e5085006c07a71d7a4538fbdf32345b853907a25493174ed70cecf137416",
+      "alexthw/ars_elemental/ArsNouveauRegistry$4.class": "342b84df55793c227e5f10302f3097e4505bc919a745b88432545478e94a64e5",
+      "alexthw/ars_elemental/ArsNouveauRegistry.class": "2644463ac31b368067b85b8cb05fcf648cc61592046d99422432ef372c1072db",
+      "alexthw/ars_elemental/ConfigHandler$Client.class": "ad80d34f222f72e9d47085f43d0e5a854bda0204e58321a2482ffad45b5c40d9",
+      "alexthw/ars_elemental/ConfigHandler$Common.class": "99d79a10a88d08c829afaaa20950bdbaeb72483bacb564ea1246b9030ce1e603",
+      "alexthw/ars_elemental/ConfigHandler$Startup.class": "c58d2adc96271bd8cc49930d2008363385709e78f2e7d81300f91fba4ff92800",
+      "alexthw/ars_elemental/ConfigHandler.class": "80ae837146f8ce83a3b0a25e2147ea91eb65d9d6cda66f722309957903c3aed1",
+      "alexthw/ars_elemental/common/entity/mages/EntityMageBase$1.class": "2594a2f33ea3332d2b508e80d2fa1389e6ba5795038b89a4197b31d45d372f37",
+      "alexthw/ars_elemental/common/entity/mages/EntityMageBase$2.class": "6aaf1dcac987264bb18d1d626019a18d93e6ac91fec6b83ad35a12daebc74c30",
+      "alexthw/ars_elemental/common/entity/mages/EntityMageBase$MageResolver.class": "a8f0e0e850fcdb66f12ed846543377b61fc00fe9ff46f39c69f9e594920bbbf5",
+      "alexthw/ars_elemental/common/entity/mages/EntityMageBase.class": "24f10a361d3236204d8ffddb1d078bd9f7e5c36e5d7508905a53016019eae513",
+      "alexthw/ars_elemental/common/entity/spells/EntityLavaGeyser.class": "41fecb95c49747a3b1c18803c7f75eb927880851980b25efef212288da5c831e",
+      "alexthw/ars_elemental/common/entity/spells/EntityMagnetSpell.class": "cacf603b7f0ca0cece8a4b76f74a6296274ed1b98cde481d4720301e9315eed2",
+      "alexthw/ars_elemental/common/entity/spikes/EnchantedDripstoneEntity.class": "09bece7cc14d3e01eb245818d60f515a57e5af25a08b1d85729df13d77055d2e",
+      "alexthw/ars_elemental/common/entity/spikes/IceSpikeEntity.class": "6641480ffcc42a9e5ecbd4316ea48132c0a252832fccc9398e2dcc45af101de6",
+      "alexthw/ars_elemental/common/entity/summon/SummonCamel.class": "9f4922e629ba33d0079bdd4662c297ede8f83c971e1298749f0b217cc97af0b3",
+      "alexthw/ars_elemental/common/entity/summon/SummonDolphin.class": "dae402549fb50fc515d3365cc550ba10311a8eb3645cc339d8de1547ba0b0117",
+      "alexthw/ars_elemental/common/entity/summon/SummonSlime$CopyOwnerTargetGoal.class": "eed03b3a3da8a4f05c674cc28775f565ad76d60ab373a8df6174cf5b7dcb562d",
+      "alexthw/ars_elemental/common/entity/summon/SummonSlime$Variant.class": "8dfd35b51024c0403eb46ddd0f56c31609cc04d3a295967e5745a2a8e361d8da",
+      "alexthw/ars_elemental/common/entity/summon/SummonSlime.class": "0e65c6d717370a74bc8ff25128e5f8913a6319c1a8ce3ddc75ed57d8dd3e4492",
+      "alexthw/ars_elemental/common/entity/summon/SummonStrider.class": "576fe8c5b3691ae57304276449d817f33db86b8015474f6278834d5e35296a33",
+      "alexthw/ars_elemental/common/glyphs/EffectEnvenom.class": "44622979b3cabf1c597ceea234a32043c165473198cbf4068d25ef96d0048322",
+      "alexthw/ars_elemental/common/glyphs/EffectGeyser.class": "29ef5556def573a768a6013d1bf2e8724b67923d5ea076b44f4528b82df81495",
+      "alexthw/ars_elemental/common/glyphs/EffectSpark.class": "b4be396e3dfc0c29afcff094c753e069762461a613a7154c2ab09be2cd9b5c95",
+      "alexthw/ars_elemental/common/glyphs/EffectSpike.class": "9e39ae984bd3ccdaf6d78cf2486d2b8a07862f4591956bc4ad3015aa1ec6f0b4",
+      "alexthw/ars_elemental/common/glyphs/EffectSpores.class": "31757726efb6809d0eb54949e69496e6d7eface74adb0be69848e6c88d894ed3",
+      "alexthw/ars_elemental/common/glyphs/EffectSummonSlime.class": "c2c0c6eef33f86fab892c6a0d7adc7532ca9004687d4c522601dd2559096bdda",
+      "alexthw/ars_elemental/common/items/ElementalCurio.class": "5dcc3f8a6ffacad05939d64e59f863a6f104e87805d0518926fc55170d69f28b",
+      "alexthw/ars_elemental/common/items/armor/AAMaterials.class": "1526babcf167fc27d3c3e734a5bb85bdabd48b2ce9bd58f016eb67c5ccc98361",
+      "alexthw/ars_elemental/common/items/armor/ArmorSet$1.class": "81aa606bfddb5e3c99d70fc30583795df061908e8c087057ad1e516d9e1957aa",
+      "alexthw/ars_elemental/common/items/armor/ArmorSet$Heavy.class": "5979b6750f25434e570452f92debdb4555a20b1353ce6e704f4d440594966798",
+      "alexthw/ars_elemental/common/items/armor/ArmorSet$Light.class": "aa891abe4b48d5ab0a2900c599495408f4f33e9ecbf9fbb8f7f7afbc492dc446",
+      "alexthw/ars_elemental/common/items/armor/ArmorSet$Medium.class": "086e30e45a757f7aa84c19c2909a284c545b018d2eec4af370b34553a8a7e211",
+      "alexthw/ars_elemental/common/items/armor/ArmorSet.class": "00bd46db1ed68adb1b3c69f4f91c3b8b5096e8a39b352965fafbc49409e9f3e5",
+      "alexthw/ars_elemental/common/items/armor/HeavyArmorE.class": "919753de83c5c927c8a275ec90a51478490e4c4030d01a9d848f5497e96d8686",
+      "alexthw/ars_elemental/common/items/armor/LightArmorE.class": "60d23fe2018aa348902c7feff0eb42f8bbdd07e53cb6e2f2ed2dd7016ef573cb",
+      "alexthw/ars_elemental/common/items/armor/MediumArmorE.class": "fc1119589a65c5eeb07042c45ca93bc6e149495143ead6037121d288047d491a",
+      "alexthw/ars_elemental/common/items/foci/ElementalFocus.class": "e23b1e7f4621bf957de8603fe4d707aecbbe079a86f4ce5179a757ead3d11bc2",
+      "alexthw/ars_elemental/common/items/foci/GreaterElementalFocus.class": "5f4a5e7d3081433921feb4a2123b37aa59617e1fa2116f7408493d5e43fd5211",
+      "alexthw/ars_elemental/datagen/AEApparatusProvider$ArmorBuilder.class": "1cb9553b19a8be0457d9aa4d6716e94a7bcac38a85a839e6c5bdf5d56d7c623c",
+      "alexthw/ars_elemental/datagen/AEApparatusProvider.class": "2686a866bbc27c75ec09ecd5f3bb22a9c17d001c84068e4422dc019ea2e8c860",
+      "alexthw/ars_elemental/event/DamageEvents.class": "1dc284b6cb32b312a0977dd34f001a6958a3ad36e5a30910af3492f3a43f79b6",
+      "alexthw/ars_elemental/event/Events.class": "0897e8f37f67167132b977ee8bb5e026f7d47535fc08af8604b7eb071813f975",
+      "alexthw/ars_elemental/event/GlyphEvents.class": "05fca236b556e9d56b950630bab45db1d18d1d311582ce0d30a5846492c04dbb",
+      "alexthw/ars_elemental/event/SummonEvents.class": "fa52bf7762a38e3234960ed0c4d0922468ca43e13e02d258b4e8601526f19efa",
+      "alexthw/ars_elemental/mixin/CutMixin.class": "2c33ac64cd3dfb9a6f11965f2ea98e611bb0767ada5e6da5886c8a1efb38c918",
+      "alexthw/ars_elemental/mixin/GrowMixin.class": "761f0a244b25435dd47cf871a174dfe46e0d8ca21d071686eb8c5978f7b4b8bd",
+      "alexthw/ars_elemental/network/NetworkManager$ClientMessageHandler.class": "749835031efc28a41cb46a6d06e2eaf1781765a2b2e602cd34b2af7d45a92e4c",
+      "alexthw/ars_elemental/network/NetworkManager.class": "72d616bffb4334bf4c50e0422fb908a2168eb4fc93a8f6ae97393b85a972fc15",
+      "alexthw/ars_elemental/registry/ModItems$1.class": "7ab2737628a3f700f4a9808674ae80be6c35cb664f765af2da87018da62dccdd",
+      "alexthw/ars_elemental/registry/ModItems$2.class": "37bd140c2f05513a2b6a01d06b06bb4eefa8ec3737a7168c0123b2c53efb0da2",
+      "alexthw/ars_elemental/registry/ModItems$3.class": "77ccd61de4c0e431894128857abdb014f7a3618312d675b03fd43e8f80e87e88",
+      "alexthw/ars_elemental/registry/ModItems$4.class": "f8768df054da3ff65dab9621c155d59bcd343c8cf35494b1b29880b005ff753e",
+      "alexthw/ars_elemental/registry/ModItems$5.class": "aca8de473760d4dae23ac73b274b37bfd7a657bdc1f913c17f77dd341a6b3145",
+      "alexthw/ars_elemental/registry/ModItems$6.class": "c36da2d309bf454554ec0eb34a181616f77b8a394ef18e374510e3f52fc9cbe9",
+      "alexthw/ars_elemental/registry/ModItems$7.class": "b4224cce2676959dcde3d4231aaa9ac65646b99bf4b5e8c4abaf8209abd222b0",
+      "alexthw/ars_elemental/registry/ModItems$8$1.class": "0fe4f16a9e198f5dbd5250563e53a074761dfa61d4dd70fd6cb0a232d22f2b3a",
+      "alexthw/ars_elemental/registry/ModItems$8.class": "5cb63c2bac669496c1130f7a5b6e660037e6cbdabbb64f5d12cb8e0d31131a27",
+      "alexthw/ars_elemental/registry/ModItems.class": "78bf4d79ce3c672514e3307dd43209b924bc82951f13cca3a50efef8ead5af3e",
+      "alexthw/ars_elemental/registry/ModPotions.class": "3a94b96949f7d013713259671fbb65baeda41e48746e7a4d64916f6aeb41599b",
+      "alexthw/ars_elemental/registry/ModRegistry.class": "a22ba723345a4b68fc9d63b32b6f05e6ddb25e0a0da67c35a64916c389b39b49",
+      "alexthw/ars_elemental/util/CompatUtils.class": "cfe70e854b8857318f07c628a3a65e148c29b6f2714f6a2b2c4b15a2a0915fa6",
+      "data/minecraft/tags/damage_type/always_hurts_ender_dragons.json": "f19a0673398e6c9d73d5d5e6159be11b05a3d2e9f4fca6019fe54748a9c8b943",
+      "data/minecraft/tags/damage_type/bypasses_armor.json": "5be0debe65def87594bf2a62a0c51d7a90ba257d9dc0b55bed5353833b9d50e8",
+      "data/minecraft/tags/damage_type/is_lightning.json": "9bd25f950894a8e8e1e6de96c8a6f63fd902381465d9a4a5190779e5d2654994",
+      "data/neoforge/tags/damage_type/is_magic.json": "312bfb84be4136563bb153aeb727fb0fef3a6b0988ff608f55e192b2dc74a1c0",
+      "data/neoforge/tags/damage_type/is_poison.json": "2eac11ce0ab82bb77d86695a64b40132b66dd89cdf90104a1e88b821f45a8e1c",
+      "data/sauce/tags/damage_type/air_damage.json": "e5f886a6dffd3a6c3006e4d02a21b403d574e9a31e106fa9fcb86df26df8650c",
+      "data/sauce/tags/damage_type/fire_damage.json": "7145fdbc005486c24b176036682c2b73310e313a96f919c199b34f252934ba34",
+      "data/sauce/tags/damage_type/water_damage.json": "b12f52f05c891eda6c056e670e4f536dc2ea549fb0db83cb5cf4912dd769dbc0"
+    }
+  },
+  "nouveau": {
+    "sha1": "34172009aa3bdef9449e863c4223fdbe947a891d",
+    "sha256": "24cb2ec429f830428fb7d133c6240605431d3ea6dfa0a0e5dc513a0f52b22092",
+    "size_bytes": 19964709,
+    "url": "https://mediafilez.forgecdn.net/files/9924/713/ars_nouveau-1.21.1-5.14.0.jar",
+    "entries_sha256": {
+      "META-INF/jarjar/metadata.json": "f4a9b7c7e25f78da34835bae91c826a4398775481135ebe3b9342b20a7984ecd",
+      "com/hollingsworth/arsnouveau/api/ANFakePlayer$FakePlayNetHandler.class": "47b4d07d2a085ce1685eaf0e2f1bfe1b94d22176a52b029d8fe4b6421f8ee50b",
+      "com/hollingsworth/arsnouveau/api/ANFakePlayer.class": "98e40ed62ffa25106ad8f975a2be07d308941a81eb5ee73d318a3bb414c076de",
+      "com/hollingsworth/arsnouveau/api/ArsNouveauAPI.class": "173f5b1fa30f71d29d981af35a5ef32a8139891e7ad050f4287baedc7476bdb1",
+      "com/hollingsworth/arsnouveau/api/block/IPedestalMachine.class": "7907f2f40d764ed59fb44c06099cbe2cf127837450fb8eab0e5bb1bed829c928",
+      "com/hollingsworth/arsnouveau/api/entity/ISummon.class": "985bf650cb4039725509763f8c32beec253348dfc7945be4e2e9630fe74ef66b",
+      "com/hollingsworth/arsnouveau/api/event/EffectResolveEvent$Post.class": "469f198071137640107141ae84dae3a3aaa200006c3eca5e79c6d7a18bf0e378",
+      "com/hollingsworth/arsnouveau/api/event/EffectResolveEvent$Pre.class": "600c5fee64c720d6b18ba285f5563f7d60a22354e4a82cc67ee899f97151a2e4",
+      "com/hollingsworth/arsnouveau/api/event/EffectResolveEvent.class": "25af871cff668537b13a155acaac84cb2938514f4834fdaf587b66f4db9a31f7",
+      "com/hollingsworth/arsnouveau/api/event/ManaRegenCalcEvent.class": "06377ad820742cde4330210bc8dddbb1e3316e6616f23b15f167e3be1b38b0c2",
+      "com/hollingsworth/arsnouveau/api/event/MaxManaCalcEvent.class": "4f267e927fb4cb1e207a1b4020677e3bd0023fa9a37f7a159e059321559cf095",
+      "com/hollingsworth/arsnouveau/api/event/SpellCostCalcEvent$Post.class": "adc8082d03f2e68b534ccd98828f51af3db5ce9a1d7282e815dc87121fdca08b",
+      "com/hollingsworth/arsnouveau/api/event/SpellCostCalcEvent$Pre.class": "f6618217fb43568ce636b6804d1ff15f5463b2ad2e2944734bc69e26385cc3dd",
+      "com/hollingsworth/arsnouveau/api/event/SpellCostCalcEvent.class": "5e263d0ec75aca183600ea9ea154b0362026df5ad0e201c64ba01137348faa24",
+      "com/hollingsworth/arsnouveau/api/event/SpellDamageEvent$Post.class": "685287df7a4d36ce02d5fc7ef6621988a942dcfbf7a36258afa79fb0ef3b11e4",
+      "com/hollingsworth/arsnouveau/api/event/SpellDamageEvent$Pre.class": "d6207308270557051dcf45ae147d7cba8e38d7d505d1cc7349b0d43150d6f485",
+      "com/hollingsworth/arsnouveau/api/event/SpellDamageEvent.class": "1f35ca3db93cb253521e6cbf41b970ce987098218d0a113be981080c10b0f8d1",
+      "com/hollingsworth/arsnouveau/api/event/SpellModifierEvent.class": "6d65e86e48ca321f6cc0e260c934d4ae8e4552bdea68db8d56e15412b324e180",
+      "com/hollingsworth/arsnouveau/api/item/ISpellModifier.class": "f66d860dfb123d8a2be663671666ce834d8b87ba094f1e4756e50747ff6956ad",
+      "com/hollingsworth/arsnouveau/api/item/ISpellModifierItem.class": "1fffbb7868b156162761cf4771afb00cc8483c2f6688df5f2b3e99f6868400d2",
+      "com/hollingsworth/arsnouveau/api/perk/IPerk.class": "a34f41a168dfc7850a9a0819fbf513e9b94dbe3d8160cc9d96c98ba5d8bfb789",
+      "com/hollingsworth/arsnouveau/api/perk/IPerkHolder.class": "6b63aabf38f498647b2d5163a97f32cd35d7245ac3f9d904d134a796f83948a3",
+      "com/hollingsworth/arsnouveau/api/perk/ITickablePerk.class": "1cd31ce6bcd3146aee8f0ad9c92220757a63429375e4d523c2886db3149cb044",
+      "com/hollingsworth/arsnouveau/api/perk/PerkSlot.class": "09f00b2599758f41e9912759e01c5168692e499ce085f8e508fa3b77ab631473",
+      "com/hollingsworth/arsnouveau/api/registry/PerkRegistry.class": "61e93f4792b085d1e2eb348f8edb4a184292e30e1a4d62aa14d00159661b7bd3",
+      "com/hollingsworth/arsnouveau/api/source/AbstractSourceMachine$1.class": "56e4bedb5f4bf313800ea71c04060010ff91c2714b703844935c1e4fd1144677",
+      "com/hollingsworth/arsnouveau/api/source/AbstractSourceMachine.class": "54ade299f6e5f751075211d2803579db4d16ca18f26f9aa0c09eda76b14ec96e",
+      "com/hollingsworth/arsnouveau/api/spell/AbstractAugment.class": "702feb5dff4e7193bce94a0b0667b01621f8e4206e059fc62c2c29b9da004b2b",
+      "com/hollingsworth/arsnouveau/api/spell/AbstractSpellPart.class": "3bf9f19ed90164544ba48cfe65123dc17d019d73821ea3e82d57a8f8c61f78d9",
+      "com/hollingsworth/arsnouveau/api/spell/IDamageEffect.class": "b1325949e82fa9c6985af8952cb08c8a3dbf21b47f97fe06239009c34f011331",
+      "com/hollingsworth/arsnouveau/api/spell/IPotionEffect.class": "a5afcfe737d23d778730fa4d51f4ca2bf8a73768418159fc8e8b70f2dedbf8fa",
+      "com/hollingsworth/arsnouveau/api/spell/Spell$Mutable.class": "565045d9bee487eae62fb3f820750af0643a3fdf4d1ccb4e544c3870c9117f7d",
+      "com/hollingsworth/arsnouveau/api/spell/Spell.class": "27f02726e9855c28ad1e9f51f7ed5db69d80e14d2d2df6b4405e06610a8f7a74",
+      "com/hollingsworth/arsnouveau/api/spell/SpellContext$CasterType.class": "4fd521110ce05097a074bc6fa48f2621ca76432f0f95549b640d2daa129727b1",
+      "com/hollingsworth/arsnouveau/api/spell/SpellContext.class": "faa36f38802c3bda8eee6fe528495762a905598d682d87b7930053e677b80961",
+      "com/hollingsworth/arsnouveau/api/spell/SpellResolver.class": "00884e42aa03e087871de96d32426fd771fba6a85f6479cff9679a09d9a13311",
+      "com/hollingsworth/arsnouveau/api/spell/SpellSchool.class": "fd458304539eebfa26afdbb89dc24c8a2253f4242276f414568bc928a9dac1c7",
+      "com/hollingsworth/arsnouveau/api/spell/SpellSchools.class": "bf96f3d342771ebf58fef871c44150d6b16f4a69d1aeba5c030b4925789476b8",
+      "com/hollingsworth/arsnouveau/api/spell/SpellStats$Builder.class": "031c2240e9d2d6349cce68114010e1e199c8656a5447a3a518546c5fa0898fca",
+      "com/hollingsworth/arsnouveau/api/spell/SpellStats.class": "8166888b0f61e41c3b015fd8a7621e36dd0447cccc8efc5ae73990d598621568",
+      "com/hollingsworth/arsnouveau/api/spell/wrapped_caster/TileCaster.class": "1d9282fde60bfc6d36b96d688df94c38a9afc7983262978c996bb04336738880",
+      "com/hollingsworth/arsnouveau/api/util/CuriosUtil.class": "e284521857099437e25617639e92ffb9d3286a35712acb3cd9ae31da6d46d90d",
+      "com/hollingsworth/arsnouveau/api/util/ManaUtil$Mana.class": "33d5d23c52090595c5df43fb7dbb11eebdebdd5161895668ddd5d8375c38c03c",
+      "com/hollingsworth/arsnouveau/api/util/ManaUtil.class": "c24934f36e00c43ecac4fc477c021af77822504e8a3a8403e359b3dcececc8d0",
+      "com/hollingsworth/arsnouveau/api/util/PerkUtil.class": "eee16d3e7910cbecea6a456babacc01ca8d31c9b17254e99fb5fae902a36859e",
+      "com/hollingsworth/arsnouveau/api/util/SourceUtil.class": "5eb16f0b3ccf948d40877efc15e726c6b30a4dd7d7cac8655160aacd50ba93d8",
+      "com/hollingsworth/arsnouveau/common/armor/AnimatedMagicArmor$1.class": "c5f6605c9f8803b2a2e599f531055bfd1aef5ff63fc7a811e7586a596ec88415",
+      "com/hollingsworth/arsnouveau/common/armor/AnimatedMagicArmor.class": "234d5e2f37a6d284b968b77e910f174a02bcf610a0c67dbdf1a97edfc9a72788",
+      "com/hollingsworth/arsnouveau/common/block/tile/AlterationTile.class": "c4c923d99c6a901462a896aa8b65a85830b64b8604950a024340de543cd5106d",
+      "com/hollingsworth/arsnouveau/common/block/tile/ArcanePedestalTile.class": "3f55d2603832c9d61d38d08dde577313ee94536a4db729533ee3b3db16bf3997",
+      "com/hollingsworth/arsnouveau/common/block/tile/EnchantingApparatusTile$GetRecipeInput.class": "cd469a88293623d1fa1dffaa03c8cd98090d86408ccb9d9745bafea8dc72498c",
+      "com/hollingsworth/arsnouveau/common/block/tile/EnchantingApparatusTile.class": "5ef356e5a3b1d5786cce2d181f2e8a3820eafa02e544fc295141bfded48d1ed2",
+      "com/hollingsworth/arsnouveau/common/block/tile/ImbuementTile$1.class": "2d2f8390a831537e0abfba243498e213e4bf51c7818c14feeff973277bc4ffc1",
+      "com/hollingsworth/arsnouveau/common/block/tile/ImbuementTile.class": "621b9beffe783a6f7611fa210a0a1b7fb94bb27b8716baca174a48ebe1427c1f",
+      "com/hollingsworth/arsnouveau/common/capability/ManaCap.class": "046aa5fa0c0a1d35b18d01c89acac5f73521455a89470f5b83db00a992a9178e",
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/ArmorUpgradeRecipe$Serializer.class": "38d8b9dd0723c956655fdae76978d1aaf6ba195bf718eaa57635b399ab2a75cf",
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/ArmorUpgradeRecipe.class": "f5b3dad5cec0a102885623be091c6a02ad69a91d626c89e4d437c95724c12ba8",
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/EnchantingApparatusRecipe$Serializer.class": "6471c59691749a2fe17bd9cd05aaef831597383ba84b00254ddc9330e3e54c14",
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/EnchantingApparatusRecipe.class": "aeca15d17a62049d5c8ef2b7296b4de89a7ad4a88194f3418e1dab7e2c145066",
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/IEnchantingRecipe.class": "e077bec6263cfe842aa300a2d8fd632d2670a3f0e1dff8ef168de2f6ff613892",
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/ImbuementRecipe$Serializer.class": "9005968fb3184eef213059c5845a5165264eb12dd89b691548fac129b9ebd6fe",
+      "com/hollingsworth/arsnouveau/common/crafting/recipes/ImbuementRecipe.class": "4ce7733e33805769d9a5e0af5293c89de5fda19fdaffee980c05c41371b4f70f",
+      "com/hollingsworth/arsnouveau/common/entity/Cinder.class": "8413043209c497e06710f548e6623a93afff4dd1a11f816244bce4f2f36ddcfb",
+      "com/hollingsworth/arsnouveau/common/entity/EntityLingeringSpell.class": "d35edab63c8becaadcc639bd5386fbbc992ed7a0d35d4220250c30a96c38b9e9",
+      "com/hollingsworth/arsnouveau/common/entity/Starbuncle$1.class": "485e110efd0c8160fc555eac46c4dc93a46b517a316fed0260905052a085b69a",
+      "com/hollingsworth/arsnouveau/common/entity/Starbuncle$2.class": "b7e97983ec1c72bc031856ab2fc5300099600653e0d8aefdf7caf06c29064fac",
+      "com/hollingsworth/arsnouveau/common/entity/Starbuncle$StarbuncleGoalState.class": "37871e320c792b50bdef2428fd22868143d58450f1e79a4f54c91bfb4e71e90a",
+      "com/hollingsworth/arsnouveau/common/entity/Starbuncle.class": "cb8b7a5fee3a502ab0590acd3b05ee649a5a21922e6e04fba0d4f17c2bd5e286",
+      "com/hollingsworth/arsnouveau/common/entity/SummonHorse.class": "8124daca1dc7cca9f513276c291a4b5add9060fc4233b7d36e69318ea0cf9f0a",
+      "com/hollingsworth/arsnouveau/common/entity/SummonWolf.class": "7a51131a7fd1a93458b245841ebd68b01a2fd77e0cd8339d10936e4762c4292f",
+      "com/hollingsworth/arsnouveau/common/items/PerkItem.class": "c817dd7e0b42df4fdb7be586135ff6e82ada153420909d61d603a23e8d01c97b",
+      "com/hollingsworth/arsnouveau/common/items/data/ArmorPerkHolder.class": "ea7531013ad4c0eb244e90ecb658a8f3349d8511e6792753de2f7da8776535f3",
+      "com/hollingsworth/arsnouveau/common/potions/FreezingEffect.class": "b55f0bf341b37b947134b51afdc855b68973b190d0ecee18bd4ea2b7b68a3704",
+      "com/hollingsworth/arsnouveau/common/potions/ShockedEffect.class": "37f592104486dbde4fd15cb199d31af8df44c251cdf1e443a7b234c564ed120e",
+      "com/hollingsworth/arsnouveau/common/potions/SnareEffect.class": "24b722911e1e4611c924fa5532db2518f6336aec54443f6af22a18606cf148e2",
+      "com/hollingsworth/arsnouveau/common/spell/effect/EffectCrush.class": "f2655a3ec7df42a58c7909ed3b642dbea3b4f8452773ffa3ba2f09ffff01991f",
+      "com/hollingsworth/arsnouveau/common/spell/effect/EffectCut.class": "f5693c718e9539c3799ae205c75a7aeb652b55dc5b959aad01c55735fa2cecf4",
+      "com/hollingsworth/arsnouveau/setup/config/StartupConfig.class": "b29f5b9e9605c190be20e4cabecde2dea37832c27110e1e3873afb2bbe37e2e0",
+      "com/hollingsworth/arsnouveau/setup/registry/DataComponentRegistry.class": "2f5289d703be65db559ed4f7be6f6252e65e354e708d80cbcc8ede77780d1069",
+      "com/hollingsworth/arsnouveau/setup/registry/MaterialRegistry.class": "c02873f67a79f49b62465d5faa448b28d7288eadfddda47758ce1d20fcac125f",
+      "com/hollingsworth/arsnouveau/setup/registry/ModPotions.class": "24150d57e0353ea5be91bfea0fa72d9d45965bbccba90154284515999b61d786",
+      "data/ars_nouveau/recipe/first_armor_upgrade.json": "420716a87fbe152e1ed792afbe34b6bfd32a341f35962ab94ef58cc88c2bd906",
+      "data/ars_nouveau/recipe/second_armor_upgrade.json": "996c19eedf755517000c97e78983de5f2006f898ef3a46093ae42d56bc85c86d",
+      "data/minecraft/tags/damage_type/always_hurts_ender_dragons.json": "2467a42a8145655e48581d260da792da9a686a0a91756420e472d66b701c0756",
+      "data/minecraft/tags/damage_type/bypasses_armor.json": "d1c61d0d9b4d0c91c18b6de0dd12bf20f7a23fd0be098f1e0d89b28f3a8b429a",
+      "data/minecraft/tags/damage_type/is_fall.json": "035cd66b44f020c4c33c12280756775b01fc5792b55980274a238c0b16faa6d6",
+      "data/minecraft/tags/damage_type/is_fire.json": "ab9a36ce87d2819d5523e12533d0762e2743ceb46605925d52d3405b9d8aefe4",
+      "data/minecraft/tags/damage_type/is_freezing.json": "8f5de84568155bf5f3c492f84693b42eac01c6ff3089142b5979ea0d66ef72b8",
+      "data/minecraft/tags/damage_type/no_knockback.json": "ed8b603aaa4b7c6f911759605a08f853e70518a0d9be58e511eef05c03a02e8d",
+      "data/neoforge/tags/damage_type/is_environment.json": "ed8b603aaa4b7c6f911759605a08f853e70518a0d9be58e511eef05c03a02e8d",
+      "data/neoforge/tags/damage_type/is_magic.json": "2467a42a8145655e48581d260da792da9a686a0a91756420e472d66b701c0756",
+      "data/neoforge/tags/damage_type/is_physical.json": "ed8b603aaa4b7c6f911759605a08f853e70518a0d9be58e511eef05c03a02e8d",
+      "org/apache/lucene/ars_nouveau/analysis/hunspell/Root.class": "ca9bc45b6bd3715d8cef40e8f21d784491eecc89994a169b411fcbec3d401d67"
+    }
+  },
+  "curios": {
+    "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
+    "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+    "size_bytes": 411934,
+    "url": "https://mediafilez.forgecdn.net/files/9806/453/curios-neoforge-9.6.1-1.21.1.jar",
+    "entries_sha256": {
+      "top/theillusivec4/curios/Curios$1.class": "93e54f22f95fb02c6cd7da0e105ca674d14454e3d6113696c21306041ac477a1",
+      "top/theillusivec4/curios/Curios$ClientProxy.class": "31812e77700dcd25bfd1ff98c64b3b8a6627cfd4c5e28df04d5b6ff8e16f4737",
+      "top/theillusivec4/curios/Curios.class": "1c1c00b0a4ef32acf6ebb43ee31ff7bd2c37541a378f42723241761b716dd3d2",
+      "top/theillusivec4/curios/api/event/CurioAttributeModifierEvent.class": "73f1626f437bc125ab77a5601eb6d36199e3da8f7bdd943e6802d6670e01f802",
+      "top/theillusivec4/curios/api/type/capability/ICurio$DropRule.class": "6fc2d0583d96bacfa48ca6d64537319a93820ab281083e383d8ae2ef07ba0300",
+      "top/theillusivec4/curios/api/type/capability/ICurio$SoundInfo.class": "c9d1b895c5cca67dccaf572d47b83848ae53163289ff3661a3da4fb4b50a91e2",
+      "top/theillusivec4/curios/api/type/capability/ICurio.class": "7a89888a57dcebe042613a5f91c056e8e2d618b978819ae892e6a24ae8431922",
+      "top/theillusivec4/curios/api/type/capability/ICurioItem.class": "a090ee8cd435897c5681156433da3d0d2828635eff7e58e1558cdd5e59d2e5dc",
+      "top/theillusivec4/curios/common/capability/ItemizedCurioCapability.class": "e5ba3b5fc1beccded7f4656e6d60341fece5dc2c389700b1082069ebdec62230",
+      "top/theillusivec4/curios/common/event/CuriosEventHandler.class": "c3fa67881916346f6187f5226ce3744cf6bab97a23666790b2c1d8dfa6fad278",
+      "top/theillusivec4/curios/common/inventory/CurioStacksHandler.class": "ee06cc2f3c9c561423ca8a78acab258b2b66cf6f3c89e8ebba2b97b658c95b78",
+      "top/theillusivec4/curios/mixin/CuriosImplMixinHooks.class": "0d3af7a769fbe99e5cea12429b19044f9731a69c27f6f17d04c758ccb243daa0",
+      "top/theillusivec4/curios/mixin/core/MixinCuriosApi.class": "034bef461c3a80610e316a4231f6161e95fc89a0e38ed6eb1b80644f561346a1"
+    }
+  },
+  "neo": {
+    "sha1": "214c5293c8599b0aaadfdbfa92453ba23918a219",
+    "sha256": "1f9cc68fe9ec0416475d34ce76e95a696b9721d5d338168563dab0632c3d2956",
+    "size_bytes": 3551255,
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-universal.jar",
+    "entries_sha256": {
+      "META-INF/jarjar/metadata.json": "93f8a4b1eaf1691a8e875a52c095dedffaba4ff76f9ea40f362eea969f210c7d",
+      "data/minecraft/tags/damage_type/always_triggers_silverfish.json": "f33c9dcabca08db061b0577f72166cd28f0355bd0ac0f046079c427cd2bdd016",
+      "data/minecraft/tags/damage_type/avoids_guardian_thorns.json": "f33c9dcabca08db061b0577f72166cd28f0355bd0ac0f046079c427cd2bdd016",
+      "data/minecraft/tags/damage_type/bypasses_armor.json": "f33c9dcabca08db061b0577f72166cd28f0355bd0ac0f046079c427cd2bdd016",
+      "data/minecraft/tags/damage_type/bypasses_wolf_armor.json": "f33c9dcabca08db061b0577f72166cd28f0355bd0ac0f046079c427cd2bdd016",
+      "data/minecraft/tags/damage_type/no_knockback.json": "f33c9dcabca08db061b0577f72166cd28f0355bd0ac0f046079c427cd2bdd016",
+      "data/minecraft/tags/damage_type/panic_causes.json": "f33c9dcabca08db061b0577f72166cd28f0355bd0ac0f046079c427cd2bdd016",
+      "data/minecraft/tags/damage_type/witch_resistant_to.json": "f33c9dcabca08db061b0577f72166cd28f0355bd0ac0f046079c427cd2bdd016",
+      "data/neoforge/tags/damage_type/is_environment.json": "37cc491a1ab41cbe8ea3d84457d9614a1e4becd989bc23d8e718d43b18e83474",
+      "data/neoforge/tags/damage_type/is_magic.json": "1ef792a67f861fa13a153548c41771724c1eaaedf718c335ac187f64c78a9ba9",
+      "data/neoforge/tags/damage_type/is_physical.json": "e8d3d042edb18caecc148db86d2745cf27dd560316a676df53d8579dec6e8536",
+      "data/neoforge/tags/damage_type/is_poison.json": "f5582475a8ae3edd9e3fbfcb22059db84b5c4fcb6c0b5c3f79c4ef6cfc32aca0",
+      "data/neoforge/tags/damage_type/is_technical.json": "c887224681fcf0c17dd2c791ad66b54f5d9bc7845e3ac0ed697b26aad5851f9a",
+      "data/neoforge/tags/damage_type/is_wither.json": "d948f43ab4f13986e7c8aa4488a467bbe23b9e4a3358669cd0eeb0e04cb627a0",
+      "data/neoforge/tags/damage_type/no_flinch.json": "91d5f5a9c7937d7454cbc2f6ea8e64107d03a4c4aa30da4567519156a0100184",
+      "net/neoforged/neoforge/common/CommonHooks$1.class": "34922e42ea76e6ff9670dcf3347ca59bf7ab5f7d9bd604c88dfd9ce1ea20234c",
+      "net/neoforged/neoforge/common/CommonHooks$2.class": "57e1130a11cd76569ded62d5c8ba036ee98d43fe475b6f6ae082f2959115250f",
+      "net/neoforged/neoforge/common/CommonHooks$BiomeCallbackFunction.class": "02dadcf2a624e379a76ce17a718be192d6d2b8a6658194f7b0f585996717d0da",
+      "net/neoforged/neoforge/common/CommonHooks.class": "86c8a56c77fff474bf4fe90f0354ad32698f018b5e19dc52a2725ee5ff96c73e",
+      "net/neoforged/neoforge/common/NeoForge.class": "903e5ac9b59d208af8c118bf781d5e4c4e381fa17735b50a8ebca1bee9689953",
+      "net/neoforged/neoforge/common/extensions/IItemStackExtension.class": "244993a9cd1a5e99507c88a0a8e1d65b6ef997d44bd73ab696a510ccf2d0397e",
+      "net/neoforged/neoforge/common/property/Properties.class": "c5a90038934930021bcf3bf36564a4f16c1a4ac01006465b5a02700acdfd1b64",
+      "net/neoforged/neoforge/common/util/FakePlayer$FakeConnection.class": "4373f6bd3d35141e958aad35824bfd3bde1e2d76e4ccb137bc5256e12df91ec2",
+      "net/neoforged/neoforge/common/util/FakePlayer$FakePlayerAdvancements.class": "c016f722f6a0182c7890351ba95fd42c78964f954ca12bb699172064e774dd44",
+      "net/neoforged/neoforge/common/util/FakePlayer$FakePlayerNetHandler.class": "21381d7f38416c599ce8c450492c21e8effaf8a293f3e91b587eb748bea70ee3",
+      "net/neoforged/neoforge/common/util/FakePlayer.class": "ef7dd60ef56054543b1a18464185a7e5d71b5493c7fc30c615d537e0005939d0",
+      "net/neoforged/neoforge/common/util/RecipeMatcher.class": "6e08fad39059bad2a4051f8d1748062902e5bb3a8433a8ac581834a004e865e5",
+      "net/neoforged/neoforge/energy/EnergyStorage.class": "406e9b97c648cadd6b83e106f11d3f8674713febd0d9533edf3fb4798bbcc635",
+      "net/neoforged/neoforge/event/ItemAttributeModifierEvent$ItemAttributeModifiersBuilder$Key.class": "44bc5021c711f5784f303342f780cad488909add0c8441c76e8102d1fad1385e",
+      "net/neoforged/neoforge/event/ItemAttributeModifierEvent$ItemAttributeModifiersBuilder.class": "d0cb0eb64629ddba35f7013ca8a49e3af13acbf6c1e98e1e53b6a7b9dda6e205",
+      "net/neoforged/neoforge/event/ItemAttributeModifierEvent.class": "67913d84d62c3a016589816e9f4a80ce4ad26173717f95c2fdbbe77220421f0a",
+      "net/neoforged/neoforge/event/entity/living/LivingDamageEvent$Post.class": "b060bb9c2dd61be9ca3947c12cb020e25adf1afb8767f9d4fa967a61a04c4ed4",
+      "net/neoforged/neoforge/event/entity/living/LivingDamageEvent$Pre.class": "334c37bea8cb1fdfe6a1a27a01fb9eba6c8ce43e30d3ec13706367be75f18cac",
+      "net/neoforged/neoforge/event/entity/living/LivingDamageEvent.class": "07bb9f5464222a18f2e868142c197500a4cf60183bff4e8e17d56f359ea19d28",
+      "net/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent.class": "0f13dcd0307f561141a4f1883c1cad2d345efbad52953396a50ef8baba626d87",
+      "net/neoforged/neoforge/event/tick/EntityTickEvent$Post.class": "bfe3cb31495e3cfa92c6665a0097a40f43c60d45eb3fd8c20aedfbdc57af18f5",
+      "net/neoforged/neoforge/event/tick/EntityTickEvent$Pre.class": "560046b249b6746c52f6dc6bba1abff47edfb896685b0ae3c2d36630a7a90f63",
+      "net/neoforged/neoforge/event/tick/EntityTickEvent.class": "b63719860586bc8aee6f5403fd9a59daeebd81b888e3e9b3d6459f10ba365f18",
+      "net/neoforged/neoforge/registries/DeferredRegister$Blocks.class": "1ba235d4f85904c1daa9353fa4da170b4a9c8a21f69b8c67acde226bec5c60bb",
+      "net/neoforged/neoforge/registries/DeferredRegister$DataComponents.class": "29404d7fa5d52342131daef1dee81a5cec2a0902ea8aa929eda47eb823ce4e48",
+      "net/neoforged/neoforge/registries/DeferredRegister$Items.class": "579f9bde3d21afe1a95fb13a43d59f39e2b80fea5741a083432f89a02682ce71",
+      "net/neoforged/neoforge/registries/DeferredRegister$RegistryHolder.class": "39c89a075e95cfb4de7c620744fce2f369173c12ed5b12697cff5aa5d72cb1f9",
+      "net/neoforged/neoforge/registries/DeferredRegister.class": "cd5da7b9ad502d54a3265cde9c64f2ced86986ecce6c301a153821761c4ecb95"
+    }
+  },
+  "sauce": {
+    "sha1": "2e892cb216e99ffad5b3a1d571ae47be5838207e",
+    "sha256": "7dc6c37de506e7924869abe6d90041c0b09205b99892beb8ab84eec36544efce",
+    "size_bytes": 300281,
+    "parent": "elemental",
+    "entry": "META-INF/jarjar/sauce-1.21.1-0.0.77.116.jar",
+    "entries_sha256": {
+      "com/alexthw/sauce/ArsNouveauRegistry.class": "577bfdae22742e7dd4c02f87ef097a6b474dd8719b6f9241e2a83acf6306d967",
+      "com/alexthw/sauce/Sauce.class": "bb01b0978de752201a477636c42e3de2438c1fcd4dc742d5611a2a0e1accda82",
+      "com/alexthw/sauce/api/item/IElementalArmor.class": "68119185776753d6f63cc7eb896d849432988070bc3e095eeb8c48b6c51c3bc2",
+      "com/alexthw/sauce/api/item/ISchoolBangle.class": "8ecc847650108f16766e71bd7289f1bc635df8eb7fcd74e8e5545fcd8b2539a2",
+      "com/alexthw/sauce/api/item/ISchoolFocus.class": "caf741bb3dc8bc3fe3e09efac6281eea2ad5f9912a231774e7943537f2372d9b",
+      "com/alexthw/sauce/api/item/ISchoolProvider.class": "205a1e1a88d83c371b55cae49f0a8e36980144382c09768571cc514aa23a89df",
+      "com/alexthw/sauce/common/recipe/ElementalArmorRecipe$Serializer.class": "bf6969e617b6f5ffd219ff87cb9c5be2637f33cbc6fb0b1bd8258efcfc05bcd9",
+      "com/alexthw/sauce/common/recipe/ElementalArmorRecipe.class": "5ab81fcd25312947cd4547fbdc8e10bada5122f4ef98eb309a34c6a29c1a39d1",
+      "com/alexthw/sauce/event/AttributeEventHandler.class": "1c2c8f1c2772cb1cbea5c5fc105a2cd717be03b0a627f306ffdf39e8e1678c72",
+      "com/alexthw/sauce/event/DamageEventHandler.class": "b126d541e237021637e0b514441b17726d8a878d7fc7a5d1307d0ee6a0697c8c",
+      "com/alexthw/sauce/mixin/ManaDiscountMixin.class": "b207a97d880b367c030a4fdd96cb22a6aef425c2cee4ef57a0ba5d35cec01f45",
+      "com/alexthw/sauce/registry/ModRegistry$1.class": "b14aa72d382308178bf5508b9f6242c49a2590de98e45f7273c78666f0424f37",
+      "com/alexthw/sauce/registry/ModRegistry$2.class": "0e41c8b84e23b7f80e0c67f213c75f393b0b4881aec4319b8af3f4a0f194c946",
+      "com/alexthw/sauce/registry/ModRegistry.class": "51c4ad6fb75e2a61e6029146a59f187486805083d43a4776e24c283d719f6043",
+      "com/alexthw/sauce/registry/SauceTags.class": "20f5e8c16b1734c958a9fe16c3367f13379f8ab70586efec9758e5261e4ce2a5",
+      "com/alexthw/sauce/util/CompatUtils.class": "aae6f89ec8661ef23b74fcd2c7ca389e58d761e98f62366d55308a4977895977",
+      "com/alexthw/sauce/util/GlyphEffectUtil.class": "609695c43d9d8b12618e8fa55d640fac7a207bc7e412c4a129ef7767eebc8d0f",
+      "data/sauce/tags/damage_type/air_damage.json": "d7c0837647fc4f4d9b586b3a4c4295622167a451ba1c940581a45e5d980e9a66",
+      "data/sauce/tags/damage_type/earth_damage.json": "3671e921c69ef762d1095b617ad1bd7820fa361e9d4df8136d94f15f53102e4d",
+      "data/sauce/tags/damage_type/fire_damage.json": "8be2aeccbb07fec7a3f16e787e4a6b8c4edef50f6f9c86d8a703477f0d507de4",
+      "data/sauce/tags/damage_type/water_damage.json": "23119c0f3ecdac1ec3db34b0a88bc752d874b3bd722a4acf599ebf6b51596970"
+    }
+  },
+  "old-sauce": {
+    "sha1": "dfed5fbabf136f1438f810d81785419278f7231f",
+    "sha256": "33c51a5241a9728c7428bf4dc4deca15f5b0e3c239d5bde173e0b67610fd026e",
+    "size_bytes": 216920,
+    "parent": "elemancy",
+    "entry": "META-INF/jarjar/sauce-1.21.1-0.0.29.73.jar",
+    "entries_sha256": {}
+  }
+}

@@ -1,82 +1,76 @@
-# Ars Elemancy 1.18.3 — evidência estática do JAR instalado
+# Ars Elemancy 1.18.3 — fechamento técnico por ID
 
-Status: `PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY / NO_MUTATION / RUNTIME QA NOT TESTED`
+O [manifesto](EXACT-1.18.3-N2-EVIDENCE.json) liga os **105 IDs** às fichas e aos **250 arquivos** de receita. Uma família tem um foco, um bracelete, uma essência e três conjuntos de quatro peças. A ficha do foco conserva o caminho da família. A composição dos 7 grupos não mudou. A contagem de peças individuais permite vincular cada entrada a seu slot, parâmetros, consumidores e custo.
 
-Este documento é evidência documental própria, produzida por inspeção read-only. Não copia código nem assets do provider. Ele complementa — não substitui — a [matriz causal](PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md) e o [checkpoint histórico](../../meta/PHASE2T-ARS-ELEMANCY-CHECKPOINT.md), que permanecem como descrição source-pinned.
+## Proveniência e escopo do binário
 
-## 1. Identidade do artefato
+A [modlist do RPG](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd/PROJECT-INSTRUCTIONS/modlist/modlist.md#L1071) do blob `5886f09c5e89dc556f402de26edd017e20c705be` registra `ars_elemancy-1.21.1-1.18.3.jar` em #043. O [dossiê](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd/PROJECT-INSTRUCTIONS/modlist/Addons%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-ars-elemancy%20v1.18.3.md) tem blob `e305854a83c02124a006d68ea5a12f77618fabc7`. O [arquivo oficial 8349780](https://www.curseforge.com/minecraft/mc-mods/ars-elemancy/files/8349780) coincide com o SHA-1 do dossiê e com a identificação da PR #1279.
 
-- Artefato físico autorizado: `ars_elemancy-1.21.1-1.18.3.jar` (diretório lido de `MODS_PATH.txt`; nada foi modificado).
-- SHA-1: `f7e01437c86fc74e2abb2ad93554dc20c30b214b`.
-- SHA-256: `502366f85dfde7bf13ceef571cc3c2ba9c7960d35fa54d5e2cdf6e8f407fc9cf`.
-- Tamanho: `792.016` bytes.
-- Mod ID: `ars_elemancy`; versão `1.18.3` (`${file.jarVersion}` no manifesto); Minecraft/loader: `1.21.1` / NeoForge.
-- `META-INF/neoforge.mods.toml` lido diretamente do ZIP declara `modId="ars_elemancy"`, `displayName="Ars Elemancy"` e `license="GNU Lesser General Public License v3.0"`. A divergência de licença em relação ao `LICENSE` GPLv3 do source fixado já está registrada em [PROVENANCE-DELTA-PHASE2T-ARS-ELEMANCY.md](../../meta/PROVENANCE-DELTA-PHASE2T-ARS-ELEMANCY.md) e não foi resolvida por escolha silenciosa.
-- Source pin: `Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751`, release-aligned com `1.18.3`. Hosts físicos declarados no check-point: Ars Nouveau `5.13.1`, Ars Elemental `0.7.10.1`, Sauce/Curios; ABI/runtime efetivo permanece **NÃO VERIFICADO**.
-- O JAR contém 67 classes sob `lyrellion/ars_elemancy/`; 683 entradas ZIP no total.
+- `ars_elemancy`, 792 016 bytes, SHA-1 `f7e01437c86fc74e2abb2ad93554dc20c30b214b`, SHA-256 `502366f85dfde7bf13ceef571cc3c2ba9c7960d35fa54d5e2cdf6e8f407fc9cf`.
+- Minecraft 1.21.1, NeoForge 21.1.250, JDK 21. A lista atual declara #044 Ars Elemental 0.7.12.1, #047 Ars Nouveau 5.14.0 e #211 Curios 9.6.1+1.21.1. A análise usa publicações oficiais 10042550, 9924713 e 9806453. As referências a 0.7.10.1 e 5.13.1 no [checkpoint original](../../meta/PHASE2T-ARS-ELEMANCY-CHECKPOINT.md) são históricas. Os hashes dos hosts representam as publicações consultadas. Não há suposição de paridade com arquivos locais sem hash.
+- `META-INF/jarjar/metadata.json` identifica Sauce 0.0.29.73 em Elemancy com faixa `[0.0.29,)` e Sauce 0.0.77.116 em Elemental com `[0.0.77,)`. Entre os dois, só o segundo atende às duas faixas. Seus caminhos, tamanhos e hashes estão no manifesto. As conclusões de Sauce se referem a esse candidato. A resolução efetiva do loader e alterações posteriores dependem do pack.
+- [Fonte correspondente](https://github.com/Lyrellion/Ars-Elemancy/tree/dfb18286106aca1ca39a9b0053d64a1ef5041751). Os 263 JSON sob `data/` têm conteúdo equivalente após leitura JSON nos diretórios `src/main/resources` ou `src/generated/resources` do pin. Isso não afirma equivalência de build. Preservada a [divergência GPL/LGPL](../../meta/PROVENANCE-DELTA-PHASE2T-ARS-ELEMANCY.md). Só se publicam descrições próprias, referências técnicas e resumos de integridade.
 
-Comandos reproduzíveis (substituir `<JAR>` pelo caminho autorizado):
+## Fechamento do universo
 
-```powershell
-Get-FileHash <JAR> -Algorithm SHA1
-Get-FileHash <JAR> -Algorithm SHA256
-(Get-Item <JAR>).Length
-jar tf <JAR> | Select-String 'lyrellion/ars_elemancy/.*\.class$'
-javap -classpath <JAR> -p -c <classe.fully.qualified>
-javap -classpath <JAR> -p -v <classe.fully.qualified>
+O ZIP tem 683 entradas, 635 arquivos. São 67 classes próprias, 263 dados, 282 recursos de apresentação, 15 entradas de cache, cinco arquivos em `META-INF`, mixin, logo e metadados do pack. `ArsElemancy.<init>` @22/32 registra configurações, @36 os registros e @39 a inicialização. `ModRegistry.registerRegistries` @4–53 liga materiais, blocos, itens, receitas, serializers, aba, componentes e condições. Os registros de blocos, componentes e condições ficam vazios. `ArsNouveauRegistry.init` @0/3/6 chama `registerGlyphs`, `registerPerks` e `linkDamageResistances` com retorno imediato. Os helpers de registro de feitiço e ritual não têm inclusão local. `NetworkManager.register` obtém o registrar de protocolo 1 sem payload próprio.
+
+As 33 entradas de material incluem 12 de suporte e 21 conjuntos próprios. Quatro chaves de tag de dano declaradas no código não criam DamageType ou população de tag local. Os três [PerkSlots](REGISTRIES.md) e os dois registros de upgrade (tipo e serializer) são insumos das peças. `FusedEssence` não tem item registrado. A [apresentação](PRESENTATION.md) e a aba criativa não criam casts. O único mixin amplia [reconhecimento de foco](MIXIN.md). Não se somam novas magias, entidades, rituais, perks, glifos ou blocos.
+
+Os 13 JSON de tags cobrem 7 focos em `curios:an_focus`, 7 braceletes em `curios:bracelet`, 21 armaduras por posição em cada uma das 4 tags vanilla e 4 tags de encantabilidade específicas. As três tags agregadas de encantabilidade de armadura, durabilidade e equipável têm 84 IDs cada. A conferência cruzou membros exatos com cada slot e com as saídas dos JSON. [Aquisição](ACQUISITION.md) distingue 249 conteúdos de receita após normalização. A duplicação física não produz outro item.
+
+## Âncoras JVM do addon
+
+Offsets decimais são locais ao método em `javap -p -c`. Os nomes completos aparecem nas chaves do manifesto. Os relatórios vinculados detalham as condições de servidor e os métodos dos hosts.
+
+| Superfície | Instruções de referência |
+| --- | --- |
+| Escolas | `ModRegistry.<clinit>` @115–132 Tempest, @139–156 Cinder, @163–180 Silt, @187–205 Mire, @212–230 Vapor, @237–255 Lava. Elemancer usa `SpellSchools.ELEMENTAL`. |
+| IDs | `ModItems.<clinit>` @19–115 literais de foco, @236–332 essência e @349–451 bracelete. Construtores de conjuntos médios @137–227, pesados @474–564 e leves @579–669. `ArmorSet$Light/$Medium/$Heavy` registram cabeça, torso, pernas e pés @25/47/69/91. Conferir os sufixos em `BootstrapMethods`. |
+| [Foco](FOCI.md) | `ElemancyFocus.applyItemModifiers` @5/13/16/19/20 confirma filtro, fator, constante 2, produto e `addAmplification`. `getBoostMultiplier` @14/177 despacha para @223/241/259/277/295/313/331. `ConfigHandler$Common` @75/89/103/117/131/145/159 inicializa 1,0 com `define` sem faixa explícita. `getDiscount` @3–15 consulta o padrão 0,25 em [0, 0,99] @23–35 da configuração. |
+| [Ambiente](CURIOS.md) | `curioTick` @7–68, `applyEnvironmentalEffects` Fire @144–177, Water @180–252, Air @255–333, Earth @336–362 e recursão @364–397. `getAttributeModifiers` @47–75 cobre Earth. |
+| [Bracelete](BANGLES.md) | `ElemancyBangle.getAttributeModifiers` @17/223 lê subescolas e seleciona Air @262–304, Anima @315–332, Earth @343–360, Fire @370–435, Summon @446–463, Water @474–533. |
+| [Armadura](ARMOR.md) | `ElemancyArmor.getDefaultAttributeModifiers` @2/27/56/81/110 e `getManaDiscount` @2/5/8. `ArmorSet.<clinit>` @0–27 e @30–54 constrói mapas de fraqueza e inverso. A defesa pesada no ramo Elemental é +75. O laço híbrido usa +50 próprio e +25 mapeado. |
+| [Consumidores](HOST-CONSUMERS.md) | Distinguir o predicado do foco na parte, seleção para custo, evento da fonte, mitigação por atributo e efeitos de quatro peças. O portador e a vítima podem ser entidades diferentes. |
+
+## Reprodução
+
+Salvar o manifesto ao lado dos JARs externos usando os nomes `elemancy.jar`, `elemental.jar`, `nouveau.jar`, `curios.jar` e `neo.jar`. As URLs estão em `url`. Executar com Python 3, sem inicializar mods. Para conferir o pin, extrair a árvore do commit em `upstream/`.
+
+```python
+import hashlib, io, json, zipfile
+from pathlib import Path
+m = json.loads(Path("EXACT-1.18.3-N2-EVIDENCE.json").read_text())
+for key, info in m.items():
+    if "parent" in info:
+        buf = zipfile.ZipFile(info["parent"] + ".jar").read(info["entry"])
+        Path(key + ".jar").write_bytes(buf)
+    else:
+        buf = Path(key + ".jar").read_bytes()
+    assert (len(buf), hashlib.sha1(buf).hexdigest(), hashlib.sha256(buf).hexdigest()) == (
+        info["size_bytes"], info["sha1"], info["sha256"])
+    z = zipfile.ZipFile(io.BytesIO(buf))
+    for n, h in info["entries_sha256"].items():
+        assert hashlib.sha256(z.read(n)).hexdigest() == h
+z = zipfile.ZipFile("elemancy.jar")
+rows = {}
+for n in z.namelist():
+    if n.startswith("data/") and n.endswith(".json"):
+        j = json.loads(z.read(n))
+        assert any(f.is_file() and json.loads(f.read_bytes()) == j for f in
+                   (Path("upstream/src", t, "resources", n) for t in ("main", "generated")))
+        if n.startswith("data/ars_elemancy/recipe/"):
+            out = j.get("output", j.get("result"))["id"]
+            rows.setdefault(out, []).append(Path(n).stem)
+assert len(rows) == 105 and sum(map(len, rows.values())) == 250
+assert {i: sorted(v) for i, v in rows.items()} == {
+    i: v["recipes"] for i, v in m["elemancy"]["items"].items()}
 ```
 
-Os offsets abaixo são de `javap -p -c`, não source lines; onde aparência de string é construída por concatenação, `javap -v` foi usado para ler as constantes de `BootstrapMethods`. Os dumps ficaram apenas em `scratch/` e não são versionados.
+```sh
+javap -p -s -c -v -classpath elemancy.jar lyrellion.ars_elemancy.registry.ModItems
+javap -p -s -c -v -classpath elemancy.jar lyrellion.ars_elemancy.common.items.foci.ElemancyFocus
+javap -p -s -c -v -classpath sauce.jar 'com.alexthw.sauce.common.recipe.ElementalArmorRecipe$Serializer'
+```
 
-## 2. Classes presentes no JAR e achados por família
-
-### 2.1 Camada comum às sete famílias
-
-| Elemento | Classe / método | Achado material com offset `javap` |
-|---|---|---|
-| Escolas | `ModRegistry` static | `tempest` 115-132 = Air+Water; `cinder` 138-156 = Air+Fire; `silt` 162-180 = Air+Earth; `mire` 187-205 = Earth+Water; `vapor` 211-229 = Fire+Water; `lava` 236-255 = Fire+Earth; cada uma via `SpellSchool.withSubSchool`. `elemancer` usa `SpellSchools.ELEMENTAL` diretamente em `ModItems` 561 e 666. |
-| IDs de registry | `ModItems` | Sete foci em 338-368, sete essências em 415-445 e sete bangles em 450-480, todos com prefixo `ars_elemancy:`. `ArmorSet$Light/$Medium/$Heavy` registram 12 armaduras por família; `javap -v` confirma os sufixos `_hood/_tunic/_pants/_shoes`, `_hat/_robes/_leggings/_boots` e `_helmet/_chestplate/_leggings_heavy/_boots_heavy`. Total documentado: 105 itens (7+7+7+84), 0 glyphs e 0 perks próprios. |
-| Foco — amplificação | `ElemancyFocus.applyItemModifiers` | `element.isPartOfSchool(spellPart)` em 25; `getBoostMultiplier()` em 13/29; `ldc2_w 2.0d` em 30; `SpellStats.Builder.addAmplification` em 32. A adição é condicional ao filtro de escola; não é +200% de dano automaticamente. |
-| Foco — buff por escola | `ElemancyFocus.getBoostMultiplier` | `lookupswitch` de sete nomes em 49-110 e `tableswitch` 0..6 em 113-128, retornando `Tempest/Silt/Vapor/Mire/Lava/Cinder/ElementalMasteryBuff`. Defaults `1.0` em `ConfigHandler$Common` 75, 89, 103, 117, 131, 145 e 159. |
-| Foco — desconto | `ElemancyFocus.getDiscount` | Lê `MajorFocusDiscount` em 13-15; default `0.25`, intervalo `[0,0.99]` em `ConfigHandler$Common` 39-43. `ElemancyArmor.getManaDiscount` chama `getDiscount(List)` em 30 e `Mth.ceil` em 31. |
-| Foco — tick ambiental | `ElemancyFocus.curioTick` | Guarda `level.isClientSide` em 7-10, exige `Player` em 21-24, exige `regen_bonus` (default `true`, `ConfigHandler$Common` 45-52) em 33-48 e executa quando `tickCount % 20 == 0` em 53-59. |
-| Foco — efeitos ambientais | `ElemancyFocus.applyEnvironmentalEffects` | Fire 144-177: `isOnFire`/`isInLava` → `SPELL_DAMAGE_EFFECT` 200 ticks, amp 1. Water 180-319: `isInWaterRainOrBubble`; nadando → `DOLPHINS_GRACE` 200/1 e `MANA_REGEN` 120/1; sem nadar → `MANA_REGEN` 120/0. Air 255-357: com `SHOCKED_EFFECT` → `MANA_REGEN` 60/1 + `SPELL_DAMAGE` 60/1; sem SHOCKED e `Y>200.0d` → `MANA_REGEN` 120/0. Earth 336-371: `Y<0.0d` → `MANA_REGEN` 120/0. Recursão nas subescolas em 372-387. |
-| Foco — Earth | `ElemancyFocus.getAttributeModifiers` | Para `ELEMENTAL_EARTH` em 411-412, `KNOCKBACK_RESISTANCE` `+0.2` `ADD_VALUE` em 415-422. |
-| Bangle | `ElemancyBangle.getAttributeModifiers` | Copia `school.getSubSchools()` em 31-34; `tableswitch` 0..5 em 110-124. Air 260-309: `MOVEMENT_SPEED +0.06` e `ATTACK_KNOCKBACK +1.2`. Anima 313-337: `MAX_HEALTH +4`. Earth 341-365: `KNOCKBACK_RESISTANCE +0.3`. Fire 369-440: `Biome.getBaseTemperature() > 1.8f` em 407-413 → `MOVEMENT_SPEED +0.035`. Summon 444-468: `SUMMON_POWER +2`. Water 472-538: `SWIM_SPEED +0.5` e, com `isInWaterOrRain`, `MOVEMENT_SPEED +0.035`. Todas as operações são `ADD_VALUE`. |
-| Armadura — mana | `ElemancyArmor.getDefaultAttributeModifiers` | Delega ao `AnimatedMagicArmor` host em 633; acrescenta `PerkAttributes.MAX_MANA` com `ARMOR_MAX_MANA` em 634-653 e `MANA_REGEN_BONUS` com `ARMOR_MANA_REGEN` em 654-673, ambos `ADD_VALUE` por peça. Defaults: `100` (0..10000) em `ConfigHandler$Common` 187-195 e `4` (0..100) em 207-213. |
-| Fraquezas | `ArmorSet` static | `weaknessMap` em 96-107: fire→water, water→air, air→earth, earth→fire. `resistanceMap` em 108-117 é o inverso. |
-
-### 2.2 Ramo de armadura por família
-
-| Ficha | Branch `ELEMENTAL` (elemancer) | Branch de subescolas (demais famílias) |
-|---|---|---|
-| `tempest.md` | Não se aplica: school própria Air+Water. | `LightArmorE` 130-353 / `MediumArmorE` 132-349 / `HeavyArmorE` 130-353: por subescola defesa `+12.5/+25/+50`, poder `+2/+1/+0.5`; fraqueza `-25/-12.5/+25` `ADD_VALUE`. O sinal positivo na heavy é o implementado no bytecode. |
-| `cinder.md` | Não se aplica: school própria Air+Fire. | Mesmas constantes e offsets das classes compartilhadas; família distingue-se pelas subescolas Air+Fire e IDs `cinder_*`. |
-| `silt.md` | Não se aplica: school própria Air+Earth. | Mesmas constantes; subescolas Air+Earth e IDs `silt_*`. |
-| `mire.md` | Não se aplica: school própria Earth+Water. | Mesmas constantes; subescolas Earth+Water e IDs `mire_*`. |
-| `vapor.md` | Não se aplica: school própria Fire+Water. | Mesmas constantes; subescolas Fire+Water e IDs `vapor_*`. |
-| `lava.md` | Não se aplica: school própria Fire+Earth. | Mesmas constantes; subescolas Fire+Earth e IDs `lava_*`. |
-| `elemancer.md` | `LightArmorE` 34-77 `12.5/2.0`; `MediumArmorE` 28-71 `25.0/1.0`; `HeavyArmorE` 34-77 `75.0/0.5`. O branch compara identidade com `SpellSchools.ELEMENTAL` e retorna antes do loop de subescolas. | Não aplicável: não percorre `weaknessMap` neste branch. |
-
-## 3. Grau de evidência e limites
-
-- Grau aplicado às sete fichas: `PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY`. O source revision fixa autoria e interpretação; SHA-1/SHA-256 fixa a identidade do artefato físico; o `javap` confirma que os pontos materiais listados estão presentes nos bytes do JAR instalado.
-- Não se afirma equivalência byte-a-byte entre todo o source e todo o JAR, nem paridade de todos os métodos, recursos, networking, renderização ou GUI. Onde source e bytecode foram confrontados nos pontos acima, não houve divergência material.
-- `mutating_hook=NOT_VERIFIED`; `mutation=NO_MUTATION`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`.
-- Configuração efetiva do pack, Ars Nouveau `5.13.1`, Ars Elemental `0.7.10.1`, Sauce/Curios, servidor dedicado, cliente e Survival permanecem pendentes. Ordem final de `AttributeModifier`, stacking de quatro peças, recomputação em equip/unequip e a árvore real de `SpellSchools.ELEMENTAL.getSubSchools()` são hipóteses de QA, não comportamento observado em execução.
-- A divergência de licença entre `LICENSE` (GPLv3) e `neoforge.mods.toml` (LGPLv3) permanece documentada; nenhum código, asset ou texto proprietário foi copiado para este catálogo.
-- O universo aqui é um **recorte observado** de sete famílias de equipamento. Os 105 itens já constavam do registry documentado e **não** são 105 novas magias: +0 glyphs, +0 feitiços e +0 perks próprios. Homologação de hooks, implementação de perks e QA física não são reivindicadas.
-
-## 4. Inventário do recorte e denominador
-
-As sete famílias certificadas têm os seguintes IDs de ficha no ledger:
-
-1. `✅-ars-elemancy/equipment/cinder.md`
-2. `✅-ars-elemancy/equipment/elemancer.md`
-3. `✅-ars-elemancy/equipment/lava.md`
-4. `✅-ars-elemancy/equipment/mire.md`
-5. `✅-ars-elemancy/equipment/silt.md`
-6. `✅-ars-elemancy/equipment/tempest.md`
-7. `✅-ars-elemancy/equipment/vapor.md`
-
-Denominador anterior na `main`: **7 fichas detectadas, 0 certificadas**. Novo: **7 fichas detectadas, 7 certificadas**. Nenhuma pasta, nome de arquivo ou regra de `is_card()` foi alterada; a mudança é exclusivamente de evidência e ledger. O provider **não** é declarado de universo fechado: trata-se do recorte observado de equipamentos, sem homologação de adapters nem QA física.
+Escopo `STATIC_TECHNICAL_CATALOG_ONLY`. `NO_MUTATION`. `mutating_hook=NOT_VERIFIED`. `physical_qa=NOT_TESTED`. O contrato não declara aplicação de mixin, configurações efetivas, elegibilidade de Survival, desempenho ou QA multijogador.
