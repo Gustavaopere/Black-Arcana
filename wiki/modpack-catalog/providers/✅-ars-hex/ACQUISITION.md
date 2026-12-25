@@ -1,6 +1,6 @@
 # Ars Hex 5.0.4b — Acquisition
 
-Status: `SOURCE RECIPE SURFACE CLOSED / INSTALLED DATAPACK QA OPEN`
+Status: `PUBLISHER JSON VERIFIED / INSTALLED DATAPACK QA OPEN`
 
 ## Active-provider source recipes — Malum 5/5
 
@@ -21,7 +21,7 @@ The release-aligned source tree commits five generated recipe files under `src/g
 
 - recipe type: `ars_nouveau:enchanting_apparatus`;
 - reagent: `malum:soul_stained_steel_scythe`;
-- preserves reagent NBT;
+- requests transfer of the reagent component patch and resets existing damage;
 - pedestals:
   - 1 × `c:storage_blocks/gold`;
   - 1 × `c:storage_blocks/source`;
@@ -106,8 +106,6 @@ Phase 2W found:
 
 It is therefore cataloged as a **dormant/orphan resource**, not a production item or active acquisition path.
 
-## Packaging boundary
+## Dados empacotados
 
-The project build includes `src/generated/resources` as a main resource directory, so the committed Malum recipes belong to the source build surface. Phase 2W still does not assert byte-level presence in the physical installed JAR without JAR extraction.
-
-The source also defines datagen providers for damage/item/block tags, but the committed release-aligned `src/generated/resources/data/ars_hex/` tree contains only `recipe/`. Those tag files are not promoted to packaged-runtime facts without binary inspection.
+Os nove JSON acima estão no [manifesto](EXACT-5.0.4b-N2-EVIDENCE.json). As três threads usam `keepNbtOfReagent=false`. A foice usa `true`. No Ars Nouveau 5.14.0, `EnchantingApparatusRecipe.assemble` @4–49 copia o resultado e, se habilitado, aplica o patch do reagente e reinicia dano presente. O servidor pode substituir as receitas via datapack. Ver também as [tags de dano empacotadas](systems/damage-tags.md).

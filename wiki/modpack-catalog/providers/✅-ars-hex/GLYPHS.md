@@ -33,7 +33,7 @@ The effect then delegates damage through Ars `attemptDamage(...)` with a Malum V
 
 ## School behavior
 
-When `ars_elemental` is loaded, `getSchools()` returns exactly Ars `SpellSchools.NECROMANCY`. The current physical pack contains Ars Elemental 0.7.10.1, so Necromancy is the relevant source path for installed QA.
+When `ars_elemental` is loaded, `getSchools()` returns exactly Ars `SpellSchools.NECROMANCY`. The current physical pack contains Ars Elemental 0.7.12.1, so Necromancy is the relevant source path for installed QA.
 
 If Ars Elemental is absent, Soul Shatter delegates to its inherited/default school behavior; Phase 2W does not invent a replacement school.
 
@@ -60,7 +60,7 @@ Therefore Phase 2W records:
 - the player-facing claim exists;
 - the exact spirit-release causal formula is **not established by this class**;
 - no numeric spirit-drop chance/reward is inferred;
-- installed Malum/Ars event behavior must be observed before describing exact spirit settlement.
+- the [current contract](perks/spirit-spoils.md) traces the Malum 1.8.2 exposure window, kill, collector and bonus. Final settlement requires runtime observation.
 
 ## Black Arcana consequence
 

@@ -18,15 +18,19 @@
 | `ars_hex:thread_soul_spoils` | Ars thread → Malum attribute | `+slotValue` ADD_VALUE | ⛔ reward settlement QA | [Spirit Spoils](perks/spirit-spoils.md) |
 | `ars_hex:enchanter_scythe` | Ars resolver + Malum weapon | `hurtEnemy`→target entity; boomerang `LivingDamageEvent.Post`; desconto `ceil(Σ(0.2*necromancy_cost))` | ⛔ provenance/duplo hit QA | [Enchanter's Scythe](equipment/enchanters-scythe.md) |
 
+## Contrato atual
+
+As análises datadas acima registram os marcos anteriores. As [fichas individuais](INDEX.md) agora fecham os contratos da publicação 5.0.4b, inclusive tempos e custos da foice, consumidores das três perks e três [sistemas de integração](systems/INDEX.md).
+
 ## Campos de implementação
 - **Target/range/área/projétil:** os três threads alteram atributos de equipamento; não são casts com geometria. Soul Shatter usa target via Ars, não introduz setter de alcance aqui; foice usa `EntityHitResult(target)` em seu `hurtEnemy`.
 - **Tipo de dano:** somente Soul Shatter fornece o tipo `VOODOO` no effect; outros atributos e a foice não fornecem troca genérica de `DamageType`.
-- **Tempo, duração, cooldown:** provider-owned quando existem; não foram inferidos valores de threads/foice.
+- **Tempo, duração, cooldown:** ver [recuperação de Soul Ward](perks/soul-ward.md) e [recargas de Malum](equipment/enchanters-scythe.md).
 - **Custos:** Soul Shatter declara mana-base 30 no source; scythe expõe apenas a equação de desconto, sujeita à resolução de mana Ars.
 - **Lançamento/atribuição:** `applyAttributeModifiers` não é casting; `hurtEnemy`/boomerang não equivalem necessariamente a nova intenção do player.
 
 ## Próximos gates verificáveis
-1. Confrontar classfiles dos 3 `Perk` e `EnchanterScythe` no JAR `ars_hex-1.21.1-5.0.4b.jar` cujo SHA físico foi catalogado.
+1. Verificar no servidor a aplicação dos contratos documentados no [manifesto](EXACT-5.0.4b-N2-EVIDENCE.json).
 2. No servidor com Malum/Ars/Lodestone, observar `AttributeInstance` antes/durante/depois de thread slot/equip/reload, com dois slots e respec/remoção.
 3. Inspecionar transações de mana, tick e origem causal de cast/boomerang/Reactive na foice; deduplicação para Mastery, dano e proc.
 4. Sem hook real seguro de controle de destino, área, raio ou tipo de dano: permanecer **⛔ fail-closed**.
