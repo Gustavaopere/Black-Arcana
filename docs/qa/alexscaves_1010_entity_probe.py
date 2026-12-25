@@ -122,6 +122,7 @@ def main():
     parser.add_argument("--javap", required=True)
     parser.add_argument("--manifest113", required=True)
     parser.add_argument("--entities", required=True, help="comma separated registry ids")
+    parser.add_argument("--xref", default="", help="comma separated member names to locate")
     args = parser.parse_args()
     data = Path(args.jar).read_bytes()
     if hashlib.sha256(data).hexdigest() != SHA256:
@@ -170,6 +171,14 @@ def main():
             queue += sorted(n for n in names if n.startswith(stem + "$") and n.endswith(".class"))
             queue += sorted({m + ".class" for m in re.findall(
                 r"new\s+#\d+\s+// class (" + PKG + r"server/entity/ai/[\w$]+)", text)})
+        for token in [x for x in args.xref.split(",") if x]:
+            print(f"\n#### XREF {token}")
+            for member in sorted(n for n in names if n.endswith(".class")):
+                if token.encode() not in jar.read(member):
+                    continue
+                hits = [name for name, body in methods(read(member))
+                        if any(token in item for item in body)]
+                print(f"{member.removeprefix(PKG)}: {hits}")
         print("\n#### DATA REFERENCES")
         for entity in wanted:
             token = f'"alexscaves:{entity}"'
