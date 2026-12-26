@@ -5,6 +5,7 @@ import json
 import re
 import unittest
 from pathlib import Path
+from alexscaves_universe_state import assert_universe_state
 
 ROOT=Path(__file__).resolve().parents[2]
 PROVIDER=ROOT/'wiki/modpack-catalog/providers/✅-alexs-caves-continued'
@@ -117,7 +118,7 @@ class XrayStaticCards(unittest.TestCase):
         self.assertFalse(family['family_universe_closed']);self.assertFalse(inventory['whole_provider_catalog_closed'])
         provider = ledger['providers'].get(PROVIDER.name)
         if provider is not None:
-            self.assertTrue(provider.get('universe_closed') is True)
+            assert_universe_state(self, provider)
             self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
             self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 

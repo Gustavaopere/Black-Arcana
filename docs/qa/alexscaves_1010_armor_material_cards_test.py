@@ -3,6 +3,7 @@
 import json
 import unittest
 from pathlib import Path
+from alexscaves_universe_state import assert_universe_state
 
 ROOT=Path(__file__).resolve().parents[2]
 PROVIDER=ROOT/'wiki/modpack-catalog/providers/✅-alexs-caves-continued'
@@ -147,7 +148,7 @@ class ArmorMaterialCards(unittest.TestCase):
         self.assertFalse(claims['provider_universe_closed'])
         provider = self.ledger['providers'].get(PROVIDER.name)
         if provider is not None:
-            self.assertTrue(provider.get('universe_closed') is True)
+            assert_universe_state(self, provider)
             self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
             self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 

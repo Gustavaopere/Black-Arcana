@@ -102579,6 +102579,126 @@
           "reason": "Cap default 20% do max HP na config da fonte candidata (nao os 40% da fonte intermediaria); dano pedido, cap e relogio sao dimensoes separadas. Tabela de correcoes em TECHNICAL-AUDIT.md."
         }
       }
+    },
+    "✅-alexs-caves-continued/entities/boundroid.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura boundroid no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Não há custo de recurso do jogador; intervalos, sorteios e consumo interno estão na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Revisão estática manual do traço reproduzível; jogo, hooks e multiplayer não testados."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/brainiac.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura brainiac no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Não há custo de recurso do jogador; intervalos, sorteios e consumo interno estão na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Revisão estática manual do traço reproduzível; jogo, hooks e multiplayer não testados."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/caniac.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura caniac no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Não há custo de recurso do jogador; intervalos, sorteios e consumo interno estão na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Revisão estática manual do traço reproduzível; jogo, hooks e multiplayer não testados."
+        }
+      }
     }
   },
   "providers": {
@@ -105338,14 +105458,14 @@
       }
     },
     "✅-alexs-caves-continued": {
-      "universe_closed": true,
+      "universe_closed": false,
       "evidence": "CERTIFICATION-1.1.3-PER-OBJECT.md",
       "version": "1.1.3",
       "artifact_sha256": "3E1EBA33454E93E862C47B4F4CC21873FDE54806BEBD09F4E240F4B7670F443D",
       "artifact_size_bytes": 75290877,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "196 objetos canônicos revalidados estaticamente para Alexs Caves 1.1.3, abrangendo 51 encantamentos, 11 tipos de dano, equipamentos, itens, ações e sistemas com evidência SHA-exata e bytecode/recursos. Hooks e QA física mantidos em fail-closed/NO_MUTATION."
+      "scope_note": "199 fichas com contrato estático: os 196 objetos anteriores e 3 das 43 criaturas registradas (boundroid, brainiac, caniac). Universo aberto: 40 criaturas sem ficha e demais sistemas/entidades não-criatura sem reconciliação. Hooks e QA física em fail-closed/NO_MUTATION."
     },
     "✅-ars-additions": {
       "universe_closed": true,

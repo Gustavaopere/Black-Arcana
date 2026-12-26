@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 196/196.**
+**Fichas catalogadas (somente fichas detectadas): 199/199.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 196/196 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 199/199 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo do artefato publisher:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 196/196.**
+**Homologadas para perks (somente fichas detectadas): 199/199.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -22,7 +22,7 @@
 
 **Registro específico confirmado:** raízes sobrenaturais do recorte SHA-exato 1.0.10 (não universo integral de integrações): 8 ([fonte](EXACT-TECHNICAL-CONTRACTS-1.0.10.md)). Outros sistemas/objetos podem existir.
 
-**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
+**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -104,6 +104,9 @@
 | ✅ | Tsunami | [enchantments/tsunami.md](enchantments/tsunami.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Twilight Perfection | [enchantments/twilight-perfection.md](enchantments/twilight-perfection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | X Ray | [enchantments/x-ray.md](enchantments/x-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boundroid | [entities/boundroid.md](entities/boundroid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brainiac | [entities/brainiac.md](entities/brainiac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Caniac | [entities/caniac.md](entities/caniac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Desolate Dagger | [equipment/desolate-dagger.md](equipment/desolate-dagger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dreadbow | [equipment/dreadbow.md](equipment/dreadbow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extinction Spear | [equipment/extinction-spear.md](equipment/extinction-spear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -231,6 +234,7 @@
 | ✅ | Damage Types | 11/11 (100.0%) | 11 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 8/8 (100.0%) | 8 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 51/51 (100.0%) | 51 | [Abrir índice](enchantments/INDEX.md) |
+| ✅ | Entities | 3/3 (100.0%) | 3 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 9/9 (100.0%) | 9 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 81/81 (100.0%) | 81 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 12/12 (100.0%) | 12 | [Abrir índice](potions/INDEX.md) |

@@ -14,6 +14,7 @@ from alexscaves_1010_armor_material_audit import AuditError, load_seal
 from alexscaves_1010_alex_meal_item_certification import (
     AXES, CLAIMS, PREREQUISITES, PROVIDER, ROOT, SEAL, prerequisites, validate_contract,
 )
+from alexscaves_universe_state import assert_universe_state
 
 
 class AlexMealCertificate(unittest.TestCase):
@@ -107,7 +108,7 @@ class AlexMealPublishedRecord(unittest.TestCase):
             self.assertEqual(entry[key], CLAIMS[key])
         provider = ledger['providers'].get(PROVIDER.name)
         if provider is not None:
-            self.assertTrue(provider.get('universe_closed') is True)
+            assert_universe_state(self, provider)
             self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
             self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 
