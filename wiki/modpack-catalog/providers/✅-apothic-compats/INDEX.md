@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 310/803.**
+**Fichas catalogadas (somente fichas detectadas): 315/1281.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 38.6%`
+**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 24.6%`
 
-**Limite da prova do catálogo:** universo da versão e composição declaradas fechado por [evidência](EVIDENCE-APPLICABILITY-0.2.4.2.md); fichas históricas e condicionais preservadas não são certificações da versão ativa. Configuração implantada, hooks mutadores e QA físico não são presumidos.
+**Limite da prova do catálogo:** universo da versão e composição declaradas fechado por [evidência](EVIDENCE-APPLICABILITY-0.2.6.1.md); fichas históricas e condicionais preservadas não são certificações da versão ativa. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
-**Homologadas para perks (somente fichas detectadas): 310/803.**
+**Homologadas para perks (somente fichas detectadas): 315/1281.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 38.6%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 24.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ✅ 100% do escopo declarado 0.2.4.2 (310/310); 493 fichas preservadas fora do denominador aplicável.
+**Homologação integral para perks:** ✅ 100% do escopo declarado 0.2.6.1 (315/315); 966 fichas preservadas fora do denominador aplicável.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -29,6 +29,7 @@
 | ✅ | Affix Armor Attribute Ward Integrity | [ficha/affix-armor-attribute-ward-integrity.md](affix-armor-attribute-ward-integrity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Armor Mob Effect Inebriation | [ficha/affix-armor-mob-effect-inebriation.md](affix-armor-mob-effect-inebriation.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Breaker Mob Effect Sculky | [ficha/affix-breaker-mob-effect-sculky.md](affix-breaker-mob-effect-sculky.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Bullet Mob Effect | [ficha/affix-custom/bullet-mob-effect.md](affix-custom/bullet-mob-effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Abjured | [ficha/affix-curios-attribute-abjured.md](affix-curios-attribute-abjured.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Adamantine | [ficha/affix-curios-attribute-adamantine.md](affix-curios-attribute-adamantine.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Adept | [ficha/affix-curios-attribute-adept.md](affix-curios-attribute-adept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -70,6 +71,8 @@
 | ⚠️ | Affix Dart Shooter Mob Effect Grievous | [ficha/affix-dart-shooter-mob-effect-grievous.md](affix-dart-shooter-mob-effect-grievous.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Dart Shooter Mob Effect Ivy Laced | [ficha/affix-dart-shooter-mob-effect-ivy-laced.md](affix-dart-shooter-mob-effect-ivy-laced.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Dart Shooter Mob Effect Shulkers | [ficha/affix-dart-shooter-mob-effect-shulkers.md](affix-dart-shooter-mob-effect-shulkers.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Double Shot | [ficha/affix-custom/double-shot.md](affix-custom/double-shot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Infinite Ammo | [ficha/affix-custom/infinite-ammo.md](affix-custom/infinite-ammo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Melee Mob Effect Anti Virulence | [ficha/affix-melee-mob-effect-anti-virulence.md](affix-melee-mob-effect-anti-virulence.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Melee Mob Effect Beenergized | [ficha/affix-melee-mob-effect-beenergized.md](affix-melee-mob-effect-beenergized.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Melee Mob Effect Blasting | [ficha/affix-melee-mob-effect-blasting.md](affix-melee-mob-effect-blasting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -85,6 +88,7 @@
 | ✅ | Affix Melee Mob Effect Shocking | [ficha/affix-melee-mob-effect-shocking.md](affix-melee-mob-effect-shocking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Melee Mob Effect Snaring | [ficha/affix-melee-mob-effect-snaring.md](affix-melee-mob-effect-snaring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Melee Mob Effect Virulence | [ficha/affix-melee-mob-effect-virulence.md](affix-melee-mob-effect-virulence.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Magic Bullet | [ficha/affix-custom/magic-bullet.md](affix-custom/magic-bullet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Attribute Agile | [ficha/affix-potato-cannon-attribute-agile.md](affix-potato-cannon-attribute-agile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Attribute Elven | [ficha/affix-potato-cannon-attribute-elven.md](affix-potato-cannon-attribute-elven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Attribute Windswept | [ficha/affix-potato-cannon-attribute-windswept.md](affix-potato-cannon-attribute-windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -97,6 +101,8 @@
 | ✅ | Affix Potato Cannon Mob Effect Grievous | [ficha/affix-potato-cannon-mob-effect-grievous.md](affix-potato-cannon-mob-effect-grievous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Mob Effect Ivy Laced | [ficha/affix-potato-cannon-mob-effect-ivy-laced.md](affix-potato-cannon-mob-effect-ivy-laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Mob Effect Shulkers | [ficha/affix-potato-cannon-mob-effect-shulkers.md](affix-potato-cannon-mob-effect-shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Telepathic | [ficha/affix-custom/telepathic.md](affix-custom/telepathic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ℹ️ | Apothic Compats Codec Discrepancy | `apothic_compats:mob_effect_post_hit` registered but not an Affix (PostHitEffect only); no JSON data file exists | ℹ️ não aplicável | ℹ️ não aplicável | ℹ️ não aplicável |
 | ⚠️ | Affix Ranged Mob Effect Gooey | [ficha/affix-ranged-mob-effect-gooey.md](affix-ranged-mob-effect-gooey.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Ranged Mob Effect Mana Regen | [ficha/affix-ranged-mob-effect-mana-regen.md](affix-ranged-mob-effect-mana-regen.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Ranged Mob Effect Virulence | [ficha/affix-ranged-mob-effect-virulence.md](affix-ranged-mob-effect-virulence.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
@@ -168,6 +174,7 @@
 | ✅ | Curio Ornate Ring | [ficha/curio-ornate-ring.md](curio-ornate-ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Showy Gloves | [ficha/curio-showy-gloves.md](curio-showy-gloves.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Double Skull Quanta | [ficha/double-skull-quanta.md](double-skull-quanta.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Double Shot | [ficha/affix-custom/double-shot.md](affix-custom/double-shot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Core Ballast | [ficha/extra-gem-apotheosis-core-ballast.md](extra-gem-apotheosis-core-ballast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Core Brawlers | [ficha/extra-gem-apotheosis-core-brawlers.md](extra-gem-apotheosis-core-brawlers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Core Breach | [ficha/extra-gem-apotheosis-core-breach.md](extra-gem-apotheosis-core-breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -726,8 +733,8 @@
 | ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Shovel | [ficha/loot-entry-apothic-compats-undergarden-utherium-shovel.md](loot-entry-apothic-compats-undergarden-utherium-shovel.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Sword | [ficha/loot-entry-apothic-compats-undergarden-utherium-sword.md](loot-entry-apothic-compats-undergarden-utherium-sword.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Twilight Dimension Override | [ficha/loot-entry-twilight-dimension-override.md](loot-entry-twilight-dimension-override.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magical Dart | [ficha/affix-custom/magical-dart.md](affix-custom/magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magical Potato | [ficha/affix-custom/magical-potato.md](affix-custom/magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override An Focus | [ficha/rarity-override-an-focus.md](rarity-override-an-focus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override Back | [ficha/rarity-override-back.md](rarity-override-back.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -818,10 +825,10 @@
 | ⚠️ | Salvaging Undergarden Froststeel Tools | [ficha/salvaging-undergarden-froststeel-tools.md](salvaging-undergarden-froststeel-tools.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Salvaging Undergarden Utherium Armor | [ficha/salvaging-undergarden-utherium-armor.md](salvaging-undergarden-utherium-armor.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Salvaging Undergarden Utherium Tools | [ficha/salvaging-undergarden-utherium-tools.md](salvaging-undergarden-utherium-tools.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Scythe Cleaving | [ficha/scythe-cleaving.md](scythe-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scythe Cleaving | [ficha/affix-custom/scythe-cleaving.md](affix-custom/scythe-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Thunderstruck | [ficha/scythe-thunderstruck.md](scythe-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skull Candle Stats | [ficha/skull-candle-stats.md](skull-candle-stats.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Staff Cleaving | [ficha/staff-cleaving.md](staff-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Staff Cleaving | [ficha/affix-custom/staff-cleaving.md](affix-custom/staff-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Staff Thunderstruck | [ficha/staff-thunderstruck.md](staff-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
