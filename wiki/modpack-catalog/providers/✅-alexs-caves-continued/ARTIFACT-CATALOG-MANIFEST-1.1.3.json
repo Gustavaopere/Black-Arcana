@@ -15,7 +15,7 @@
     "minecraft": "1.21.1",
     "source": "MODS_PATH physical artifact"
   },
-  "scope_note": "Frozen publisher artifact documentation for Alexs Caves 1.1.3. 196 canonical object cards cover the static catalog scope (51 enchantments, 11 damage types, 8 actions, 8 effects, 9 equipment, 81 items, 12 potions, 16 systems). Cross-version revalidation from 1.0.10 sealed baseline; 77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation.",
+  "scope_note": "Frozen publisher artifact documentation for Alexs Caves 1.1.3. 196 canonical object cards cover the static catalog scope (51 enchantments, 11 damage types, 8 actions, 8 effects, 9 equipment, 81 items, 12 potions, 16 systems). Cross-version revalidation from 1.0.10 sealed baseline; 77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation. Added 2026-12-26: 3 creature cards (boundroid, brainiac, caniac), traced on installed 1.0.10 with identical 1.1.3 member hashes; creature coverage is 3/43, so the provider universe is open.",
   "cards": {
     "✅-alexs-caves-continued/actions/cloak-darkness-incarnate.md": "0feb29140d3adb962743ed21884e7f49652e0f2d16ac9459df266bdc0e9726b2",
     "✅-alexs-caves-continued/actions/conversion-crucible-biome-conversion.md": "ed58aa9482653b1c3191dd19590e107e363721c7671b2330c3996540af299b89",
@@ -212,7 +212,10 @@
     "✅-alexs-caves-continued/systems/repairable-item.md": "de266a60d9cebf6c16b9adad32e1d368ba7ed10be15bbd0539c0269869f6f4e3",
     "✅-alexs-caves-continued/systems/scaffolding-placement.md": "b0cf55b816aee8abdb3d784232ea6b743079bf01c1fda3dac726e6c454676915",
     "✅-alexs-caves-continued/systems/swing-control-item.md": "d2af2adc1dcf43faf4df67cf4133433dbcd620805d5f7a73b61b24dc8fbc7312",
-    "✅-alexs-caves-continued/systems/ticking-item.md": "de5d3c7eca69c0be8a84e06fa0171712a89cbcdd5a9b2369b24526431a67238a"
+    "✅-alexs-caves-continued/systems/ticking-item.md": "de5d3c7eca69c0be8a84e06fa0171712a89cbcdd5a9b2369b24526431a67238a",
+    "✅-alexs-caves-continued/entities/boundroid.md": "95d03dccfcd2cf45261a214b86f3b11755eb9057c3ae475ce2c6012ed796e729",
+    "✅-alexs-caves-continued/entities/brainiac.md": "653fb2dfafff0ee5ad5daecf27b5254d9cf886b84de46caa00a76fed97ade3bb",
+    "✅-alexs-caves-continued/entities/caniac.md": "d67f53dca4a977c7c98ce5fd7893930fa844c4ef46e3f6634b64b4d0f88ee3fe"
   },
   "catalog_objects": {
     "actions/cloak-darkness-incarnate": "✅-alexs-caves-continued/actions/cloak-darkness-incarnate.md",
@@ -410,7 +413,10 @@
     "systems/repairable-item": "✅-alexs-caves-continued/systems/repairable-item.md",
     "systems/scaffolding-placement": "✅-alexs-caves-continued/systems/scaffolding-placement.md",
     "systems/swing-control-item": "✅-alexs-caves-continued/systems/swing-control-item.md",
-    "systems/ticking-item": "✅-alexs-caves-continued/systems/ticking-item.md"
+    "systems/ticking-item": "✅-alexs-caves-continued/systems/ticking-item.md",
+    "entities/boundroid": "✅-alexs-caves-continued/entities/boundroid.md",
+    "entities/brainiac": "✅-alexs-caves-continued/entities/brainiac.md",
+    "entities/caniac": "✅-alexs-caves-continued/entities/caniac.md"
   },
   "aggregates": {
     "alexs-caves-1.1.3-jar-archive": {
@@ -50672,7 +50678,8 @@
       "sha256": "4abe54b3e21d7f5b44dcd60a65cb89db739d725c31fa185141b16770c18690f6",
       "bytes": 4481,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caniac"
       ]
     },
     {
@@ -51672,7 +51679,8 @@
       "sha256": "433cf377b85b6632e6bd9fc0ffb5c8b8938ada5b10c1b9188b016e7355d701d7",
       "bytes": 16323,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/boundroid"
       ]
     },
     {
@@ -51720,7 +51728,8 @@
       "sha256": "14e9731ddaff272bad1a468f4df15ab5a479a0f28d7d6df7d84add708ca26604",
       "bytes": 17526,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/boundroid"
       ]
     },
     {
@@ -51728,7 +51737,8 @@
       "sha256": "fdd050cbca97e128cf71d499d3fcd49add465040b5e7185f03efd21cb8f234f1",
       "bytes": 5171,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/brainiac"
       ]
     },
     {
@@ -51736,7 +51746,8 @@
       "sha256": "ab3abdad768e4033dd9722dfdca1f98716645f5e3909d3dd63621be665c8569b",
       "bytes": 4549,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/brainiac"
       ]
     },
     {
@@ -51744,7 +51755,8 @@
       "sha256": "a73001e1f68080f34452d0bf345651085670607163b864a763c79a81c7d6559e",
       "bytes": 16440,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/brainiac"
       ]
     },
     {
@@ -51776,7 +51788,8 @@
       "sha256": "5d1e985655e68231f0da6762f5f93e16d20952f59cdbc4141b35dcd0f26bf43e",
       "bytes": 16580,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caniac"
       ]
     },
     {
@@ -60304,7 +60317,8 @@
       "sha256": "eedb8e8e50d27cb5df2a3d896be59ce6f96de9b0554c19cca9526fc7dee835d4",
       "bytes": 1906,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/boundroid"
       ]
     },
     {
@@ -60312,7 +60326,8 @@
       "sha256": "e980256852693e1544da74236adf3eed02a99335d92ebddb18f46e7eec7409f9",
       "bytes": 2867,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/brainiac"
       ]
     },
     {
@@ -60328,7 +60343,8 @@
       "sha256": "3346859b400d975777bd14f4ee0a53ed0ead5654148bba72d9afa405aadf8fe4",
       "bytes": 1919,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caniac"
       ]
     },
     {
