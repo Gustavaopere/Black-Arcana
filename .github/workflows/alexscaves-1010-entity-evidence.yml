@@ -33,7 +33,8 @@ jobs:
             --javap "$JAVA_HOME/bin/javap" \
             --manifest113 'wiki/modpack-catalog/providers/✅-alexs-caves-continued/ARTIFACT-CATALOG-MANIFEST-1.1.3.json' \
             --entities "$ENTITIES" \
-            > build/entity-evidence/trace.txt
+            --members SauropodPartEntity.class,CorrodentTailEntity.class,MountedEntityKeyMessage.class,corrodent_blocks_digging.json \
+            --xref onFeedMixture,getCorrosionAmount > build/entity-evidence/trace.txt
           cat build/entity-evidence/trace.txt
           sha256sum build/entity-evidence/trace.txt
       - uses: actions/upload-artifact@v7

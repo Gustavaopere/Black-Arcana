@@ -123,6 +123,7 @@ def main():
     parser.add_argument("--manifest113", required=True)
     parser.add_argument("--entities", required=True, help="comma separated registry ids")
     parser.add_argument("--xref", default="", help="comma separated member names to locate")
+    parser.add_argument("--members", default="", help="comma separated JAR file names to dump as well")
     args = parser.parse_args()
     data = Path(args.jar).read_bytes()
     if hashlib.sha256(data).hexdigest() != SHA256:
@@ -171,6 +172,19 @@ def main():
             queue += sorted(n for n in names if n.startswith(stem + "$") and n.endswith(".class"))
             queue += sorted({m + ".class" for m in re.findall(
                 r"new\s+#\d+\s+// class (" + PKG + r"server/entity/ai/[\w$]+)", text)})
+        for suffix in [x for x in args.members.split(",") if x]:
+            found = [n for n in sorted(names) if n.endswith("/" + suffix)]
+            if not found:
+                sys.exit("missing member " + suffix)
+            for member in found:
+                if member in seen:
+                    continue
+                seen.add(member)
+                traced.append(member)
+                if member.endswith(".class"):
+                    dump(member, read(member))
+                else:
+                    print(f"\n#### {member}\n{jar.read(member).decode('utf8', 'replace')[:4000]}")
         for token in [x for x in args.xref.split(",") if x]:
             print(f"\n#### XREF {token}")
             for member in sorted(n for n in names if n.endswith(".class")):
