@@ -9,6 +9,7 @@ import unittest
 import zipfile
 from alexscaves_1010_armor_material_audit import ClassReader, verify_artifact
 from alexscaves_1010_enchantable_item_probe import disassemble
+from alexscaves_universe_state import assert_universe_state
 
 ROOT=Path(__file__).resolve().parents[2]
 PROVIDER=ROOT/"wiki/modpack-catalog/providers/✅-alexs-caves-continued"
@@ -203,7 +204,7 @@ class ExactContract(unittest.TestCase):
             self.assertEqual(e[k],v)
         provider = d['providers'].get(PROVIDER.name)
         if provider is not None:
-            self.assertTrue(provider.get('universe_closed') is True)
+            assert_universe_state(self, provider)
             self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
             self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
         inv=json.loads((PROVIDER/"INTEGRATION-SCOPE-INVENTORY-1.0.10.json").read_text())
