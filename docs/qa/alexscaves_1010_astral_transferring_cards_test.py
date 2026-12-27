@@ -6,6 +6,7 @@ import json
 import unittest
 
 from alexscaves_1010_action_contract_audit import load_manifest, validate_cards, validate_structure
+from alexscaves_universe_state import assert_universe_state
 
 ROOT = Path(__file__).resolve().parents[2]
 P = ROOT / 'wiki/modpack-catalog/providers/✅-alexs-caves-continued'
@@ -645,7 +646,7 @@ class AstralTransferringContract(unittest.TestCase):
         self.assertEqual(ledger['known_rosters'][P.name]['total'], self.d['semantic_magic_roots'])
         provider = ledger['providers'].get(P.name)
         if provider is not None:
-            self.assertTrue(provider.get('universe_closed') is True)
+            assert_universe_state(self, provider)
             self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
             self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 
