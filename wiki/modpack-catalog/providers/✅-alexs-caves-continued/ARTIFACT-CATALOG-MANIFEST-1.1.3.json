@@ -15,7 +15,7 @@
     "minecraft": "1.21.1",
     "source": "MODS_PATH physical artifact"
   },
-  "scope_note": "Frozen publisher artifact documentation for Alexs Caves 1.1.3. 196 canonical object cards cover the static catalog scope (51 enchantments, 11 damage types, 8 actions, 8 effects, 9 equipment, 81 items, 12 potions, 16 systems). Cross-version revalidation from 1.0.10 sealed baseline; 77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation. Added 2026-12-26: 3 creature cards (boundroid, brainiac, caniac), traced on installed 1.0.10 with identical 1.1.3 member hashes; creature coverage is 3/43, so the provider universe is open.",
+  "scope_note": "Frozen publisher artifact documentation for Alexs Caves 1.1.3. 196 canonical object cards cover the static catalog scope (51 enchantments, 11 damage types, 8 actions, 8 effects, 9 equipment, 81 items, 12 potions, 16 systems). Cross-version revalidation from 1.0.10 sealed baseline; 77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation. Added 2026-12-26: 3 creature cards (boundroid, brainiac, caniac), traced on installed 1.0.10 with identical 1.1.3 member hashes; creature coverage is 3/43, so the provider universe is open. Added 2026-12-27: atlatitan, candicorn, caramel_cube and corrodent cards, traced on installed 1.0.10; AtlatitanEntity, SauropodBaseEntity, its move helper and CandicornEntity differ from 1.1.3, so those cards describe 1.0.10 only. Creature coverage is 7/43; the provider universe is open.",
   "cards": {
     "✅-alexs-caves-continued/actions/cloak-darkness-incarnate.md": "0feb29140d3adb962743ed21884e7f49652e0f2d16ac9459df266bdc0e9726b2",
     "✅-alexs-caves-continued/actions/conversion-crucible-biome-conversion.md": "ed58aa9482653b1c3191dd19590e107e363721c7671b2330c3996540af299b89",
@@ -215,7 +215,11 @@
     "✅-alexs-caves-continued/systems/ticking-item.md": "de5d3c7eca69c0be8a84e06fa0171712a89cbcdd5a9b2369b24526431a67238a",
     "✅-alexs-caves-continued/entities/boundroid.md": "95d03dccfcd2cf45261a214b86f3b11755eb9057c3ae475ce2c6012ed796e729",
     "✅-alexs-caves-continued/entities/brainiac.md": "653fb2dfafff0ee5ad5daecf27b5254d9cf886b84de46caa00a76fed97ade3bb",
-    "✅-alexs-caves-continued/entities/caniac.md": "d67f53dca4a977c7c98ce5fd7893930fa844c4ef46e3f6634b64b4d0f88ee3fe"
+    "✅-alexs-caves-continued/entities/caniac.md": "d67f53dca4a977c7c98ce5fd7893930fa844c4ef46e3f6634b64b4d0f88ee3fe",
+    "✅-alexs-caves-continued/entities/atlatitan.md": "0251491345798dafbc60923ea76f351d8d5c353beba4ab184812b0532aca54df",
+    "✅-alexs-caves-continued/entities/candicorn.md": "8cfaf97c7bc2da470c16fd70ce828735a4ccd12ed5c7a3d24f4df646d6333fe8",
+    "✅-alexs-caves-continued/entities/caramel_cube.md": "40c0325964c2100061f5c39535485de86fed6f5ea59e77768bffc8107566e8f4",
+    "✅-alexs-caves-continued/entities/corrodent.md": "5da38311116427fa0d28b4c30091394e1f20db9e376343d840e000eec79fa840"
   },
   "catalog_objects": {
     "actions/cloak-darkness-incarnate": "✅-alexs-caves-continued/actions/cloak-darkness-incarnate.md",
@@ -416,7 +420,11 @@
     "systems/ticking-item": "✅-alexs-caves-continued/systems/ticking-item.md",
     "entities/boundroid": "✅-alexs-caves-continued/entities/boundroid.md",
     "entities/brainiac": "✅-alexs-caves-continued/entities/brainiac.md",
-    "entities/caniac": "✅-alexs-caves-continued/entities/caniac.md"
+    "entities/caniac": "✅-alexs-caves-continued/entities/caniac.md",
+    "entities/atlatitan": "✅-alexs-caves-continued/entities/atlatitan.md",
+    "entities/candicorn": "✅-alexs-caves-continued/entities/candicorn.md",
+    "entities/caramel_cube": "✅-alexs-caves-continued/entities/caramel_cube.md",
+    "entities/corrodent": "✅-alexs-caves-continued/entities/corrodent.md"
   },
   "aggregates": {
     "alexs-caves-1.1.3-jar-archive": {
@@ -50590,7 +50598,8 @@
       "sha256": "daa6e190d82914a08ea0f9d69c5c1af4cc914803c3b31d8d6dc02354031c1033",
       "bytes": 4151,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -50606,7 +50615,8 @@
       "sha256": "64b44e9b2ac12e31a25a27d54ca188d5ce1fcba5c7bde079a708326094d59255",
       "bytes": 1426,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/candicorn"
       ]
     },
     {
@@ -50622,7 +50632,8 @@
       "sha256": "5a785404cdedd5d28940835d4691404fdddc578e1936be0e04fd9d4f3ecfe9d8",
       "bytes": 5159,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -50654,7 +50665,8 @@
       "sha256": "fe48cd68617b0ad5db38a562922629d9a08a0e72d05f59994c8b2280630068ae",
       "bytes": 4286,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -50662,7 +50674,8 @@
       "sha256": "dbd937c64c4f7190f390390dc7cc5847a1c4f22fba15c59f4055e8ebaa6daace",
       "bytes": 7131,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -50670,7 +50683,8 @@
       "sha256": "09ed75480a4a2b08221ea0c5f0d3075cd7fb5885ff387e47f45ce33e18d9ae5e",
       "bytes": 5479,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/candicorn"
       ]
     },
     {
@@ -50687,7 +50701,8 @@
       "sha256": "bb22fcc6535c8bb9c34bb953e7b044109ae3a2b992aa8b1cb1c3cfaf41900476",
       "bytes": 7037,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -50695,7 +50710,8 @@
       "sha256": "d24d0fcf3ff68ed99d549c0fa41a5c65a73f4e2a0f11a09c1ef2bfa48489d6c0",
       "bytes": 4027,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -50703,7 +50719,8 @@
       "sha256": "72e57df6c5dd7af59d1a6127882126e4e5db5b947d48cb5e7f9ec594505daf95",
       "bytes": 3840,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -50991,7 +51008,8 @@
       "sha256": "dd4dac5e0e48dd421df59d61cc4af9f122aa7f07b4bbfdbfcde3bb918e77c7f5",
       "bytes": 1056,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -51007,7 +51025,8 @@
       "sha256": "8a11ca3c6cf4baa6d8ab336557a09167a9272b0a11091f1c3e413ba8056ac14e",
       "bytes": 1743,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -51527,7 +51546,8 @@
       "sha256": "2338b0a8f579fbe8d71974c8a157c322598d3f17f50e1f6af4e352b7d9186512",
       "bytes": 5597,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caramel_cube"
       ]
     },
     {
@@ -51663,7 +51683,8 @@
       "sha256": "ae4d1ff00bbb41d35b5e38f5f41403379ab0b1844345c27eda4b8cf0844985b7",
       "bytes": 1307,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -51671,7 +51692,8 @@
       "sha256": "3f3bf2484388aa662b81c238232cfd00193a44b2e7f116b3aadc601cc155a4cd",
       "bytes": 23879,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -51764,7 +51786,8 @@
       "sha256": "cbc1dbefc51aa7fa4f7b6df8dc2792a1448cc3d9f8281e999013c6feed815be3",
       "bytes": 1462,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/candicorn"
       ]
     },
     {
@@ -51772,7 +51795,8 @@
       "sha256": "8dfc7d929b884067a8f7e7df97bde5a68a20f9268991778dd531cc2ee44416c0",
       "bytes": 1374,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/candicorn"
       ]
     },
     {
@@ -51780,7 +51804,8 @@
       "sha256": "57c4223c7ef3c1ef82810f4bf727d5740897f8cab2556951307a0425380dff6c",
       "bytes": 39338,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/candicorn"
       ]
     },
     {
@@ -51797,7 +51822,8 @@
       "sha256": "90ad800c71c2ab6f291f545934e053644bdb15f5c84c0de5ed645b5a34cf7e2a",
       "bytes": 4111,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caramel_cube"
       ]
     },
     {
@@ -51805,7 +51831,8 @@
       "sha256": "5cd357827d269e06fba1445dab2dad76fb5ef03ee84dfd7b51e3c45eb3282453",
       "bytes": 2491,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caramel_cube"
       ]
     },
     {
@@ -51813,7 +51840,8 @@
       "sha256": "dd35bc28389aee417b754754e07827d469dec31861dfbfc72a6a0cfb67003384",
       "bytes": 1863,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caramel_cube"
       ]
     },
     {
@@ -51821,7 +51849,8 @@
       "sha256": "7e9000920b9e90915ce111ee227ec02a1e7f74ec987808fb0e6e71e9a4c07aba",
       "bytes": 2950,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caramel_cube"
       ]
     },
     {
@@ -51829,7 +51858,8 @@
       "sha256": "784f9133b64be99afcd3744934803ab3f15aadc3ec184ee12a588f3134f2fe01",
       "bytes": 2455,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caramel_cube"
       ]
     },
     {
@@ -51837,7 +51867,8 @@
       "sha256": "8b2d804f4526ed380c0378077f22aad6ece1442aec6bb0ee7bb752090644e914",
       "bytes": 19333,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caramel_cube"
       ]
     },
     {
@@ -51845,7 +51876,8 @@
       "sha256": "fe0a82eb03e51c82d75586d665acf460082f77dee350514a471cb30a1b3de8dc",
       "bytes": 3536,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -51853,7 +51885,8 @@
       "sha256": "f48c08f199ac57ea633938548b9804ad2bc385ab635e52ca2f4e6b94c8682b45",
       "bytes": 2513,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -51861,7 +51894,8 @@
       "sha256": "746ef430ee2c07c98add65caa9a11242d193d78e66d937335c7923c3ae5d37e7",
       "bytes": 5442,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -51869,7 +51903,8 @@
       "sha256": "f337f8f0433783e4606d60d0b690adcd5e6069c6f691924eb09dcf8ef106c58d",
       "bytes": 23551,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -51877,7 +51912,8 @@
       "sha256": "665878b3c4912cf45a0bddf749c8df40e2ebe6bdde7863ffc1c0de65a91b5056",
       "bytes": 2643,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -51965,7 +52001,8 @@
       "sha256": "26eaee0b19fdb8990a07f22f51082a8be0374a1419b3097ca66bd119ef69eb54",
       "bytes": 20597,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -52477,7 +52514,8 @@
       "sha256": "d967872224a5dff20da14d5fa055422a5126ddab9b41f9e7d3fe0ac419e5d278",
       "bytes": 2799,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -52485,7 +52523,8 @@
       "sha256": "6352fae4f56c19561c6bf652d8f5924bee63c6a31aedce327ea0d0003a330722",
       "bytes": 28584,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -52493,7 +52532,8 @@
       "sha256": "1d8d6eb11cc21a17c0b5aaf42530ceb641db3ae7a43c1d7c57689d22c44cb749",
       "bytes": 8101,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -52829,7 +52869,8 @@
       "sha256": "e1eaace7d12b2ca4ae293eccb933ff3389c1c60179b331a7c428229353b62c78",
       "bytes": 4323,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -55053,7 +55094,8 @@
       "sha256": "a6263c39f0525dc3757a465b820df2e4a591cf86039ee0af6abeeeaccc9110b8",
       "bytes": 3810,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -55061,7 +55103,9 @@
       "sha256": "80b85cf0eb8822a2815bc4a02bc7e5cb0751bd2920e8dfc17fe96bc5c37343aa",
       "bytes": 4425,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan",
+        "entities/corrodent"
       ]
     },
     {
@@ -55893,7 +55937,8 @@
       "sha256": "550185608c5af597850770b1d2f7eb2edda618d69c55859d3148774fa749a78e",
       "bytes": 629,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -56669,7 +56714,8 @@
       "sha256": "dcf47e05bd7b1b8dcf128fa511d729b05c50a9b47e4e0d8627bd7a004bd34ae8",
       "bytes": 827,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/candicorn"
       ]
     },
     {
@@ -60309,7 +60355,8 @@
       "sha256": "9761b330ce36398271af1d9d8b14deba2b6641a03cabe14231093300a0138b9b",
       "bytes": 2549,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/atlatitan"
       ]
     },
     {
@@ -60335,7 +60382,8 @@
       "sha256": "36808af611f25ce17784c749cfe49d20ffe5709a80989bcb5cec270157648a7d",
       "bytes": 959,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/candicorn"
       ]
     },
     {
@@ -60352,7 +60400,8 @@
       "sha256": "3ab93a94bd778692df625d6ecc63b15de7dbd160a6f90f6cba429a2d7710e3ae",
       "bytes": 959,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/caramel_cube"
       ]
     },
     {
@@ -60360,7 +60409,8 @@
       "sha256": "2a884cb12695bd53861eba588130ac6ef8e3939e2403d53179f916a533973557",
       "bytes": 1911,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {
@@ -65168,7 +65218,8 @@
       "sha256": "f6398c1fe93a3788926dd9bf2e903860148460b1807d03cc0879641240d3383c",
       "bytes": 72,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/corrodent"
       ]
     },
     {

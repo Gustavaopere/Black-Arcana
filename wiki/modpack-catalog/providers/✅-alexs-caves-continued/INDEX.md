@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 199/199.**
+**Fichas catalogadas (somente fichas detectadas): 203/203.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 199/199 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 203/203 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo do artefato publisher:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 199/199.**
+**Homologadas para perks (somente fichas detectadas): 203/203.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -104,9 +104,13 @@
 | ✅ | Tsunami | [enchantments/tsunami.md](enchantments/tsunami.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Twilight Perfection | [enchantments/twilight-perfection.md](enchantments/twilight-perfection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | X Ray | [enchantments/x-ray.md](enchantments/x-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Atlatitan | [entities/atlatitan.md](entities/atlatitan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boundroid | [entities/boundroid.md](entities/boundroid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Brainiac | [entities/brainiac.md](entities/brainiac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Candicorn | [entities/candicorn.md](entities/candicorn.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Caniac | [entities/caniac.md](entities/caniac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Caramel Cube | [entities/caramel_cube.md](entities/caramel_cube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Corrodent | [entities/corrodent.md](entities/corrodent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Desolate Dagger | [equipment/desolate-dagger.md](equipment/desolate-dagger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dreadbow | [equipment/dreadbow.md](equipment/dreadbow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extinction Spear | [equipment/extinction-spear.md](equipment/extinction-spear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -234,7 +238,7 @@
 | ✅ | Damage Types | 11/11 (100.0%) | 11 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 8/8 (100.0%) | 8 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 51/51 (100.0%) | 51 | [Abrir índice](enchantments/INDEX.md) |
-| ✅ | Entities | 3/3 (100.0%) | 3 | [Abrir índice](entities/INDEX.md) |
+| ✅ | Entities | 7/7 (100.0%) | 7 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 9/9 (100.0%) | 9 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 81/81 (100.0%) | 81 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 12/12 (100.0%) | 12 | [Abrir índice](potions/INDEX.md) |
