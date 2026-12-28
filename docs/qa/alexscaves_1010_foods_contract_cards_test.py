@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import re
 import unittest
+from alexscaves_universe_state import assert_universe_state
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -102,7 +103,7 @@ class FoodsPublishedContract(unittest.TestCase):
         provider = self.ledger["providers"].get(PROVIDER.name)
         if provider is not None:
             # Bounded publisher-artifact closure (1.1.3) is allowed only with fail-closed limits.
-            self.assertTrue(provider.get("universe_closed") is True)
+            assert_universe_state(self, provider)
             self.assertEqual(provider.get("mutating_hook"), "NOT_VERIFIED")
             self.assertEqual(provider.get("physical_qa"), "NOT_TESTED")
             self.assertIn("NO_MUTATION".lower(), "no_mutation")  # guard: test remains mutation-aware

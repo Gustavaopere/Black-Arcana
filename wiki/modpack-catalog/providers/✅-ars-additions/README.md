@@ -1,6 +1,12 @@
 # Ars Additions — Ars Nouveau Extension Provider
 
-Status: `COUNTED_EXACT MAGIC ROOTS 5/5 (JAR 21.3.0 + HOST ARS 5.13.1 MATCHED) / OTHER REGISTRIES SOURCE-PINNED / RUNTIME+PACK QA PENDING`
+Status: `42/42 STATIC TECHNICAL CONTRACTS / COUNTED_EXACT MAGIC ROOTS 5/5 (JAR 21.3.0 + HOST ARS 5.14.0) / RUNTIME+PACK QA PENDING`
+
+## Universo estático — 42/42
+
+`████████████████████` [42 contratos documentados](INDEX.md). Três glifos e dois rituais são as raízes mágicas. Os demais contratos cobrem itens, charms, efeito, perk, máquinas e estruturas. As seis candidatas da revisão anterior constam no [ledger](../../meta/PERK-READY-CERTIFICATIONS.json). O arquivo `N2-LEDGER-CANDIDATES-21.3.0.json` é apenas histórico.
+
+[Revalidação do host 5.14.0](HOST-GLYPH-IDS-EXACT-5.14.0.md) · [Proveniência e 42 caminhos](RELEASE-PROVENANCE-21.3.0.md) · [Índice geral](../INDEX.md). A direção usada pelo Recall de uma torre pode depender do vetor de disparo. Os valores de gemas, a inserção do spawner e os modificadores de loot foram conferidos no binário. As referências datadas a 5.13.1 descrevem o ciclo anterior. Sem promoção de runtime ou QA física.
 
 ## Exact installed identity
 
@@ -23,7 +29,7 @@ At that commit:
 - the commit is the publisher's `ci: bump version` revision dated 2026-02-18;
 - root `LICENSE` is GNU LGPL v3;
 - `gradle.properties` targets Minecraft 1.21.1 / NeoForge 21.1.x and declares `mod_license=LGPLv3`;
-- the source build baseline references Ars Nouveau `5.11.2.1298`, while the physical pack currently runs Ars Nouveau `5.13.1`; source semantics may be cataloged, but runtime compatibility with the newer installed Ars base remains a separate QA gate.
+- the source build baseline references Ars Nouveau `5.11.2.1298`, while the modlist declares Ars Nouveau `5.14.0`; source semantics may be cataloged, but runtime compatibility with the newer installed Ars base remains a separate QA gate.
 
 The matching version label/date is strong release-line evidence but is not treated as a cryptographic proof that the physical CurseForge JAR was built from this exact commit.
 
@@ -83,7 +89,7 @@ Memory Crystal runtime/state semantics are confirmed, but a normal default acqui
 
 ## Validation boundary
 
-Phase 2Q is documentation/provenance/deduplication work. `CATALOG COMPLETE` means the material source surface for this provider has been cataloged at the pinned revision; it does **not** mean the installed 21.3.0 JAR has passed runtime/config/client/full-modpack acceptance against Ars Nouveau 5.13.1.
+Phase 2Q is documentation/provenance/deduplication work. `CATALOG COMPLETE` means the material source surface for this provider has been cataloged at the pinned revision; it does **not** mean the installed 21.3.0 JAR has passed runtime/config/client/full-modpack acceptance against Ars Nouveau 5.14.0.
 
 No Ars Additions adapter is implemented by this phase and no Black Arcana runtime Stage is promoted.
 
@@ -92,15 +98,3 @@ No Ars Additions adapter is implemented by this phase and no Black Arcana runtim
 - ✅ 5/5 raízes mágicas, sendo 3 Glyphs e 2 Rituals receberam dossiê individual source-located no draft PR #796. Matriz: [PERK-ENGINEERING-MATRIX-21.3.0.md](PERK-ENGINEERING-MATRIX-21.3.0.md).
 - ⚠️ Host/API, config instalada, equivalência da implementação Java com os bytes físicos do JAR e Survival/client/server QA condicionados. ⛔ Nenhuma perk/bridge do RPG Skill Tree implementada ou validada.
 - Black Arcana não se apropria de mana, Source, casting, efeitos derivados, estado de entidade ou world settlement dos addons. +0 identidades semânticas, nenhum Stage promovido.
-
-## Reconciliação de universo — 2026-12-13
-
-Na base `72ddfd6dccc153cb1d27ab8c483ad6639a2625b2`, as 36 fichas certificadas permanecem válidas, mas o inventário de 35 blocos/5 tiles revela duas raízes funcionais não contabilizadas no índice (Magelight Lantern não tinha ficha; Source Spawner já tinha ficha source-pinned omitida por filtro genérico source-*): [Magelight Lantern](systems/magelight-lantern.md) (seis variantes, um contrato de luz) e [Source Spawner](systems/source-spawner.md) (um contrato de spawning/Source, codecs auxiliares descritos na ficha). Ambas foram investigadas no pin 21.3.0 e registradas como parciais, sem promoção no ledger. A ficha existente Source Spawner foi aprofundada no caminho original, com exceção estritamente localizada no auditor e teste de regressão para não incluir evidências source-*. Denominador observado passa de 36 para 38; universo integral ainda aberto. A documentação [WORLDGEN.md](WORLDGEN.md) permanece inventário agregado: verificar se suas três famílias de exploração e seus processadores exigem fichas independentes e confirmar mixins/loot/config relevantes antes de fechar. Não confundir 38 fichas observadas com o universo integral. NO_MUTATION, QA NOT_TESTED.
-
-### Segundo lote de reconciliação — 2026-12-13
-
-[Tag/release e triagem de universo](RELEASE-PROVENANCE-21.3.0.md) confirmam pin oficial 21.3.0 e SHA-256 publicado pelo GitHub. Quatro raízes adicionais: Arcane Library, Nexus Tower, Ruined Warp Portals e Experience Gem Dispenser, separadas por comportamento causal; o denominador observado passa de 38 a 42. O universo permanece aberto e os 36 certificados anteriores intactos. Não afirmar bytecode ou QA de objetos novos. As três famílias de worldgen têm loot/estado relevantes, não somente decoração. CI de índices do HEAD anterior #49164204276 aprovou a exceção Source Spawner; novo HEAD exige nova CI.
-
-### Terceiro lote — validação causal de recursos
-
-25/25 templates oficiais NBT decodificados com CRC e tamanho validados, [WORLDGEN](WORLDGEN.md). Três modificadores globais de loot e consumidor host 5.13.1 conferidos. Complemento de aquisição Magelight e consumidores Source Spawner/Experience Gem. Nenhum novo objeto independente encontrado neste lote; 36/42 no ledger canônico da branch, seis propostas source-bounded a aplicar. [Candidatos](N2-LEDGER-CANDIDATES-21.3.0.json) não são certificados integrados. NO_MUTATION.

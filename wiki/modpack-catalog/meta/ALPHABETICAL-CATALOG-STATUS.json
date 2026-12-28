@@ -61,7 +61,7 @@
       "mutating_hook": "NOT_VERIFIED",
       "evidence": "✅-alexs-caves-continued/ARTIFACT-CATALOG-CLOSURE-1.1.3.md",
       "catalog_manifest": "✅-alexs-caves-continued/ARTIFACT-CATALOG-MANIFEST-1.1.3.json",
-      "note": "196 canonical static object cards (8 actions, 11 damage types, 8 effects, 51 enchantments, 9 equipment, 81 items, 12 potions, 16 systems) revalidated per-object for 1.1.3 (77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE). 51/51 enchantment and 11/11 damage-type resources mapped; deep_one_ignores.json is a tag. Publisher artifact closure only; hooks/QA/installed identity NOT_VERIFIED."
+      "note": "196 canonical static object cards (8 actions, 11 damage types, 8 effects, 51 enchantments, 9 equipment, 81 items, 12 potions, 16 systems) revalidated per-object for 1.1.3 (77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE). 51/51 enchantment and 11/11 damage-type resources mapped; deep_one_ignores.json is a tag. Publisher artifact closure only; hooks/QA/installed identity NOT_VERIFIED. 2026-12-26: 43/43 registered creature cards now covered (40 added after the 3-card interim closure; creature universe closed on target artifact 1.0.10 with N2 static contracts, entity object refs traced to identical 1.1.3 members). Manifest covers all 239 detected cards; provider catalog universe closed."
     },
     {
       "provider": "✅-alexs-mobs-continued",

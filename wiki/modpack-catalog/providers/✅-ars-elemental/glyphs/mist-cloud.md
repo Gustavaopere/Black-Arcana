@@ -1,4 +1,27 @@
-# Ars Elemental 0.7.10.1 — Mist Cloud
+# Ars Elemental 0.7.12.1 — Mist Cloud
+
+Ars Elemental `ars_elemental-1.21.1-0.7.12.1.jar` · SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2` · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21.
+
+✅ `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · fail-closed.
+
+[Registro e custo inicial](../EXACT-STATIC-CONTRACTS-0.7.12.1.md) · [Reprodução](../ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md). `registerGlyphs` @96, `EffectMist.INSTANCE`, mana padrão 40, tier TWO. `data/ars_elemental/recipe/glyph_mist.json` · `ars_nouveau:glyph`. Inscrição com `exp=55` e `ars_nouveau:water_essence` + `ars_nouveau:air_essence` + `minecraft:phantom_membrane` + `minecraft:blue_ice`.
+
+## Contrato vigente 0.7.12.1
+
+1. **Identidade e proveniência:** efeito; ID `ars_elemental:glyph_mist`; classe `alexthw.ars_elemental.common.glyphs.EffectMist`, construtor `(String,String)` offsets 0–3 delega a `ElementalAbstractEffect.<init>`; literais `mist`/`Mist Cloud` no init estático offsets 4–6; `INSTANCE` no offset 11; registro incondicional em `registerGlyphs()` offsets 96–99 via `register(INSTANCE)`. JAR `ars_elemental-1.21.1-0.7.12.1.jar`, SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2`, SHA-1 `adfe386f02b4e09fa495e60f5f96374d9fdef2e0`, 2.508.450 bytes; `ars_elemental`, MC 1.21.1 / NeoForge / Java 21.
+2. **Ativação, causalidade e condições:** `onResolve` (offsets 0–56) retorna se `Level.isClientSide` (offset 1): somente servidor. Calcula `ticks=(int)(100.0+20.0*stats.getDurationMultiplier())` (offsets 8–21) e raio `(float)(3.0+stats.getAoeMultiplier())` (offsets 24–32), cria `EntityMistCloud(level, BlockPos.containing(hitResult.getLocation()), ticks, radius)` (offsets 36–51) e `Level.addFreshEntity` (offset 52). Não exige `LivingEntity`; a descrição declara obscurecimento visual e perda de alvo de mobs.
+3. **Efeitos primários e secundários:** único efeito é a entidade `EntityMistCloud` persistida no mundo; comportamento interno da nuvem (efeito de visão/IA) **não foi auditado neste lote** e pertence ao provider. Nenhum dano, cura ou potion é aplicado por `EffectMist`.
+4. **Parâmetros e fórmulas exatos:** mana default `40` (`getDefaultManaCost`, `bipush 40`); `SpellTier.TWO` (`defaultTier`); escola `ELEMENTAL_WATER`; augments `AugmentAOE`, `AugmentExtendTime`, `AugmentDurationDown` (descrições: AOE aumenta tamanho, Extend aumenta vida, Duration reduz vida). `buildConfig` não é sobrescrito (herdado). Constantes `100.0`, `20.0`, `3.0` são declaradas no `onResolve`, não valores de config medida. Config efetiva do pack: `NÃO VERIFICADO`.
+5. **Grafo técnico e consumidores:** produtor `registerGlyphs` → `EffectMist.onResolve` → `EntityMistCloud.<init>` → `Level.addFreshEntity`. Nenhum consumidor Black Arcana é criado; handlers da nuvem ficam na fronteira funcional.
+6. **Autoria, estado e persistência:** autor Alexthw; `owner`/shooter vem do `SpellContext`, sem campo próprio. A classe declara apenas `INSTANCE`; `N/A` para NBT/sincronização/reload próprios, com justificativa. Estado da nuvem pertence à entidade, não ao glyph.
+7. **Interoperabilidade e design de perks:** pontos observáveis são o gate server-side, `ticks` e raio derivados de `SpellStats`, a criação de `EntityMistCloud`, mana/tier/escola. Um perk não deve reimplementar a nuvem nem duplicar `addFreshEntity`; não há hook homologado. `NO_MUTATION`/fail-closed.
+8. **Validação e pendências:** comandos e hashes no [dossiê](../EXACT-STATIC-CONTRACTS-0.7.12.1.md); `javap -classpath $jar -p -s -c <classe>` no artefato SHA-exato. Internals de `EntityMistCloud`, config efetiva, C2S/multiplayer e QA física: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`.
+
+---
+
+## Evidência anterior preservada para comparação, sem vigência
+
+### Ars Elemental 0.7.10.1 — Mist Cloud
 
 **✅ Revalidação binária exata (2026-10-13):** `ars_elemental:glyph_mist` é ID de registro estático provado no JAR 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`) por [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para identidade; já contado, **+0**. Afirmações antigas de ID não verificado / `COUNTED_SOURCE_PINNED` abaixo são checkpoints superados. Mana/config/Survival ⚠️. [Dossiê](../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
 
@@ -39,14 +62,3 @@ O Tier, a mana e os parâmetros acima são defaults do source, não medidas do c
 - **Estado:** ✅ fonte/métodos source-located, ID confirmada no JAR; ⚠️ código-fonte→bytes JAR não equivalentes comprovados, config/QA de host não validados; ⛔ hook e adapter de perks RPG/Black Arcana não aprovados, sem duplicar mana ou efeitos.
 
 ---
-
-## Contrato vigente 0.7.11.3
-
-1. **Identidade e proveniência:** efeito; ID `ars_elemental:glyph_mist`; classe `alexthw.ars_elemental.common.glyphs.EffectMist`, construtor `(String,String)` offsets 0–3 delega a `ElementalAbstractEffect.<init>`; literais `mist`/`Mist Cloud` no init estático offsets 4–6; `INSTANCE` no offset 11; registro incondicional em `registerGlyphs()` offsets 96–99 via `register(INSTANCE)`. JAR `ars_elemental-1.21.1-0.7.11.3.jar`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, 2.383.221 bytes; `ars_elemental`, MC 1.21.1 / NeoForge / Java 21.
-2. **Ativação, causalidade e condições:** `onResolve` (offsets 0–56) retorna se `Level.isClientSide` (offset 1): somente servidor. Calcula `ticks=(int)(100.0+20.0*stats.getDurationMultiplier())` (offsets 8–21) e raio `(float)(3.0+stats.getAoeMultiplier())` (offsets 24–32), cria `EntityMistCloud(level, BlockPos.containing(hitResult.getLocation()), ticks, radius)` (offsets 36–51) e `Level.addFreshEntity` (offset 52). Não exige `LivingEntity`; a descrição declara obscurecimento visual e perda de alvo de mobs.
-3. **Efeitos primários e secundários:** único efeito é a entidade `EntityMistCloud` persistida no mundo; comportamento interno da nuvem (efeito de visão/IA) **não foi auditado neste lote** e pertence ao provider. Nenhum dano, cura ou potion é aplicado por `EffectMist`.
-4. **Parâmetros e fórmulas exatos:** mana default `40` (`getDefaultManaCost`, `bipush 40`); `SpellTier.TWO` (`defaultTier`); escola `ELEMENTAL_WATER`; augments `AugmentAOE`, `AugmentExtendTime`, `AugmentDurationDown` (descrições: AOE aumenta tamanho, Extend aumenta vida, Duration reduz vida). `buildConfig` não é sobrescrito (herdado). Constantes `100.0`, `20.0`, `3.0` são declaradas no `onResolve`, não valores de config medida. Config efetiva do pack: `NÃO VERIFICADO`.
-5. **Grafo técnico e consumidores:** produtor `registerGlyphs` → `EffectMist.onResolve` → `EntityMistCloud.<init>` → `Level.addFreshEntity`. Nenhum consumidor Black Arcana é criado; handlers da nuvem ficam na fronteira funcional.
-6. **Autoria, estado e persistência:** autor Alexthw; `owner`/shooter vem do `SpellContext`, sem campo próprio. A classe declara apenas `INSTANCE`; `N/A` para NBT/sincronização/reload próprios, com justificativa. Estado da nuvem pertence à entidade, não ao glyph.
-7. **Interoperabilidade e design de perks:** pontos observáveis são o gate server-side, `ticks` e raio derivados de `SpellStats`, a criação de `EntityMistCloud`, mana/tier/escola. Um perk não deve reimplementar a nuvem nem duplicar `addFreshEntity`; não há hook homologado. `NO_MUTATION`/fail-closed.
-8. **Validação e pendências:** comandos e hashes no [dossiê](../EXACT-STATIC-CONTRACTS-0.7.11.3.md); `javap -classpath $jar -p -s -c <classe>` no artefato SHA-exato. Internals de `EntityMistCloud`, config efetiva, C2S/multiplayer e QA física: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`.
