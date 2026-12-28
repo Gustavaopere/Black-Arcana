@@ -20,4 +20,4 @@ Em reconciliação. Ainda falta completar a revisão de status, encantamentos, e
 | [perks](perks/INDEX.md) | 3 |
 | [rituals](rituals/INDEX.md) | 8 |
 
-A base de feitiços e rituais é de 48 contratos. As fichas adicionais identificam gatilhos de equipamentos, habilidades do mundo, estados e consumidores. Esse total não equivale a novos casts. Os levantamentos com outra versão no título são referências históricas.
+A base de feitiços e rituais é de 48 contratos. As fichas adicionais identificam gatilhos de equipamentos, habilidades do mundo, estados e consumidores. Esse total não equivale a novos casts. Os levantamentos com outra versão no título são referências históricas: [GLYPH-CARDS-0.7.10.1.md](GLYPH-CARDS-0.7.10.1.md) · [RITUAL-CARDS-0.7.10.1.md](RITUAL-CARDS-0.7.10.1.md).

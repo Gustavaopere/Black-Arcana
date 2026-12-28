@@ -5,7 +5,7 @@ Status: `✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) 
 - Provider: **Ars Elemental** (`ars_elemental`)
 - Versão: `0.7.12.1` (Minecraft 1.21.1 / NeoForge / Java 21)
 - JAR exato: `ars_elemental-1.21.1-0.7.12.1.jar`, 2.508.450 bytes, SHA-1 `adfe386f02b4e09fa495e60f5f96374d9fdef2e0`, SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2`
-- [Origem e reprodução](../../ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md) · [Rituais](../../EXACT-0.7.12.1-RITUALS-BYTECODE-CONTRACTS.md). Classe sem alteração binária em relação a 0.7.11.3.
+- [Origem e reprodução](../../ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md) · [Rituais](../../EXACT-0.7.12.1-RITUALS-BYTECODE-CONTRACTS.md) · [inventário RITUALS.md](../../RITUALS.md). Classe sem alteração binária em relação a 0.7.11.3.
 - Classe: `alexthw.ars_elemental.common.rituals.forest.ArchwoodForestationRitual extends FeaturePlacementRitual` (host Ars Nouveau 5.14.0, SHA-256 `f2cf7ea99cf4cb3db1aa4e02c9ef3cdcaff6ee65eb992f7b560e99741c0b904`)
 - Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
