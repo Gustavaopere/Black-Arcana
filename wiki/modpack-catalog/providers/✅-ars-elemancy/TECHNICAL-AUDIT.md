@@ -30,9 +30,9 @@ Source checkpoint: `Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041
 3. HeavyArmorE applies `+25` to the mapped weakness defense path, unlike negative values in lighter tiers; preserve source behavior until runtime confirms intent.
 4. Armor tooltip displays tier 5 while `getMinTier()` returns 2.
 5. Java datagen explicitly constructs medium armor families while tracked `src/main/resources` contains light/heavy recipes too.
-6. A local `ars_elemancy:armor_upgrade` RecipeType/Serializer exists, while tracked armor JSON uses `sauce:armor_upgrade`.
-7. Elemancer Bangle effect expansion depends on the exact host `SpellSchools.ELEMENTAL` subschool contract.
-8. Armor mana-discount formula and damage absorption final formula are inherited from host APIs and require exact dependency contract audit before reproducing numerically.
+6. [Acquisition](ACQUISITION.md) resolves both serializer IDs and the duplicate Lava hat recipe.
+7. [Curios](CURIOS.md) resolves the four direct ELEMENTAL bases and the speed modifier collision.
+8. [Armor](ARMOR.md) and [host consumers](HOST-CONSUMERS.md) cover the inherited discount and damage formulas. Final listener order in the pack remains untested.
 9. Pyrobuncle model registration writes to the Frostbuncle model key.
 10. Curios is directly used but omitted from the audited runtime dependency declarations; the physical pack currently supplies it.
 11. Effective configs/datapack overrides remain unverified.
@@ -40,3 +40,8 @@ Source checkpoint: `Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041
 ## Black Arcana disposition
 
 No runtime adapter is justified by this catalog alone. Fused gear increases overlap pressure around multi-element specialization, elemental resistance, mana support and equipment-based spell amplification; these are existing provider capabilities, not automatic gaps for a Black Arcana school.
+
+
+## Reconciliação da evidência
+
+As PRs [#1279](https://github.com/Gustavaopere/Black-Arcana/pull/1279) e [#1376](https://github.com/Gustavaopere/Black-Arcana/pull/1376) preservam as sete famílias. O detalhamento por ID foi motivado por divergências materiais. O foco Elemancer aceita três pares híbridos. `lava_hood_1` repete um chapéu e uma receita de botas usa o tipo local. Os offsets anteriores incluíam instruções fora do método, como `addAmplification` @32 em vez de @20. A composição de escolas e os efeitos em vítimas exigiam os hosts da modlist. O novo [manifesto](EXACT-1.18.3-N2-EVIDENCE.json) e as [instruções de reprodução](EXACT-BINARY-EQUIPMENT-1.18.3.md) vinculam produto, receita e classe. Continuam válidas a identidade do artefato e as distinções entre slot, score e spell.

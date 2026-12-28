@@ -56,7 +56,7 @@ These are slot values, not perks or RPG progression nodes.
 - one local RecipeType named `armor_upgrade`;
 - one local RecipeSerializer named `armor_upgrade`, backed by Sauce `ElementalArmorRecipe.Serializer`.
 
-Tracked effective recipe JSONs for armor use `type: sauce:armor_upgrade`; therefore the existence of the local `ars_elemancy:armor_upgrade` registration is recorded separately from the resource recipe type and not normalized by assumption.
+Dos 216 upgrades empacotados, 215 usam `sauce:armor_upgrade`. [Cinder Boots](equipment/armor/cinder-boots.md) inclui a exceção `cinder_boots_2` com `ars_elemancy:armor_upgrade`. Os dois usam o serializer de Sauce.
 
 The DataComponentType and condition-codec DeferredRegisters are attached to the bus, but no local entries were found at this checkpoint.
 
