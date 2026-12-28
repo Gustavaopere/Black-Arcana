@@ -1,5 +1,13 @@
 # Ars Additions 21.3.0 — proveniência oficial da release
 
+## Estado vigente — 42/42 contratos estáticos
+
+Na [PR #1371](https://github.com/Gustavaopere/Black-Arcana/pull/1371) foram integrados os 36 registros anteriores e seis contratos da fonte oficial. [O cotejo binário do host atual](HOST-GLYPH-IDS-EXACT-5.14.0.md) confirma as identidades e o consumo dos recursos de 21.3.0 na versão de referência 5.14.0. Todos os 25 templates empacotados têm os mesmos blobs Git já documentados. O complemento mantém os graus originais das 42 fichas, sem equiparar a leitura seletiva do JAR a QA física.
+
+## Registro histórico da análise por fonte
+
+Os trechos a seguir documentam a preparação da PR #1371. Contagens parciais, candidaturas e a referência 5.13.1 valem para essa etapa histórica.
+
 Verificação em 2026-12-13, fonte GitHub oficial do publisher, sem download binário.
 
 - [Release 21.3.0](https://github.com/Jarva/Ars-Additions/releases/tag/21.3.0), publicada 2026-02-18T22:46:54Z, target_commitish 1.21.0; [API release](https://api.github.com/repos/Jarva/Ars-Additions/releases/tags/21.3.0), asset 358196350, nome ars_additions-1.21.1-21.3.0.jar, 1458261 bytes, digest SHA-256 e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b. Coincide com evidência histórica #1300.

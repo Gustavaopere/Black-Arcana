@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 import unittest
+from alexscaves_universe_state import assert_universe_state
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -131,7 +132,7 @@ class ItemRegistryPublishedContract(unittest.TestCase):
             self.assertEqual(self.seal["claims"][name], value, name)
         provider = self.ledger["providers"].get(PROVIDER.name)
         if provider is not None:
-            self.assertTrue(provider.get("universe_closed") is True)
+            assert_universe_state(self, provider)
             self.assertEqual(provider.get("mutating_hook"), "NOT_VERIFIED")
             self.assertEqual(provider.get("physical_qa"), "NOT_TESTED")
         self.assertFalse(self.inventory["whole_provider_catalog_closed"])

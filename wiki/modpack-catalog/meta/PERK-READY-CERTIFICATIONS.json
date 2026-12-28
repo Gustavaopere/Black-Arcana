@@ -72116,11 +72116,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:glyph_mark` = `EffectMark`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:glyph_mark` = `EffectMark`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/mark.md",
@@ -72157,11 +72157,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:glyph_recall` = `MethodRecall`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:glyph_recall` = `MethodRecall`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/recall.md",
@@ -72198,11 +72198,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:glyph_retaliate` = `MethodRetaliate`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:glyph_retaliate` = `MethodRetaliate`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/retaliate.md",
@@ -72561,11 +72561,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:ritual_chunk_loading` = `RitualChunkLoading`. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:ritual_chunk_loading` = `RitualChunkLoading`. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/arcane-permanence.md",
@@ -72602,11 +72602,11 @@
       "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estatico de `ars_additions:ritual_locate_structure` = `RitualLocateStructure`. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "scope_note": "Contrato estatico de `ars_additions:ritual_locate_structure` = `RitualLocateStructure`. no JAR SHA-exato 21.3.0 com host Ars 5.14.0; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
-          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Registro no JAR 21.3.0, prefixo de GlyphLib do host 5.14.0 e caminhos literais dos rituais."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/locate-structure.md",
@@ -97144,7 +97144,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Arcane Library; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de arcane-library com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/arcane-library.md",
@@ -97171,8 +97171,8 @@
           "reason": "Worldgen e host são authorities; não repetir loot nem inferir autorização de mutação."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Tag oficial e NBT direto com CRC; fonte host e recursos pinados, DFU/placement/QA não testados."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -97191,7 +97191,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Experience Gem Dispenser; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de experience-gem-dispenser com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/experience-gem-dispenser.md",
@@ -97218,8 +97218,8 @@
           "reason": "Dispenser/vanilla controlam spawn e coleta; sem duplicação XP e NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Fonte tag e host 5.13.1 fixados, digest publisher concordante; sem nova prova binária ou QA."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -97238,7 +97238,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Magelight Lantern; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de magelight-lantern com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/magelight-lantern.md",
@@ -97265,8 +97265,8 @@
           "reason": "Autoridade de glyph/settlement host, estado tile addon; sem hook mutador."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Tag oficial, recipes, NBT worldgen e host source fixados; sem bytecode/QA nova."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -97285,7 +97285,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Nexus Tower; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de nexus-tower com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/nexus-tower.md",
@@ -97312,8 +97312,8 @@
           "reason": "Worldgen não é caster; autoridade host/addon sobre Nexus e helpers."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Tag oficial + oito blobs NBT parseados com CRC; placement/DFU e QA não testados."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -97332,7 +97332,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Ruined Warp Portals; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de ruined-warp-portals com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ruined-warp-portals.md",
@@ -97359,8 +97359,8 @@
           "reason": "Worldgen, scroll e host com authorities distintas; sem force-load ou crédito de cast."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Tag oficial + 16 NBT com CRC, source/recursos e consumidor host fixados; sem placement/QA."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -97379,7 +97379,7 @@
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estático da fonte oficial 21.3.0 de Source Spawner; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA.",
+      "scope_note": "Contrato estático da fonte oficial 21.3.0 de source-spawner com hashes da release e complemento de dados e consumo no host 5.14.0. Sem promoção de QA física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/source-spawner.md",
@@ -97406,8 +97406,8 @@
           "reason": "Addon controla spawn e Source host; preservar settlement e fail-closed."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
-          "reason": "Fonte tag/JSON gerado e host fixados; sem afirmar resultado de reload, runtime ou QA."
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.14.0.md",
+          "reason": "Publicação de Ars Additions 21.3.0, consumidor do host 5.14.0 e comandos de reprodução dos hashes e recursos."
         }
       }
     },
@@ -106793,6 +106793,1858 @@
           "reason": "Cap default 20% do max HP na config da fonte candidata (nao os 40% da fonte intermediaria); dano pedido, cap e relogio sao dimensoes separadas. Tabela de correcoes em TECHNICAL-AUDIT.md."
         }
       }
+    },
+    "✅-alexs-caves-continued/entities/boundroid.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura boundroid no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Não há custo de recurso do jogador; intervalos, sorteios e consumo interno estão na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/boundroid.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry)."
+        }
+      },
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "mutation": "NO_MUTATION",
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace"
+    },
+    "✅-alexs-caves-continued/entities/brainiac.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura brainiac no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Não há custo de recurso do jogador; intervalos, sorteios e consumo interno estão na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/brainiac.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry)."
+        }
+      },
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "mutation": "NO_MUTATION",
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace"
+    },
+    "✅-alexs-caves-continued/entities/caniac.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura caniac no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Não há custo de recurso do jogador; intervalos, sorteios e consumo interno estão na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caniac.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry)."
+        }
+      },
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "mutation": "NO_MUTATION",
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace"
+    },
+    "✅-alexs-caves-continued/entities/atlatitan.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/atlatitan.md",
+          "reason": "Identidade e versão de atlatitan (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/atlatitan.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de atlatitan."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/atlatitan.md",
+          "reason": "Parâmetros, synched data, NBT e loot de atlatitan."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/atlatitan.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de atlatitan."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/atlatitan.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para atlatitan."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/atlatitan.md",
+          "reason": "Limites de integração/tags/refs de atlatitan."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/candicorn.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/candicorn.md",
+          "reason": "Identidade e versão de candicorn (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/candicorn.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de candicorn."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/candicorn.md",
+          "reason": "Parâmetros, synched data, NBT e loot de candicorn."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/candicorn.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de candicorn."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/candicorn.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para candicorn."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/candicorn.md",
+          "reason": "Limites de integração/tags/refs de candicorn."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/corrodent.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/corrodent.md",
+          "reason": "Identidade e versão de corrodent (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/corrodent.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de corrodent."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/corrodent.md",
+          "reason": "Parâmetros, synched data, NBT e loot de corrodent."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/corrodent.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de corrodent."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/corrodent.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para corrodent."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/corrodent.md",
+          "reason": "Limites de integração/tags/refs de corrodent."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/deep_one.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one.md",
+          "reason": "Identidade e versão de deep_one (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de deep_one."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one.md",
+          "reason": "Parâmetros, synched data, NBT e loot de deep_one."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de deep_one."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para deep_one."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one.md",
+          "reason": "Limites de integração/tags/refs de deep_one."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/deep_one_knight.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_knight.md",
+          "reason": "Identidade e versão de deep_one_knight (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_knight.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de deep_one_knight."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_knight.md",
+          "reason": "Parâmetros, synched data, NBT e loot de deep_one_knight."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_knight.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de deep_one_knight."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_knight.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para deep_one_knight."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_knight.md",
+          "reason": "Limites de integração/tags/refs de deep_one_knight."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/deep_one_mage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_mage.md",
+          "reason": "Identidade e versão de deep_one_mage (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_mage.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de deep_one_mage."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_mage.md",
+          "reason": "Parâmetros, synched data, NBT e loot de deep_one_mage."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_mage.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de deep_one_mage."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_mage.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para deep_one_mage."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/deep_one_mage.md",
+          "reason": "Limites de integração/tags/refs de deep_one_mage."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/ferrouslime.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/ferrouslime.md",
+          "reason": "Identidade e versão de ferrouslime (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/ferrouslime.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de ferrouslime."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/ferrouslime.md",
+          "reason": "Parâmetros, synched data, NBT e loot de ferrouslime."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/ferrouslime.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de ferrouslime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/ferrouslime.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para ferrouslime."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/ferrouslime.md",
+          "reason": "Limites de integração/tags/refs de ferrouslime."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/forsaken.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/forsaken.md",
+          "reason": "Identidade e versão de forsaken (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/forsaken.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de forsaken."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/forsaken.md",
+          "reason": "Parâmetros, synched data, NBT e loot de forsaken."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/forsaken.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de forsaken."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/forsaken.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para forsaken."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/forsaken.md",
+          "reason": "Limites de integração/tags/refs de forsaken."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gammaroach.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gammaroach.md",
+          "reason": "Identidade e versão de gammaroach (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gammaroach.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de gammaroach."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gammaroach.md",
+          "reason": "Parâmetros, synched data, NBT e loot de gammaroach."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gammaroach.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de gammaroach."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gammaroach.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para gammaroach."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gammaroach.md",
+          "reason": "Limites de integração/tags/refs de gammaroach."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gingerbread_man.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Identidade e versão de gingerbread_man (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de gingerbread_man."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Parâmetros, synched data, NBT e loot de gingerbread_man."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de gingerbread_man."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para gingerbread_man."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Limites de integração/tags/refs de gingerbread_man."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gloomoth.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gloomoth.md",
+          "reason": "Identidade e versão de gloomoth (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gloomoth.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de gloomoth."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gloomoth.md",
+          "reason": "Parâmetros, synched data, NBT e loot de gloomoth."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gloomoth.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de gloomoth."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gloomoth.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para gloomoth."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gloomoth.md",
+          "reason": "Limites de integração/tags/refs de gloomoth."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gossamer_worm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Identidade e versão de gossamer_worm (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de gossamer_worm."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Parâmetros, synched data, NBT e loot de gossamer_worm."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de gossamer_worm."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para gossamer_worm."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Limites de integração/tags/refs de gossamer_worm."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/grottoceratops.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/grottoceratops.md",
+          "reason": "Identidade e versão de grottoceratops (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/grottoceratops.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de grottoceratops."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/grottoceratops.md",
+          "reason": "Parâmetros, synched data, NBT e loot de grottoceratops."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/grottoceratops.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de grottoceratops."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/grottoceratops.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para grottoceratops."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/grottoceratops.md",
+          "reason": "Limites de integração/tags/refs de grottoceratops."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gum_worm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Identidade e versão de gum_worm (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de gum_worm."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Parâmetros, synched data, NBT e loot de gum_worm."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de gum_worm."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para gum_worm."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Limites de integração/tags/refs de gum_worm."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gumbeeper.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Identidade e versão de gumbeeper (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de gumbeeper."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Parâmetros, synched data, NBT e loot de gumbeeper."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de gumbeeper."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para gumbeeper."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Limites de integração/tags/refs de gumbeeper."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gummy_bear.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gummy_bear.md",
+          "reason": "Identidade e versão de gummy_bear (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gummy_bear.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de gummy_bear."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gummy_bear.md",
+          "reason": "Parâmetros, synched data, NBT e loot de gummy_bear."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gummy_bear.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de gummy_bear."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gummy_bear.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para gummy_bear."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gummy_bear.md",
+          "reason": "Limites de integração/tags/refs de gummy_bear."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/hullbreaker.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/hullbreaker.md",
+          "reason": "Identidade e versão de hullbreaker (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/hullbreaker.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de hullbreaker."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/hullbreaker.md",
+          "reason": "Parâmetros, synched data, NBT e loot de hullbreaker."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/hullbreaker.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de hullbreaker."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/hullbreaker.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para hullbreaker."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/hullbreaker.md",
+          "reason": "Limites de integração/tags/refs de hullbreaker."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/lanternfish.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/lanternfish.md",
+          "reason": "Identidade e versão de lanternfish (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/lanternfish.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de lanternfish."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/lanternfish.md",
+          "reason": "Parâmetros, synched data, NBT e loot de lanternfish."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/lanternfish.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de lanternfish."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/lanternfish.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para lanternfish."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/lanternfish.md",
+          "reason": "Limites de integração/tags/refs de lanternfish."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/licowitch.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/licowitch.md",
+          "reason": "Identidade e versão de licowitch (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/licowitch.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de licowitch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/licowitch.md",
+          "reason": "Parâmetros, synched data, NBT e loot de licowitch."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/licowitch.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de licowitch."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/licowitch.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para licowitch."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/licowitch.md",
+          "reason": "Limites de integração/tags/refs de licowitch."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/luxtructosaurus.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/luxtructosaurus.md",
+          "reason": "Identidade e versão de luxtructosaurus (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/luxtructosaurus.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de luxtructosaurus."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/luxtructosaurus.md",
+          "reason": "Parâmetros, synched data, NBT e loot de luxtructosaurus."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/luxtructosaurus.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de luxtructosaurus."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/luxtructosaurus.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para luxtructosaurus."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/luxtructosaurus.md",
+          "reason": "Limites de integração/tags/refs de luxtructosaurus."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/magnetron.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/magnetron.md",
+          "reason": "Identidade e versão de magnetron (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/magnetron.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de magnetron."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/magnetron.md",
+          "reason": "Parâmetros, synched data, NBT e loot de magnetron."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/magnetron.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de magnetron."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/magnetron.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para magnetron."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/magnetron.md",
+          "reason": "Limites de integração/tags/refs de magnetron."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/mine_guardian.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/mine_guardian.md",
+          "reason": "Identidade e versão de mine_guardian (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/mine_guardian.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de mine_guardian."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/mine_guardian.md",
+          "reason": "Parâmetros, synched data, NBT e loot de mine_guardian."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/mine_guardian.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de mine_guardian."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/mine_guardian.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para mine_guardian."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/mine_guardian.md",
+          "reason": "Limites de integração/tags/refs de mine_guardian."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/notor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/notor.md",
+          "reason": "Identidade e versão de notor (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/notor.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de notor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/notor.md",
+          "reason": "Parâmetros, synched data, NBT e loot de notor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/notor.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de notor."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/notor.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para notor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/notor.md",
+          "reason": "Limites de integração/tags/refs de notor."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/nucleeper.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/nucleeper.md",
+          "reason": "Identidade e versão de nucleeper (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/nucleeper.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de nucleeper."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/nucleeper.md",
+          "reason": "Parâmetros, synched data, NBT e loot de nucleeper."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/nucleeper.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de nucleeper."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/nucleeper.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para nucleeper."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/nucleeper.md",
+          "reason": "Limites de integração/tags/refs de nucleeper."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/radgill.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/radgill.md",
+          "reason": "Identidade e versão de radgill (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/radgill.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de radgill."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/radgill.md",
+          "reason": "Parâmetros, synched data, NBT e loot de radgill."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/radgill.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de radgill."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/radgill.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para radgill."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/radgill.md",
+          "reason": "Limites de integração/tags/refs de radgill."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/raycat.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/raycat.md",
+          "reason": "Identidade e versão de raycat (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/raycat.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de raycat."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/raycat.md",
+          "reason": "Parâmetros, synched data, NBT e loot de raycat."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/raycat.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de raycat."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/raycat.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para raycat."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/raycat.md",
+          "reason": "Limites de integração/tags/refs de raycat."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/relicheirus.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/relicheirus.md",
+          "reason": "Identidade e versão de relicheirus (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/relicheirus.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de relicheirus."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/relicheirus.md",
+          "reason": "Parâmetros, synched data, NBT e loot de relicheirus."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/relicheirus.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de relicheirus."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/relicheirus.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para relicheirus."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/relicheirus.md",
+          "reason": "Limites de integração/tags/refs de relicheirus."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/sea_pig.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sea_pig.md",
+          "reason": "Identidade e versão de sea_pig (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sea_pig.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de sea_pig."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sea_pig.md",
+          "reason": "Parâmetros, synched data, NBT e loot de sea_pig."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sea_pig.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de sea_pig."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sea_pig.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para sea_pig."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sea_pig.md",
+          "reason": "Limites de integração/tags/refs de sea_pig."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/subterranodon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/subterranodon.md",
+          "reason": "Identidade e versão de subterranodon (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/subterranodon.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de subterranodon."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/subterranodon.md",
+          "reason": "Parâmetros, synched data, NBT e loot de subterranodon."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/subterranodon.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de subterranodon."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/subterranodon.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para subterranodon."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/subterranodon.md",
+          "reason": "Limites de integração/tags/refs de subterranodon."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/sweetish_fish.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sweetish_fish.md",
+          "reason": "Identidade e versão de sweetish_fish (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sweetish_fish.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de sweetish_fish."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sweetish_fish.md",
+          "reason": "Parâmetros, synched data, NBT e loot de sweetish_fish."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sweetish_fish.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de sweetish_fish."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sweetish_fish.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para sweetish_fish."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/sweetish_fish.md",
+          "reason": "Limites de integração/tags/refs de sweetish_fish."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/teletor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/teletor.md",
+          "reason": "Identidade e versão de teletor (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/teletor.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de teletor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/teletor.md",
+          "reason": "Parâmetros, synched data, NBT e loot de teletor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/teletor.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de teletor."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/teletor.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para teletor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/teletor.md",
+          "reason": "Limites de integração/tags/refs de teletor."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/tremorsaurus.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorsaurus.md",
+          "reason": "Identidade e versão de tremorsaurus (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorsaurus.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de tremorsaurus."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorsaurus.md",
+          "reason": "Parâmetros, synched data, NBT e loot de tremorsaurus."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorsaurus.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de tremorsaurus."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorsaurus.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para tremorsaurus."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorsaurus.md",
+          "reason": "Limites de integração/tags/refs de tremorsaurus."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/tremorzilla.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorzilla.md",
+          "reason": "Identidade e versão de tremorzilla (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorzilla.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de tremorzilla."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorzilla.md",
+          "reason": "Parâmetros, synched data, NBT e loot de tremorzilla."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorzilla.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de tremorzilla."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorzilla.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para tremorzilla."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tremorzilla.md",
+          "reason": "Limites de integração/tags/refs de tremorzilla."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/trilocaris.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/trilocaris.md",
+          "reason": "Identidade e versão de trilocaris (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/trilocaris.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de trilocaris."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/trilocaris.md",
+          "reason": "Parâmetros, synched data, NBT e loot de trilocaris."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/trilocaris.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de trilocaris."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/trilocaris.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para trilocaris."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/trilocaris.md",
+          "reason": "Limites de integração/tags/refs de trilocaris."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/tripodfish.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tripodfish.md",
+          "reason": "Identidade e versão de tripodfish (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tripodfish.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de tripodfish."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tripodfish.md",
+          "reason": "Parâmetros, synched data, NBT e loot de tripodfish."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tripodfish.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de tripodfish."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tripodfish.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para tripodfish."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/tripodfish.md",
+          "reason": "Limites de integração/tags/refs de tripodfish."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/underzealot.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/underzealot.md",
+          "reason": "Identidade e versão de underzealot (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/underzealot.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de underzealot."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/underzealot.md",
+          "reason": "Parâmetros, synched data, NBT e loot de underzealot."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/underzealot.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de underzealot."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/underzealot.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para underzealot."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/underzealot.md",
+          "reason": "Limites de integração/tags/refs de underzealot."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/vallumraptor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vallumraptor.md",
+          "reason": "Identidade e versão de vallumraptor (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vallumraptor.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de vallumraptor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vallumraptor.md",
+          "reason": "Parâmetros, synched data, NBT e loot de vallumraptor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vallumraptor.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de vallumraptor."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vallumraptor.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para vallumraptor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vallumraptor.md",
+          "reason": "Limites de integração/tags/refs de vallumraptor."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/vesper.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vesper.md",
+          "reason": "Identidade e versão de vesper (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vesper.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de vesper."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vesper.md",
+          "reason": "Parâmetros, synched data, NBT e loot de vesper."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vesper.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de vesper."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vesper.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para vesper."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/vesper.md",
+          "reason": "Limites de integração/tags/refs de vesper."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/watcher.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/watcher.md",
+          "reason": "Identidade e versão de watcher (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/watcher.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de watcher."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/watcher.md",
+          "reason": "Parâmetros, synched data, NBT e loot de watcher."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/watcher.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de watcher."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/watcher.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para watcher."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/watcher.md",
+          "reason": "Limites de integração/tags/refs de watcher."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/caramel_cube.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "source_revision": "local:alexscaves-1.0.10-neoforge+1.21.1.jar+registry+trace",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caramel_cube.md",
+          "reason": "Identidade e versão de caramel-cube (registro/sha de classe)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caramel_cube.md",
+          "reason": "Ativação, condições, goals, animações e efeitos de caramel-cube."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caramel_cube.md",
+          "reason": "Parâmetros, synched data, NBT e loot de caramel-cube."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caramel_cube.md",
+          "reason": "Alvos, condições de spawn/aplicabilidade de caramel-cube."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caramel_cube.md",
+          "reason": "Custos/recursos próprios ou N/A documentados para caramel-cube."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/caramel_cube.md",
+          "reason": "Limites de integração/tags/refs de caramel-cube."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
+          "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
     }
   },
   "providers": {
@@ -109554,12 +111406,15 @@
     "✅-alexs-caves-continued": {
       "universe_closed": true,
       "evidence": "CERTIFICATION-1.1.3-PER-OBJECT.md",
-      "version": "1.1.3",
-      "artifact_sha256": "3E1EBA33454E93E862C47B4F4CC21873FDE54806BEBD09F4E240F4B7670F443D",
-      "artifact_size_bytes": 75290877,
+      "version": "1.0.10",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "196 objetos canônicos revalidados estaticamente para Alexs Caves 1.1.3, abrangendo 51 encantamentos, 11 tipos de dano, equipamentos, itens, ações e sistemas com evidência SHA-exata e bytecode/recursos. Hooks e QA física mantidos em fail-closed/NO_MUTATION."
+      "scope_note": "199 fichas com contrato estático: os 196 objetos anteriores e 3 das 43 criaturas registradas (boundroid, brainiac, caniac). Universo aberto: 40 criaturas sem ficha e demais sistemas/entidades não-criatura sem reconciliação. Hooks e QA física em fail-closed/NO_MUTATION.",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "status": "CERTIFIED_STATIC",
+      "notes": "Universe entities 43/43 (N2 static) on alexscaves-1.0.10-neoforge+1.21.1.jar; modlist divergence 1.1.3 recorded; no mutation/no hooks/qa not tested."
     },
     "✅-ars-additions": {
       "universe_closed": true,
@@ -109571,7 +111426,7 @@
       "artifact_size_bytes": 1458261,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "object_count": 42,
-      "scope_note": "Fechamento do universo semântico estático da versão publisher 21.3.0: 36 contratos binários históricos + 6 contratos da fonte oficial com SHA de release; host 5.13.1 source-bounded para os seis. Disposições, registros, 25 templates e consumidores em RELEASE-PROVENANCE e WORLDGEN. Config implantada, identidade local binária e QA não promovidas; NO_MUTATION."
+      "scope_note": "42 contratos estáticos de Ars Additions 21.3.0. Três glifos e dois rituais com prefixos conferidos no host 5.14.0. As seis fichas por fonte mantêm o grau original e têm conferência complementar de consumidores e recursos do JAR. NO_MUTATION."
     },
     "✅-ars-elemental": {
       "universe_closed": true,
