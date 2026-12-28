@@ -124,6 +124,7 @@ def main():
     parser.add_argument("--entities", required=True, help="comma separated registry ids")
     parser.add_argument("--xref", default="", help="comma separated member names to locate")
     parser.add_argument("--members", default="", help="comma separated JAR file names to dump as well")
+    parser.add_argument("--data", default="", help="comma separated data JSON stems to print in full")
     args = parser.parse_args()
     data = Path(args.jar).read_bytes()
     if hashlib.sha256(data).hexdigest() != SHA256:
@@ -185,6 +186,14 @@ def main():
                     dump(member, read(member))
                 else:
                     print(f"\n#### {member}\n{jar.read(member).decode('utf8', 'replace')[:4000]}")
+        for stem in [x for x in args.data.split(",") if x]:
+            found = [n for n in sorted(names) if n.startswith("data/") and n.endswith(f"/{stem}.json")]
+            if not found:
+                print(f"\n#### DATA MISSING {stem}")
+            for member in found:
+                traced.append(member)
+                raw = jar.read(member).decode("utf8", "replace")
+                print(f"\n#### {member}\n{json.dumps(json.loads(raw), separators=(',', ':'))[:20000]}")
         for token in [x for x in args.xref.split(",") if x]:
             print(f"\n#### XREF {token}")
             for member in sorted(n for n in names if n.endswith(".class")):
