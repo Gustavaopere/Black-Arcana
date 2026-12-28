@@ -1,10 +1,10 @@
 # Source Spawner
 
-**Estado:** ⚠️ contrato source-pinned parcial, aguardando correspondência binária. `NO_MUTATION`.
+✅ Contrato técnico estático documentado. `NO_MUTATION`.
 
 ## 1. Identidade e proveniência
 
-Bloco funcional, BlockItem, BlockEntityType e tipo/serializer de receita `ars_additions:source_spawner`. Provider Ars Additions 21.3.0 (runtime 1.21.1-21.3.0, NeoForge, Java 21), `ars_additions-1.21.1-21.3.0.jar`; SHA-1 histórico `ce2440b606acb20b79a42bf7c6c24d163c93241f`, SHA-256 histórico `e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b`, 1458261 bytes (PR #1300). A modlist em `ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd` confirma versão. A presente análise é da fonte oficial fixada `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`, não uma nova leitura do JAR.
+Bloco funcional, BlockItem, BlockEntityType e tipo/serializer de receita `ars_additions:source_spawner`. Provider Ars Additions 21.3.0 (runtime 1.21.1-21.3.0, NeoForge, Java 21), `ars_additions-1.21.1-21.3.0.jar`; SHA-1 histórico `ce2440b606acb20b79a42bf7c6c24d163c93241f`, SHA-256 histórico `e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b`, 1458261 bytes (PR #1300). A modlist em `ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd` confirma versão. A presente análise é da fonte oficial fixada `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`, com conferência complementar do JAR.
 
 ## 2. Ativação e causalidade
 
@@ -47,10 +47,10 @@ Possíveis eixos: custo, delay, cap de vizinhança, seleção/denylist, filtros 
 
 ## 8. Validação
 
-Leitura direta do commit fonte e JSONs acima. Reproduzir com git show no pin e javap -p -c -s nas classes common.block.SourceSpawner, common.block.tile.SourceSpawnerTile, common.util.SourceSpawner, common.util.AddonSourceUtil, common.recipe.SourceSpawnerRecipe, setup.registry.ModifyTagRegistry e setup.registry.recipes.SourceSpawnerRegistry do JAR SHA-exato; comparar recursos e tags do ZIP. Host fonte em baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157 é referência de 5.13.1 já usada no projeto; equivalência desses métodos compilados não foi comprovada nesta sessão. Pendente confirmar se o recurso gerado e as cadeias de custo/loop/codec correspondem ao publisher; não substituir esta lacuna por QA fictícia. Mutating hook NOT_VERIFIED, QA NOT_TESTED, runtime_dispatch NOT_VERIFIED. Sem certificação no ledger.
+[Conferência do JAR 21.3.0 e do host Ars Nouveau 5.14.0](../HOST-GLYPH-IDS-EXACT-5.14.0.md). `SourceSpawnerTile.tick` @20 delega ao servidor. `SourceSpawner.serverTick` @483 tenta inserir com passageiros antes do débito @511 e descarta o principal se falhar @521–535. `calculateSource` @22–112 prefere a receita e, por padrão, soma 200, 10.000 para bosses, 1.000 para categoria persistente e, para Mob, `int(50 × vidaMáxima)`. A denylist pode excluir a entidade antes do cálculo. `AddonSourceUtil.takeSource` @85–96 limpa as reservas no caminho criativo e continua no laço. @181–192 testa se o tamanho do mapa mudou. @265–295 revalida saldos, mas descarta o retorno de `removeSource`. Testar saldo parcial, múltiplas parcelas, jar criativo e passageiros. Não supor rollback atômico.
+
+`STATIC_TECHNICAL_CATALOG_ONLY` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `NO_MUTATION`.
 
 ## Complemento causal — fonte de Source e limites
 
 [SourceUtil.canTakeSource(BlockPos,Level,int)](https://github.com/baileyholl/Ars-Nouveau/blob/112920ff774831f204031da75b4c4e73d3765157/src/main/java/com/hollingsworth/arsnouveau/api/util/SourceUtil.java) no pin 5.13.1 enumera posições withinManhattan, exige world.isLoaded e SourceJarTile com getSource()>0, depois acrescenta providers especiais de SourceManager.canTakeSourceNearby. [SourceManager](https://github.com/baileyholl/Ars-Nouveau/blob/112920ff774831f204031da75b4c4e73d3765157/src/main/java/com/hollingsworth/arsnouveau/api/source/SourceManager.java) usa conjunto por Level, isValid, posição closerThan(pos,range) e getSource()>=0; não confundir scan de jars com distância do provider especial. AddonSourceUtil tem a própria seleção de parcelas e débitos, não chama o settlement agregado do host. A exceção Creative pode alterar a lista/neededSource, não autoriza presumir sucesso sem conferir execução. O recurso gerado source_spawner.json de blacklist foi um dos três arquivos alterados no próprio commit de release ci:bump version (source proveniência).
-
-Proposta de certificação delimitada: `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, fonte e recursos da tag oficial com digest publisher concordante; host 5.13.1 lido para as chamadas materialmente relevantes. Não elevar a comportamento binário SHA-exato; runtime, reload, collision-loop, rollback e tags/config efetivos são limites/QA. Ledger canônico pendente. `NO_MUTATION`.
