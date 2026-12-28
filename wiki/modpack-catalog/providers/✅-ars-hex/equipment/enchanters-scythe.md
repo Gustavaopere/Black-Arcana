@@ -1,80 +1,39 @@
-# Enchanter's Scythe — contrato causal de equipamento | Ars Hex 5.0.6
+# Enchanter’s Scythe — Ars Hex Unity 5.0.4b
 
-**Tipo de evidência:** `SHA_EXACT_BINARY_BEHAVIOR` — identidade de registry, construtor, `hurtEnemy`, `getManaDiscount`, `inventoryTick`, boomerang/Reactive seam e implementações `ICasterTool`/`IManaDiscountEquipment` comprovados no classfile do JAR físico 5.0.6; **⚠️ execução/configuração/recipe/Survival condicionados**.
+✅ **Foice e ferramenta de cast `ars_hex:enchanter_scythe`** · `ars_hex` · `ars_hex-1.21.1-5.0.4b.jar` · SHA-1 `2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4` · Minecraft 1.21.1, NeoForge 21.1.250, Java 21.
 
-## Identidade
+Descrição técnica própria. [Manifesto de classes e dados](../EXACT-5.0.4b-N2-EVIDENCE.json) · [Reprodução e dependências](../README.md) · [Registros](../REGISTRIES.md). Classe de referência `com/alexthw/ars_hex/malum/EnchanterScythe.class`, SHA-256 `61eb11896b7939daffd6c2cba5c1748e4f752fc2721db6141417ffe3baeab52c`. Offsets decimais de `javap -p -c` antes das transformações do modpack.
 
-- **Registro de item no JAR físico 5.0.6:** `ars_hex:enchanter_scythe`, condicionado a Malum (`ModList.isLoaded("malum")`), factory `new EnchanterScythe(Tiers.NETHERITE, -4F, 0F, 3.0F, LodestoneItemProperties().stacksTo(1))`. Não reinterpretar os três floats do constructor de Malum como stats finais sem verificar o parent `MagicScytheItem`.
-- **Mod ID:** `ars_hex`; JAR instalado `ars_hex-1.21.1-5.0.6.jar`; SHA-256 físico `C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4`; SHA-1 `C29A6E3C883BD2F74C08BA06BF92BC88B0407B78`; 374.913 bytes.
-- **Classfile auditado:** `com.alexthw.ars_hex.malum.EnchanterScythe`; SHA-256 do classfile `61eb11896b7939daffd6c2cba5c1748e4f752fc2721db6141417ffe3baeab52c`; major version 65 (Java 21); flags `ACC_PUBLIC, ACC_SUPER`.
-- **Classe:** `extends MagicScytheItem implements ICasterTool, IManaDiscountEquipment`. **Equipamento com spell-on-hit, não novo spell ID.**
+## Registro, atributos e aquisição
 
-## Pontos reais de controle (bytecode 5.0.6)
+Com Malum carregado, `ArsHex.<init>` @18–29 chama `MalumCompat.init` @0–23. O método registra a classe no barramento e o item no registro diferido. `lambda$init$3` usa Netherite, pilha 1 e argumentos −4, 0 e 3. `MagicScytheItem.<init>` @6–40 adiciona `MAGIC_DAMAGE +3` na mão principal. `MalumScytheItem.<init>` @3–12 ajusta os dois primeiros argumentos para −1 e −3,2. `LodestoneCombatItem.<init>` @7–65 produz modificadores de mão principal `ADD_VALUE` de ataque `Tier.getAttackDamageBonus() − 1` e velocidade −3,2. São deltas de atributo, antes das demais fontes. `postHurtEnemy` do pai pede 1 de desgaste.
 
-| Eixo para perk | Contrato verificável no bytecode | Evidência classfile |
-|---|---|---|
-| Entrada/trigger | `hurtEnemy(stack,target,attacker)` constrói `SpellContext` e chama `resolver.onCastOnEntity(..., target, MAIN_HAND)` antes de `super.hurtEnemy` | `hurtEnemy` bytecode: `new SpellContext`, `invokestatic SpellResolver.getResolver`, `invokevirtual onCastOnEntity` |
-| Tipo de alvo | entidade atingida `target: LivingEntity`; `EntityHitResult(target)` | `new EntityHitResult(target)` no bytecode |
-| Spell scribing | recusa qualquer `AbstractCastMethod` na recipe original; `scribeModifiedSpell` antepõe `MethodTouch.INSTANCE` | `scribeModifiedSpell`: `MethodTouch.INSTANCE` getstatic + prepend |
-| Poder/dano/AOE | dependem das spell parts inscritas e do host `SpellResolver`; a foice não publica setter próprio de damage/range/AOE | nenhum setter público no classfile |
-| Mana discount | `ceil(Σ[part ∈ NECROMANCY] 0.2 * part.getCastingCost())` | `getManaDiscount`: loop `Spell.unsafeList()`, `NECROMANCY.isPartOfSchool`, `getCastingCost`, `dconst_0 0.2 dmul`, `dadd`, `invokestatic Mth.ceil` |
-| Repair | `inventoryTick` chama `RepairingPerk.attemptRepair` para entidade `Player` | `inventoryTick`: `instanceof Player`, `invokestatic RepairingPerk.attemptRepair` |
-| Boomerang | `LivingDamageEvent.Post` com `ScytheBoomerangEntity`, item `ICasterTool` e owner `LivingEntity` chama `item.hurtEnemy(...)`; caso contrário ramo Reactive condicional | `MalumCompat.workaround`: `instanceof ScytheBoomerangEntity`, `getDirectEntity`, `ICasterTool` cast, `hurtEnemy` call |
-| Tempo/cooldown | não declarados diretamente neste wrapper; determinados por spell Ars/Malum e seus hosts | N/A no classfile |
-| Segurança | `SpellContext` usa cast `(ServerLevel) target.level()` sem guarda local demonstrada | `(ServerLevel) target.level()` no bytecode |
+No [aparato](../ACQUISITION.md), `enchanter_scythe.json` exige a foice `malum:soul_stained_steel_scythe`, um bloco de ouro, um de Source e três toras Archwood pelas tags declaradas. Custo 0 Source, `keepNbtOfReagent=true`. `EnchantingApparatusRecipe.assemble` copia o patch de componentes do reagente no resultado e zera dano quando presente. O construtor da foice @8–27 inicia `SPELL_CASTER`. A pilha segue as regras de persistência de Ars e Malum.
 
-## Fórmulas exatas do bytecode 5.0.6
+## Gravação e resolução
 
-### `getManaDiscount(Spell spell)`
-```
-double sum = 0.0;
-for (SpellPart part : spell.unsafeList()) {
-    if (SpellSchools.NECROMANCY.isPartOfSchool(part)) {
-        sum += 0.2 * part.getCastingCost();
-    }
-}
-return Mth.ceil(sum);
-```
-- Bytecode: `dconst_0` (sum), loop `aload spell` → `invokevirtual unsafeList` → iterator, `getstatic SpellSchools.NECROMANCY`, `invokevirtual isPartOfSchool`, `ifne` body, `aload part` → `invokevirtual getCastingCost` → `d2d`, `ldc2_w 0.2` → `dmul` → `dadd`, fim loop → `invokestatic Mth.ceil(double)` → `d2i` → `ireturn`.
+`ICasterTool.onScribe` @3–62 exige livro, pergaminho de magia ou Manipulation Essence e caster da ferramenta. O ramo da essência oculta a receita e salva @528–557. Para os demais, a rotina pode copiar nome, partículas e descrição antes de validar @558–614. `EnchanterScythe.isScribedSpellValid` @2–20 rejeita qualquer `AbstractCastMethod` pelo predicado de `noneMatch`. Se aceita, `scribeModifiedSpell` @11–33 antepõe `MethodTouch.INSTANCE` e o host grava a receita imutável na pilha @639–656. Não confundir esse filtro com sucesso de cast.
 
-### `hurtEnemy(ItemStack, LivingEntity, LivingEntity)`
-1. `SpellContext ctx = new SpellContext(caster, SpellContext.Origin.MAIN_HAND, EntityHitResult(target), null, 0, false);`
-2. `SpellResolver.getResolver(caster).onCastOnEntity(stack, ctx, target);`
-3. `return super.hurtEnemy(stack, target, attacker);`
+`hurtEnemy(ItemStack, LivingEntity, LivingEntity)` @2–131 recebe vítima e atacante. Usa `PlayerCaster` e `SpellResolver` para jogador, `LivingCaster` e `EntitySpellResolver` nos demais casos. Passa nível da vítima convertido para `ServerLevel` a `modifySpellBeforeCasting`. O contexto usa a pilha e `MAIN_HAND` inclusive ao retornar pelo bumerangue. Não há guarda local de lado antes da conversão. A vítima já consta em `EntityHitResult`. `MethodTouch.onCastOnEntity` @0–14 resolve sobre essa entidade, sem segundo teste local de alcance ou área própria do item. Os demais efeitos podem gerar alvos secundários.
 
-### `inventoryTick(ItemStack, Level, Entity, int, boolean)`
-```java
-if (entity instanceof Player player) {
-    RepairingPerk.attemptRepair(stack, player);
-}
-```
+- `SpellResolver.onCastOnEntity` @2–82 exige `canCast` e evento não cancelado. Só `CastResolveType.SUCCESS` aciona `expendMana` neste caminho. `EntitySpellResolver.enoughMana` retorna verdadeiro, o que altera a pré-condição, sem provar um débito efetivo. O retorno do cast é descartado @134. A foice devolve o resultado do pai @139–142.
+- `getManaDiscount` @0–63 percorre `spell.unsafeList()` e soma `0,2 × getCastingCost()` por ocorrência que satisfaz `NECROMANCY.isPartOfSchool`. Aplica `Mth.ceil` uma vez ao total. `ManaUtil.getPlayerDiscounts` @168–198 consulta a ferramenta e `SpellResolver.getExpendedCost` @7–61 aplica descontos, evento Post e piso zero. Toque (5) e [Soul Shatter](../glyphs/soul-shatter.md) (30) dão subtotal 35 e desconto 6 só do efeito, resultando em 29 antes de outros descontos ou eventos.
+- `inventoryTick` @8–27 chama o pai e para portador jogador delega a `RepairingPerk.attemptRepair`. Em `gameTime % 200 == 0` com dano positivo, repara `min(dano, contagem da perk + baseArmorRepairRate)` se parcela positiva e mana ≥ 20, debitando 20. Base 1 em [0, 10000]. Medir o lado efetivo do tick antes de qualquer integração.
 
-### Boomerang/Reactive seam (`MalumCompat.workaround`)
-```java
-if (event.getSource().getDirectEntity() instanceof ScytheBoomerangEntity boomerang) {
-    ItemStack stack = boomerang.getItem();
-    if (stack.getItem() instanceof ICasterTool tool && event.getEntity() instanceof LivingEntity owner) {
-        tool.hurtEnemy(stack, (LivingEntity) event.getSource().getEntity(), owner);
-    }
-} else if (/* Reactive condition */) {
-    // Reactive path
-}
-```
+## Rotas da foice e autoria
 
-## Riscos prioritários para perk/Mastery
-1. **Proveniência:** evento `LivingDamageEvent.Post` pode acionar `hurtEnemy` sem cast voluntário novo. Não contar hit do boomerang + resolver filho como múltiplos casts ou Mastery sem ID canônico.
-2. **Recursos:** `IManaDiscountEquipment` devolve desconto ao host; não presumir que `resolver.onCastOnEntity` prove cobrança/fracasso/sucesso da transação de mana. Testar no servidor com valores antes/depois.
-3. **Alteração de alvo/área:** não há API publicada aqui para converter `target` em AOE. Uma perk que faça isso precisa hook no próprio `SpellResolver`/provider, se existir e for seguro, e validação de claims/budgets.
-4. **Idempotência:** testar hit corpo a corpo, boomerang, enchant Reactive, golpe bloqueado, múltiplas vítimas, logout/relog, e repetição por evento; medir efeitos emitidos e cobranças exatamente uma vez por ingresso elegível.
-5. **Compatibilidade:** Ars 5.13.1/Malum 1.8.2/Lodestone 1.8.2 e pacote físico ainda não testados em cliente/dedicated servidor conjunto.
+`MalumScytheItem.use` @8–63 testa Rebound positivo antes de Ascension positivo. Caso contrário delega ao pai. São caminhos da mesma arma. O arremesso não é um método de cast próprio de Ars Hex.
 
-**Conclusão de engenharia:** bytecode causal e fórmulas conhecidas; **⚠️ runtime real e atribuição de evento pendentes / ⛔ adapter perk, Mastery, retarget ou mudança de DamageType não habilitados**.
+- **Golpe.** `outgoingDamageEvent` exige servidor e `SCYTHE_MELEE`. `canSweep` bloqueia varredura com Narrow Edge ou Hidden Blade. `trySweep` pede o atributo `SWEEPING_DAMAGE_RATIO`. Com valor r, consulta a caixa da vítima expandida por `1 + 0,25r`, excluindo o atacante. `lambda$trySweep$0` exige vivo distinto da vítima e solicita `SCYTHE_SWEEP` de `dano corrente × (0,5 + 0,33r)` e empurrão 0,4. Não pressupor um cast por alvo da varredura.
+- **Rebound.** `ReboundHandler.throwScythe` @1–336 guarda o slot, proprietário e danos de ataque e magia, põe a pilha em `ScytheBoomerangEntity`, pede lançamento com velocidade 1,75 e dispersão 0 e desabilita temporariamente a arma. Narrow Edge aumenta a velocidade para 3 e multiplica ambos os danos por 1,3. O retorno de `addFreshEntity` é descartado. `AbstractScytheProjectileEntity` usa `noPhysics` e `isNoGravity`, exclui o dono em `canHitEntity` e exige o filtro do pai. `getPickRadius=4` é raio de seleção, sem equivalência automática a AOE.
+- **Impacto.** `AbstractScytheProjectileEntity.onHitEntity` @1–170 em servidor exige dono LivingEntity, troca temporariamente a mão principal pela pilha do projétil, zera invulnerabilidade temporal e pede `SCYTHE_REBOUND`. Se aceito e vítima LivingEntity, incrementa a contagem e adiciona 2 ao contador de retorno. Para alvo sobrevivente com parcela mágica positiva zera a janela e pede também `VOODOO`. As duas fontes carregam projétil e dono. Restaura a mão. Para Narrow, `ScytheBoomerangEntity.onHitEntity` ainda pode solicitar `LocalizedMaelstromEntity` com contador 40 se Maelstrom e tempo de retorno positivo.
+- **Recuperação.** Contador inicial 8. `ScytheBoomerangEntity.tick` @27–80 zera velocidade sem dono válido, entre níveis diferentes ou além de 1000 blocos. Com dono elegível, reduz o contador e inicia a volta quando não positivo. `onHitBlock` redefine-o a zero. A menos de 3 blocos na volta, chama `pickupScythe` para ServerPlayer e descarta a entidade. Para não criativo, cooldown pedido `120 − 35 × (nível − 1)` ticks, com Maelstrom `2 × (resultado + 30)`. `TemporarilyDisabledItem.enable` usa o slot salvo. Os métodos de gravação e leitura preservam pilha, slot, idade, danos, acertos, tempo de retorno e flags Narrow e Maelstrom. Estas também usam `SynchedEntityData`.
+- **Ascension.** `AscensionHandler.triggerAscension` @7–144 reinicia queda e no cliente pede velocidade vertical dupla do salto. Em servidor @180–520 expande a caixa do jogador em (4, 1, 4), exclui o próprio usuário, domados, ocupantes do mesmo veículo e não atingíveis por projétil. Narrow desloca pelo olhar ×2, ajusta a expansão em (−2, 1, −2) e multiplica os danos por 1,4. Rising Edge reduz ambos pela metade e pode lançar vítimas. A rotina solicita `SCYTHE_ASCENSION` e em alvo elegível sobrevivente a parcela Voodoo. Com sinal de acerto solicita o efeito Ascension 80 ticks, amplificador 0. Para não criativo aplica `200 − 40 × (nível − 1)` ticks de cooldown se positivo.
 
-## Proveniência
-- Classfile SHA-256: `61eb11896b7939daffd6c2cba5c1748e4f752fc2721db6141417ffe3baeab52c` (extraído de `ars_hex-1.21.1-5.0.6.jar`)
-- `javap -cp scratch/ars-hex-506 -p -c -v com.alexthw.ars_hex.malum.EnchanterScythe` → `scratch/enchanters-scythe-bytecode.txt`
-- [Factory e ramo do boomerang — `MalumCompat.java#L29-L46`](https://github.com/Alexthw46/Ars-Unity/blob/b25528adf8c0135585cd6d654582efa147e0a227/src/main/java/com/alexthw/ars_hex/malum/MalumCompat.java#L29-L46) — histórico source 5.0.4b
-- [Scribing, alvo, resolver e mana — `EnchanterScythe.java#L37-L102`](https://github.com/Alexthw46/Ars-Unity/blob/b25528adf8c0135585cd6d654582efa147e0a227/src/main/java/com/alexthw/ars_hex/malum/EnchanterScythe.java#L37-L102) — histórico source 5.0.4b
-- [Matriz do provider](../PERK-CAUSAL-ENGINEERING-MATRIX-5.0.4b.md)
+`MalumCompat.workaround(LivingDamageEvent$Post)` @1–76 exige fonte direta `ScytheBoomerangEntity`, pilha `ICasterTool` e dono LivingEntity. Chama `Item.hurtEnemy` com a vítima e o dono. Não filtra o tipo de dano adicional nessa guarda. A alternativa @79–146 consulta o causador vivo e o encantamento Reactive presente com nível positivo. `ReactiveEvents.castSpell` ainda exige componente e magia válida e avalia `0,25 × nível ≥ Math.random()`. As duas alternativas são exclusivas por chamada, sem prova de unicidade por lançamento.
 
-**Clean-room:** fatos técnicos de interoperabilidade do bytecode 5.0.6, sem copiar código do provider nem implementar mecanismo paralelo.
+**Integração e teste pendente.** Correlacionar ID do projétil, pilha, dono, alvo, fonte e tentativa de resolução. Medir golpe, retorno, parcela mágica, número de débitos e perda de dono entre dimensões, inclusive em multijogador. Não disparar Reactive novamente nem liquidar Mastery em todo Post.
+
+[Prova de desconto compilada](../EXACT-BINARY-PERK-SCYTHE-DATAFLOW-5.0.4b.md) · [Referências do item](../EXACT-PUBLISHER-PERK-SCYTHE-REFERENCES-5.0.4b.md).
+
+**Escopo** — `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED`. Black Arcana preserva um único processamento no servidor. RPG Skill Tree e Enshrouded não devem atribuir progressão, custo ou perigo a um callback sem confirmar sua origem e resultado. Manter a integração desativada se faltar o contrato.

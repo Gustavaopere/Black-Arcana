@@ -1,6 +1,6 @@
 # Ars Hex 5.0.4b — Compatibility Systems
 
-Status: `SOURCE BRIDGES CLOSED / INSTALLED CONFIG + HOST INTEROP QA OPEN`
+Status: `PUBLISHER BRIDGES VERIFIED / INSTALLED CONFIG + HOST INTEROP QA OPEN`
 
 ## Iron's school map
 
@@ -68,7 +68,7 @@ When an item implements Sauce `IElementalArmor` and is an `ArmorItem`:
 - if a school has no map or no `schoolAttributes` entry, the source returns from the handler;
 - when the general merge toggle is enabled, the armor also receives Iron general `SPELL_POWER` with `ADD_VALUE = 1 × IronsDamageBonusScaling`.
 
-The exact installed Ars Elemental 0.7.10.1 `ElementalArmor` implements Sauce `IElementalArmor`, so this bridge is materially relevant to the current pack, subject to runtime version compatibility.
+The exact installed Ars Elemental 0.7.12.1 `ElementalArmor` implements Sauce `IElementalArmor`, so this bridge is materially relevant to the current pack, subject to runtime version compatibility.
 
 ## Iron's particle bridge — 5 registrations
 
@@ -100,30 +100,10 @@ NeoForge's 1.21.1 `ModConfigSpec.ConfigValue` reads/writes by its stored path, s
 
 The duplicate path remains present on the later Ars-Unity main snapshot, so it is not merely a transient typo corrected immediately after 5.0.4b.
 
-## Damage-type/tag datagen intent
+## Estado dos recursos e consumidores
 
-`AHDamageTypeTagsProvider` contains intended mappings including:
+Os [nove recursos de dano](systems/damage-tags.md) aparecem no JAR 5.0.4b. A presença dessas tags é comprovada independentemente do datagen no repositório. [Dano mágico](systems/irons-spell-damage.md) e [atributos de armadura](systems/irons-armor.md) têm mecanismos distintos.
 
-- Iron Lightning/Nature/Fire/Ice magic damage into Sauce Air/Earth/Fire/Water damage tags;
-- Ars/Ars Elemental damage types into Iron's Fire/Ice/Lightning/Nature magic tags;
-- a Lodestone `IS_MAGIC` tag bridge.
+`HexConfigs$Common.<init>` @11–17 define o toggle em falso. @27–37 e @47–57 usam o mesmo nome de caminho nos dois `defineInRange`. Em NeoForge 21.1.250, `ModConfigSpec$ConfigValue.get` @0–19 usa cache por instância e `getRaw` @0–50 exige especificação construída e configuração carregada para consultar `path` com o respectivo fornecedor padrão. O número lido depende do valor persistido e do estado de carga. Não inferir dois controles independentes nem um número final sem a configuração efetiva.
 
-`AHItemTagProvider` similarly contains intended Malum/Hexerei item/block-tag additions.
-
-But the release-aligned committed `src/generated/resources/data/ars_hex/` directory contains only `recipe/`. Because the build does not automatically run data generation, Phase 2W classifies these as **datagen intent, packaged state unconfirmed** until the physical JAR is inspected.
-
-## Version-drift gate
-
-Release-aligned source was built against:
-
-- NeoForge 21.1.210;
-- Ars 5.11.0.1267;
-- Ars Elemental 0.7.6.12.117;
-- Iron's 3.14.8;
-- Lodestone 1.8.3.549;
-- Malum 1.8.2.150;
-- preferred Sauce 0.0.16.46.
-
-Current physical pack contains NeoForge 21.1.248, Ars 5.13.1, Ars Elemental 0.7.10.1, Iron's 3.16.3, Lodestone 1.8.2 and Malum 1.8.2. The Ars Hex JAR exposes nested Sauce 0.0.16.46 in the physical modlist.
-
-There are no Ars Hex mixin targets to validate, but event/API/attribute/library compatibility still requires installed runtime QA.
+[Versões, URLs e hashes dos hosts atuais](README.md). Os consumidores documentados são os das publicações declaradas na modlist. Os valores em runtime dependem de ordem de eventos, configuração, mods e datapacks efetivos.
