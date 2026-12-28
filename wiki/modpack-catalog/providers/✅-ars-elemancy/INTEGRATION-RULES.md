@@ -13,6 +13,11 @@ Status: `SOURCE-PINNED AUTHORITY MAP / NO BLACK ARCANA ADAPTER APPROVED`
 9. Bangle attributes and armor attributes are provider-owned equipment modifiers. Do not mirror them into RPG Skill Tree or Black Arcana attributes merely because a matching item is equipped.
 10. Armor `MAX_MANA` and `MANA_REGEN_BONUS` modify Ars resource semantics; Black Arcana must not create/credit a second mana pool.
 11. Damage resistance/absorption delegates through Sauce/Ars Elemental. Do not infer a generic Black Arcana elemental-resistance bridge without exact host contract and deduplication.
-12. The `sauce:armor_upgrade` recipe path owns NBT-preserving equipment conversion. Do not replay item conversion or duplicate resource cost.
+12. The [shared serializer](ACQUISITION.md) for `sauce:armor_upgrade` and `ars_elemancy:armor_upgrade` owns NBT-preserving equipment conversion. Do not replay item conversion or duplicate resource cost.
 13. Client rendering and Starbuncle skins are presentation-only.
 14. Any future adapter must pin exact provider versions and fail closed if the host mixin/attribute/API seam changes.
+
+
+## Autoridade e falha segura
+
+A pilha e os componentes de Ars Nouveau viajam com o item. A remoção do slot interrompe os bônus equipados. Revalidar no servidor após morte, troca de dimensão, recarga ou reconexão. Não há payload de jogo próprio de Elemancy que autentique autoria. Black Arcana deve preservar um único evento de magia e seus custos. RPG Skill Tree recebe apenas progressão validada, sem recriar as perks de armadura. Enshrouded não infere perigo, contribuição ou crédito de ambiente a partir de um tick de Curios ou de um efeito de cliente. Em caso de versão, autoria ou contrato ausente, falhar fechado. Os pontos da [matriz](PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md) são observáveis no código. `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `NO_MUTATION`.

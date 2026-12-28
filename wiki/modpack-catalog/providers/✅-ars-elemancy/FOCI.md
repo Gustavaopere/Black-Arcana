@@ -1,34 +1,9 @@
-# Ars Elemancy 1.18.3 — foci
+# Ars Elemancy 1.18.3 — focos
 
-Status: `7/7 SOURCE-PINNED / EFFECTIVE CONFIG+RUNTIME QA PENDING`
+As sete [famílias](EQUIPMENT-CATALOG.md) se distinguem pelas bases aceitas. O foco tem três seleções independentes.
 
-All seven foci extend Ars Elemental `GreaterElementalFocus` and are Curios-compatible through the generated `curios:an_focus` item tag.
+1. Na montagem de cada parte, `ISpellModifierItem` soma amplificação por item compatível. Em `getBoostMultiplier`, o despacho usa o nome da escola. Os sete campos individuais de configuração têm padrão 1,0. O builder recebe `2 × buff`.
+2. Para preço, `Events.focusDiscount` escolhe o primeiro foco das mãos ou, na ausência, um Curio. Uma parte compatível basta para o desconto sobre o custo bruto. O resultado truncado modifica o preço corrente.
+3. Na escolha de variantes dos efeitos, `SchoolFocusMixin` conserva o sucesso prévio e pode reconhecer outro foco no inventário equipado. A resolução de um glifo pode mudar mesmo sem o desconto daquele item.
 
-## Shared mechanics
-
-- source config discount return: `elemental_maj_focus_discount`, default `0.25`;
-- matching spell parts receive `addAmplification(getBoostMultiplier() * 2)`;
-- each mastery/buff config defaults to `1.0`, so the default builder addition is `2.0` amplification units;
-- no percentage/final-damage interpretation is inferred from that builder value without the exact host spell-stat contract;
-- every 20 server ticks, if `regen_bonus=true`, environmental effects are checked recursively for the focus school/subschools;
-- foci containing Earth add `+0.2` Knockback Resistance through Curios attributes.
-
-## Environmental effects
-
-- Fire: while on fire or in lava -> Ars `SPELL_DAMAGE_EFFECT`, 200 ticks, amplifier 1.
-- Water: in water/rain/bubble -> Mana Regen 120 ticks; amplifier 1 while swimming plus Dolphin's Grace 200 ticks amplifier 1, otherwise Mana Regen amplifier 0.
-- Air: while Shocked -> Mana Regen + Spell Damage, 60 ticks amplifier 1; otherwise above Y=200 -> Mana Regen 120 ticks amplifier 0.
-- Earth: below Y=0 -> Mana Regen 120 ticks amplifier 0.
-
-A composite focus recursively receives checks for both of its subschools. Exact interaction when multiple environmental conditions are simultaneously true is provider-owned.
-
-## Ars Elemental compatibility mixin
-
-`SchoolFocusMixin` extends Ars Elemental `CompatUtils` checks:
-
-- Fire accepts Cinder, Vapor, Lava, Elemancer;
-- Water accepts Tempest, Mire, Vapor, Elemancer;
-- Earth accepts Silt, Mire, Lava, Elemancer;
-- Air accepts Tempest, Cinder, Silt, Elemancer.
-
-This modifies host recognition of the same Ars spell action. Black Arcana must not turn that recognition into a second cast, second mana discount or second Mastery settlement.
+[Consumidores e exemplos](HOST-CONSUMERS.md) · [Predicados dos glifos](MIXIN.md) · [Curios e status](CURIOS.md) · [Offsets](EXACT-BINARY-EQUIPMENT-1.18.3.md). A cada 20 ticks o foco equipado pode pedir efeitos ambientais ao servidor. Esse callback não inicia uma magia.

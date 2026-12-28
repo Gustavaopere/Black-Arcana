@@ -1,62 +1,17 @@
-# Ars Elemancy — dual/quad-element gear provider
+# Ars Elemancy 1.18.3 — equipamentos elementais
 
-## Engenharia causal por família — 17/10/2026
+[Contratos por item](INDEX.md) · [Sete famílias](EQUIPMENT-CATALOG.md) · [Artefatos e reprodução](EXACT-BINARY-EQUIPMENT-1.18.3.md) · [Índice global](../INDEX.md)
 
-**✅ 7/7 famílias de equipamento source-pinned com fichas próprias** em [`equipment/`](equipment/): Tempest, Cinder, Silt, Mire, Vapor, Lava e Elemancer. Cada uma relaciona seu foco, bangle, essência e 12 armaduras com IDs reais, escolas/subescolas, mana, atributos, fraqueza/defesa, Curios, PerkSlots, ambiente e limits de adapter. [Matriz causal e barras de progresso](PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md). O registro fonte anterior de **105 items (7 foci + 7 essences + 7 bangles + 84 armors)** permanece a mesma contagem; **0 glyphs e 0 perks próprias**, +0 objetos mágicos novos.
+`████████████████████` **105/105 itens com ficha técnica estática**. As sete fichas originais identificam cada família e seu foco. A individualização de 7 braceletes, 7 essências e 84 armaduras permite distinguir slot, comportamento, tier e aquisição para cada ID. As 250 receitas produzem esses mesmos 105 itens. Não há novos glifos, rituais ou perks próprios.
 
-Código fixo `Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751`, mod instalado `ars_elemancy-1.21.1-1.18.3.jar` SHA-1 declarado `f7e01437c86fc74e2abb2ad93554dc20c30b214b`; análise **SOURCE_CAUSALITY**, sem prova de equivalência binária integral, aplicação de atributos no runtime com Ars Nouveau 5.13.1/Ars Elemental 0.7.10.1, ou hook de RPG. `HeavyArmorE` adiciona **+25** (positivo) à `weaknessMap` por subescola, diferentemente de Light −25 e Medium −12.5. `Elemancer` é branch `SpellSchools.ELEMENTAL`, cuja composição real de `getSubSchools` precisa QA físico; não inferir todas as quatro escolas.
+A [matriz de integração](PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md) distingue a escola da peça, o efeito no portador e a reação ao dano com Ars Nouveau 5.14.0 e Ars Elemental 0.7.12.1. Em particular, o preço lê o primeiro foco, a amplificação lê todas as pilhas aplicáveis e a escolha de variantes pode reconhecer outro Curio. Os braceletes também afetam a vítima do ataque.
 
-**Barras:** GLOBAL **—%** (piso **1.857/1.855 estritos**, denominador não consolidado); ARS ELEMANCY **7/7 famílias** com fichas causais (100% documental) e **105/105 itens source-pinned**, mas aplicação de perks/atributos **⚠️ QA**, e adapters homologados **⛔ 0**. Stage 06.05 🟡, Stage 09 físico pendente, PR #825 draft sem merge.
+| Questão | Evidência |
+| --- | --- |
+| Quando muda o custo ou o alvo afetado? | [Focos](FOCI.md), [reconhecimento de foco](MIXIN.md) e [consumidores](HOST-CONSUMERS.md) |
+| Quais modificadores coexistem? | [Curios](CURIOS.md), [braceletes](BANGLES.md) e [armaduras](ARMOR.md) |
+| Como obter cada item e quais dados persistem? | [Aquisição](ACQUISITION.md), [registros](REGISTRIES.md) e tabela de cada ficha |
+| O que depende do modpack? | [Configuração](CONFIG-COMPAT.md), [apresentação](PRESENTATION.md) e [limites de integração](INTEGRATION-RULES.md) |
+| O que foi corrigido? | [Auditoria técnica](TECHNICAL-AUDIT.md) |
 
-Status: `NÍVEL 2 CATALOG CLOSED / 7/7 EQUIPMENT FICHAS ✅ STATIC CONTRACT / 105/105 ITEMS SOURCE-PINNED / RUNTIME+PACK QA PENDING / NO_MUTATION`
-
-## Installed identity
-
-- mod id: `ars_elemancy`
-- physical JAR: `ars_elemancy-1.21.1-1.18.3.jar`
-- runtime version: `1.18.3`
-- physical SHA-1: `f7e01437c86fc74e2abb2ad93554dc20c30b214b`
-- source checkpoint: `Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751`
-- physical host providers: Ars Nouveau `5.13.1`, Ars Elemental `0.7.10.1`
-
-The source checkpoint itself declares `mod_version=1.18.3`; matching version numbers do not prove the installed JAR was built byte-for-byte from that exact commit.
-
-## Correct provider class
-
-`GEAR / ELEMENTAL SPECIALIZATION / ARS ELEMENTAL COMPAT`
-
-Ars Elemancy does **not** register a glyph family or a second casting engine. `registerGlyphs()` and `registerPerks()` are empty at the exact checkpoint.
-
-It instead provides seven equipment identities:
-
-| Identity | School contract |
-|---|---|
-| Tempest | Air + Water |
-| Cinder | Air + Fire |
-| Silt | Air + Earth |
-| Mire | Earth + Water |
-| Vapor | Fire + Water |
-| Lava | Fire + Earth |
-| Elemancer | Ars `ELEMENTAL` / all-element identity |
-
-## Exact owned content
-
-- 105 item registrations;
-- 84 armor items = 21 four-piece sets;
-- 7 foci;
-- 7 essences;
-- 7 bangles;
-- 0 provider-owned blocks found;
-- 33 ArmorMaterial registrations;
-- 3 new Ars PerkSlot values: 4, 5 and 6;
-- 1 local RecipeType + 1 local RecipeSerializer registration named `armor_upgrade`;
-- 1 creative tab;
-- 0 custom network payloads registered.
-
-See `REGISTRIES.md`, `EQUIPMENT-CATALOG.md`, `ACQUISITION.md`, `FOCI.md`, `BANGLES.md`, `ARMOR.md`, `CONFIG-COMPAT.md` and `TECHNICAL-AUDIT.md`.
-
-## Authority
-
-Ars Nouveau owns spell grammar, mana, perk registry and spell execution. Ars Elemental/Sauce own the elemental attribute and elemental-equipment contracts used here. Ars Elemancy owns its fused equipment identities and their direct item behavior. Black Arcana does not replay mana discounts, focus amplification, environmental Curio effects, bangle attributes, armor attributes or elemental resistance handling.
-
-No Black Arcana runtime Stage or adapter is promoted by this source catalog.
+✅ `STATIC_TECHNICAL_CATALOG_ONLY`. ⚠️ `physical_qa=NOT_TESTED`. ⛔ `mutating_hook=NOT_VERIFIED` e `NO_MUTATION`. Não há promoção de Stage, adaptador ou execução de perk. O progresso global e os demais providers são calculados no índice geral.

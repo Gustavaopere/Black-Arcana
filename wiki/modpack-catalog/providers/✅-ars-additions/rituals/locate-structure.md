@@ -40,19 +40,19 @@ Source checkpoint: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4
 - **Search:** `onStart` validates world/pos/recipe/server. Calls `LocateUtil.locateCenter(serverLevel,locator.getStructureHolder(serverLevel),getPos(),locator.getRadius(),locator.getSkipExisting(), callback)`. `tick()` is empty. The source snippet does not specify synchronous/async executor scheduling; follow `LocateUtil` before asserting thread affinity or timing.
 - **Outcomes:** callback null calls `fail`, respawning *consumed item stacks* and the ritual item near brazier, messaging player and marking finished. Success constructs provider `WAYFINDER` with optional `WAYFINDER_DATA` structure name and vanilla `LODESTONE_TRACKER=GlobalPos(serverDimension,locatedPos),false`, dispenses and finishes.
 - **Perks:** a located position is not a teleport entitlement nor proof of loaded chunks; don't duplicate structure scans or refund items from an observer. Thread-pool config default 1 must not be raised without work budget and game-thread completion QA.
-- **Estado:** ✅ classe versionada e entrada source-audited; ⚠️ diferença host Ars 5.13.1 versus build baseline 5.11.2, config instalada, helpers/callback, runtime e Survival ainda não aprovados; ⛔ nenhuma perk RPG/adaptador Black Arcana foi implementado ou testado. Não duplicar mana, Source, inventário ou resolução do provider.
+- **Estado:** ✅ classe versionada e entrada source-audited; ⚠️ diferença host Ars 5.14.0 versus build baseline 5.11.2, config instalada, helpers/callback, runtime e Survival ainda não aprovados; ⛔ nenhuma perk RPG/adaptador Black Arcana foi implementado ou testado. Não duplicar mana, Source, inventário ou resolução do provider.
 
 ## Certificação técnica estática — PERK-READY
 
 **Conclusão: ✅ CATÁLOGO TÉCNICO ESTÁTICO (`PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY`, 21.3.0); ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete campos abaixo; não homologa mutação, config efetiva, execução real, universo integral do provider nem implementação na main.
 
-- Artefato exato: `ars_additions-1.21.1-21.3.0.jar`, SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f` (1458261 bytes); host `ars_nouveau-1.21.1-5.13.1.jar`, SHA-1 `02782d071ee5fab3b5c4b8ced67b7e1748277dfd`.
+- Artefato exato: `ars_additions-1.21.1-21.3.0.jar`, SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f` (1458261 bytes); host `ars_nouveau-1.21.1-5.14.0.jar`, SHA-1 `34172009aa3bdef9449e863c4223fdbe947a891d`.
 - Source fixado: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`.
-- Identidade binária: [5 raízes mágicas exatas](../HOST-GLYPH-IDS-EXACT-5.13.1.md) e [chamadas de registro no JAR](../BINARY-REGISTRATION-21.3.0.md).
+- Identidade binária: [5 raízes mágicas exatas](../HOST-GLYPH-IDS-EXACT-5.14.0.md) e [chamadas de registro no JAR](../BINARY-REGISTRATION-21.3.0.md).
 
 | Eixo exigido | Contrato verificado | Evidência / limite |
 |---|---|---|
-| Identidade | `ars_additions:ritual_locate_structure` (`RitualLocateStructure`); `RESOURCE_LOCATION` construído diretamente no provider. | [HOST-GLYPH-IDS-EXACT-5.13.1](../HOST-GLYPH-IDS-EXACT-5.13.1.md) |
+| Identidade | `ars_additions:ritual_locate_structure` (`RitualLocateStructure`); `RESOURCE_LOCATION` construído diretamente no provider. | [HOST-GLYPH-IDS-EXACT-5.14.0](../HOST-GLYPH-IDS-EXACT-5.14.0.md) |
 | Comportamento | Exige `LocateStructureRecipe` por itens consumidos, delega busca a `LocateUtil.locateCenter` e cria Wayfinder com `WAYFINDER_DATA` + `LODESTONE_TRACKER`. | esta ficha |
 | Parâmetros e escala | 15 receitas built-in; raio default 50 chunks, `skipExisting`; pool de threads default 1. `tick()` vazio nesta classe. | esta ficha |
 | Alvo, área, duração | GlobalPos do centro da estrutura; holder/raio/skip vêm da receita; em falha devolve itens e reembolsa o ritual. | esta ficha |
