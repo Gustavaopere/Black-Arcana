@@ -1,4 +1,27 @@
-# Ars Elemental 0.7.10.1 — Spark
+# Ars Elemental 0.7.12.1 — Spark
+
+Ars Elemental `ars_elemental-1.21.1-0.7.12.1.jar` · SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2` · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21.
+
+✅ `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · fail-closed.
+
+[Registro e custo inicial](../EXACT-STATIC-CONTRACTS-0.7.12.1.md) · [Reprodução](../ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md). `registerGlyphs` @60, `EffectSpark.INSTANCE`, mana padrão 15, tier ONE. `data/ars_elemental/recipe/glyph_spark.json` · `ars_nouveau:glyph`. Inscrição com `exp=27` e `ars_nouveau:air_essence` + `#minecraft:wool` + `minecraft:iron_bars`.
+
+## Contrato vigente 0.7.12.1
+
+1. **Identidade e proveniência:** efeito; ID `ars_elemental:glyph_spark`; classe `alexthw.ars_elemental.common.glyphs.EffectSpark`, construtor offsets 0–5 com `ldc spark`/`Spark` e delegação a `ElementalAbstractEffect.<init>`; `INSTANCE` no init estático offsets 0–10; registro incondicional em `registerGlyphs()` offsets 60–63 via `register(INSTANCE)`. JAR `ars_elemental-1.21.1-0.7.12.1.jar`, SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2`, SHA-1 `adfe386f02b4e09fa495e60f5f96374d9fdef2e0`, 2.508.450 bytes; `ars_elemental`, MC 1.21.1 / NeoForge / Java 21.
+2. **Ativação, causalidade e condições:** `onResolveEntity` exige `LivingEntity` e `canDamage(...)` (offsets 0–40). Calcula dano `DAMAGE.get() + AMP_VALUE.get()*ampMultiplier + (isInWaterOrRain()?2:0)` (offsets 42–92, `iconst_2`), chama `attemptDamage(...)` (offset 100) e, **independentemente do retorno**, chama `applyConfigPotion(target, CompatUtils.airCheck(resolver)?ModPotions.LIGHTNING_LURE:ModPotions.SHOCKED_EFFECT, stats)` (offsets 110–150).
+3. **Efeitos primários e secundários:** dano com fonte construída em `buildDamageSource`: se o shooter é `Player`, usa `ANFakePlayer.getPlayer(ServerLevel)` como atacante; resource key `ModRegistry.SPARK` (offsets 0–30). Secundariamente aplica LIGHTNING_LURE (quando `airCheck` passa) ou SHOCKED. Dano aceito e status são dois resultados do mesmo cast, não dois casts.
+4. **Parâmetros e fórmulas exatos:** mana default `15`; **tier `ONE` herdado** — `EffectSpark` não sobrescreve `defaultTier()`, aplicando `AbstractSpellPart.defaultTier()` do JAR `ars_nouveau-1.21.1-5.14.0.jar` (SHA-256 `24cb2ec429f830428fb7d133c6240605431d3ea6dfa0a0e5dc513a0f52b22092`); afirmar Tier III seria erro. Escola `ELEMENTAL_AIR`; augments `ExtendTime`, `DurationDown`, `Amplify`, `Dampen`, `Randomize`, limite `Amplify=2`. `buildConfig` offsets 7–34: `addDamageConfig(3.0)`, `addAmpConfig(1.5)`, `addPotionConfig(15)`, `addExtendTimeConfig(5)`; `getBaseDuration()` fallback `15` e `getExtendTimeDuration()` fallback `5`. Constantes `2` (wet) e as dispersões são declaradas; config efetiva: `NÃO VERIFICADO`.
+5. **Grafo técnico e consumidores:** produtor `registerGlyphs` → `EffectSpark.onResolveEntity` → `canDamage` → `attemptDamage(SPARK)` + `CompatUtils.airCheck` → `applyConfigPotion(LIGHTNING_LURE|SHOCKED)` → `LivingEntity.addEffect`. Nenhum consumidor Black Arcana é criado.
+6. **Autoria, estado e persistência:** autor Alexthw; alvo é a entidade do hit, atacante pode ser `ANFakePlayer`. Classe declara `INSTANCE` e campos de config; `N/A` para NBT/sincronização/reload próprios, com justificativa.
+7. **Interoperabilidade e design de perks:** observáveis são o gate `canDamage`, o bônus `+2` em alvo molhado, o gate `airCheck` para escolha do potion, a independência entre dano aceito e status, tier herdado `ONE`. Um perk não deve condicionar o status ao retorno de dano nem duplicar dano. Sem hook homologado. `NO_MUTATION`/fail-closed.
+8. **Validação e pendências:** comandos e hashes no [dossiê](../EXACT-STATIC-CONTRACTS-0.7.12.1.md); `javap -classpath $jar -p -s -c <classe>` no artefato SHA-exato. Implementação de `airCheck`, `ANFakePlayer`, `CompatUtils`, config efetiva, C2S e QA física: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`.
+
+---
+
+## Evidência anterior preservada para comparação, sem vigência
+
+### Ars Elemental 0.7.10.1 — Spark
 
 **✅ Revalidação binária exata (2026-10-13):** `ars_elemental:glyph_spark` é ID de registro estático provado no JAR 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`) por [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para identidade; já contado, **+0**. Afirmações antigas de ID não verificado / `COUNTED_SOURCE_PINNED` abaixo são checkpoints superados. Mana/config/Survival ⚠️. [Dossiê](../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
 
@@ -38,14 +61,3 @@ O Tier, a mana e os parâmetros acima são defaults do source, não medidas do c
 - **Estado:** ✅ símbolo/assinatura reais e ID registral física; ⚠️ config, helper, entidade e Survival runtime pendentes; ⛔ perks RPG/adapters não implementados nem comprovados, settlement/cast pertence ao Ars.
 
 ---
-
-## Contrato vigente 0.7.11.3
-
-1. **Identidade e proveniência:** efeito; ID `ars_elemental:glyph_spark`; classe `alexthw.ars_elemental.common.glyphs.EffectSpark`, construtor offsets 0–5 com `ldc spark`/`Spark` e delegação a `ElementalAbstractEffect.<init>`; `INSTANCE` no init estático offsets 0–10; registro incondicional em `registerGlyphs()` offsets 60–63 via `register(INSTANCE)`. JAR `ars_elemental-1.21.1-0.7.11.3.jar`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, 2.383.221 bytes; `ars_elemental`, MC 1.21.1 / NeoForge / Java 21.
-2. **Ativação, causalidade e condições:** `onResolveEntity` exige `LivingEntity` e `canDamage(...)` (offsets 0–40). Calcula dano `DAMAGE.get() + AMP_VALUE.get()*ampMultiplier + (isInWaterOrRain()?2:0)` (offsets 42–92, `iconst_2`), chama `attemptDamage(...)` (offset 100) e, **independentemente do retorno**, chama `applyConfigPotion(target, CompatUtils.airCheck(resolver)?ModPotions.LIGHTNING_LURE:ModPotions.SHOCKED_EFFECT, stats)` (offsets 110–150).
-3. **Efeitos primários e secundários:** dano com fonte construída em `buildDamageSource`: se o shooter é `Player`, usa `ANFakePlayer.getPlayer(ServerLevel)` como atacante; resource key `ModRegistry.SPARK` (offsets 0–30). Secundariamente aplica LIGHTNING_LURE (quando `airCheck` passa) ou SHOCKED. Dano aceito e status são dois resultados do mesmo cast, não dois casts.
-4. **Parâmetros e fórmulas exatos:** mana default `15`; **tier `ONE` herdado** — `EffectSpark` não sobrescreve `defaultTier()`, aplicando `AbstractSpellPart.defaultTier()` do JAR `ars_nouveau-1.21.1-5.13.5.jar` (SHA-256 `F2CF7EA99CF4CB3DB1AA4E02C9EF3CDC8AFF6EE65EB992F7B560E99741C0B904`); afirmar Tier III seria erro. Escola `ELEMENTAL_AIR`; augments `ExtendTime`, `DurationDown`, `Amplify`, `Dampen`, `Randomize`, limite `Amplify=2`. `buildConfig` offsets 7–34: `addDamageConfig(3.0)`, `addAmpConfig(1.5)`, `addPotionConfig(15)`, `addExtendTimeConfig(5)`; `getBaseDuration()` fallback `15` e `getExtendTimeDuration()` fallback `5`. Constantes `2` (wet) e as dispersões são declaradas; config efetiva: `NÃO VERIFICADO`.
-5. **Grafo técnico e consumidores:** produtor `registerGlyphs` → `EffectSpark.onResolveEntity` → `canDamage` → `attemptDamage(SPARK)` + `CompatUtils.airCheck` → `applyConfigPotion(LIGHTNING_LURE|SHOCKED)` → `LivingEntity.addEffect`. Nenhum consumidor Black Arcana é criado.
-6. **Autoria, estado e persistência:** autor Alexthw; alvo é a entidade do hit, atacante pode ser `ANFakePlayer`. Classe declara `INSTANCE` e campos de config; `N/A` para NBT/sincronização/reload próprios, com justificativa.
-7. **Interoperabilidade e design de perks:** observáveis são o gate `canDamage`, o bônus `+2` em alvo molhado, o gate `airCheck` para escolha do potion, a independência entre dano aceito e status, tier herdado `ONE`. Um perk não deve condicionar o status ao retorno de dano nem duplicar dano. Sem hook homologado. `NO_MUTATION`/fail-closed.
-8. **Validação e pendências:** comandos e hashes no [dossiê](../EXACT-STATIC-CONTRACTS-0.7.11.3.md); `javap -classpath $jar -p -s -c <classe>` no artefato SHA-exato. Implementação de `airCheck`, `ANFakePlayer`, `CompatUtils`, config efetiva, C2S e QA física: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`.
