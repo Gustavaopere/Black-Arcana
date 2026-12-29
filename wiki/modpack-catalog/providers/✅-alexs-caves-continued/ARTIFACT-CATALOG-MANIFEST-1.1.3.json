@@ -15,7 +15,7 @@
     "minecraft": "1.21.1",
     "source": "MODS_PATH physical artifact"
   },
-  "scope_note": "Frozen publisher artifact documentation for Alexs Caves 1.1.3. 196 canonical object cards cover the static catalog scope (51 enchantments, 11 damage types, 8 actions, 8 effects, 9 equipment, 81 items, 12 potions, 16 systems). Cross-version revalidation from 1.0.10 sealed baseline; 77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation. Added 2026-12-26: 3 creature cards (boundroid, brainiac, caniac), traced on installed 1.0.10 with identical 1.1.3 member hashes; creature coverage is 3/43, so the provider universe is open. Added 2026-12-27: atlatitan, candicorn, caramel_cube and corrodent cards, traced on installed 1.0.10; AtlatitanEntity, SauropodBaseEntity, its move helper and CandicornEntity differ from 1.1.3, so those cards describe 1.0.10 only. Creature coverage is 7/43; the provider universe is open.",
+  "scope_note": "Frozen publisher artifact documentation for Alexs Caves 1.1.3. 196 canonical object cards cover the static catalog scope (51 enchantments, 11 damage types, 8 actions, 8 effects, 9 equipment, 81 items, 12 potions, 16 systems). Cross-version revalidation from 1.0.10 sealed baseline; 77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation. Added 2026-12-26: 3 creature cards (boundroid, brainiac, caniac), traced on installed 1.0.10 with identical 1.1.3 member hashes; creature coverage is 3/43, so the provider universe is open. Added 2026-12-27: atlatitan, candicorn, caramel_cube and corrodent cards, traced on installed 1.0.10; AtlatitanEntity, SauropodBaseEntity, its move helper and CandicornEntity differ from 1.1.3, so those cards describe 1.0.10 only. Creature coverage is 7/43; the provider universe is open. Added 2026-12-29: ferrouslime, deep_one, deep_one_knight, deep_one_mage and forsaken cards, traced on installed 1.0.10; DeepOneBaseEntity differs from 1.1.3, so the three Deep One cards describe 1.0.10 only. Creature coverage is 12/43; the provider universe is open.",
   "cards": {
     "✅-alexs-caves-continued/actions/cloak-darkness-incarnate.md": "0feb29140d3adb962743ed21884e7f49652e0f2d16ac9459df266bdc0e9726b2",
     "✅-alexs-caves-continued/actions/conversion-crucible-biome-conversion.md": "ed58aa9482653b1c3191dd19590e107e363721c7671b2330c3996540af299b89",
@@ -219,7 +219,12 @@
     "✅-alexs-caves-continued/entities/atlatitan.md": "0251491345798dafbc60923ea76f351d8d5c353beba4ab184812b0532aca54df",
     "✅-alexs-caves-continued/entities/candicorn.md": "8cfaf97c7bc2da470c16fd70ce828735a4ccd12ed5c7a3d24f4df646d6333fe8",
     "✅-alexs-caves-continued/entities/caramel_cube.md": "40c0325964c2100061f5c39535485de86fed6f5ea59e77768bffc8107566e8f4",
-    "✅-alexs-caves-continued/entities/corrodent.md": "5da38311116427fa0d28b4c30091394e1f20db9e376343d840e000eec79fa840"
+    "✅-alexs-caves-continued/entities/corrodent.md": "5da38311116427fa0d28b4c30091394e1f20db9e376343d840e000eec79fa840",
+    "✅-alexs-caves-continued/entities/ferrouslime.md": "c460f11da73448afb34f2f53e7add4d9936f419767226a62eea07d34e305455e",
+    "✅-alexs-caves-continued/entities/deep_one.md": "49428dd7cfaf7c57a31c0ebfb81dae479eba5f1b7c8ac7f36152e90bb43d217d",
+    "✅-alexs-caves-continued/entities/deep_one_knight.md": "72ad68ecb86b16d299ce285d0fee4762064956a0394ba8daf4d219924d04774a",
+    "✅-alexs-caves-continued/entities/deep_one_mage.md": "2b2b90b2f39ca5acf4e497ef111c61867c395fd0f01479e02c8a303518c4d3a1",
+    "✅-alexs-caves-continued/entities/forsaken.md": "b523165cb1dc624d0e53b92d90ed7255accc8ca0592c529188afb3543522feb4"
   },
   "catalog_objects": {
     "actions/cloak-darkness-incarnate": "✅-alexs-caves-continued/actions/cloak-darkness-incarnate.md",
@@ -424,7 +429,12 @@
     "entities/atlatitan": "✅-alexs-caves-continued/entities/atlatitan.md",
     "entities/candicorn": "✅-alexs-caves-continued/entities/candicorn.md",
     "entities/caramel_cube": "✅-alexs-caves-continued/entities/caramel_cube.md",
-    "entities/corrodent": "✅-alexs-caves-continued/entities/corrodent.md"
+    "entities/corrodent": "✅-alexs-caves-continued/entities/corrodent.md",
+    "entities/ferrouslime": "✅-alexs-caves-continued/entities/ferrouslime.md",
+    "entities/deep_one": "✅-alexs-caves-continued/entities/deep_one.md",
+    "entities/deep_one_knight": "✅-alexs-caves-continued/entities/deep_one_knight.md",
+    "entities/deep_one_mage": "✅-alexs-caves-continued/entities/deep_one_mage.md",
+    "entities/forsaken": "✅-alexs-caves-continued/entities/forsaken.md"
   },
   "aggregates": {
     "alexs-caves-1.1.3-jar-archive": {
@@ -50086,7 +50096,10 @@
       "sha256": "1f048b3dc9cb4d390d724d4c9908adfd03e2c363820422983ca6131a80875ff4",
       "bytes": 17022,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -50728,7 +50741,10 @@
       "sha256": "faecfb5c73ca0b382fc9c40ddc96dd30b2a723214d888514c5aa1608b2610a48",
       "bytes": 2207,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -50736,7 +50752,10 @@
       "sha256": "f86444439e9c2a27af705b2f360fe34e23a813600bdfe96f53157b6684ff8c77",
       "bytes": 9086,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -50744,7 +50763,10 @@
       "sha256": "423eb3ebbf4f2900e07ddde8b3bf6565905503bf039248e22b440815b5d4b66c",
       "bytes": 2940,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -50752,7 +50774,10 @@
       "sha256": "4851152f595ecfb2de58f8231df61d9342d1da0cd16e4967bf2cd425e6004888",
       "bytes": 1079,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -50760,7 +50785,10 @@
       "sha256": "5297f695b8ff2302bd88a5723303808b97bc0af2cbbed5d0ab4c80358fdec467",
       "bytes": 10615,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -50768,7 +50796,10 @@
       "sha256": "d2ec8538d80a19768b41b41c07b3f66e3c3d510304e2048a0db55dbd3b7bbd32",
       "bytes": 3232,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -50776,7 +50807,10 @@
       "sha256": "3b0f3d772686ae9b6f1899db52083aa6147d03a34bfb683ae0a382afc22162c7",
       "bytes": 6168,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -50800,7 +50834,8 @@
       "sha256": "48cfdd6c370f68550d0d7af768466f99f330e8fd4f825a520411a1bc5d70fb55",
       "bytes": 14760,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/forsaken"
       ]
     },
     {
@@ -50808,7 +50843,8 @@
       "sha256": "fef046cfb1b6de2bc67d81ce2f5c7dcf5120798be4acaf48f4728981922baa45",
       "bytes": 5884,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/forsaken"
       ]
     },
     {
@@ -51146,7 +51182,10 @@
       "sha256": "eaf33373e430899fc9978c605c95570438a7387f312add6306abe170eb24659e",
       "bytes": 3663,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -51298,7 +51337,10 @@
       "sha256": "ecb1753147d2160b44fc3e447a64076a1c579df2f2c8be83772b525f93c83f34",
       "bytes": 2878,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -51921,7 +51963,10 @@
       "sha256": "1b43b5a400707f8e23a233a29647ff64088fdf3e8a9376e9fe31d0622e275d0d",
       "bytes": 3933,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -51929,7 +51974,10 @@
       "sha256": "4f2ac63ecd664b36c7aef560a09072280d44677bef6f864fe929a738e423d2ad",
       "bytes": 2430,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -51937,7 +51985,10 @@
       "sha256": "d88ec59856d4568324abfc77081e1d268f9608627cc3171a637dbeff47db7c23",
       "bytes": 32509,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -51945,7 +51996,8 @@
       "sha256": "745cdea0175d313fae6082a6c1fed67d0afd2e6e9e2964cbf637c0afb066ca2f",
       "bytes": 8387,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one"
       ]
     },
     {
@@ -51953,7 +52005,8 @@
       "sha256": "03f2164067abe3bb1c829452d1fe9aab513c748386137111d9b9c80796fe3c9f",
       "bytes": 1413,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_knight"
       ]
     },
     {
@@ -51961,7 +52014,8 @@
       "sha256": "e8a3648a5d342c9a098b58894c57a323eb74ae5d5c1c599b1850d1e114b5bab6",
       "bytes": 14005,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_knight"
       ]
     },
     {
@@ -51969,7 +52023,8 @@
       "sha256": "5b26635bec4ab46c1c57003704fce5af820ac1b80b099c481bbfe819a1102622",
       "bytes": 1943,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -51977,7 +52032,8 @@
       "sha256": "a88f82e72dd02edefdf790d32d3ae3f99a87da20679c0cb4f7177588dc8830f9",
       "bytes": 1709,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -51985,7 +52041,8 @@
       "sha256": "e1094e3a73ab91d43169856ca48d536ab0d2271b10a4e27a58315f7813968023",
       "bytes": 2841,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -51993,7 +52050,8 @@
       "sha256": "377458076aa8723d0b7b14c78c32bf8061e75f60c7f3b58c5345ec75978c1966",
       "bytes": 18290,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -52010,7 +52068,8 @@
       "sha256": "789189a15c1900beaa6d76236315e6281fe0d75c676e1d041d55e520a1761ab6",
       "bytes": 3450,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/ferrouslime"
       ]
     },
     {
@@ -52018,7 +52077,8 @@
       "sha256": "1e91d32c9a7afcaed8eb8a7c148eca1cad614273a1eb40f36de17676cd2e3756",
       "bytes": 2672,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/ferrouslime"
       ]
     },
     {
@@ -52026,7 +52086,8 @@
       "sha256": "8dda3550eef25330a97d8d077d35d6c6c291fb863b27f8b78dfe5401d6cfe89f",
       "bytes": 3950,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/ferrouslime"
       ]
     },
     {
@@ -52034,7 +52095,8 @@
       "sha256": "edae8c5da6ba553f04039bfc49d421392dd99327e634b43c34b62d9307a2302f",
       "bytes": 17543,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/ferrouslime"
       ]
     },
     {
@@ -52042,7 +52104,8 @@
       "sha256": "72981b25b3af251b3ee66b6ef16b650997359ff94673ad500256b2d1cee0cde1",
       "bytes": 25494,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/forsaken"
       ]
     },
     {
@@ -52805,7 +52868,8 @@
       "sha256": "f1128d482b2013588516db32da72551e231b9a5bb24a9a8d0181d2a6d30f218f",
       "bytes": 19532,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/forsaken"
       ]
     },
     {
@@ -52950,7 +53014,10 @@
       "sha256": "5898cd4286885ad85e92065f68bff883131e921af295b781b806e076ff1e54dc",
       "bytes": 2809,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -54654,7 +54721,10 @@
       "sha256": "ddb140795a4a38e077575effb858c2f7664780f11046475335ca132200b031f5",
       "bytes": 11280,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -55946,7 +56016,8 @@
       "sha256": "260d0d163bb248206a92d808fca11f30480128966b68a624ad8b2b6d903f51d2",
       "bytes": 851,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/forsaken"
       ]
     },
     {
@@ -60418,7 +60489,8 @@
       "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
       "bytes": 2,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one"
       ]
     },
     {
@@ -60426,7 +60498,8 @@
       "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
       "bytes": 2,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_knight"
       ]
     },
     {
@@ -60434,7 +60507,8 @@
       "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
       "bytes": 2,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -60442,7 +60516,8 @@
       "sha256": "1d82aff0e265976a2ebc05eca0b989d318655fcd3693c62563737e7a416ab16c",
       "bytes": 967,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/ferrouslime"
       ]
     },
     {
@@ -60450,7 +60525,8 @@
       "sha256": "a1dc1bc63d22f05ccc69fd410ea3e808ac8da7e6ce00b597203cd14531b44adb",
       "bytes": 424,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/forsaken"
       ]
     },
     {
@@ -60706,7 +60782,8 @@
       "sha256": "eb208ca3660daed76aaf13dfeba2cdef15bbce90ae3d2c235ecb63a4480042ac",
       "bytes": 4500,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one"
       ]
     },
     {
@@ -60714,7 +60791,8 @@
       "sha256": "57c4a14e6a92f963e726ed92136034a091bdf8929398e8ba2b9d94a6c302c818",
       "bytes": 6197,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_knight"
       ]
     },
     {
@@ -60722,7 +60800,8 @@
       "sha256": "18682ca468355f61eda02c903fdb9c0dfbda88094c5caf343b1ae5ef437c44eb",
       "bytes": 4482,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -65571,7 +65650,10 @@
       "sha256": "3769b819d717cdc5f0912c76e0e21c92661dfcb452f759c0eb3992903e497aea",
       "bytes": 118,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -65611,7 +65693,8 @@
       "sha256": "f68ad72f5ae970bf57b53a78f234257d4949e92a772e7669efa5dc2e0ce428b7",
       "bytes": 251,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/forsaken"
       ]
     },
     {
@@ -65723,7 +65806,8 @@
       "sha256": "603c74730688b3a8fbe59e6452f0f161a7c373d5556c33d3a1713a7be5eb1023",
       "bytes": 132,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/forsaken"
       ]
     },
     {
@@ -65771,7 +65855,10 @@
       "sha256": "5b32b3b22a7189730260469cab99040e5f546a9d545040fee5cb7738bfe12c28",
       "bytes": 78,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -66491,7 +66578,10 @@
       "sha256": "541769de5d56ef890e0b20fb317a6602f1ac32ca0d87c949ef5bbba5fd74d830",
       "bytes": 5056,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {
@@ -66515,7 +66605,8 @@
       "sha256": "452f7f87a3cd576e0212301b15856c79a4cb2e77b5012141270473c25e31314d",
       "bytes": 5183,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/ferrouslime"
       ]
     },
     {
@@ -68651,7 +68742,10 @@
       "sha256": "5f81e85c1c9d8238a52010ba248d3024d21f22bba6c5f6622fa35696237da2f6",
       "bytes": 642,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/deep_one",
+        "entities/deep_one_knight",
+        "entities/deep_one_mage"
       ]
     },
     {

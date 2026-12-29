@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 7/7.**
+**Fichas catalogadas (somente fichas detectadas): 12/12.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 7/7 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](../ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 12/12 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](../ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo do artefato publisher:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 7/7.**
+**Homologadas para perks (somente fichas detectadas): 12/12.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -31,6 +31,11 @@
 | ✅ | Caniac | [ficha/caniac.md](caniac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Caramel Cube | [ficha/caramel_cube.md](caramel_cube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Corrodent | [ficha/corrodent.md](corrodent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deep One | [ficha/deep_one.md](deep_one.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deep One Knight | [ficha/deep_one_knight.md](deep_one_knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deep One Mage | [ficha/deep_one_mage.md](deep_one_mage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ferrouslime | [ficha/ferrouslime.md](ferrouslime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Forsaken | [ficha/forsaken.md](forsaken.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
