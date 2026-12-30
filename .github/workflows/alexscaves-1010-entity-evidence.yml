@@ -13,6 +13,8 @@ jobs:
     timeout-minutes: 20
     env:
       ENTITIES: deep_one
+      MEMBERS: GumWormSegmentEntity.class,GossamerWormPartEntity.class,GumballEntity.class,AnimationHandler.class,TargetsDroppedItems.class,DinosaurEggBlock.class,CandyCaneHookEntity.class
+      XREF: setOvenSpawned,setGingerbreadTeamColor,setPossessedByLicowitchId,getMaxDistToItem,tickController,onPlayerJump,onRidingPlayerAttack,setHookId,setGobthumperPos,setTempSummon,createWormSegmentsFor
       DATA_STEMS: acid,deep_one_barters,deep_one_ignores,dinosaurs_spawnable_on,dirt_like,forsaken_ignores,gingerbread_man_steals,gingerbread_men_wander_through,gloomoth_light_sources,glowing_entities,grottoceratops_food_blocks,gum_worm_blocks_digging,gum_worm_favored_digging,luxtructosaurus_breaks,magnetic_blocks,magnetron_weapons,notor_ignores,nuke_proof,purple_soda,raycat_sleeps_on,regenerates_after_primordial_boss_fight,relicheirus_knockable_leaves,relicheirus_knockable_logs,relicheirus_nibbles,resists_magnetron_body_building,resists_tremorsaurus_roar,sea_pig_digests,subterranodon_flees,teletor_spawns_with,underzealot_light_sources,unmoveable,vallumraptor_steals,vallumraptor_targets,weak_to_forsaken_sonic_attack,deep_one_barter,deep_one_knight_barter,deep_one_mage_barter,sea_pig_digestion
     steps:
       - uses: actions/checkout@v4
@@ -35,6 +37,8 @@ jobs:
             --manifest113 'wiki/modpack-catalog/providers/✅-alexs-caves-continued/ARTIFACT-CATALOG-MANIFEST-1.1.3.json' \
             --entities "$ENTITIES" \
             --data "$DATA_STEMS" \
+            --members "$MEMBERS" \
+            --xref "$XREF" \
             > build/entity-evidence/trace.txt
           cat build/entity-evidence/trace.txt
           sha256sum build/entity-evidence/trace.txt
