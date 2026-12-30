@@ -39,9 +39,9 @@ If Black Arcana observes the ritual for its own approved hazard/progression purp
 - **Perks:** crescimento contínuo soma no bridge nativo, não é uma série de casts; dedup de efeitos derivados e cap de ganho por tick precisam de hook real/observação física, sobretudo restart e multiplayer.
 - **Estados separados:** ✅ identidade física 3.3.4, ✅ métodos localizados **na linha 3.3.3**, ⚠️ método exato 3.3.4/config instalada/teste Survival/CI ainda não demonstrados; ⛔ adapter RPG de custo/progressão/perk não implementado. Fonte somente para interoperabilidade, clean-room sem replicar implementação.
 
-## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+## Contrato técnico estático — certificação 3.4.5 (artefato SHA-exato)
 
-Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+Artefato: `ars_n_spells-3.4.5.jar`, SHA-1 `d11957e862798c47b41fb0cee175bf3e4ef57676`, SHA-256 `646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7`. Evidência agregada: [EXACT-BINARY-3.4.5.md](../EXACT-BINARY-3.4.5.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
 1. **Identidade e proveniência:** `ars_n_spells:mana_well`; classe `com.otectus.arsnspells.rituals.ManaWellRitual`; registrado em `RitualRegistryHandler.registerRituals()` offsets 49–52; `getRegistryName()` retorna `ars_n_spells`/`mana_well`. Tablet por `recipe/apparatus/mana_well.json`: reagent `blank_parchment`, pedestais `source_gem_block`, `arcane_essence`, `minecraft:water_bucket`, `c:logs/archwood`, custo 2000 Source, condicionado a `irons_spellbooks`.
 
 2. **Ativação, causalidade e condições:** registro condicional a Iron's carregado. `tick()` é contínuo, server-only: retorna se mundo nulo ou `isClientSide`; enquanto ativo consulta `AnsConfig.MANA_WELL_RANGE` (offset 18) e `AnsConfig.MANA_WELL_REGEN_RATE` (offset 48). Não herda `AnsRitual`; duração não é o lifecycle one-shot.
@@ -56,6 +56,6 @@ Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf8
 
 7. **Interoperabilidade e design de perks:** parâmetros de raio e taxa são pontos de leitura legítimos para futuras perks; o ponto de intervenção real seria o bridge, não o ritual. Não somar um segundo tick de regen nem converter o valor em mana de outro pool. `NO_MUTATION`/fail-closed.
 
-8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.rituals.ManaWellRitual`; constantes confirmadas no `AnsConfig` 3.4.3. Config efetiva, duração do altar em jogo e QA física `NÃO VERIFICADO`/`NOT_TESTED`.
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.rituals.ManaWellRitual`; constantes confirmadas no `AnsConfig` 3.4.5. Config efetiva, duração do altar em jogo e QA física `NÃO VERIFICADO`/`NOT_TESTED`.
 
-**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.
+**Estados separados:** ✅ contrato estático 3.4.5 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.

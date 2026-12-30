@@ -85307,25 +85307,25 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de mana-infusion no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de mana-infusion no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de mana-infusion ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de mana-infusion ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-infusion.md",
-          "reason": "One-shot server-only Source grant to resolved vessel through BridgeManager.addMana; 60-tick AnsRitual lifecycle on SHA-exact 3.4.3 bytecode."
+          "reason": "One-shot server-only Source grant to resolved vessel through BridgeManager.addMana; 60-tick AnsRitual lifecycle on SHA-exact 3.4.5 bytecode."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-infusion.md",
@@ -85344,8 +85344,8 @@
           "reason": "Callsite BridgeManager.getBridge().addMana is the only mana authority; no second pool, no duplicate credit after provider commit."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de mana-infusion no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de mana-infusion no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85353,21 +85353,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de mana-well no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de mana-well no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de mana-well ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de mana-well ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-well.md",
@@ -85390,8 +85390,8 @@
           "reason": "tick -> BridgeManager -> ManaRegenBridge; no second regeneration tick and no alternate pool created by Black Arcana."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de mana-well no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de mana-well no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85399,21 +85399,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de spell-transcription no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de spell-transcription no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de spell-transcription ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de spell-transcription ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-transcription.md",
@@ -85436,8 +85436,8 @@
           "reason": "Ritual -> InscriptionInputs -> InscriptionPlanner -> InscriptionOutcome -> RitualFeedback; host owns final carrier NBT."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de spell-transcription no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de spell-transcription no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85445,21 +85445,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de spell-uninscription no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de spell-uninscription no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de spell-uninscription ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de spell-uninscription ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-uninscription.md",
@@ -85482,8 +85482,8 @@
           "reason": "Ritual -> InscriptionInputs(UNINSCRIPTION) -> IronsBookBindingUtil/proxy registry -> RitualFeedback; no re-execution of native removal."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de spell-uninscription no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de spell-uninscription no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85491,21 +85491,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de spellbook-binding no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de spellbook-binding no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de spellbook-binding ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de spellbook-binding ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spellbook-binding.md",
@@ -85528,8 +85528,8 @@
           "reason": "Ritual -> SpellbookBindingInputs -> IronsSpellbookBinder -> BindResult -> RitualFeedback; Iron's retains authority over its spellbook."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de spellbook-binding no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de spellbook-binding no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85537,21 +85537,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de cast-payment-pipeline no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de cast-payment-pipeline no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de cast-payment-pipeline ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de cast-payment-pipeline ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cast-payment-pipeline.md",
@@ -85574,8 +85574,8 @@
           "reason": "CrossCastingHandler -> QuoteService -> AlternativePayment -> IronsCastLifecycle -> BridgeManager; mixins are integration points, not new authority."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de cast-payment-pipeline no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de cast-payment-pipeline no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85583,21 +85583,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de cross-casting-and-proxy-pool no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de cross-casting-and-proxy-pool no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de cross-casting-and-proxy-pool ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de cross-casting-and-proxy-pool ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-casting-and-proxy-pool.md",
@@ -85620,8 +85620,8 @@
           "reason": "CrossCastingHandler -> CrossSpellType -> CastTargetResolver -> host cast -> BridgeManager; ArsCrossProxyHiding is presentation only."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de cross-casting-and-proxy-pool no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de cross-casting-and-proxy-pool no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85629,21 +85629,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de glyph-press no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de glyph-press no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de glyph-press ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de glyph-press ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-press.md",
@@ -85651,7 +85651,7 @@
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-press.md",
-          "reason": "capacity 4000 (1000..100000), scan interval 20 ticks (5..200), radius 4 chunks (1..8) at AnsConfig 3.4.3 lines 2317..2435."
+          "reason": "capacity 4000 (1000..100000), scan interval 20 ticks (5..200), radius 4 chunks (1..8) at AnsConfig 3.4.5 lines 2317..2435."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-press.md",
@@ -85666,8 +85666,8 @@
           "reason": "GlyphPressMenu/RequestHandler -> BlockEntity -> GlyphPressJob -> GlyphPressRecipes -> ImportedGlyphCatalog/Registration."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de glyph-press no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de glyph-press no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85675,21 +85675,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de imported-glyphs no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de imported-glyphs no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de imported-glyphs ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de imported-glyphs ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/imported-glyphs.md",
@@ -85712,8 +85712,8 @@
           "reason": "Registration -> GlyphRegistry -> ImportedIronEffect -> GlyphRuntime -> GlyphPayments -> IronGlyphBridge(Absent fail-closed) -> Iron's."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de imported-glyphs no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de imported-glyphs no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85721,21 +85721,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de mana-unification no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de mana-unification no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de mana-unification ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de mana-unification ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/mana-unification.md",
@@ -85758,8 +85758,8 @@
           "reason": "BridgeManager.Routing -> IManaBridge -> NativeManaAccess/Sync -> hosts; CastLedger consumes the same route for settlement."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de mana-unification no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de mana-unification no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85767,21 +85767,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de resonance no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de resonance no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de resonance ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de resonance ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/resonance.md",
@@ -85804,8 +85804,8 @@
           "reason": "ResonanceManager -> mixin host power -> SpellScalingUtil -> host damage; ResonanceSyncPayload is presentation only."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de resonance no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de resonance no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85813,21 +85813,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de school-progression-equipment no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de school-progression-equipment no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de school-progression-equipment ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de school-progression-equipment ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/school-progression-equipment.md",
@@ -85850,8 +85850,8 @@
           "reason": "AffinityCalculator <- AffinityData/SchoolMappingLoader; EquipmentIntegration <- events/curios; SpellScalingUtil is the final consumer."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de school-progression-equipment no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de school-progression-equipment no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85859,21 +85859,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de spell-loom-and-carriers no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de spell-loom-and-carriers no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de spell-loom-and-carriers ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de spell-loom-and-carriers ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/spell-loom-and-carriers.md",
@@ -85896,8 +85896,8 @@
           "reason": "LoomInscription -> InscriptionPlanner/Plan -> Outcome -> SpellLoomBlockEntity/Menu -> ModDataComponents/IronsScrollFactory."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de spell-loom-and-carriers no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de spell-loom-and-carriers no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -85905,21 +85905,21 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "3.4.3",
-      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
-      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
-      "artifact_size_bytes": 3761006,
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico de unified-cooldown no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de unified-cooldown no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de unified-cooldown ancoradas no dossie 3.4.3."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e raiz semantica de unified-cooldown ancoradas no dossie 3.4.5."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/unified-cooldown.md",
@@ -85942,8 +85942,8 @@
           "reason": "SpellCategorizer -> UnifiedCooldownManager -> CooldownTracker -> CooldownData attachment -> CooldownSyncPayload."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
-          "reason": "Segunda leitura critica de unified-cooldown no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica de unified-cooldown no bytecode 3.4.5 SHA-exato; constantes relidas sem tabela intermediaria."
         }
       }
     },
@@ -113285,6 +113285,144 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-1.md",
           "reason": "Prova estática SHA-exact do artefato 1.0.10 (javap/trace/registry); lotes de entidades 1-7."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/bundled-catalogs.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de bundled catalogs no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral alem do artefato auditado nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e presenca de bundled_catalogs/index.json ancoradas no dossie 3.4.5."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/bundled-catalogs.md",
+          "reason": "BundledCatalogs.carregar() le index.json do JAR e expoe rotas lookup/getType com fail-soft por entrada invalida."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/bundled-catalogs.md",
+          "reason": "Index esperado em ars_n_spells/bundled_catalogs/index.json; CatalogManifests valida origem de namespace Ars Nouveau, chave duplicada e forma minima de manifesto."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/bundled-catalogs.md",
+          "reason": "Validacao roda no startup do servidor (ServerStartingEvent, prioridade HIGHEST) antes do uso de runtime; falha estrutural e fail-closed."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/bundled-catalogs.md",
+          "reason": "Sem custo de mana/cooldown/consumo de item; contrato puramente de carga/validacao de catalogos empacotados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/bundled-catalogs.md",
+          "reason": "Consumido por GlyphCoverageVerifier/SpellInventoryReader e dados de spell_loom_recipes; integracao limitada a leitura de recursos do JAR."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica no bytecode 3.4.5 SHA-exato confirmou carregamento por index.json, filtros e guards de CatalogManifests."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/glyph-coverage-and-inventory.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de glyph coverage e inventario no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral alem do artefato auditado nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e presenca de GlyphCoverageVerifier/SpellInventoryReader ancoradas no dossie 3.4.5."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-coverage-and-inventory.md",
+          "reason": "GlyphCoverageVerifier valida cobertura de glyphs e resolve nomes/runtime; SpellInventoryReader aplica inventario de spells com allow/deny por criterios."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-coverage-and-inventory.md",
+          "reason": "Coverage verifica glyphs ausentes/duplicados/esperados; inventario avalia type, allow/deny, spell id, glyph ids, school, tier e namespace."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-coverage-and-inventory.md",
+          "reason": "Execucao no startup do servidor (ServerStartingEvent, HIGHEST) apos carregamento de catalogos; rejeicao fail-closed em inconsistencia estrutural."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-coverage-and-inventory.md",
+          "reason": "Sem custo de gameplay; sistema de verificacao/inventario de dados sem mutacao de runtime de combate."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-coverage-and-inventory.md",
+          "reason": "Integra com BundledCatalogs e registro/lookup de glyphs Ars Nouveau; afeta apenas elegibilidade/validacao de spell inventory."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica no bytecode 3.4.5 SHA-exato confirmou regras de cobertura, matching e leitura de inventario."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de compat guards e proxy hiding no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral alem do artefato auditado nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.5 e presenca de guards de compat/mixins opcionais ancoradas no dossie 3.4.5."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md",
+          "reason": "ArsNSpellsMixinPlugin carrega mixins de compat apenas quando mod alvo esta presente; handlers Chronomancy/Discerning Eldritch e proxy hiding sao condicionais."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md",
+          "reason": "Chronomancy requer PlayerSpellbookHelper + SchoolCooldownTracker; Discerning Eldritch intercepta clip context por item; Arcane Anvil oculta receitas com glyph ars_n_spells."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md",
+          "reason": "Gates por ModList.isLoaded e/ou classe presente; sem mod alvo o mixin/handler nao aplica (no-op/fail-soft)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md",
+          "reason": "Sem custo proprio; efeitos sao condicionais (cooldown secundario, ajuste de clip, ocultacao de receitas proxy no JEI/anvil)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md",
+          "reason": "Integra com Ars Nouveau spellbook/cooldown, Discerning Eldritch clip API e Irons Spellbooks Arcane Anvil; sem mutacao de registries externos."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Segunda leitura critica no bytecode 3.4.5 SHA-exato confirmou plugin de mixin, guards por mod/classe e pontos de injecao."
         }
       }
     }
