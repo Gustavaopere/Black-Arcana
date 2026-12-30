@@ -16,3 +16,7 @@ Sistemas de interoperabilidade do provider `ars_n_spells` auditados no JAR SHA-e
 - [Unified Cooldown](unified-cooldown.md)
 
 Limite: contratos técnicos estáticos; sem QA física/hooks mutadores homologados.
+- [`cross-mod-damage-scaling`](cross-mod-damage-scaling.md)
+- [`curio-spell-discount`](curio-spell-discount.md)
+- [`irons-table-binding-and-extraction`](irons-table-binding-and-extraction.md)
+- [`ambient-source-jar-synergy`](ambient-source-jar-synergy.md)
