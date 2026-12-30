@@ -1,10 +1,10 @@
 # Ressonância de pool cheio
 
-**Estado 3.4.3:** ✅ contrato técnico estático certificado no JAR SHA-exato. Master ligado por default; parâmetros concretos lidos no bytecode.
+**Estado 3.4.5:** ✅ contrato técnico estático certificado no JAR SHA-exato. Master ligado por default; parâmetros concretos lidos no bytecode.
 
-## Contrato técnico estático — 3.4.3
+## Contrato técnico estático — 3.4.5
 
-1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.augmentation.ResonanceManager`, estado `ResonanceState`, eventos `events.ResonanceEvents`, sincronização `network.ResonanceSyncPayload`. Provider `ars_n_spells` 3.4.3, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`. Evidência: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md), seção 4.
+1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.augmentation.ResonanceManager`, estado `ResonanceState`, eventos `events.ResonanceEvents`, sincronização `network.ResonanceSyncPayload`. Provider `ars_n_spells` 3.4.5, SHA-1 `d11957e862798c47b41fb0cee175bf3e4ef57676`. Evidência: [EXACT-BINARY-3.4.5.md](../EXACT-BINARY-3.4.5.md), seção 4.
 
 2. **Ativação, causalidade e condições:** `enable_resonance_system` default `true` (javap 950–953); `enable_ars_resonance` e `enable_irons_resonance` default `true` (javap 1210–1220). `computeResonance(Player)` recalcula a partir do pool; `resonance_threshold` default `0.95` é o gate de fração de mana — `0.0` deixa o gate aberto. `resonance_duration` default `100` ticks mantém o bônus após o pool cair abaixo do limiar; resolução/compute ocorre em intervalo declarado de 40 ticks. `clear`, `clearAll` e `cleanupOfflinePlayers` removem estado.
 
@@ -18,4 +18,4 @@
 
 7. **Interoperabilidade e design de perks:** threshold, strength, duration e teto de dano são pontos de leitura. Perks futuras devem consultar `getResonance`, não adicionar multiplicador próprio ao dano do host nem confundir ressonância com Corruption/Strain do Black Arcana. `NO_MUTATION`/fail-closed.
 
-8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.augmentation.ResonanceManager` (métodos públicos confirmados); `AnsConfig` 3.4.3 linhas 950–953, 1210–1309; dossiê 3.4.3. Config efetiva, curva exata de escalonamento em jogo e QA `NÃO VERIFICADO`/`NOT_TESTED`.
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.augmentation.ResonanceManager` (métodos públicos confirmados); `AnsConfig` 3.4.5 linhas 950–953, 1210–1309; dossiê 3.4.5. Config efetiva, curva exata de escalonamento em jogo e QA `NÃO VERIFICADO`/`NOT_TESTED`.

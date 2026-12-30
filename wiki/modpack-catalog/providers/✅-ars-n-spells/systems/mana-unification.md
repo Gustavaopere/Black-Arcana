@@ -50,10 +50,10 @@ Black Arcana's own Corruption, Strain and Arcane Danger remain separate channels
 
 The exact 3.3.4 publisher release states that native cast payment ownership is consolidated at the final host cast lifecycle, with replaced native debit suppressed, final cost listeners running once, shared effect/channel/scroll/cooldown lifecycle, and measured debit/refund recovery. Black Arcana must therefore treat provider payment settlement as authoritative and must not re-debit Ars/Iron's resources for the same routed cast. Exact internal hook signatures remain fail-closed.
 
-## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+## Contrato técnico estático — certificação 3.4.5 (artefato SHA-exato)
 
-Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
-1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.bridge.BridgeManager` com `config.ManaUnificationMode`; provider `ars_n_spells` 3.4.3 SHA-exato. A unificação é do provider, não do Black Arcana.
+Artefato: `ars_n_spells-3.4.5.jar`, SHA-1 `d11957e862798c47b41fb0cee175bf3e4ef57676`, SHA-256 `646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7`. Evidência agregada: [EXACT-BINARY-3.4.5.md](../EXACT-BINARY-3.4.5.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.bridge.BridgeManager` com `config.ManaUnificationMode`; provider `ars_n_spells` 3.4.5 SHA-exato. A unificação é do provider, não do Black Arcana.
 
 2. **Ativação, causalidade e condições:** `enable_mana_unification` default `true` (javap 943–946). Modos declarados: `iss_primary`, `ars_primary`, `hybrid`, `separate`, `disabled`. `BridgeManager.Routing` publica uma snapshot única de rota; `ModeChangeCleanup` e `AnsFeatureCleanup` limpam estado ao trocar de modo. `hybrid_mana_bar` default `irons` (`ars` alternativo) afeta apenas apresentação.
 
@@ -67,6 +67,6 @@ Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf8
 
 7. **Interoperabilidade e design de perks:** taxas e percentuais são parâmetros de leitura legítimos. Black Arcana não deve criar pool combinado, segunda tabela de conversão, segundo débito em `separate` ou refund após commit do provider. `NO_MUTATION`/fail-closed.
 
-8. **Validação e pendências:** `javap -classpath <jar> -p -s -c -constants com.otectus.arsnspells.bridge.BridgeManager`; `AnsConfig` 3.4.3 linhas citadas; dossiê 3.4.3. Config efetiva da instalação e medição de mana em cliente real `NOT_TESTED`.
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c -constants com.otectus.arsnspells.bridge.BridgeManager`; `AnsConfig` 3.4.5 linhas citadas; dossiê 3.4.5. Config efetiva da instalação e medição de mana em cliente real `NOT_TESTED`.
 
-**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.
+**Estados separados:** ✅ contrato estático 3.4.5 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.

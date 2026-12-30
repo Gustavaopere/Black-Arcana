@@ -43,10 +43,10 @@ If a future Black Arcana feature needs to reference a provider-bound Ars spell, 
 
 Public 3.3.3 replaces the earlier Loom implementation with the current workstation/carrier architecture and protocol 6. Exact 3.3.4 release evidence then states that carrier revisions cover every native item component, protocol advances to 7, and payment/cast ownership is consolidated. Black Arcana must not maintain a parallel carrier revision, inscription or payment system and must fail closed on unverified 3.3.4 internal hooks.
 
-## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+## Contrato técnico estático — certificação 3.4.5 (artefato SHA-exato)
 
-Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
-1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.inscription.LoomInscription` e `contract.InscriptionPlan`; provider `ars_n_spells` 3.4.3 SHA-exato. Blocos `block.SpellLoomBlockEntity` e `glyph.GlyphPressBlockEntity` são estações distintas; a Press tem ficha própria.
+Artefato: `ars_n_spells-3.4.5.jar`, SHA-1 `d11957e862798c47b41fb0cee175bf3e4ef57676`, SHA-256 `646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7`. Evidência agregada: [EXACT-BINARY-3.4.5.md](../EXACT-BINARY-3.4.5.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.inscription.LoomInscription` e `contract.InscriptionPlan`; provider `ars_n_spells` 3.4.5 SHA-exato. Blocos `block.SpellLoomBlockEntity` e `glyph.GlyphPressBlockEntity` são estações distintas; a Press tem ficha própria.
 
 2. **Ativação, causalidade e condições:** `LoomInscription.plan(IItemHandler)` e `planConversion(...)` constroem um plano imutável antes de qualquer mutação; `apply(...)` só executa após aceitação. `allow_spell_school_override` habilita `planSchoolChange`/`applySchoolChange`. `LoomFeedback` publica o resultado (`Outcome`).
 
@@ -60,6 +60,6 @@ Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf8
 
 7. **Interoperabilidade e design de perks:** plano imutável e `LoomFeedback.Outcome` são pontos de leitura. Black Arcana não deve duplicar inscrição, ignorar `CarrierPolicy` ou criar portador paralelo. `NO_MUTATION`/fail-closed.
 
-8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.inscription.LoomInscription` (métodos `plan`, `planConversion`, `apply*`, `applySchoolChange` confirmados); `...contract.InscriptionPlan`; `AnsConfig` 3.4.3. Config efetiva e QA de loom real `NOT_TESTED`.
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.inscription.LoomInscription` (métodos `plan`, `planConversion`, `apply*`, `applySchoolChange` confirmados); `...contract.InscriptionPlan`; `AnsConfig` 3.4.5. Config efetiva e QA de loom real `NOT_TESTED`.
 
-**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.
+**Estados separados:** ✅ contrato estático 3.4.5 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.

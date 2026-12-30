@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 14/14.**
+**Fichas catalogadas (somente fichas detectadas): 17/17.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 14/14.**
+**Homologadas para perks (somente fichas detectadas): 17/17.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -25,8 +25,11 @@
 | ✅ | Spell Transcription | [rituals/spell-transcription.md](rituals/spell-transcription.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Uninscription | [rituals/spell-uninscription.md](rituals/spell-uninscription.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spellbook Binding | [rituals/spellbook-binding.md](rituals/spellbook-binding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bundled Catalogs | [systems/bundled-catalogs.md](systems/bundled-catalogs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cast Payment Pipeline | [systems/cast-payment-pipeline.md](systems/cast-payment-pipeline.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Compat Guards And Proxy Hiding | [systems/compat-guards-and-proxy-hiding.md](systems/compat-guards-and-proxy-hiding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cross Casting And Proxy Pool | [systems/cross-casting-and-proxy-pool.md](systems/cross-casting-and-proxy-pool.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Glyph Coverage And Inventory | [systems/glyph-coverage-and-inventory.md](systems/glyph-coverage-and-inventory.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Glyph Press | [systems/glyph-press.md](systems/glyph-press.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imported Glyphs | [systems/imported-glyphs.md](systems/imported-glyphs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Unification | [systems/mana-unification.md](systems/mana-unification.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -41,7 +44,7 @@
 |---|---|---:|---:|---|
 | ⚠️ | Audits | 0/0 | 0 | [Abrir índice](audits/INDEX.md) |
 | ✅ | Rituals | 5/5 (100.0%) | 5 | [Abrir índice](rituals/INDEX.md) |
-| ✅ | Systems | 9/9 (100.0%) | 9 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 12/12 (100.0%) | 12 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
