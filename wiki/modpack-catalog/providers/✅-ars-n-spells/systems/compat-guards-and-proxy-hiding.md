@@ -4,7 +4,7 @@
 
 ## Contrato técnico estático — 3.4.5
 
-1. **Identidade e proveniência:** `com.otectus.arsnspells.compat.ChronomancyCompat`, `com.otectus.arsnspells.compat.DiscerningEldritchCompat`, `com.otectus.arsnspells.spell.irons.ArsCrossProxyHiding`, `com.otectus.arsnspells.mixin.ArsNSpellsMixinPlugin`, `com.otectus.arsnspells.mixin.ars.MixinSpellResolverPreCast`, `com.otectus.arsnspells.events.RegenSynergyHandler`, `com.otectus.arsnspells.compat.jei.IronsProxyRecipeHider`. Provider `ars_n_spells` 3.4.5, SHA-1 `d11957e862798c47b41fb0cee175bf3e4ef57676`.
+1. **Identidade e proveniência:** `com.otectus.arsnspells.compat.ChronomancyCompat`, `com.otectus.arsnspells.compat.DiscerningEldritchCompat`, `com.otectus.arsnspells.spell.irons.ArsCrossProxyHiding`, `com.otectus.arsnspells.mixin.ArsNSpellsMixinPlugin`, `com.otectus.arsnspells.mixin.ars.MixinSpellResolverPreCast`, `com.otectus.arsnspells.compat.jei.IronsProxyRecipeHider`, `com.otectus.arsnspells.mixin.irons.MixinScrollItem`, `com.otectus.arsnspells.mixin.irons.MixinIronsArcaneAnvilRecipeMaker`. Provider `ars_n_spells` 3.4.5, SHA-1 `d11957e862798c47b41fb0cee175bf3e4ef57676`. `events.RegenSynergyHandler` consome `ChronomancyCompat` apenas como guarda de freeze, mas a raiz/owner da sinergia de Source Jar é `systems/ambient-source-jar-synergy.md`.
 
 2. **Ativação, causalidade e condições:** `ChronomancyCompat.isManaRegenFrozen(Player)` só atua para `ServerPlayer` quando `chronomancy` está carregado; resolve reflexivamente `com.chronomancy.temporal.TemporalPlayerRate.server(ServerPlayer)` (cache em campos `resolved/serverRateMethod`). Falha reflexiva/runtime/linkage => false. `DiscerningEldritchCompat.isSilenced(LivingEntity)` só atua com entidade e mod `discerning_the_eldritch`; resolve holder de efeito `discerning_the_eldritch:silence_potion_effect` no `BuiltInRegistries.MOB_EFFECT` e testa `hasEffect`. `ArsNSpellsMixinPlugin.shouldApplyMixin` aplica mixins por presença de classes-alvo e property `ans.gametest.castProbe`.
 
@@ -12,7 +12,7 @@
 
 4. **Parâmetros e fórmulas exatos:** limiar de freeze Chronomancy: `rate <= 1.0E-4` (double). IDs fixos: modid `discerning_the_eldritch`, efeito `silence_potion_effect`. Property de teste: `ans.gametest.castProbe`. Nenhum valor de config de usuário nesses guards.
 
-5. **Grafo técnico e consumidores:** evento/mixin de cast/regen → compat guard → decisão de bloquear/pular. Container/scroll/proxy registry → `ArsCrossProxyHiding` → JEI hiding/mixin de scroll. `ArsNSpellsMixinPlugin` → gate de aplicação de mixins.
+5. **Grafo técnico e consumidores:** evento/mixin de cast → compat guard → decisão de bloquear/pular (`MixinSpellResolverPreCast` + `DiscerningEldritchCompat`; `ChronomancyCompat` é consumido por `RegenSynergyHandler` para freeze de regen, owner: `ambient-source-jar-synergy`). Container/scroll/proxy registry → `ArsCrossProxyHiding`/`MixinScrollItem`/`IronsProxyRecipeHider`/`MixinIronsArcaneAnvilRecipeMaker` → ocultação/filtro de proxy no scroll/JEI/Arcane Anvil. `ArsNSpellsMixinPlugin` → gate de aplicação de mixins por presença de classe/alvo/mod.
 
 6. **Autoria, estado e persistência:** caches estáticos voláteis (`resolved`/method/holder) para resolução reflexiva/registry; sem persistência em disco.
 

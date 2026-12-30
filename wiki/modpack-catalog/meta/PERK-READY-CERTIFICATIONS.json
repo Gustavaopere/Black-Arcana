@@ -113406,7 +113406,7 @@
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md",
-          "reason": "Chronomancy requer PlayerSpellbookHelper + SchoolCooldownTracker; Discerning Eldritch intercepta clip context por item; Arcane Anvil oculta receitas com glyph ars_n_spells."
+          "reason": "ChronomancyCompat congela regen de mana quando TemporalPlayerRate.server(player) <= 1.0E-4 (reflectivo); DiscerningEldritchCompat cancela mana/XP de spell de Grimorio enquanto o alvo tem efeito discerning_the_eldritch:silence_potion_effect; ArcaneAnvil oculta/filtra proxies ars_n_spells via IronsProxyRecipeHider/MixinIronsArcaneAnvilRecipeMaker."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md",
@@ -113414,15 +113414,199 @@
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md",
-          "reason": "Sem custo proprio; efeitos sao condicionais (cooldown secundario, ajuste de clip, ocultacao de receitas proxy no JEI/anvil)."
+          "reason": "Sem custo proprio; efeitos sao condicionais (freeze de regen por Chronomancy, silenciamento/discriminacao por Discerning Eldritch e ocultacao de receitas/proxies no JEI/Arcane Anvil)."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/compat-guards-and-proxy-hiding.md",
-          "reason": "Integra com Ars Nouveau spellbook/cooldown, Discerning Eldritch clip API e Irons Spellbooks Arcane Anvil; sem mutacao de registries externos."
+          "reason": "Integra condicional com Chronomancy (TemporalPlayerRate), Discerning The Eldritch (MobEffect silence_potion_effect), Irons Spellbooks Arcane Anvil/JEI e scroll/proxy hiding; sem mutacao de registries externos."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
           "reason": "Segunda leitura critica no bytecode 3.4.5 SHA-exato confirmou plugin de mixin, guards por mod/classe e pontos de injecao."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/cross-mod-damage-scaling.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de scaling de dano cross-mod (Ars<->Iron's) no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral alem do artefato auditado nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR 3.4.5 e artefato alvo do provider ars_n_spells."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-mod-damage-scaling.md",
+          "reason": "ArsDamageBridge (LOW) escala dano Ars por SpellScalingUtil; IronsDamageBridge adiciona bonus SPELL_DAMAGE_BONUS ao dano Iron's fora de proxy Ars cross-cast."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-mod-damage-scaling.md",
+          "reason": "Flags/valores AnsConfig: ENABLE_CROSS_MOD_COMBAT_STATS, ENABLE_IRONS_POWER_FOR_ARS_DAMAGE, ENABLE_ARS_DAMAGE_FOR_IRONS_DAMAGE, MULTI_SCHOOL_POWER_POLICY, SPELL_POWER_CAP; agregacao PRIMARY/MAX/AVERAGE e affinity/resonance opcionais."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-mod-damage-scaling.md",
+          "reason": "Somente ServerPlayer; dano>0; spell/context nao vazios no caminho Ars; caminho Iron's ignora spell proxy Ars (isArsCrossProxyId) e aplica so bonus != 0."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-mod-damage-scaling.md",
+          "reason": "Sem custo de recurso proprio; modifica multiplicador/quantidade de dano conforme politicas e atributos do caster."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-mod-damage-scaling.md",
+          "reason": "Integra eventos de dano Ars Nouveau e Iron's Spellbooks, atributos de escola Iron's, AffinityBonuses e ResonanceManager; sem mutacao de registries."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/evidence-universe-closure-3.4.5.md",
+          "reason": "Evidencia de fechamento de universo 3.4.5 com particao de classes/recursos e refs javap/Vineflower para as classes de scaling."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/curio-spell-discount.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de desconto de custo por curios no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral alem do artefato auditado nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR 3.4.5 e artefato alvo do provider ars_n_spells."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/curio-spell-discount.md",
+          "reason": "CurioDiscountHandler (Ars SpellCostCalcEvent, LOW) e IronsCurioDiscountHandler (Iron's SpellOnCastEvent, LOW) aplicam a mesma formula de desconto por curios tagueados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/curio-spell-discount.md",
+          "reason": "AnsConfig: ENABLE_CURIO_DISCOUNTS, VIRTUE_RING_DISCOUNT, MAX_TOTAL_CURIO_DISCOUNT; tag ars_n_spells:curio_spell_discount (inclui #irons_spellbooks:school_focus por default)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/curio-spell-discount.md",
+          "reason": "Ativo apenas quando config ligada e Curios carregado; conta stacks equipados com a tag via CuriosAccess reflexivo; falhas reflexivas retornam 0 (fail-safe)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/curio-spell-discount.md",
+          "reason": "Reduz custo de mana: factor=pow(max(0,1-perCurio),matching) limitado por MAX_TOTAL_CURIO_DISCOUNT; resultado minimo 1 quando custo original > 0."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/curio-spell-discount.md",
+          "reason": "Integra eventos de custo/cast de Ars Nouveau e Iron's, Curios API por reflexao e tag de item do provider; sem mutacao de registries."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/evidence-universe-closure-3.4.5.md",
+          "reason": "Evidencia de fechamento de universo 3.4.5 com particao de classes/recursos e leitura Vineflower/javap dos handlers e CuriosAccess."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/irons-table-binding-and-extraction.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de binding/extracao Ars<->Iron's na Inscription Table no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral alem do artefato auditado nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR 3.4.5 e artefato alvo do provider ars_n_spells."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/irons-table-binding-and-extraction.md",
+          "reason": "IronsTableBindHandler/IronsTableExtraction e mixins de Inscription Table roteiam bind de scroll Ars para spellbook Iron's e extraem proxy/spell com preview+commit fail-closed."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/irons-table-binding-and-extraction.md",
+          "reason": "Depende de IronsInscriptionPolicy (schema/carrier), ScrollKind, ArsSpellIntegrity, MAX_ARS_CROSS_SPELLS_PER_IRONS_SPELLBOOK e gates de InscribeSpellEvent/capacidade de slot proxy."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/irons-table-binding-and-extraction.md",
+          "reason": "Somente ServerPlayer em slots/menu corretos; recusa quando carrier invalido, scroll nao-Ars, duplicado, proxy locked/orphan/unavailable/unreadable ou capacidade excedida."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/irons-table-binding-and-extraction.md",
+          "reason": "Sem mana/cooldown proprio; consome 1 scroll na inscricao bem-sucedida e restaura/remenda slots proxy nativos conforme preview/commit."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/irons-table-binding-and-extraction.md",
+          "reason": "Integra InscriptionTableMenu/Screen/ResultSlot de Iron's, IronsSpellbookBinder (Caller.TABLE), CrossModSpellComponents, ArsCrossProxyRegistry e AdvancementUtil bind_spell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/evidence-universe-closure-3.4.5.md",
+          "reason": "Evidencia de fechamento de universo 3.4.5 com particao de classes/recursos e leitura Vineflower/javap dos handlers/mixins da Inscription Table."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/ambient-source-jar-synergy.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "artifact_size_bytes": 3885178,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato tecnico estatico de sinergia de Source Jar ambiente no JAR fisico 3.4.5 (SHA-1 d11957e862798c47b41fb0cee175bf3e4ef57676); nao homologa mutacao, config efetiva, QA fisico, universo integral alem do artefato auditado nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.5.md",
+          "reason": "Identidade SHA-exata do JAR 3.4.5 e artefato alvo do provider ars_n_spells."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/ambient-source-jar-synergy.md",
+          "reason": "RegenSynergyHandler escaneia Source Jars proximos e, quando ativo, adiciona mana Iron's por tick via BridgeManager; respeita freeze de ChronomancyCompat."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/ambient-source-jar-synergy.md",
+          "reason": "AnsConfig: ENABLE_SOURCE_JAR_SYNERGY, SOURCE_JAR_SCAN_INTERVAL_TICKS, SOURCE_JAR_SCAN_RADIUS, SOURCE_JAR_SYNERGY_MULTIPLIER, SOURCE_JAR_CACHE_MOVE_THRESHOLD, CONVERSION_RATE_ARS_TO_IRON; tag ars_n_spells:source_jars."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/ambient-source-jar-synergy.md",
+          "reason": "Servidor apenas; exige Iron's loaded, unificacao ativa e config ligada; scan limitado por chunks carregados/caixa/radius e cache invalidado por movimento/dimensao/tags/intervalo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/ambient-source-jar-synergy.md",
+          "reason": "Sem custo de item; boost = income(rate,1)=rate/20 onde rate=CONVERSION_RATE_ARS_TO_IRON*SOURCE_JAR_SYNERGY_MULTIPLIER, aplicado a cada tick quando nearSource e nao congelado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/ambient-source-jar-synergy.md",
+          "reason": "Integra BridgeManager/IManaBridge, ModTags.SOURCE_JARS, ChunkScanUtil, SourceSynergyPolicy, ChronomancyCompat guard e ciclo de eventos player/server."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/evidence-universe-closure-3.4.5.md",
+          "reason": "Evidencia de fechamento de universo 3.4.5 com particao de classes/recursos e leitura Vineflower/javap de RegenSynergyHandler/SourceSynergyPolicy/ChunkScanUtil."
         }
       }
     }
@@ -116362,6 +116546,16 @@
       "scope": "22 spells registradas no JAR 1.1.5 (11 Spirit + 11 Symmetry), contrato estatico source-bounded",
       "total": 22,
       "source": "EXACT-BINARY-SPELLS-1.1.5.md"
+    },
+    "✅-ars-n-spells": {
+      "universe_closed": true,
+      "object_count": 21,
+      "evidence": "wiki/modpack-catalog/providers/✅-ars-n-spells/evidence-universe-closure-3.4.5.md",
+      "version": "3.4.5",
+      "artifact_sha1": "d11957e862798c47b41fb0cee175bf3e4ef57676",
+      "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "scope_note": "Universo 3.4.5 (SHA-exato) fechado em 21 raizes semanticas independentes (17 anteriores + 4 novas: cross-mod-damage-scaling, curio-spell-discount, irons-table-binding-and-extraction, ambient-source-jar-synergy). Reabertura por evidencia de auditoria: classes/recursos de producao nao cobertos pelas 17 fichas. Delta 3.4.3->3.4.5 e particao 636 classes/2639 recursos registrados em evidence-universe-closure-3.4.5.md. Sem mutacao runtime, hook mutador nao verificado, QA fisico nao testado."
     }
   },
   "known_rosters": {
