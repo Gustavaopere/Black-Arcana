@@ -1,6 +1,6 @@
 # Evidence and Provenance — Ars 'n' Spells 3.4.5
 
-**Atualização 2026-12-29:** certificação estática movida para o JAR físico 3.4.5 instalado (`d11957e862798c47b41fb0cee175bf3e4ef57676`). Dossiê principal: [EXACT-BINARY-3.4.5.md](EXACT-BINARY-3.4.5.md). O material 3.3.4/3.4.3 permanece histórico.
+**Atualização 2026-12-29:** certificação estática movida para o JAR físico 3.4.5 instalado (`d11957e862798c47b41fb0cee175bf3e4ef57676`). Dossiê principal: [EXACT-BINARY-3.4.5.md](EXACT-BINARY-3.4.5.md). O material 3.3.4/3.4.3 permanece histórico. Referência histórica de rituais: [EXACT-BINARY-RITUALS-3.3.4.md](EXACT-BINARY-RITUALS-3.3.4.md).
 
 ## Physical pack authority
 

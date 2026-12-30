@@ -1,6 +1,6 @@
 # Ritual Catalog - Ars 'n' Spells 3.4.5
 
-Cinco rituais do provider, auditados no JAR SHA-exato 3.4.5 (`d11957e862798c47b41fb0cee175bf3e4ef57676`). Sem delta de identidade/registro de rituais no 3.4.5 vs 3.4.3; semântica estática preservada.
+Cinco rituais do provider, auditados no JAR SHA-exato 3.4.5 (`d11957e862798c47b41fb0cee175bf3e4ef57676`). Sem delta de identidade/registro de rituais no 3.4.5 vs 3.4.3; semântica estática preservada. Dossiê histórico de rituais 3.3.4: [EXACT-BINARY-RITUALS-3.3.4.md](../EXACT-BINARY-RITUALS-3.3.4.md).
 
 | Registry identity | Tipo |
 |---|---|
