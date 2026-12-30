@@ -46,9 +46,9 @@ A transcribed payload remains Ars 'n' Spells/host-owned data. Black Arcana may o
 - **Perks:** Nunca emitir segunda inscrição, reabrir stack de 64 ou creditar sucesso por VFX antes de observar resultado estável provider-owned. Dados ANS no carrier não são um novo registro de feitiço.
 - **Estados separados:** ✅ identidade física 3.3.4, ✅ métodos localizados **na linha 3.3.3**, ⚠️ método exato 3.3.4/config instalada/teste Survival/CI ainda não demonstrados; ⛔ adapter RPG de custo/progressão/perk não implementado. Fonte somente para interoperabilidade, clean-room sem replicar implementação.
 
-## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+## Contrato técnico estático — certificação 3.4.5 (artefato SHA-exato)
 
-Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+Artefato: `ars_n_spells-3.4.5.jar`, SHA-1 `d11957e862798c47b41fb0cee175bf3e4ef57676`, SHA-256 `646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7`. Evidência agregada: [EXACT-BINARY-3.4.5.md](../EXACT-BINARY-3.4.5.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
 1. **Identidade e proveniência:** `ars_n_spells:spell_transcription`; classe `com.otectus.arsnspells.rituals.SpellTranscriptionRitual`; registrada em `RitualRegistryHandler` offsets 39–42, condicionada a `irons_spellbooks`. Tablet por `recipe/apparatus/spell_transcription.json`: reagent `ars_nouveau:novice_spell_book`, pedestais tag `ars_n_spells:irons_spell_books`, `c:logs/archwood`, `source_gem_block`, custo 2000 Source.
 
 2. **Ativação, causalidade e condições:** `AnsRitual` one-shot, 60 ticks padrão, somente servidor. `onEnd()` usa `AABB` do altar inflado em `3.0` (offsets 26–41) e classifica itens via `InscriptionInputs.classify(..., Operation.TRANSCRIPTION)`. Ramos explícitos de recusa: `empty_range`, `inscribed_items`, `no_source`, `multiple_sources`, `no_target`, `multiple_targets`, `target_ars_rooted`, `source_parse_failed`, `blacklisted_glyphs`, `refused.unknown`.
@@ -63,6 +63,6 @@ Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf8
 
 7. **Interoperabilidade e design de perks:** pontos observáveis são `InscriptionOutcome.isPermitted()`, `reasonCode()` e o plano imutável; perks futuras poderiam consultar o plano, não reescrever o resultado. Black Arcana não deve duplicarConsumo de insumos, criar segundo portador ou ignorar blacklist. `NO_MUTATION`/fail-closed.
 
-8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.rituals.SpellTranscriptionRitual` (offsets e strings de erro conferidos); `...InscriptionInputs`, `...InscriptionOutcome`, `...contract.InscriptionPlanner`. Dossiê 3.4.3. Config efetiva e QA de altar real `NÃO VERIFICADO`/`NOT_TESTED`.
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.rituals.SpellTranscriptionRitual` (offsets e strings de erro conferidos); `...InscriptionInputs`, `...InscriptionOutcome`, `...contract.InscriptionPlanner`. Dossiê 3.4.5. Config efetiva e QA de altar real `NÃO VERIFICADO`/`NOT_TESTED`.
 
-**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.
+**Estados separados:** ✅ contrato estático 3.4.5 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.

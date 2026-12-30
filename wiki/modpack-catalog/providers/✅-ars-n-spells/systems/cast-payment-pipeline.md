@@ -1,10 +1,10 @@
 # Pipeline de pagamento de cast
 
-**Estado 3.4.3:** ✅ contrato técnico estático certificado no JAR SHA-exato. É o subsistema de assentamento de custo, não uma magia.
+**Estado 3.4.5:** ✅ contrato técnico estático certificado no JAR SHA-exato. É o subsistema de assentamento de custo, não uma magia.
 
-## Contrato técnico estático — 3.4.3
+## Contrato técnico estático — 3.4.5
 
-1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.casting.IronsCastLifecycle`, com `AlternativePayment`, `ArsCastPayments`, `IronsCastPayments`, `NativePayment`, `QuoteService`, `CastLedger`, `PaymentRecovery`, `PaymentTimeline`, `TransactionSnapshot`. Provider `ars_n_spells` 3.4.3, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`. Evidência: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md), seções 3 e 4.
+1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.casting.IronsCastLifecycle`, com `AlternativePayment`, `ArsCastPayments`, `IronsCastPayments`, `NativePayment`, `QuoteService`, `CastLedger`, `PaymentRecovery`, `PaymentTimeline`, `TransactionSnapshot`. Provider `ars_n_spells` 3.4.5, SHA-1 `d11957e862798c47b41fb0cee175bf3e4ef57676`. Evidência: [EXACT-BINARY-3.4.5.md](../EXACT-BINARY-3.4.5.md), seções 3 e 4.
 
 2. **Ativação, causalidade e condições:** `QuoteService` produz um `CostQuote` imutável; o cast consulta `CastingAuthority`, `RequestAdmission` e `PaymentOpenFailurePolicy` antes de abrir o pagamento. `IronsCastLifecycle` mantém `Frame`/`Session` por cast e trata `PaymentRefused`. `AlternativePayment` oferece pernas (`Leg`) alternativas com `Result`/`Outcome` próprios. A recusa fecha a sessão sem aplicar efeito no host e sem débito duplicado.
 
@@ -18,4 +18,4 @@
 
 7. **Interoperabilidade e design de perks:** custo, multiplicador, política e arredondamento são pontos de leitura. Black Arcana não deve re-debitar, refundar após commit ou recalcular a cotação de um cast já assentado. `NO_MUTATION`/`mutating_hook=NOT_VERIFIED`/fail-closed; perks de custo devem atuar apenas em boundary provider homologado no futuro.
 
-8. **Validação e pendências:** `javap -classpath <jar> -p -s -c -constants com.otectus.arsnspells.casting.IronsCastLifecycle`, `...casting.AlternativePayment`, `...casting.PaymentRecovery`, `...casting.QuoteService`, `...casting.CastLedger`; `AnsConfig` 3.4.3 linhas 1048–1062 e 2060–2065; dossiê 3.4.3. Config efetiva, concorrência de cast e QA em cliente real `NOT_TESTED`.
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c -constants com.otectus.arsnspells.casting.IronsCastLifecycle`, `...casting.AlternativePayment`, `...casting.PaymentRecovery`, `...casting.QuoteService`, `...casting.CastLedger`; `AnsConfig` 3.4.5 linhas 1048–1062 e 2060–2065; dossiê 3.4.5. Config efetiva, concorrência de cast e QA em cliente real `NOT_TESTED`.
