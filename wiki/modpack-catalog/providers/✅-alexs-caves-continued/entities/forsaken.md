@@ -8,7 +8,7 @@
 
 ## 2. Ativação, causalidade e condições
 
-- Origem: um Vesper sendo sacrificado, montado num Underzealot, é convertido em Forsaken quando o contador de sacrifício fica negativo (`VesperEntity.tick`, servidor; classe `f1128d482b2013588516db32da72551e231b9a5bb24a9a8d0181d2a6d30f218f`), com som e animação `SUMMON`. Nenhum JSON de dados do JAR o coloca em spawn de bioma ou estrutura. Há regra de colocação registrada (regras de monstro e `nextInt(20) == 0`) e spawn egg.
+- Origem: um Vesper sendo sacrificado é convertido em Forsaken quando o contador de sacrifício fica negativo (`VesperEntity.tick`, servidor; classe `f1128d482b2013588516db32da72551e231b9a5bb24a9a8d0181d2a6d30f218f`), com som e animação `SUMMON`. A contagem só avança enquanto o Vesper é passageiro de alguma entidade; a conversão não exige que a montaria seja um Underzealot, que só condiciona as ações pós-sacrifício (`postSacrifice`, `triggerIdleDigging`). Nenhum JSON de dados do JAR o coloca em spawn de bioma ou estrutura. Há regra de colocação registrada (regras de monstro e `nextInt(20) == 0`) e spawn egg.
 - Some longe do jogador quando a distância² passa de 16384.
 - Goals: flutuar (0); `ForsakenAttackGoal` (1); salto ocioso (2; sem alvo, no chão, 1/140, ponto a até 25×10); passear (3; 1.0, intervalo 30); olhar (4).
 - Alvos: retaliação (1; não revida dano de outro Forsaken e não chama ajuda); jogador visível (2); qualquer `Mob` fora de `forsaken_ignores` (3; intervalo 120, exige alcançar, não exige visão). `forsaken_ignores`: morcego, vesper, corrodent, underzealot, forsaken, watcher.
@@ -30,7 +30,7 @@ Após um golpe testado em alcance: 1/2 de enfileirar salto e, sem sônico penden
 
 **Sônico.** Direcionado: dano 4 (45 contra `warden`). Em área: `ceil(base × 0.65)` = 3, ou 30, decidido pelo **alvo principal**. Detalhes, janelas e filtros na ficha do ataque.
 
-**Defesas.** Dano `sonic_boom` vanilla é anulado e arma o ataque sônico; dano de golem cai à metade. Abaixo de 50% de vida, em escuridão (luz ≤ 4, renovando 30 ticks), cura 1 a cada 30 ticks. Preso em parede, após 10 ticks (e de novo a cada 20) tenta quebrar blocos ao redor, se o griefing permitir (exceto a tag `unmoveable`).
+**Defesas.** Dano `sonic_boom` vanilla é anulado e arma o ataque sônico; dano de golem cai à metade. Abaixo de 50% de vida, em escuridão (luz ≤ 4, renovando 30 ticks), cura 1 a cada 30 ticks. Preso em parede, após 10 ticks (e de novo a cada 20) tenta quebrar blocos ao redor, se o griefing permitir (exceto a tag `alexscaves:unmovable`).
 
 ## 4. Parâmetros e fórmulas
 
