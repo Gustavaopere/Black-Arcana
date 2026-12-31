@@ -25,12 +25,13 @@ All 138/138 detected fichas have static contracts certified. The provider's cata
 
 ## Evidence
 
-- [INDEX.md](../✅-ars-nouveau/INDEX.md) — 138/138 fichas catalogadas
+- [INDEX.md](../providers/✅-ars-nouveau/INDEX.md) — 138/138 fichas catalogadas
 - [PHASE2P-ARS-NOUVEAU-CHECKPOINT.md](./PHASE2P-ARS-NOUVEAU-CHECKPOINT.md) — Source-catalog scope closed
-- [ACQUISITION.md](../✅-ars-nouveau/ACQUISITION.md) — 85/85 SOURCE-PINNED RECIPE SURFACE
-- [EXACT-BINARY-GLYPH-RITUAL-IDS-5.13.1.md](../✅-ars-nouveau/EXACT-BINARY-GLYPH-RITUAL-IDS-5.13.1.md) — 109/109 binary ID proof
-- [VERIFIED-EVENT-SURFACES-5.13.1.md](../✅-ars-nouveau/VERIFIED-EVENT-SURFACES-5.13.1.md) — Event contracts
-- [PERK-ENGINEERING-MATRIX-5.13.1.md](../✅-ars-nouveau/PERK-ENGINEERING-MATRIX-5.13.1.md) — Implementation matrix
+- [ACQUISITION.md](../providers/✅-ars-nouveau/ACQUISITION.md) — 85/85 SOURCE-PINNED RECIPE SURFACE
+- [EXACT-BINARY-GLYPH-RITUAL-IDS-5.13.1.md](../providers/✅-ars-nouveau/EXACT-BINARY-GLYPH-RITUAL-IDS-5.13.1.md) — 109/109 binary ID proof
+- [VERIFIED-EVENT-SURFACES-5.13.1.md](../providers/✅-ars-nouveau/VERIFIED-EVENT-SURFACES-5.13.1.md) — Event contracts
+- [PERK-ENGINEERING-MATRIX-5.13.1.md](../providers/✅-ars-nouveau/PERK-ENGINEERING-MATRIX-5.13.1.md) — Implementation matrix
+- [PERK-READY-CERTIFICATIONS.json](../meta/PERK-READY-CERTIFICATIONS.json) — 138 entries `COMPLETE_PERK_READY` (mecanismo canônico)
 
 ## Merged PRs (selective)
 
@@ -60,8 +61,8 @@ All 138/138 detected fichas have static contracts certified. The provider's cata
 
 - **Catalogação:** Hermes Catalogador (worktree exclusivo `hermes-worktrees/black-arcana-hermes`)
 - **Conversa:** `CATÁLOGO - 1 ARS NOUVEAU`
-- **PR Canônico:** Este PR (`catalog/hermes-ars-nouveau`)
+- **PR Canônico:** #1452 (merged as b082a563e)
 
 ## Note
 
-O trabalho substancial de catalogação foi concluído incrementalmente em PRs anteriores (#82, #83, #899–#904, #822, #823). Este PR formaliza o fechamento no `ALPHABETICAL-CATALOG-STATUS.json` e adiciona o documento de closure. Não introduz novas fichas.
+O trabalho substancial de catalogação foi concluído incrementalmente em PRs anteriores (#82, #83, #899–#904, #822, #823). O fechamento estático é comprovado pelo `PERK-READY-CERTIFICATIONS.json` (138 entradas `COMPLETE_PERK_READY`), mecanismo canônico independente do prefixo alfabético do ledger. O `ALPHABETICAL-CATALOG-STATUS.json` permanece inalterado (prefixo contíguo respeitado; entrada do Ars Nouveau deferida até que providers precedentes na ordem alfabética sejam processados). Não introduz novas fichas.
