@@ -116393,7 +116393,7 @@
       "scope_note": "42 contratos estáticos de Ars Additions 21.3.0. Três glifos e dois rituais com prefixos conferidos no host 5.14.0. As seis fichas por fonte mantêm o grau original e têm conferência complementar de consumidores e recursos do JAR. NO_MUTATION."
     },
     "✅-ars-elemental": {
-      "universe_closed": false,
+      "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md",
       "version": "0.7.12.1",
       "artifact_sha1": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0",
@@ -116401,7 +116401,8 @@
       "artifact_size_bytes": 2508450,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "object_count": 146,
-      "scope_note": "Contratos técnicos 0.7.12.1, CF 10042550. armor 48, bangles 7, charms 4, damage 6, effects 14, enchantments 3, familiars 4, foci 9, glyphs 40, perks 3, rituals 8. Em reconciliação. Ainda falta completar a revisão de status, encantamentos, entidades, sistemas e ferramentas. Sem fechamento do provider neste checkpoint. NO_MUTATION."
+      "scope_note": "146 objetos de interoperabilidade independente (40 glyphs, 8 rituals, 14 effects, 3 enchantments, 6 damage surfaces, 4 familiars, 4 charms, 9 foci, 7 bangles, 48 armor pieces, 3 perks/threads) certificados estáticamente contra o artefato publisher 0.7.12.1; entidades/summons/projéteis/infra/blocos/itens/ferramentas/dados/assets classificados como agregados de suporte no manifesto de escopo. Identidade local confirmada por hash como evidência suplementar; installed_artifact_identity/physical_qa/mutating_hook permanecem NOT_VERIFIED.",
+      "catalog_manifest": "wiki/modpack-catalog/providers/✅-ars-elemental/ARTIFACT-CATALOG-MANIFEST-0.7.12.1.json"
     },
     "✅-ars-hex": {
       "universe_closed": true,
