@@ -2,11 +2,11 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 26/164.**
+**Providers com catálogo concluído: 27/164.**
 
-**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 15.9%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
-**Fichas catalogadas (somente fichas detectadas): 2571/4601.**
+**Fichas catalogadas (somente fichas detectadas): 2575/4605.**
 
 **Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.9%`
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2561/4601.**
+**Fichas com contrato técnico estático certificado: 2565/4605.**
 
 **Barra das fichas estáticas observadas:** `███████████░░░░░░░░░ 55.7%`
 
-**Mods com escopo integral certificado: 24/164.**
+**Mods com escopo integral certificado: 25/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 14.6%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 15.2%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -53,7 +53,7 @@
 | ⚠️ | Ars Elemental | 146/146 (100.0%) | 146 | ⚠️ | ⚠️ 0/146 verificados | ⚠️ 0/146 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
 | ✅ | Ars Hex | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
 | ⚠️ | Ars Morph | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-morph/INDEX.md) |
-| ⚠️ | Ars N Spells | 17/17 (100.0%) | 17 | ⚠️ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
+| ✅ | Ars N Spells | 21/21 (100.0%) | 21 | ✅ | ⚠️ 0/21 verificados | ⚠️ 0/21 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
 | ⚠️ | Ars Nouveau | 138/138 (100.0%) | 138 | ⚠️ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
 | ⚠️ | Ars Polymorphia | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-polymorphia/INDEX.md) |
 | ⚠️ | Ars Sable | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sable/INDEX.md) |

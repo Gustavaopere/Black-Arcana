@@ -37,7 +37,13 @@ javap -classpath '<jar>' -private -c com.otectus.arsnspells.mixin.ArsNSpellsMixi
 
 Índice ZIP: 3.275 arquivos (jar tf). Classes do provider sob `com/otectus/arsnspells/`: 636. Recursos de dados `data/ars_n_spells/`: 31 arquivos. Assets: 2.588 arquivos.
 
-## 3. Delta auditado 3.4.5 -> 3.4.5
+## 3. Delta auditado 3.4.3 -> 3.4.5
+
+| Par | adicionados | removidos | alterados |
+|---|---:|---:|---:|
+| `3.4.3 -> 3.4.5` | `2635` | `0` | `46` |
+
+Delta recomputado por SHA-256 arquivo-a-arquivo entre árvores extraídas 3.4.3 e 3.4.5 (somente leitura): 640 arquivos em 3.4.3, 3275 em 3.4.5, 594 iguais, 2635 adicionados, 0 removidos, 46 alterados. Ver `evidence-universe-closure-3.4.5.md`.
 
 Comparação por hash de entradas (JAR 3.4.5 extraído em `scratch/ars-n-spells-343-evidence/extracted` vs JAR 3.4.5):
 
@@ -103,3 +109,6 @@ Os defaults/faixas certificados em 3.4.5 para `AnsConfig` permanecem ancorados p
 - Catálogo cobre objetos/mecânicas de interoperabilidade auditados; não declara cobertura total de toda classe interna.
 - Gametests são evidência do fornecedor, não execução reproduzida nesta sessão.
 - Config efetiva da instalação: NÃO VERIFICADO.
+
+
+- Universo exato de 3.4.5: 21 fichas individuais (17 anteriores + 4 novas raízes semânticas), 100% certificadas no escopo estático do artefato. Ver `evidence-universe-closure-3.4.5.md`.

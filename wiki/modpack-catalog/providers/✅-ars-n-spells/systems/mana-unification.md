@@ -61,7 +61,7 @@ Artefato: `ars_n_spells-3.4.5.jar`, SHA-1 `d11957e862798c47b41fb0cee175bf3e4ef57
 
 4. **Parâmetros e fórmulas exatos:** `conversion_rate_ars_to_iron` e `conversion_rate_iron_to_ars` default `1.0`, faixa `0.01..10.0` (javap 1005–1019). `dual_cost_ars_percentage` e `dual_cost_iss_percentage` default `0.5`, faixa `0..1` (javap 1048–1062). `default_max_mana` default `100.0`, faixa `1..100000`, usado apenas como fallback quando o nativo não informa valor (javap 1079–1084).
 
-5. **Grafo técnico e consumidores:** `BridgeManager.getBridge()` → `IManaBridge` (`ArsNativeBridge`, `IronsBridge`, `ManaRegenBridge`) → `NativeManaAccess`/`NativeManaSync` → pools nativos. `ManaTrace` registra débitos; `SharedPoolCeiling` limita pools compartilhados; `casting.CastLedger` consome a mesma rota para assentamento de custo.
+5. **Grafo técnico e consumidores:** `BridgeManager.getBridge()` → `IManaBridge` (`ArsNativeBridge`, `IronsBridge`, `ManaRegenBridge`) → `NativeManaAccess`/`NativeManaSync` → pools nativos. `ManaTrace` registra débitos; `SharedPoolCeiling` limita pools compartilhados; `casting.CastLedger` consome a mesma rota para assentamento de custo. Hooks de enforcement 3.4.5: `mixin.ars.MixinManaCapability` e `mixin.ars.MixinManaRegenTick` (lado Ars, com `ArsRegenTickScope`/`ArsManaDisplay`) e `mixin.irons.MixinIronsMagicDataMana`/`MixinIronsManaRegen` (lado Iron's, com `IronsRegenScope`/`NativeManaAccess`), mais `AnsModifierIdentities`/`ModeChangeCleanup` para limpeza determinística de modificadores.
 
 6. **Autoria, estado e persistência:** rota é server-owned e publicada como snapshot; mudanças de modo acionam limpeza. Sincronização de barra e estado de cliente são apresentação; persistência de config efetiva não foi verificada (`NÃO VERIFICADO`).
 
