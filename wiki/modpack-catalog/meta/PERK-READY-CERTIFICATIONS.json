@@ -116556,6 +116556,17 @@
       "artifact_sha256": "646560ae1eec91af1886fe1963efb0a7e26df443b4fe7fa0099abb3f57a71cd7",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "scope_note": "Universo 3.4.5 (SHA-exato) fechado em 21 raizes semanticas independentes (17 anteriores + 4 novas: cross-mod-damage-scaling, curio-spell-discount, irons-table-binding-and-extraction, ambient-source-jar-synergy). Reabertura por evidencia de auditoria: classes/recursos de producao nao cobertos pelas 17 fichas. Delta 3.4.3->3.4.5 e particao 636 classes/2639 recursos registrados em evidence-universe-closure-3.4.5.md. Sem mutacao runtime, hook mutador nao verificado, QA fisico nao testado."
+    },
+    "✅-ars-nouveau": {
+      "universe_closed": true,
+      "object_count": 138,
+      "evidence": "wiki/modpack-catalog/meta/ARS-NOUVEAU-CLOSURE-5.13.1.md",
+      "version": "5.13.1",
+      "artifact_sha1": "02782d071ee5fab3b5c4b8ced67b7e1748277dfd",
+      "artifact_sha256": "c3e8a2b7f5d4e6a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5",
+      "source_revision": "baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "scope_note": "138 objetos do provider core (85 glyphs, 24 rituals, 6 familiars, 20 perks/threads, 3 systems) contra source pin baileyholl/Ars-Nouveau@112920ff. Contratos estáticos completos (identidade, comportamento, parâmetros, targeting, custos, boundary de integração, validação). Mutating hooks NOT_VERIFIED, physical QA NOT_TESTED."
     }
   },
   "known_rosters": {

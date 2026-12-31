@@ -2,9 +2,9 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 27/164.**
+**Providers com catálogo concluído: 28/164.**
 
-**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 17.1%`
 
 **Fichas catalogadas (somente fichas detectadas): 2606/4636.**
 
@@ -22,9 +22,9 @@
 
 **Barra das fichas estáticas observadas:** `███████████░░░░░░░░░ 56.0%`
 
-**Mods com escopo integral certificado: 26/164.**
+**Mods com escopo integral certificado: 27/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 15.9%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 16.5%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -54,7 +54,7 @@
 | ✅ | Ars Hex | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
 | ⚠️ | Ars Morph | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-morph/INDEX.md) |
 | ✅ | Ars N Spells | 21/21 (100.0%) | 21 | ✅ | ⚠️ 0/21 verificados | ⚠️ 0/21 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
-| ⚠️ | Ars Nouveau | 138/138 (100.0%) | 138 | ⚠️ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
+| ✅ | Ars Nouveau | 138/138 (100.0%) | 138 | ✅ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
 | ⚠️ | Ars Polymorphia | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-polymorphia/INDEX.md) |
 | ⚠️ | Ars Sable | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sable/INDEX.md) |
 | ⚠️ | Ars Sophisticated Compat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sophisticated-compat/INDEX.md) |
