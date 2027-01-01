@@ -2,11 +2,11 @@
 
 Status: EXACT 1.0.4 PHYSICAL/SOURCE-PINNED / RUNTIME COMPATIBILITY FAIL-CLOSED
 
-Fonte exata: Vonr/Ars-Polymorphia@97c0838b5a89645cc60217e8e15e85dfefc75a2c. Artefato físico: rs_polymorphia-1.0.4.jar SHA1 846a4945c0a0b4cecf171f7d1b352d8a69f43c5.
+Fonte exata: Vonr/Ars-Polymorphia@97c0838b5a89645cc60217e8e15e85dfefc75a2c. Artefato físico: ars_polymorphia-1.0.4.jar SHA1 a846a4945c0a0b4cecf171f7d1b352d8a69f43c5.
 
 ## Mixins (ars_polymorphia.mixins.json)
 
-- equired: true, minVersion 0.8, Java 21, refmap rs_polymorphia.refmap.json.
+- equired: true, minVersion 0.8, Java 21, refmap ars_polymorphia.refmap.json.
 - Common (3): CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor.
 - Client (1): CraftingTerminalScreenMixin.
 
@@ -15,7 +15,7 @@ Alvos diretos (Ars Nouveau internals): CraftingLecternTile.onCraftingMatrixChang
 ## Rede provider-owned
 
 - Registrar: APNetworking, PROTOCOL_VERSION = "1".
-- Payload único: rs_polymorphia:reset_crafting_result (play C2S, StreamCodec.unit / EMPTY_CODEC).
+- Payload único: ars_polymorphia:reset_crafting_result (play C2S, StreamCodec.unit / EMPTY_CODEC).
 - Handler: server-side only; resolve player real; valida contexto CraftingTerminalMenu; re-resolve via Polymorph API; sem payload de stack/recipe id arbitrário.
 
 Payloads de sync de lista/seleção observados no fluxo (SPacketRecipesList, SPacketPlayerRecipeSync) são de Polymorph, não IDs provider-owned de Ars Polymorphia.
