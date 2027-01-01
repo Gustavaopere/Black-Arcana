@@ -1,45 +1,35 @@
-# Ars Polymorphia — mixin and network boundaries
+# Ars Polymorphia - fronteiras de mixin e rede (1.0.4)
 
-Status: `EXACT 1.0.3 SOURCE CATALOGED / RUNTIME COMPATIBILITY FAIL-CLOSED`
+Status: EXACT 1.0.4 PHYSICAL/SOURCE-PINNED / RUNTIME COMPATIBILITY FAIL-CLOSED
 
-Exact source: `Vonr/Ars-Polymorphia@e09b6c9ab434ccbb3232ca47b37ca5666becfb6f`.
+Fonte exata: Vonr/Ars-Polymorphia@97c0838b5a89645cc60217e8e15e85dfefc75a2c. Artefato físico: rs_polymorphia-1.0.4.jar SHA1 846a4945c0a0b4cecf171f7d1b352d8a69f43c5.
 
-## Direct mixin footprint
+## Mixins (ars_polymorphia.mixins.json)
 
-`ars_polymorphia.mixins.json` is required, targets Java 21 and declares exactly five direct integration classes:
+- equired: true, minVersion 0.8, Java 21, refmap rs_polymorphia.refmap.json.
+- Common (3): CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor.
+- Client (1): CraftingTerminalScreenMixin.
 
-Common:
+Alvos diretos (Ars Nouveau internals): CraftingLecternTile.onCraftingMatrixChanged(UUID), CraftingTerminalMenu (slots/tile), CraftingTerminalScreen (init/seleção). Isso torna drift de ABI/mixin material mesmo com ranges declarados compatíveis.
 
-1. `CraftingLecternTileAccessor`
-2. `CraftingLecternTileMixin`
-3. `CraftingTerminalMenuAccessor`
-4. `StorageTerminalMenuAccessor`
+## Rede provider-owned
 
-Client:
+- Registrar: APNetworking, PROTOCOL_VERSION = "1".
+- Payload único: rs_polymorphia:reset_crafting_result (play C2S, StreamCodec.unit / EMPTY_CODEC).
+- Handler: server-side only; resolve player real; valida contexto CraftingTerminalMenu; re-resolve via Polymorph API; sem payload de stack/recipe id arbitrário.
 
-5. `CraftingTerminalScreenMixin`
+Payloads de sync de lista/seleção observados no fluxo (SPacketRecipesList, SPacketPlayerRecipeSync) são de Polymorph, não IDs provider-owned de Ars Polymorphia.
 
-Because these target Ars Nouveau storage/crafting internals directly, permissive dependency ranges are not treated as proof that the physical Ars `5.13.1` host remains ABI/mixin compatible with a provider built against Ars `5.4.2.938`.
+## Fronteiras de autoridade
 
-## Provider networking
+- Autoridade de matriz/resultado: Ars Nouveau + RecipeManager server-side.
+- Autoridade de seleção de conflito: Polymorph (PlayerRecipeData / recipe manager).
+- Papel do mod: adaptador; sem estado persistente próprio além de chamadas de seleção Polymorph.
 
-The exact source registers payload protocol version `1` and exactly one provider-owned payload:
+## Riscos / fail-closed
 
-- `ars_polymorphia:reset_crafting_result` — play-to-server, unit codec.
-
-The server handler delegates to provider logic after resolving the server-side player. Polymorph-owned recipe-list/player-selection sync payloads used elsewhere remain Polymorph infrastructure and are not counted as Ars Polymorphia-owned payload identities.
-
-## Server validation boundary
-
-The provider reset packet does not carry a client-chosen ItemStack or arbitrary recipe id. Settlement requires an Ars crafting terminal backed by an Ars crafting lectern, then re-resolves the valid recipe through Polymorph against the current crafting matrix.
-
-That is sufficient to classify the source architecture, but not to certify current-host runtime behavior.
-
-## Current physical-host risks
-
-- source metadata requires dependency mod id `polymorph`; physical modlist exposes `polymorph_plus` `1.3.1+1.21.1`;
-- source build host Ars Nouveau `5.4.2.938`; physical Ars Nouveau `5.13.1`;
-- source declares `minecraft_version=1.21.1` while its declared range is `[1.21,1.21.1)`;
-- five required mixin targets make host drift materially relevant.
-
-No dependency alias, mixin compatibility, client startup or dedicated-server startup PASS is inferred without direct current-host evidence.
+- equired=true: qualquer incompatibilidade de mixin quebra carregamento.
+- Dep polymorph marcada serverSideOnly=true no neoforge.mods.toml 1.0.4, mas há mixin client e fluxo client de widget; risco de metadata/expectativa de sidedness (não comprovado como falha no host atual).
+- Host físico tem polymorph (1.2.0) e polymorph_plus (1.5.1); dep declara polymorph modId — satisfazível pelo polymorph presente; coexistência não auditada em runtime.
+- Ars host físico 5.14.0 >= 5.13.4 requerido: compatível por range, mas mixin targets não revalidados por QA física.
+- QA física/runtime: NOT_TESTED.

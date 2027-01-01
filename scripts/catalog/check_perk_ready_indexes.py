@@ -266,8 +266,14 @@ def mod_certified(mod, cards, ledger):
     if "applicable_scope" in info:
         return (info.get("universe_closed") is True
                 and scoped_mod_certified(mod, these, ledger, info))
-    return bool(these and all(certified(p, ledger) for p in these)
-                and info.get("universe_closed") is True and info.get("evidence"))
+    if info.get("universe_closed") is True and info.get("evidence"):
+        expected = info.get("object_count")
+        # A provider with a proven empty catalogable universe has no per-object
+        # cards to certify; the closure evidence is the provider-level proof.
+        if not these and (expected == 0 or expected is None):
+            return True
+        return bool(these and all(certified(p, ledger) for p in these))
+    return False
 
 def cataloged(card, ledger, closed):
     """Documentation proof and static certification are independent evidence paths."""

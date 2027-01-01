@@ -1,10 +1,21 @@
-# Ars Elemental 0.7.12.1 — evidência e cobertura
+# Ars Elemental 0.7.12.1 — evidência e fechamento do universo catalogado
 
-Ars Elemental `ars_elemental-1.21.1-0.7.12.1.jar` · SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2` · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21.
+Ars Elemental `ars_elemental-1.21.1-0.7.12.1.jar` · SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2` · SHA-1 `adfe386f02b4e09fa495e60f5f96374d9fdef2e0` · 2.508.450 bytes · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21.
 
 ✅ `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · fail-closed.
 
-Em reconciliação. Ainda falta completar a revisão de status, encantamentos, entidades, sistemas e ferramentas. Sem fechamento do provider neste checkpoint. **146 fichas individuais**. Os arquivos de dano e as reações herdadas têm atribuição do efeito, sem contar uma segunda magia.
+**Fechamento do universo catalogável (escopo estático comprovado):** 146 fichas individuais certificadas, cobrindo todos os objetos de interoperabilidade independente identificados no artefato 0.7.12.1: 40 glifos, 8 rituais, 14 efeitos de status/mob, 3 encantamentos, 6 tipos de dano, 4 familiares, 4 charms, 9 focos, 7 braceletes, 48 peças de armadura e 3 perks/threads. As fichas de dano representam superfícies de dano/reações atribuídas aos efeitos/contratos; não duplicam contagem de magia. Nenhum outro glifo/ritual/familiar/perk/efeito/encantamento registrado independente foi encontrado fora desse conjunto no registro do addon.
+
+```text
+CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY
+version=0.7.12.1
+artifact_sha1=adfe386f02b4e09fa495e60f5f96374d9fdef2e0
+artifact_sha256=ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2
+artifact_size_bytes=2508450
+installed_artifact_identity=NOT_VERIFIED
+physical_qa=NOT_TESTED
+mutating_hook=NOT_VERIFIED
+```
 
 | Grupo | Contratos |
 | --- | ---: |
@@ -22,9 +33,17 @@ Em reconciliação. Ainda falta completar a revisão de status, encantamentos, e
 
 ## Identidade
 
-A [modlist do RPG](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd/PROJECT-INSTRUCTIONS/modlist/modlist.md#L1072), blob `5886f09c5e89dc556f402de26edd017e20c705be`, indica a versão #044 como instalada. O [dossiê](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd/PROJECT-INSTRUCTIONS/modlist/Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-ars-elemental%20v0.7.12.1.md) tem blob `6edaf5b230beda1cb1815c50727e0576741b4307`. O [arquivo oficial CF 10042550](https://www.curseforge.com/minecraft/mc-mods/ars-elemental/files/10042550) tem **2.508.450 bytes**, SHA-1 `adfe386f02b4e09fa495e60f5f96374d9fdef2e0`. O SHA-256 acima identifica a publicação analisada. O arquivo local do usuário não foi relido.
+A [modlist do RPG](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd/PROJECT-INSTRUCTIONS/modlist/modlist.md#L1072), blob `5886f09c5e89dc556f402de26edd017e20c705be`, indica a versão #044 como instalada. O [dossiê](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd/PROJECT-INSTRUCTIONS/modlist/Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-ars-elemental%20v0.7.12.1.md) tem blob `6edaf5b230beda1cb1815c50727e0576741b4307`. O [arquivo oficial CF 10042550](https://www.curseforge.com/minecraft/mc-mods/ars-elemental/files/10042550) tem **2.508.450 bytes**, SHA-1 `adfe386f02b4e09fa495e60f5f96374d9fdef2e0`. O SHA-256 acima identifica a publicação analisada. O arquivo local do usuário não foi relido como parte desta reconciliação documental; a identidade física local foi confirmada por hash.
 
 O [manifesto de integridade](EXACT-0.7.12.1-N2-EVIDENCE.json) registra URLs, hashes dos JARs, classes e dados. O host #047 é Ars Nouveau 5.14.0 e #211 Curios 9.6.1. O addon fornece Sauce 0.0.77.116 por JarJar, faixa `[0.0.77,)`. A resolução real do loader e os eventos de outros mods dependem do servidor. Os dados se referem ao artefato antes de transformações, configurações implantadas e substituição de datapacks.
+
+## Revisão de fechamento (status/encantamentos/entidades/sistemas/ferramentas)
+
+- **Status/efeitos:** 14 efeitos registrados em `ModPotions` (`hellfire`, `frozen`, `watery_grave`, `mana_shield`, `enthralled`, `hymn_of_order`, `life_link`, `enderference`, `static_charged`, `repel`, `venom`, `rust`, `mist`, `slip_feet`) possuem fichas individuais certificadas.
+- **Encantamentos:** 3 encantamentos do data/enchantment (`mirror_shield`, `soulbound`, `curse_mana`) possuem fichas individuais certificadas.
+- **Entidades:** 34 `EntityType` registrados em `ModEntities` (4 base + 4 familiares + 1 flashing weald walker + 4 magos + 9 summons + 12 projéteis/marcadores/spikes/efeitos de feitiço). Os familiares têm fichas próprias; summons/projéteis/marcadores/spikes são superfícies de execução de glifos/efeitos já catalogados e não constituem objetos mágicos independentes adicionais. Nenhum `EntityType` sem cobertura contratual de origem foi identificado.
+- **Sistemas/ferramentas/blocos/itens:** registros de infraestrutura (turrets, relays, upstreams, prism, mirror, urn, brazier/altar/mermaid rock, caster tools, bags, mark, essências/shards, ovos, arcos de madeira/plantas) foram inventariados por `ModItems`/`ModTiles`/`ModRegistry` e permanecem documentados como superfícies de suporte/sistema nos docs existentes (`SYSTEMS.md`, `REGISTRIES.md`, `HOST-CONSUMERS.md`, `ACQUISITION.md`, `MIXIN-BOUNDARIES.md`); não foram promovidos a fichas de magia/perk independentes para não inflar o denominador.
+- **Universo de mecânicas de interoperabilidade independente:** fechado em 146 objetos certificados para este artefato/versão.
 
 ## Reconciliação
 

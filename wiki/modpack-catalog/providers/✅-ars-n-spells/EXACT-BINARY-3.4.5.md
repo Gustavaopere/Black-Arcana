@@ -45,19 +45,20 @@ javap -classpath '<jar>' -private -c com.otectus.arsnspells.mixin.ArsNSpellsMixi
 
 Delta recomputado por SHA-256 arquivo-a-arquivo entre árvores extraídas 3.4.3 e 3.4.5 (somente leitura): 640 arquivos em 3.4.3, 3275 em 3.4.5, 594 iguais, 2635 adicionados, 0 removidos, 46 alterados. Ver `evidence-universe-closure-3.4.5.md`.
 
-Comparação por hash de entradas (JAR 3.4.5 extraído em `scratch/ars-n-spells-343-evidence/extracted` vs JAR 3.4.5):
+Comparação por hash de arquivos (extração 3.4.3 em `scratch/ars-n-spells-343-evidence/extracted` vs extração 3.4.5 em `scratch/ars-n-spells-345-evidence/extracted`):
 
 | Métrica | Valor |
 |---|---:|
-| Entradas comuns | 640 |
-| Idênticas | 594 |
-| Alteradas | 46 |
+| Arquivos em 3.4.3 | 640 |
+| Arquivos em 3.4.5 | 3275 |
+| Idênticos | 594 |
+| Alterados | 46 |
 | Classes alteradas | 45 |
 | Recursos alterados | 1 (`META-INF/neoforge.mods.toml`) |
-| Entradas novas no 3.4.5 | 37 |
-| Entradas removidas (conteúdo real) | 0 |
+| Adicionados no 3.4.5 | 2635 |
+| Removidos (conteúdo real) | 0 |
 
-### Novas entradas (37)
+### Novas entradas relevantes (37 entradas curadas; total de arquivos adicionados = 2635)
 - `ars_n_spells/bundled_catalogs/index.json` + 10 catálogos bundled (`alshanex_familiars`, `cataclysm_spellbooks`, `chronomancy`, `darkdoppelganger`, `darkermagic`, `discerning_the_eldritch`, `gtbcs_geomancy_plus`, `irons_envelope_15`, `iss_magicfromtheeast`, `wind_spellbooks`).
 - Classes novas: `compat.ChronomancyCompat`, `compat.DiscerningEldritchCompat`, `compat.irons.glyph.IronsSpellInventory$1`, `compat.irons.glyph.SpellInventoryReader*` (4), `glyph.catalog.BundledCatalogs*` (2), `glyph.catalog.GlyphCoverageVerifier*` (2), `glyph.catalog.ImportedGlyphCatalog$RestrictedSpell`, `glyph.catalog.SpellInventoryEntry$Snapshot`, `mixin.irons.MixinClipContextGlyph`, `mixin.irons.MixinIronsArcaneAnvilRecipeMaker`, `spell.irons.ArsCrossProxyHiding` e 8 classes de gametest novas.
 
@@ -74,9 +75,9 @@ Alterações em `gametest.*` não são contrato de runtime de produção; são e
 
 O universo catalogável deste provider é composto por objetos/mecânicas com contrato técnico observável no JAR SHA-exato. O denominador não é a contagem de classes.
 
-### Objetos certificados (17)
+### Objetos certificados (21)
 - 5 rituais: `mana_infusion`, `mana_well`, `spell_transcription`, `spell_uninscription`, `spellbook_binding`.
-- 12 sistemas: `cast-payment-pipeline`, `cross-casting-and-proxy-pool`, `glyph-press`, `imported-glyphs`, `mana-unification`, `resonance`, `school-progression-equipment`, `spell-loom-and-carriers`, `unified-cooldown`, `bundled-catalogs`, `glyph-coverage-and-inventory`, `compat-guards-and-proxy-hiding`.
+- 16 sistemas: `cast-payment-pipeline`, `cross-casting-and-proxy-pool`, `glyph-press`, `imported-glyphs`, `mana-unification`, `resonance`, `school-progression-equipment`, `spell-loom-and-carriers`, `unified-cooldown`, `bundled-catalogs`, `glyph-coverage-and-inventory`, `compat-guards-and-proxy-hiding`, `cross-mod-damage-scaling`, `curio-spell-discount`, `irons-table-binding-and-extraction`, `ambient-source-jar-synergy`.
 
 ### Fora do recorte certificado (observado, não certificado como objeto independente)
 - `combat.ArsDamageBridge`/`IronsDamageBridge`, detalhamento completo de `progression.SpellSchool`/`ProgressionAttributes` além do contrato já resumido, `loot.BlankScrollLootModifier`, `icons.IconCatalog`, UI/client (`client.*`), rede (`network.*` payloads detalhados), gametests e infraestrutura de build.

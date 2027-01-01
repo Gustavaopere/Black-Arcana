@@ -17,9 +17,14 @@ REPO = Path(__file__).resolve().parents[2]
 ARS = REPO / "wiki/modpack-catalog/providers/✅-ars-nouveau"
 MANIFEST = REPO / "wiki/modpack-catalog/meta/PERK-READY-CERTIFICATIONS.json"
 GATE = ARS / "EFFECT-STATIC-FIRST-FIVE-5.13.1.md"
-RELEASE = "5.13.1"
-SOURCE = "baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157"
-SHA1 = "02782d071ee5fab3b5c4b8ced67b7e1748277dfd"
+# Historical 5.13.1 constants (for dossier evidence checks)
+HISTORICAL_RELEASE = "5.13.1"
+HISTORICAL_SOURCE = "baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157"
+HISTORICAL_SHA1 = "02782d071ee5fab3b5c4b8ced67b7e1748277dfd"
+# Current 5.14.0 constants (for certification checks)
+CURRENT_RELEASE = "5.14.0"
+CURRENT_SOURCE = "baileyholl/Ars-Nouveau@a4070672b58183e0a59dd86f3e20ad45dda07d24"
+CURRENT_SHA1 = "34172009aa3bdef9449e863c4223fdbe947a891d"
 EVIDENCE = frozenset({"identity", "behavior", "parameters", "targeting",
                       "costs", "integration", "validation"})
 CASES = {
@@ -147,9 +152,9 @@ class StaticContractTests(unittest.TestCase):
                 self.assertEqual("STATIC_TECHNICAL_CATALOG_ONLY", data["claim_scope"])
                 self.assertEqual("PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
                                  data["evidence_grade"])
-                self.assertEqual(SOURCE, data["source_revision"])
-                self.assertEqual(RELEASE, data["version"])
-                self.assertEqual(SHA1, data["artifact_sha1"])
+                self.assertEqual(CURRENT_SOURCE, data["source_revision"])
+                self.assertEqual(CURRENT_RELEASE, data["version"])
+                self.assertEqual(CURRENT_SHA1, data["artifact_sha1"])
                 self.assertEqual("NOT_VERIFIED", data["mutating_hook"])
                 self.assertEqual("NOT_TESTED", data["physical_qa"])
                 self.assertEqual(EVIDENCE, set(data["evidence"]))
@@ -201,7 +206,7 @@ class StaticContractTests(unittest.TestCase):
 
     def test_dossier_avoids_unproved_runtime_claims(self):
         page = GATE.read_text(encoding="utf-8")
-        for token in ("5/67", SOURCE, SHA1, "NOT_VERIFIED", "NOT_TESTED",
+        for token in ("5/67", HISTORICAL_SOURCE, HISTORICAL_SHA1, "NOT_VERIFIED", "NOT_TESTED",
                       "isInvertedHealAndHarm", "canGlide", "75"):
             self.assertIn(token, page)
 
@@ -209,7 +214,7 @@ class StaticContractTests(unittest.TestCase):
     def test_damage_world_dossier_keeps_dynamic_consumers_outside_simple_spell(self):
         page = (ARS / "EFFECT-STATIC-DAMAGE-WORLD-FIVE-5.13.1.md").read_text(
             encoding="utf-8")
-        for term in ("10/67", "28/2.075", SOURCE, SHA1, "Poison em vez de dano",
+        for term in ("10/67", "28/2.075", HISTORICAL_SOURCE, HISTORICAL_SHA1, "Poison em vez de dano",
                      "ANExplosion", "LightningEntity", "ShapersFocus",
                      "NOT_VERIFIED", "NOT_TESTED"):
             self.assertIn(term, page)
@@ -237,7 +242,7 @@ class StaticContractTests(unittest.TestCase):
     def test_mobility_dossier_keeps_separate_vector_and_teleport_paths(self):
         page = (ARS / "EFFECT-STATIC-MOBILITY-CONTROL-FIVE-5.13.1.md").read_text(
             encoding="utf-8")
-        for token in ("15/67", "33/2.075", SOURCE, SHA1, "Blink",
+        for token in ("15/67", "33/2.075", HISTORICAL_SOURCE, HISTORICAL_SHA1, "Blink",
                       "Leap", "Launch", "Pull", "Snare",
                       "substitui", "soma", "NOT_VERIFIED", "NOT_TESTED"):
             self.assertIn(token, page)
@@ -266,7 +271,7 @@ class StaticContractTests(unittest.TestCase):
     def test_dossier_separates_status_callback_from_real_downstream_behavior(self):
         page = (ARS / "EFFECT-STATIC-STATUS-DISPEL-FIVE-5.13.1.md").read_text(
             encoding="utf-8")
-        for term in ("20/67", "38/2075", SOURCE, SHA1, "Invisibility", "Wither",
+        for term in ("20/67", "38/2075", HISTORICAL_SOURCE, HISTORICAL_SHA1, "Invisibility", "Wither",
                      "Hex", "Bounce", "Dispel", "ICancellableEvent",
                      "mutating_hook=NOT_VERIFIED", "physical_qa=NOT_TESTED"):
             self.assertIn(term, page)
@@ -363,7 +368,7 @@ class StaticContractTests(unittest.TestCase):
         page = (ARS / "EFFECT-STATIC-WORLD-MUTATION-FOUR-5.13.1.md").read_text(
             encoding="utf-8")
         for term in ("39/67", "57/85", "81/138", "81/2075",
-                     "0/164", SOURCE, SHA1, "EffectBreak",
+                     "0/164", HISTORICAL_SOURCE, HISTORICAL_SHA1, "EffectBreak",
                      "EffectPlaceBlock", "EffectConjureWater",
                      "EffectEvaporate", "WorldEffectPolicy",
                      "mutating_hook=NOT_VERIFIED", "physical_qa=NOT_TESTED",
@@ -456,7 +461,7 @@ class StaticContractTests(unittest.TestCase):
         text = (ARS / "EFFECT-STATIC-PROCESSING-EXCHANGE-FOUR-5.13.1.md"
                 ).read_text(encoding="utf8")
         for token in ("43/67", "61/85", "85/138", "85/2075",
-                      "0/164", SOURCE, SHA1, "EffectExchange", "EffectCrush",
+                      "0/164", HISTORICAL_SOURCE, HISTORICAL_SHA1, "EffectExchange", "EffectCrush",
                       "EffectSmelt", "EffectCraft", "destroyBlockSafely",
                       "WorldEffectPolicy", "mutating_hook=NOT_VERIFIED",
                       "physical_qa=NOT_TESTED", "06.05", "09"):
@@ -557,7 +562,7 @@ class StaticContractTests(unittest.TestCase):
             "EFFECT-STATIC-VEGETATION-CUT-FELL-GROW-HARVEST-5.13.1.md"
             ).read_text(encoding="utf8")
         for token in ("47/67", "65/85", "89/138", "89/2075", "0/164",
-                      SOURCE, SHA1, "EffectCut", "EffectFell",
+                      HISTORICAL_SOURCE, HISTORICAL_SHA1, "EffectCut", "EffectFell",
                       "EffectGrow", "EffectHarvest", "WorldEffectPolicy",
                       "mutating_hook=NOT_VERIFIED", "physical_qa=NOT_TESTED",
                       "06.05", "09"):
@@ -657,7 +662,7 @@ class StaticContractTests(unittest.TestCase):
         page = (ARS / "EFFECT-STATIC-TEMPORARY-REDSTONE-ROTATE-FOUR-5.13.1.md"
                 ).read_text(encoding="utf8")
         for term in ("51/67", "69/85", "93/138", "93/2075", "0/164",
-                     SOURCE, SHA1, "EffectPhantomBlock", "EffectLight",
+                     HISTORICAL_SOURCE, HISTORICAL_SHA1, "EffectPhantomBlock", "EffectLight",
                      "EffectRedstone", "EffectRotate", "WorldEffectPolicy",
                      "mutating_hook=NOT_VERIFIED", "physical_qa=NOT_TESTED",
                      "06.05", "09"):

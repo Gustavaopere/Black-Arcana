@@ -2,9 +2,9 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 27/164.**
+**Providers com catálogo concluído: 31/164.**
 
-**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 16.5%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 18.9%`
 
 **Fichas catalogadas (somente fichas detectadas): 2579/4609.**
 
@@ -22,9 +22,9 @@
 
 **Barra das fichas estáticas observadas:** `███████████░░░░░░░░░ 55.7%`
 
-**Mods com escopo integral certificado: 25/164.**
+**Mods com escopo integral certificado: 29/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 15.2%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 17.7%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -50,12 +50,12 @@
 | ✅ | Ars Controle | 15/15 (100.0%) | 15 | ✅ | ⚠️ 0/15 verificados | ⚠️ 0/15 testados | [Ver fichas](✅-ars-controle/INDEX.md) |
 | ✅ | Ars Creo | 7/7 (100.0%) | 7 | ✅ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-creo/INDEX.md) |
 | ✅ | Ars Elemancy | 105/105 (100.0%) | 105 | ✅ | ⚠️ 0/105 verificados | ⚠️ 0/105 testados | [Ver fichas](✅-ars-elemancy/INDEX.md) |
-| ⚠️ | Ars Elemental | 146/146 (100.0%) | 146 | ⚠️ | ⚠️ 0/146 verificados | ⚠️ 0/146 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
+| ✅ | Ars Elemental | 146/146 (100.0%) | 146 | ✅ | ⚠️ 0/146 verificados | ⚠️ 0/146 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
 | ✅ | Ars Hex | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
 | ⚠️ | Ars Morph | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-morph/INDEX.md) |
 | ✅ | Ars N Spells | 21/21 (100.0%) | 21 | ✅ | ⚠️ 0/21 verificados | ⚠️ 0/21 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
-| ⚠️ | Ars Nouveau | 138/138 (100.0%) | 138 | ⚠️ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
-| ⚠️ | Ars Polymorphia | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-polymorphia/INDEX.md) |
+| ✅ | Ars Nouveau | 138/138 (100.0%) | 138 | ✅ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
+| ✅ | Ars Polymorphia | 0/0 | 0 | ✅ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-polymorphia/INDEX.md) |
 | ⚠️ | Ars Sable | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sable/INDEX.md) |
 | ⚠️ | Ars Sophisticated Compat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sophisticated-compat/INDEX.md) |
 | ⚠️ | Ars Technica | 11/11 (100.0%) | 11 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-ars-technica/INDEX.md) |
@@ -73,7 +73,7 @@
 | ✅ | Bosses Rise | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-bosses-rise/INDEX.md) |
 | ✅ | Cataclysm | 57/57 (100.0%) | 57 | ✅ | ⚠️ 0/57 verificados | ⚠️ 0/57 testados | [Ver fichas](✅-cataclysm/INDEX.md) |
 | ✅ | Cataclysm Spellbooks | 59/59 (100.0%) | 59 | ✅ | ⚠️ 0/59 verificados | ⚠️ 0/59 testados | [Ver fichas](✅-cataclysm-spellbooks/INDEX.md) |
-| ⚠️ | Cold Sweat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-cold-sweat/INDEX.md) |
+| ✅ | Cold Sweat | 0/0 | 0 | ✅ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-cold-sweat/INDEX.md) |
 | ✅ | Companions | 9/9 (100.0%) | 9 | ✅ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-companions/INDEX.md) |
 | ⚠️ | Corail Tombstone | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-corail-tombstone/INDEX.md) |
 | ⚠️ | Create Chromatic Return | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-create-chromatic-return/INDEX.md) |

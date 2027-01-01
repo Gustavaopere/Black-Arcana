@@ -1,38 +1,33 @@
-# Ars Polymorphia — crafting resolution
+# Ars Polymorphia - resolução de crafting (1.0.4)
 
-Status: `EXACT 1.0.3 SOURCE CATALOGED / CURRENT HOST QA OPEN`
+Status: EXACT 1.0.4 PHYSICAL/SOURCE-PINNED / RUNTIME QA FAIL-CLOSED
 
-Exact source: `Vonr/Ars-Polymorphia@e09b6c9ab434ccbb3232ca47b37ca5666becfb6f`.
+Fonte exata: Vonr/Ars-Polymorphia@97c0838b5a89645cc60217e8e15e85dfefc75a2c (tag 1.0.4). Artefato físico: rs_polymorphia-1.0.4.jar SHA1 846a4945c0a0b4cecf171f7d1b352d8a69f43c5.
 
-## Server-side matrix observation
+## Superfície
 
-The exact 1.0.3 source injects at the head of Ars Nouveau `CraftingLecternTile.onCraftingMatrixChanged(UUID)`.
+Adapter entre Ars Nouveau CraftingLecternTile/terminal e Polymorph recipe selection. Sem spells/glyphs/rituais/itens/blocos/efeitos próprios.
 
-The provider resolves the server/player context, obtains that player's lectern crafting inventory and Polymorph selection state, asks the server recipe manager for matching crafting recipes, excludes empty results, preserves a previously selected recipe when it remains valid, and synchronizes the resulting conflict set through Polymorph-owned payloads.
+## Fluxo server-side (CraftingLecternTileMixin)
 
-Candidate outputs are therefore derived from the server recipe manager rather than invented by Ars Polymorphia.
+- Hook: @Inject HEAD cancellable em CraftingLecternTile.onCraftingMatrixChanged(UUID).
+- Condições: só age quando RecipeManager é o manager vanilla e existe player por UUID.
+- Lógica: obtém crafting matrix do lectern (container player-scoped), pede receitas de crafting ao recipe manager, filtra resultados vazios, consulta seleção Polymorph (PlayerRecipeData), preserva seleção válida, senão usa primeiro resultado; monta RecipePair list e envia SPacketRecipesList/SPacketPlayerRecipeSync via Polymorph; define 	e.currentRecipe e craftingResultSlot.set(currentRecipe.value().getResultItem(level.registryAccess())); se lista vazia limpa slot/receita; cancela original.
 
-## Player-scoped intent
+## Payload provider-owned (reset)
 
-The lectern inventory is queried with the player UUID and Polymorph selection state is read from that player. The source intent is player-scoped even when the underlying Ars storage infrastructure is shared.
+- rs_polymorphia:reset_crafting_result (play-to-server, unit codec, protocol v1).
+- Handler (server): requer ServerPlayer com CraftingTerminalMenu; resolve receita válida via PolymorphApi.common().getRecipeManager().getPlayerRecipe(...) contra matriz atual; no-op se ausente/inválida; seleciona receita no Polymorph, chama invokeOnCraftingMatrixChanged, atualiza currentRecipe, roadcastChanges().
 
-This source fact does not replace multiplayer runtime QA. Two-player same-lectern isolation under the current Ars/Polymorph+ host versions remains unverified.
+## Contrato de autoridade
 
-## Provider reset payload
+- Seleção final é re-resolvida server-side contra matriz atual. Cliente não envia ItemStack/recipe id arbitrário.
+- Estado de conflito pertence à infraestrutura Polymorph; terminal pertence ao Ars Nouveau; este mod só adapta.
+- Black Arcana: não duplicar resolver/estado; não confiar em GUI/payload como settlement; observar apenas outcome provider-owned se algum dia houver hook de progressão (não implementado).
 
-Ars Polymorphia owns one serverbound unit payload: `ars_polymorphia:reset_crafting_result`.
+## Limites/NÃO VERIFICADO
 
-The payload contains no client-supplied output stack and no arbitrary recipe-id field. Its server handler proceeds only when the sender currently has an Ars `CraftingTerminalMenu` backed by a `CraftingLecternTile`.
-
-The handler then asks Polymorph's recipe manager for the player's valid crafting recipe against the current matrix and level. An unresolved recipe is a no-op. On success the provider updates Ars `currentRecipe`, invokes the Ars crafting-matrix refresh, and records the selected recipe through Polymorph player data.
-
-## Authority / deduplication consequence
-
-The authoritative result remains provider-side recipe re-resolution. Black Arcana has no legitimate second settlement path here.
-
-A future Black Arcana progression hook, if ever justified, should consume a completed craft or another provider-owned postcondition. It should not:
-
-- trust the client selector as gameplay authority;
-- replay the reset payload;
-- run a parallel recipe matcher;
-- persist a duplicate recipe selection ledger.
+- Compatibilidade runtime real com Ars 5.14.0 / polymorph 1.2.0+1.21.1 no host atual: NÃO VERIFICADO (metadata compatível em range; mixins required=true).
+- Isolamento multiplayer (2 jogadores, mesmo lectern): NÃO VERIFICADO.
+- Persistência reload/reconnect da seleção: NÃO VERIFICADO.
+- Comportamento com polymorph_plus coexistindo: NÃO VERIFICADO (dep declarada é polymorph).

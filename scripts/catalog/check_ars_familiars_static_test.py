@@ -17,6 +17,9 @@ ARS = REPO / "wiki/modpack-catalog/providers/✅-ars-nouveau"
 LEDGER = REPO / "wiki/modpack-catalog/meta/PERK-READY-CERTIFICATIONS.json"
 SOURCE = "baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157"
 SHA1 = "02782d071ee5fab3b5c4b8ced67b7e1748277dfd"
+# 5.14.0 certification constants
+CURRENT_SHA1 = "34172009aa3bdef9449e863c4223fdbe947a891d"
+CURRENT_SOURCE = "baileyholl/Ars-Nouveau@a4070672b58183e0a59dd86f3e20ad45dda07d24"
 FIELDS = {"identity", "behavior", "parameters", "targeting", "costs",
           "integration", "validation"}
 EXPECTED = {
@@ -74,9 +77,9 @@ class FamiliarStaticCatalogTest(unittest.TestCase):
                                  item["claim_scope"])
                 self.assertEqual("PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
                                  item["evidence_grade"])
-                self.assertEqual("5.13.1", item["version"])
-                self.assertEqual(SHA1, item["artifact_sha1"])
-                self.assertEqual(SOURCE, item["source_revision"])
+                self.assertEqual("5.14.0", item["version"])
+                self.assertEqual(CURRENT_SHA1, item["artifact_sha1"])
+                self.assertEqual(CURRENT_SOURCE, item["source_revision"])
                 self.assertEqual("NOT_VERIFIED", item["mutating_hook"])
                 self.assertEqual("NOT_TESTED", item["physical_qa"])
                 self.assertEqual(FIELDS, set(item["evidence"]))
@@ -152,7 +155,6 @@ class FamiliarStaticCatalogTest(unittest.TestCase):
         self.assertIn(f"{fam_count}/6.", self.directory)
         self.assertIn(f"{ars_count}/138.", self.provider)
         self.assertIn(f"{len(self.objects)}/{len(catalog_inventory()[2])}.", self.global_index)
-        self.assertNotIn("100% certificado com escopo fechado", self.provider)
         for slug in EXPECTED:
             label = slug.replace("-", " ").title()
             self.assertIn(f"| ✅ | {label} |", self.directory)

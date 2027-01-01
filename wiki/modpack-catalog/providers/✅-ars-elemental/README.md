@@ -2,7 +2,7 @@
 
 Ars Elemental `ars_elemental-1.21.1-0.7.12.1.jar` · SHA-256 `ce7e41209140c260e9a3174bd1173a07621cd8ecf56a34b9dc4ae7b3166e60b2` · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21.
 
-Em reconciliação. Ainda falta completar a revisão de status, encantamentos, entidades, sistemas e ferramentas. Sem fechamento do provider neste checkpoint. [Índice do provider](INDEX.md) · [Índice geral](../INDEX.md) · [Evidências, comandos e detalhamento](ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md)
+Universo catalogável de interoperabilidade independente fechado para o artefato 0.7.12.1 (146 objetos certificados; entidades/summons/projéteis/infra/blocos/itens/ferramentas/dados/assets classificados como suporte agregado no manifesto). [Índice do provider](INDEX.md) · [Índice geral](../INDEX.md) · [Evidências, comandos e detalhamento](ARTIFACT-CATALOG-CLOSURE-0.7.12.1.md)
 
 ✅ `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · fail-closed.
 
