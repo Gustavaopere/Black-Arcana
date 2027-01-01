@@ -54,7 +54,7 @@
 | ✅ | Ars Hex | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
 | ⚠️ | Ars Morph | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-morph/INDEX.md) |
 | ✅ | Ars N Spells | 21/21 (100.0%) | 21 | ✅ | ⚠️ 0/21 verificados | ⚠️ 0/21 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
-| ⚠️ | Ars Nouveau | 138/138 (100.0%) | 138 | ⚠️ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
+| ✅ | Ars Nouveau | 138/138 (100.0%) | 138 | ✅ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
 | ⚠️ | Ars Polymorphia | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-polymorphia/INDEX.md) |
 | ⚠️ | Ars Sable | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sable/INDEX.md) |
 | ⚠️ | Ars Sophisticated Compat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sophisticated-compat/INDEX.md) |

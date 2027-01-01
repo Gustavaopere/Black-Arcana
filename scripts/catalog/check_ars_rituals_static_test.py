@@ -17,6 +17,9 @@ PROVIDER = ROOT / "wiki/modpack-catalog/providers/✅-ars-nouveau"
 MANIFEST = ROOT / "wiki/modpack-catalog/meta/PERK-READY-CERTIFICATIONS.json"
 SHA1 = "02782d071ee5fab3b5c4b8ced67b7e1748277dfd"
 SOURCE = "baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157"
+# 5.14.0 certification constants
+CURRENT_SHA1 = "34172009aa3bdef9449e863c4223fdbe947a891d"
+CURRENT_SOURCE = "baileyholl/Ars-Nouveau@a4070672b58183e0a59dd86f3e20ad45dda07d24"
 FIELDS = {"identity", "behavior", "parameters", "targeting",
           "costs", "integration", "validation"}
 
@@ -126,8 +129,8 @@ class ArsRitualStaticTests(unittest.TestCase):
                                  cert["claim_scope"])
                 self.assertEqual("PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
                                  cert["evidence_grade"])
-                self.assertEqual(SOURCE, cert["source_revision"])
-                self.assertEqual(SHA1, cert["artifact_sha1"])
+                self.assertEqual(CURRENT_SOURCE, cert["source_revision"])
+                self.assertEqual(CURRENT_SHA1, cert["artifact_sha1"])
                 self.assertEqual("NOT_VERIFIED", cert["mutating_hook"])
                 self.assertEqual("NOT_TESTED", cert["physical_qa"])
                 self.assertEqual(FIELDS, set(cert["evidence"]))
