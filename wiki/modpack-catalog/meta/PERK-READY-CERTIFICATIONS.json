@@ -112397,6 +112397,166 @@
           "reason": "Revisão estática manual do traço reproduzível; jogo, hooks e multiplayer não testados."
         }
       }
+    },
+    "✅-alexs-caves-continued/entities/gumbeeper.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura gumbeeper no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-5.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Recargas, intervalos, sorteios e itens consumidos estão descritos na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gumbeeper.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-5.md",
+          "reason": "Revisão estática manual do traço reproduzível; jogo, hooks e multiplayer não testados."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gossamer_worm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura gossamer_worm no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-5.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Recargas, intervalos, sorteios e itens consumidos estão descritos na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gossamer_worm.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-5.md",
+          "reason": "Revisão estática manual do traço reproduzível; jogo, hooks e multiplayer não testados."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gingerbread_man.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura gingerbread_man no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-5.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Recargas, intervalos, sorteios e itens consumidos estão descritos na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gingerbread_man.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-5.md",
+          "reason": "Revisão estática manual do traço reproduzível; jogo, hooks e multiplayer não testados."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/entities/gum_worm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da criatura gum_worm no JAR 1.0.10 instalado; não homologa mutações, execução no pack nem as demais criaturas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-5.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.10, execuções de CI e SHA-256 de cada membro traçado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Ativação, goals, efeitos e causalidade lidos do bytecode publisher da versão instalada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Atributos, janelas, fórmulas, chances e loot literais do binário ou dos recursos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Filtros, geometria, linha de visão e seleção de alvo estão descritos na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Recargas, intervalos, sorteios e itens consumidos estão descritos na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/entities/gum_worm.md",
+          "reason": "Autoria, estado e pontos apenas conceituais para perks; nenhum hook mutador verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-5.md",
+          "reason": "Revisão estática manual do traço reproduzível; jogo, hooks e multiplayer não testados."
+        }
+      }
     }
   },
   "providers": {
@@ -115163,7 +115323,7 @@
       "artifact_size_bytes": 75290877,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "212 fichas com contrato estático: os 196 objetos anteriores e 16 das 43 criaturas registradas (atlatitan, boundroid, brainiac, candicorn, caniac, caramel_cube, corrodent, deep_one, deep_one_knight, deep_one_mage, ferrouslime, forsaken, gammaroach, gloomoth, grottoceratops, gummy_bear). Universo aberto: 27 criaturas sem ficha e demais sistemas/entidades não-criatura sem reconciliação. Hooks e QA física em fail-closed/NO_MUTATION."
+      "scope_note": "216 fichas com contrato estático: os 196 objetos anteriores e 20 das 43 criaturas registradas (atlatitan, boundroid, brainiac, candicorn, caniac, caramel_cube, corrodent, deep_one, deep_one_knight, deep_one_mage, ferrouslime, forsaken, gammaroach, gingerbread_man, gloomoth, gossamer_worm, grottoceratops, gum_worm, gumbeeper, gummy_bear). Universo aberto: 23 criaturas sem ficha e demais sistemas/entidades não-criatura sem reconciliação. Hooks e QA física em fail-closed/NO_MUTATION."
     },
     "✅-ars-additions": {
       "universe_closed": true,

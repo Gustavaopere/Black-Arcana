@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 16/16.**
+**Fichas catalogadas (somente fichas detectadas): 20/20.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 16/16 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](../ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 20/20 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](../ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo do artefato publisher:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 16/16.**
+**Homologadas para perks (somente fichas detectadas): 20/20.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -37,8 +37,12 @@
 | ✅ | Ferrouslime | [ficha/ferrouslime.md](ferrouslime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Forsaken | [ficha/forsaken.md](forsaken.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gammaroach | [ficha/gammaroach.md](gammaroach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gingerbread Man | [ficha/gingerbread_man.md](gingerbread_man.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gloomoth | [ficha/gloomoth.md](gloomoth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gossamer Worm | [ficha/gossamer_worm.md](gossamer_worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Grottoceratops | [ficha/grottoceratops.md](grottoceratops.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gum Worm | [ficha/gum_worm.md](gum_worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gumbeeper | [ficha/gumbeeper.md](gumbeeper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gummy Bear | [ficha/gummy_bear.md](gummy_bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 212/212.**
+**Fichas catalogadas (somente fichas detectadas): 216/216.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 212/212 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 216/216 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo do artefato publisher:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 212/212.**
+**Homologadas para perks (somente fichas detectadas): 216/216.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -117,8 +117,12 @@
 | ✅ | Ferrouslime | [entities/ferrouslime.md](entities/ferrouslime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Forsaken | [entities/forsaken.md](entities/forsaken.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gammaroach | [entities/gammaroach.md](entities/gammaroach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gingerbread Man | [entities/gingerbread_man.md](entities/gingerbread_man.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gloomoth | [entities/gloomoth.md](entities/gloomoth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gossamer Worm | [entities/gossamer_worm.md](entities/gossamer_worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Grottoceratops | [entities/grottoceratops.md](entities/grottoceratops.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gum Worm | [entities/gum_worm.md](entities/gum_worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gumbeeper | [entities/gumbeeper.md](entities/gumbeeper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gummy Bear | [entities/gummy_bear.md](entities/gummy_bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Desolate Dagger | [equipment/desolate-dagger.md](equipment/desolate-dagger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dreadbow | [equipment/dreadbow.md](equipment/dreadbow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -247,7 +251,7 @@
 | ✅ | Damage Types | 11/11 (100.0%) | 11 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 8/8 (100.0%) | 8 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 51/51 (100.0%) | 51 | [Abrir índice](enchantments/INDEX.md) |
-| ✅ | Entities | 16/16 (100.0%) | 16 | [Abrir índice](entities/INDEX.md) |
+| ✅ | Entities | 20/20 (100.0%) | 20 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 9/9 (100.0%) | 9 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 81/81 (100.0%) | 81 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 12/12 (100.0%) | 12 | [Abrir índice](potions/INDEX.md) |
