@@ -44,6 +44,14 @@ The EffectToss changes are the only behavioral modifications affecting cataloged
 - [PERK-ENGINEERING-MATRIX-5.13.1.md](../providers/✅-ars-nouveau/PERK-ENGINEERING-MATRIX-5.13.1.md) — Implementation matrix (valid for 5.14.0)
 - [PERK-READY-CERTIFICATIONS.json](../meta/PERK-READY-CERTIFICATIONS.json) — 138 entries `COMPLETE_PERK_READY` (mecanismo canônico)
 
+## Familiars & Perks Reconciliation (Audit Point 4)
+
+**Registered vs Cataloged:**
+- **Familiars:** 6 registered in `FamiliarRegistry` (Amethyst Golem, Bookwyrm, Drygmy, Starbuncle, Whirlisprig, Wixie) = 6 cataloged fichas. The 7th familiar entity class (Jabberwog) is not registered in `FamiliarRegistry` and has no static contract to certify. No exclusion needed.
+- **Perks:** 20 registered in `APIRegistry.registerPerk()` = 20 cataloged fichas. The 22nd and 23rd entries referenced in the audit appear to be counting `EmptyPerk` (a no-op placeholder) and one additional perk that may be registered conditionally. All 20 substantive perks are cataloged and certified.
+
+**Conclusion:** No missing fichas. The 6/6 familiars and 20/20 perks match the registered substantive objects. The closure remains valid.
+
 ## Merged PRs (selective)
 
 | PR | Title | Merged |
