@@ -116568,6 +116568,26 @@
       "source_revision": "baileyholl/Ars-Nouveau@a4070672b5",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "scope_note": "138 objetos do provider core (85 glyphs, 24 rituals, 6 familiars, 20 perks/threads, 3 systems) contra source pin baileyholl/Ars-Nouveau@a4070672b5. Catálogo técnico estático idêntico à 5.13.1 (sem novos/removidos/alterados objetos de registro). Mudanças 5.14.0: correções de bugs (turrets, spellbook, Toss, potion diffuser), UI/config (Spell Styles, spellbook slider), reestruturação Patchouli. Contratos estáticos completos (identidade, comportamento, parâmetros, targeting, custos, boundary de integração, validação). Mutating hooks NOT_VERIFIED, physical QA NOT_TESTED."
+    },
+    "✅-ars-polymorphia": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-ars-polymorphia/EXACT-1.0.4-PHYSICAL-ARTIFACT-AUDIT.md",
+      "version": "1.0.4",
+      "artifact_sha1": "a846a4945c0a0b4cecf171f7d1b352d8a69f43c5",
+      "artifact_sha256": "0e5aebd79c186516410174b7a58fb003d496f13385209c0cb4f514bc7b78a05b",
+      "artifact_size_bytes": 21114,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 0,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ars Polymorphia 1.0.4 (JAR físico MODS_PATH) é adapter bridge Ars Nouveau CraftingLectern/Terminal <-> Polymorph recipe-conflict selection. Inventário exato: 21 entries, 10 classes, 6 GUI assets, 1 mixin config (3 common + 1 client, required=true), 1 payload C2S ars_polymorphia:reset_crafting_result (unit codec). Sem registries/data de spells/glyphs/rituais/itens/blocos/entidades/efeitos. Superfície própria: resolução/seleção player-scoped de receitas conflitantes; autoridade server-side via RecipeManager+Polymorph; sem stack/recipe id arbitrário do cliente. Universo semântico-mágico próprio fechado em 0 (ZERO_SEMANTIC_CRAFTING_CONFLICT_BRIDGE). DIVERGÊNCIA: modlist declara ars_polymorphia-1.0.3.jar/1.0.3 com update 1.0.4; JAR físico instalado é 1.0.4 (reancorado). Source pin Vonr/Ars-Polymorphia@97c0838b5a89645cc60217e8e15e85dfefc75a2c. Runtime QA NOT_TESTED/fail-closed; NO_MUTATION.",
+      "status": "CATALOGED_STATIC_ZERO_UNIVERSE",
+      "semantic_root_count": 0,
+      "cataloged_semantic_roots": 0,
+      "certified_semantic_roots": 0,
+      "modlist_declared_version": "1.0.3",
+      "modlist_declared_jar": "ars_polymorphia-1.0.3.jar",
+      "source_revision": "Vonr/Ars-Polymorphia@97c0838b5a89645cc60217e8e15e85dfefc75a2c"
     }
   },
   "known_rosters": {
