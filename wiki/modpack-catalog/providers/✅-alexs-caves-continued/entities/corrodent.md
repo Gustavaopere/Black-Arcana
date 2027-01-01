@@ -29,7 +29,7 @@ Atributos: vida 16, armadura 2, ataque 3 (mordida 4.5), velocidade 0.25. Imune a
 
 Produtores: surgimento e ovo. Consumidores: dano `mobAttack`, knockback, veículo do alvo, navegação própria de escavação e `MultipartEntityMessage`. Tags `forsaken_ignores`, `moth_dust_enrages`; advancement `defeat_corrodent`.
 
-Cauda: acerto é recusado no servidor; com atacante num nível cliente, segue por mensagem ao corpo (sem multiplicador e sem a checagem de aliado que as partes de saurópode fazem). A cauda não é salva nem criada como entidade própria.
+Cauda: acerto é recusado no servidor; com atacante num nível cliente, segue por mensagem ao corpo (sem multiplicador e sem a checagem de aliado que as partes de saurópode fazem). A cauda não é salva nem criada como entidade própria. No servidor o corpo recebe `damageSources().generic()` com o valor vindo do cliente: fonte e atacante originais se perdem.
 
 ## 6. Autoria, estado e persistência
 

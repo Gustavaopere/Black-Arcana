@@ -15,7 +15,7 @@
     "minecraft": "1.21.1",
     "source": "MODS_PATH physical artifact"
   },
-  "scope_note": "Frozen publisher artifact documentation for Alexs Caves 1.1.3. 196 canonical object cards cover the static catalog scope (51 enchantments, 11 damage types, 8 actions, 8 effects, 9 equipment, 81 items, 12 potions, 16 systems). Cross-version revalidation from 1.0.10 sealed baseline; 77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation. Added 2026-12-26: 3 creature cards (boundroid, brainiac, caniac), traced on installed 1.0.10 with identical 1.1.3 member hashes; creature coverage is 3/43, so the provider universe is open. Added 2026-12-27: atlatitan, candicorn, caramel_cube and corrodent cards, traced on installed 1.0.10; AtlatitanEntity, SauropodBaseEntity, its move helper and CandicornEntity differ from 1.1.3, so those cards describe 1.0.10 only. Creature coverage is 7/43; the provider universe is open. Added 2026-12-29: ferrouslime, deep_one, deep_one_knight, deep_one_mage and forsaken cards, traced on installed 1.0.10; DeepOneBaseEntity differs from 1.1.3, so the three Deep One cards describe 1.0.10 only. Creature coverage is 12/43; the provider universe is open.",
+  "scope_note": "Frozen publisher artifact documentation for Alexs Caves 1.1.3. 196 canonical object cards cover the static catalog scope (51 enchantments, 11 damage types, 8 actions, 8 effects, 9 equipment, 81 items, 12 potions, 16 systems). Cross-version revalidation from 1.0.10 sealed baseline; 77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation. Added 2026-12-26: 3 creature cards (boundroid, brainiac, caniac), traced on installed 1.0.10 with identical 1.1.3 member hashes; creature coverage is 3/43, so the provider universe is open. Added 2026-12-27: atlatitan, candicorn, caramel_cube and corrodent cards, traced on installed 1.0.10; AtlatitanEntity, SauropodBaseEntity, its move helper and CandicornEntity differ from 1.1.3, so those cards describe 1.0.10 only. Creature coverage is 7/43; the provider universe is open. Added 2026-12-29: ferrouslime, deep_one, deep_one_knight, deep_one_mage and forsaken cards, traced on installed 1.0.10; DeepOneBaseEntity differs from 1.1.3, so the three Deep One cards describe 1.0.10 only. Creature coverage is 12/43; the provider universe is open. Added 2026-12-31: gammaroach, gloomoth, gummy_bear and grottoceratops cards, traced on installed 1.0.10. Creature coverage is 16/43; the provider universe is open.",
   "cards": {
     "✅-alexs-caves-continued/actions/cloak-darkness-incarnate.md": "0feb29140d3adb962743ed21884e7f49652e0f2d16ac9459df266bdc0e9726b2",
     "✅-alexs-caves-continued/actions/conversion-crucible-biome-conversion.md": "ed58aa9482653b1c3191dd19590e107e363721c7671b2330c3996540af299b89",
@@ -216,15 +216,19 @@
     "✅-alexs-caves-continued/entities/boundroid.md": "95d03dccfcd2cf45261a214b86f3b11755eb9057c3ae475ce2c6012ed796e729",
     "✅-alexs-caves-continued/entities/brainiac.md": "653fb2dfafff0ee5ad5daecf27b5254d9cf886b84de46caa00a76fed97ade3bb",
     "✅-alexs-caves-continued/entities/caniac.md": "d67f53dca4a977c7c98ce5fd7893930fa844c4ef46e3f6634b64b4d0f88ee3fe",
-    "✅-alexs-caves-continued/entities/atlatitan.md": "0251491345798dafbc60923ea76f351d8d5c353beba4ab184812b0532aca54df",
+    "✅-alexs-caves-continued/entities/atlatitan.md": "fa7f33e84612703a1a0982241069f7540bf6ea3fc7c57fb3b0b69a8d0f9e2054",
     "✅-alexs-caves-continued/entities/candicorn.md": "8cfaf97c7bc2da470c16fd70ce828735a4ccd12ed5c7a3d24f4df646d6333fe8",
     "✅-alexs-caves-continued/entities/caramel_cube.md": "40c0325964c2100061f5c39535485de86fed6f5ea59e77768bffc8107566e8f4",
-    "✅-alexs-caves-continued/entities/corrodent.md": "5da38311116427fa0d28b4c30091394e1f20db9e376343d840e000eec79fa840",
+    "✅-alexs-caves-continued/entities/corrodent.md": "152f53e82cec9d9bd003422f146b8ab7579238ccae0ce6d0f4e3fccb376d61cc",
     "✅-alexs-caves-continued/entities/ferrouslime.md": "c460f11da73448afb34f2f53e7add4d9936f419767226a62eea07d34e305455e",
     "✅-alexs-caves-continued/entities/deep_one.md": "49428dd7cfaf7c57a31c0ebfb81dae479eba5f1b7c8ac7f36152e90bb43d217d",
     "✅-alexs-caves-continued/entities/deep_one_knight.md": "72ad68ecb86b16d299ce285d0fee4762064956a0394ba8daf4d219924d04774a",
     "✅-alexs-caves-continued/entities/deep_one_mage.md": "2b2b90b2f39ca5acf4e497ef111c61867c395fd0f01479e02c8a303518c4d3a1",
-    "✅-alexs-caves-continued/entities/forsaken.md": "1ad4d2f219215d2ad318f72f219d169efca30b1bcd6e98a9fb5c2a6fc6edf709"
+    "✅-alexs-caves-continued/entities/forsaken.md": "1ad4d2f219215d2ad318f72f219d169efca30b1bcd6e98a9fb5c2a6fc6edf709",
+    "✅-alexs-caves-continued/entities/gammaroach.md": "ec30977663add5efeaee5523955030a629ad439d445102a26ec1edc39a58fd54",
+    "✅-alexs-caves-continued/entities/gloomoth.md": "a197f44bad5f899091481cc7ac81a7c7d66e2c15ed3880cfeaa58b52af947171",
+    "✅-alexs-caves-continued/entities/gummy_bear.md": "58f785eb41f7161bbcf53545089817ef56de6023515f2d5ebd35568c40918b99",
+    "✅-alexs-caves-continued/entities/grottoceratops.md": "02aa9ef0403cab4f0d627c411460e58857b2d0a08eb9b836d9b7a183936def6b"
   },
   "catalog_objects": {
     "actions/cloak-darkness-incarnate": "✅-alexs-caves-continued/actions/cloak-darkness-incarnate.md",
@@ -434,7 +438,11 @@
     "entities/deep_one": "✅-alexs-caves-continued/entities/deep_one.md",
     "entities/deep_one_knight": "✅-alexs-caves-continued/entities/deep_one_knight.md",
     "entities/deep_one_mage": "✅-alexs-caves-continued/entities/deep_one_mage.md",
-    "entities/forsaken": "✅-alexs-caves-continued/entities/forsaken.md"
+    "entities/forsaken": "✅-alexs-caves-continued/entities/forsaken.md",
+    "entities/gammaroach": "✅-alexs-caves-continued/entities/gammaroach.md",
+    "entities/gloomoth": "✅-alexs-caves-continued/entities/gloomoth.md",
+    "entities/gummy_bear": "✅-alexs-caves-continued/entities/gummy_bear.md",
+    "entities/grottoceratops": "✅-alexs-caves-continued/entities/grottoceratops.md"
   },
   "aggregates": {
     "alexs-caves-1.1.3-jar-archive": {
@@ -43248,7 +43256,8 @@
       "sha256": "a375ccbedfc602ad02fafc9028aa54bfd90d71b5c2fe185fa609c73d96c8fc2c",
       "bytes": 4283,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -49272,7 +49281,8 @@
       "sha256": "0ed39238b04e36f69b7b4dab9d54688375f7447a9c8f6aabe99bd3d89edbb052",
       "bytes": 15045,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -50612,7 +50622,8 @@
       "bytes": 4151,
       "catalog_refs": [
         "alexs-caves-1.1.3-jar-archive",
-        "entities/atlatitan"
+        "entities/atlatitan",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -50646,7 +50657,8 @@
       "bytes": 5159,
       "catalog_refs": [
         "alexs-caves-1.1.3-jar-archive",
-        "entities/atlatitan"
+        "entities/atlatitan",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -50900,7 +50912,8 @@
       "sha256": "b4d44581769cca1fc345f8c0ba87f909eb1d5ad45b437bf82dc92b94f7f658f7",
       "bytes": 5329,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -50908,7 +50921,8 @@
       "sha256": "68d6e6dcd73a10a123a649fafe8af9b8c1a0e20891dec61deed0126653d18af1",
       "bytes": 3155,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -50916,7 +50930,8 @@
       "sha256": "202570c6ab890bce52cda902183517f5c7a082f83e0e6b2a0fc2ad2b8fd0ad6d",
       "bytes": 6953,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -50924,7 +50939,8 @@
       "sha256": "84b2eaa753d4af80bac4e40c0111770d6438ab1319eab2b43a8f8a28f6e38eeb",
       "bytes": 5245,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -50932,7 +50948,8 @@
       "sha256": "42a885d6b4e9fc3cfbb59c4152a7a496b890e0b723c974e15c12088f61fb0ed1",
       "bytes": 5193,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -50988,7 +51005,8 @@
       "sha256": "33e55bb961544e533c5c5b4a86a8387968cf65f551d9b794ac1d9f143450b27e",
       "bytes": 6060,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -50996,7 +51014,8 @@
       "sha256": "ba18332ebbe601d63be44646a02050471ff41eeab7a6d4ef1f167c302bf34afc",
       "bytes": 5392,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -51265,7 +51284,8 @@
       "sha256": "887cccc363858f53da4da3b06ed174d9a6304c4468e809a95bcb8a59151fab5d",
       "bytes": 6191,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -51305,7 +51325,8 @@
       "sha256": "c0d0c728bd4b2154a0cfcb9daf75f452bf58ed786f3dc0f101385cbf7e239281",
       "bytes": 8851,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -52060,7 +52081,8 @@
       "bytes": 20597,
       "catalog_refs": [
         "alexs-caves-1.1.3-jar-archive",
-        "entities/atlatitan"
+        "entities/atlatitan",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -52113,7 +52135,8 @@
       "sha256": "9037560d0714aa22034439034acea723ca26e9c72fc59786ff0ad661fd9783a8",
       "bytes": 6371,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gammaroach"
       ]
     },
     {
@@ -52121,7 +52144,8 @@
       "sha256": "f00a1d2d52681643aa00f3dd20d7d4231b78498a9aed988e854c88f81e94cc1c",
       "bytes": 19220,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gammaroach"
       ]
     },
     {
@@ -52145,7 +52169,8 @@
       "sha256": "ddb05dfea8147d355fdca28283da123b42a39b740f1eeef6b341e1c77f62aeb5",
       "bytes": 1567,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -52153,7 +52178,8 @@
       "sha256": "dd6f9d2d904f9a3ac8de8776a8b8b3ce691663e5af83c97a92c4895868d82eb7",
       "bytes": 3018,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -52161,7 +52187,8 @@
       "sha256": "d8dd4c8df00690fa671ab3373c2fc17b1f28cd753a284b09172e300515559a54",
       "bytes": 20696,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -52193,7 +52220,8 @@
       "sha256": "0c6f4cd9ccfb78da5a637a75f58a65a3233d62237c3c4202e151ac10dacd5c8c",
       "bytes": 14446,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -52257,7 +52285,8 @@
       "sha256": "934d8faf8c9136fa12a2615db459101093bdcf092595ed5f2625ac7b697b3626",
       "bytes": 1155,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -52265,7 +52294,8 @@
       "sha256": "8357c0eff5edea67a0859772cdacd9efe9175e06ab179184a51532c38d092877",
       "bytes": 1321,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -52273,7 +52303,8 @@
       "sha256": "877acfcc778cf03accff324fc531ad228b730f87e0e5467222a1f76d83ce3301",
       "bytes": 1105,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -52281,7 +52312,8 @@
       "sha256": "e80c3851274d2c5af3c328433e21b0c614b337b085d871f31cb295b2bf76ecb5",
       "bytes": 1031,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -52289,7 +52321,8 @@
       "sha256": "f7631123871e44319e38b8ba348d4e3fd9cdba127d504079f7b4a3c525ff6c50",
       "bytes": 2195,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -52297,7 +52330,8 @@
       "sha256": "c201806bd2dde7a991bd32bcf7f3adc3a3c2f1887b8ce0822978ab0362df1602",
       "bytes": 1686,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -52305,7 +52339,8 @@
       "sha256": "46c685cfbe9273430ce95d8eda27a75b086978dd3e3a216b83e3d485ba1c2191",
       "bytes": 34566,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -55807,7 +55842,8 @@
       "sha256": "5c688920b4d213f73983cac36c1eaddf37087021e728f86b8f479507e24b1105",
       "bytes": 621,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -55975,7 +56011,8 @@
       "sha256": "85d721aa0920744b26777d74b371445f7e1bb0f3b658e0bed6a950c563652d32",
       "bytes": 1840,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -56025,7 +56062,8 @@
       "sha256": "108bfbdd1f3456d332f6b567456582e41dca85ebe2c02f3bbe4a833231846337",
       "bytes": 805,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -56153,7 +56191,8 @@
       "sha256": "e312964d3bb6caed615d5aeace318ad4b5a47866b37ee128e63d50f1c63c3e96",
       "bytes": 4926,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -56273,7 +56312,8 @@
       "sha256": "010644892c8853a842bd94febac8533e9ba396d12e9d90c63824fc49105039cc",
       "bytes": 773,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gammaroach"
       ]
     },
     {
@@ -56281,7 +56321,8 @@
       "sha256": "d1f93fa8a44e82dd138a3b3b5765f6e3b2946e877b99414ec82c3c5dc31a67f4",
       "bytes": 961,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -60534,7 +60575,8 @@
       "sha256": "4008c47223bebb6031388ef3793a3a8880465581ad40a044aeb3366ae3f037be",
       "bytes": 961,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gammaroach"
       ]
     },
     {
@@ -60550,7 +60592,8 @@
       "sha256": "d0324b4a3286b1ca0de9f209e23e770325a6f57fcde191a4a950b2e2a60352cc",
       "bytes": 957,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -60566,7 +60609,8 @@
       "sha256": "c1a82743af31cdb8a9d6a91817bfff26dcd82c642029f0088ae8cb778b4f93c3",
       "bytes": 2559,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -60590,7 +60634,8 @@
       "sha256": "794a4ff55bbb853c919794e4d2f4b68ca65166e902d14ffb9e864bd79369eb24",
       "bytes": 2156,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -65314,7 +65359,8 @@
       "sha256": "b33f78d9255827d3a04b3019057603a9047d5603e109e2f66caeecdaf570dee4",
       "bytes": 73,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -65322,7 +65368,8 @@
       "sha256": "265b73ad896963a35db12b2d65d41655e2fead09fd68c488632c061fdb6eef01",
       "bytes": 839,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -65362,7 +65409,8 @@
       "sha256": "9aeda81133fcd264d5968a8cf77ce272e2d0645d07d0a7752642cc8bf767a866",
       "bytes": 464,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -65370,7 +65418,8 @@
       "sha256": "ecbfa10aa2acb002e8294c87b8606c1aff948120d51a489ca2e25f9b55b6d382",
       "bytes": 107,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -65669,7 +65718,8 @@
       "sha256": "74f9df14aa4dbe81183bc64dc7716a49b36e9b91bab7391c152632af99a6439f",
       "bytes": 498,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -65677,7 +65727,8 @@
       "sha256": "73b72df9a9b05c7c963dee805ebb278627bc681cbe48e0559cb194e99a1ddc33",
       "bytes": 349,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -65750,7 +65801,8 @@
       "sha256": "1bb63c275f31f6744c071cda8ced3e1225401c5aa1dff2ea7fa3c7949e46a6c4",
       "bytes": 270,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gammaroach"
       ]
     },
     {
@@ -66589,7 +66641,8 @@
       "sha256": "bfec5318955206c4dcc2dd7cf6790b3bda58974e8260d2a725ba14adc88ba38c",
       "bytes": 4633,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gummy_bear"
       ]
     },
     {
@@ -66597,7 +66650,8 @@
       "sha256": "9f5007c6eedec79dbf1be3f9248287350ece6474545a96b2cb4667a86ef071a5",
       "bytes": 4177,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -66614,7 +66668,8 @@
       "sha256": "8d6433996847b4728aaf736fa1e4fcc2f58680353716ec55e31651de0714fd36",
       "bytes": 4213,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/grottoceratops"
       ]
     },
     {
@@ -66622,7 +66677,8 @@
       "sha256": "396e1d282725781721312aee1ed75ba80647b9bc340fe3671b4f28b0a031fd99",
       "bytes": 5209,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gammaroach"
       ]
     },
     {
@@ -68734,7 +68790,9 @@
       "sha256": "b7cb8ff83eea90934888c4ffc30f41c6096dbd08f1460c201bfb51228cff3e99",
       "bytes": 394,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gammaroach",
+        "entities/gloomoth"
       ]
     },
     {
@@ -68753,7 +68811,8 @@
       "sha256": "bd98175dd579814c774eb23f1fd208073a3443453837c2850050f50c92e35aa5",
       "bytes": 477,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gloomoth"
       ]
     },
     {
@@ -68777,7 +68836,9 @@
       "sha256": "b7cb8ff83eea90934888c4ffc30f41c6096dbd08f1460c201bfb51228cff3e99",
       "bytes": 394,
       "catalog_refs": [
-        "alexs-caves-1.1.3-jar-archive"
+        "alexs-caves-1.1.3-jar-archive",
+        "entities/gammaroach",
+        "entities/gloomoth"
       ]
     },
     {

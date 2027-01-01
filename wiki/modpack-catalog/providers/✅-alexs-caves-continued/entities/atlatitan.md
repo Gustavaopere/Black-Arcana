@@ -39,7 +39,7 @@ Filtro comum: `LivingEntity` não criativo nem espectador, não ele mesmo, não 
 
 Produtores: surgimento, ovo e reprodução. Consumidores: dano `mobAttack`, knockback, blocos (pisão, mordida, ovo), `CrushedBlockEntity` e as mensagens `MountedEntityKeyMessage` e `MultipartEntityMessage`. Tags `dinosaurs` e `resists_totem_of_possession`; advancements `atlatitan_stomp` (passageiros no pisão) e `defeat_big_dinosaur`.
 
-Acerto numa parte: a parte ignora o dano no servidor. Quando a entidade atacante está num nível cliente e não é aliada, o cliente envia `MultipartEntityMessage` e o servidor chama `parent.hurt` se os dois ids existem e estão a menos de 16 blocos.
+Acerto numa parte: a parte ignora o dano no servidor. Quando a entidade atacante está num nível cliente e não é aliada, o cliente envia `MultipartEntityMessage` e o servidor chama `parent.hurt` se os dois ids existem e estão a menos de 16 blocos. O handler usa `parent.damageSources().generic()` com o valor calculado no cliente: a fonte e o atacante originais não chegam ao corpo.
 
 ## 6. Autoria, estado e persistência
 
