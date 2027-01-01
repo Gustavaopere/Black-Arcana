@@ -2,9 +2,9 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 28/164.**
+**Providers com catálogo concluído: 29/164.**
 
-**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 17.1%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 17.7%`
 
 **Fichas catalogadas (somente fichas detectadas): 2606/4636.**
 
@@ -22,9 +22,9 @@
 
 **Barra das fichas estáticas observadas:** `███████████░░░░░░░░░ 56.0%`
 
-**Mods com escopo integral certificado: 27/164.**
+**Mods com escopo integral certificado: 28/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 16.5%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 17.1%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
