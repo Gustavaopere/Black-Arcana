@@ -12,7 +12,16 @@
 
 All 138/138 detected fichas have static contracts certified. The provider's catalog is complete at the static level.
 
-**Version Upgrade Note:** Static technical catalog (glyphs, rituals, familiars, perks, systems) is identical between 5.13.1 and 5.14.0. Changes in 5.14.0 are limited to bug fixes (turret targeting/hitboxes/rotation, spellbook interactions, Toss, potion diffuser), UI/config improvements (Spell Styles color gradients, spellbook slider), and Patchouli guide book restructuring. No new/removed/changed registry objects. 138 certifications from 5.13.1 carry forward with updated artifact hash.
+**Version Upgrade Note:** Static technical catalog (glyphs, rituals, familiars, perks, systems) is substantially identical between 5.13.1 and 5.14.0. Changes in 5.14.0 include:
+- **EffectToss behavioral changes** (documented in [toss.md](../providers/✅-ars-nouveau/glyphs/effects/toss.md)): early `break` in `processStacks` when extraction returns empty; `getIntendedTargetPos` replaces direct `pos.relative(face)` calculation; `returnOrDrop` position updated to use `getIntendedTargetPos`.
+- Turret targeting/hitboxes/rotation bug fixes (no catalog fichas affected — turrets are blocks, not in the static catalog scope)
+- Spellbook interaction fixes (no catalog fichas affected — systems ficha documents the contract, not the bug)
+- Potion diffuser fixes (no catalog fichas affected — blocks, not in the static catalog scope)
+- UI/config improvements (Spell Styles color gradients, spellbook slider)
+- Patchouli guide book restructuring
+- No new/removed/changed registry objects. 138 certifications from 5.13.1 carry forward with updated artifact hash.
+
+The EffectToss changes are the only behavioral modifications affecting cataloged contracts. The toss.md ficha has been updated to document the 5.14.0 behavior. Turret, spellbook, and potion diffuser changes do not affect any cataloged ficha.
 
 ## Components Closed
 

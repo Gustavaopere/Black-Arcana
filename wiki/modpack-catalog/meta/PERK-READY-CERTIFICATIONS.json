@@ -89236,7 +89236,7 @@
       "source_revision": "baileyholl/Ars-Nouveau@a4070672b58183e0a59dd86f3e20ad45dda07d24",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Extractforça1; totaltrunc64*2^amp parcelado64 reduzpedido,nãorendimento; Randomizeuniformeslotsdeumhandler; destination/refund/spawnsemtransação. Contrato documental estático; não comprova perk executável, config instalada ou QA de gameplay.",
+      "scope_note": "Extract força 1; total trunc 64*2^amp parcelado 64 reduz pedido, não rendimento; 5.14.0: loop encerra quando extração retorna vazia (break em processStacks); getIntendedTargetPos substitui pos.relative(face) respeitando isInside(); Randomize uniforme slots de um handler; destination/refund/spawn sem transação. Contrato documental estático; não comprova perk executável, config instalada ou QA de gameplay.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-ars-nouveau/EXACT-BINARY-GLYPH-RITUAL-IDS-5.13.1.md",
@@ -89248,11 +89248,11 @@
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-ars-nouveau/glyphs/effects/toss.md",
-          "reason": "Fórmulas, unidades, rounding, caps, defaults, entradas realmente consumidas e lifecycle estão separados de config efetiva e de parâmetros não aplicáveis. Budget nominal não comprova quantidade transferida; extração vazia não encerra loop."
+          "reason": "Fórmulas, unidades, rounding, caps, defaults, entradas realmente consumidas e lifecycle estão separados de config efetiva e de parâmetros não aplicáveis. Budget nominal não comprova quantidade transferida; 5.14.0: extração vazia encerra loop (break em processStacks)."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-ars-nouveau/glyphs/effects/toss.md",
-          "reason": "Distingue aquisição pela Form, receptor entidade/bloco/inventário, geometria local, filtros e caminhos de ownership, mutação e persistência; ausências delimitadas ao código inspecionado."
+          "reason": "Distingue aquisição pela Form, receptor entidade/bloco/inventário, geometria local (5.14.0: getIntendedTargetPos respeita isInside()), filtros e caminhos de ownership, mutação e persistência; ausências delimitadas ao código inspecionado."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-ars-nouveau/glyphs/effects/toss.md",
