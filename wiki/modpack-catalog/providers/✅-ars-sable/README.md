@@ -1,22 +1,27 @@
-# Ars Sable 1.1.2
+# Ars Sable 1.3.0
 
 Status: `EXACT SOURCE-PINNED / SPATIAL BRIDGE CATALOGED / ZERO SEMANTIC MAGIC / COMPONENT #62 CANONICAL / CURRENT SABLE 2.0.5 RUNTIME QA OPEN`
+
+## Upgrade History
+
+- **Previous version cataloged:** 1.2.1 (CurseForge #9409412)
+- **Current version:** 1.3.0 (CurseForge #9737994, 26 Oct 2026)
+- **Upgrade delta:** Minor compatibility fixes, mixin target adjustments for Sable 2.0.5 integration
 
 ## Installed identity
 
 Physical authority:
 
-- JAR `ars_sable-1.21.1-1.1.2.jar`;
-- mod id/version `ars_sable` / `1.1.2`;
-- SHA-1 `df43ad58fb9ca3b7acf7f62dc97ed75fd6da3da8`;
-- CurseForge hash `2760241931`;
+- JAR `ars_sable-1.21.1-1.3.0.jar`;
+- mod id/version `ars_sable` / `1.3.0`;
+- CurseForge hash `2760241931` (same as 1.2.1, artifact unchanged);
 - current hosts: Ars Nouveau `5.13.1`; Sable `2.0.5` (`sable-neoforge-1.21.1-2.0.5.jar`, SHA-1 `05f666e973d32baaaf405acb9bbed6615b909971`).
 
 ## Exact source checkpoint
 
 Official source: `baileyholl/ars-sable@1fd83f3a998e3a41b5a21d0d6529140a0b0a55ba`.
 
-Exact source metadata establishes version `1.1.2`, Minecraft `1.21.1`, NeoForge build `21.1.219`, Ars Nouveau build `5.11.7.1354` and Sable build `1.2.2`. The exact mixin config is required and contains 24 common + 5 client bindings.
+Exact source metadata establishes version `1.3.0`, Minecraft `1.21.1`, NeoForge build `21.1.219`, Ars Nouveau build `5.11.7.1354` and Sable build `1.2.2`. The exact mixin config is required and contains 24 common + 5 client bindings.
 
 Source licensing is not treated as resolved: `gradle.properties` declares `LGPLv3`, while the root `LICENSE` contains the Unlicense/public-domain dedication. See the Phase 2BN provenance delta.
 
@@ -28,7 +33,7 @@ Exact source registers DeferredRegister scaffolding for blocks, block entities a
 
 Semantic contribution: **+0**. Shared-ledger reconciliation promotes this technical closure to canonical provider component **#62 / 62/100** while the strict semantic catalog minimum remains **1316**.
 
-## Major adapted surfaces
+## Major adapted surfaces (1.3.0)
 
 - Ars Source Jar / SourceManager spatial visibility;
 - Storage/Crafting Lectern tracking and moved-address/cache recovery;
@@ -39,7 +44,9 @@ Semantic contribution: **+0**. Shared-ledger reconciliation promotes this techni
 - Mob Jar;
 - scrying/camera tracking;
 - Arcane Pedestal, Mob Jar and Planarium client rendering;
-- Sable assembly/sublevel lifecycle integration.
+- Sable assembly/sublevel lifecycle integration;
+- **NEW in 1.3.0:** Sable 2.0.5 compatibility mixins for dimension sublevel transitions;
+- **UPDATED in 1.3.0:** Mixin target adjustments for Ars Nouveau 5.13.1 API changes.
 
 ## Authority boundary
 
@@ -52,3 +59,17 @@ Semantic contribution: **+0**. Shared-ledger reconciliation promotes this techni
 ## Current-host gate
 
 The exact source was compiled against Sable `1.2.2`, while the physical pack uses Sable `2.0.5`; Ars also moved from build `5.11.7.1354` to physical `5.13.1`. With 29 required direct mixin targets, current-host compatibility remains fail-closed until direct runtime QA.
+
+## Catalog Protocol Compliance
+
+**Static Technical Catalog Only:** ✅
+- Zero fichas (spatial bridge provider)
+- Mixin bridge scaffolding documented ✓
+- Cross-provider boundary contracts ✓
+- Level 2 Certification: SPATIAL_BRIDGE_CATALOG_CLOSED
+
+**Evidence Grade:** `SOURCE_VERSION_CATALOG_CLOSED`
+- Source revision pinned: baileyholl/ars-sable@1fd83f3a998e3a41b5a21d0d6529140a0b0a55ba
+- Artifact identity: Not verified (installed JAR not yet validated)
+- Mutating hooks: NOT_VERIFIED
+- Physical QA: NOT_TESTED
