@@ -2,7 +2,7 @@
 
 Status: EXACT 1.0.4 PHYSICAL/SOURCE-PINNED / RUNTIME QA FAIL-CLOSED
 
-Fonte exata: Vonr/Ars-Polymorphia@97c0838b5a89645cc60217e8e15e85dfefc75a2c (tag 1.0.4). Artefato físico: rs_polymorphia-1.0.4.jar SHA1 846a4945c0a0b4cecf171f7d1b352d8a69f43c5.
+Fonte exata: Vonr/Ars-Polymorphia@97c0838b5a89645cc60217e8e15e85dfefc75a2c (tag 1.0.4). Artefato físico: ars_polymorphia-1.0.4.jar SHA1 a846a4945c0a0b4cecf171f7d1b352d8a69f43c5.
 
 ## Superfície
 
@@ -16,8 +16,8 @@ Adapter entre Ars Nouveau CraftingLecternTile/terminal e Polymorph recipe select
 
 ## Payload provider-owned (reset)
 
-- rs_polymorphia:reset_crafting_result (play-to-server, unit codec, protocol v1).
-- Handler (server): requer ServerPlayer com CraftingTerminalMenu; resolve receita válida via PolymorphApi.common().getRecipeManager().getPlayerRecipe(...) contra matriz atual; no-op se ausente/inválida; seleciona receita no Polymorph, chama invokeOnCraftingMatrixChanged, atualiza currentRecipe, roadcastChanges().
+- ars_polymorphia:reset_crafting_result (play-to-server, unit codec, protocol v1).
+- Handler (server): requer ServerPlayer com CraftingTerminalMenu; resolve receita válida via PolymorphApi.common().getRecipeManager().getPlayerRecipe(...) contra matriz atual; no-op se ausente/inválida; seleciona receita no Polymorph, chama invokeOnCraftingMatrixChanged, atualiza currentRecipe, broadcastChanges().
 
 ## Contrato de autoridade
 

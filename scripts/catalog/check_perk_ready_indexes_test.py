@@ -407,6 +407,40 @@ class IndexTests(unittest.TestCase):
         with self.assertRaisesRegex(c.CatalogIndexError, "cannot close"):
             c.check(self.root)
 
+    def test_empty_universe_requires_explicit_zero_object_count(self):
+        mod = self.root / "✅-example"
+        mod.mkdir(parents=True)
+        base = {"universe_closed": True, "evidence": "e.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE"}
+        self.ledger["providers"] = {"✅-example": dict(base)}
+        self.save_manifest()
+        # missing object_count must not be treated as zero
+        self.assertFalse(c.mod_certified(mod, [], self.ledger))
+        for bad in [None, 1, "0", False, True]:
+            self.ledger["providers"]["✅-example"] = dict(base, object_count=bad)
+            self.assertFalse(c.mod_certified(mod, [], self.ledger))
+        self.ledger["providers"]["✅-example"] = dict(base, object_count=0)
+        self.assertTrue(c.mod_certified(mod, [], self.ledger))
+
+    def test_empty_universe_requires_no_cards_evidence_and_explicit_status(self):
+        # Test mod_certified directly without calling check()
+        # Required: universe_closed=True, object_count=0 (int), valid evidence, status=CATALOGED_STATIC_ZERO_UNIVERSE
+        ledger = {"providers": {}}
+        # missing object_count should NOT certify
+        info = {"universe_closed": True, "status": "CATALOGED_STATIC_ZERO_UNIVERSE", "evidence": "e.md"}
+        self.assertFalse(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": info}}))
+        # object_count must be int 0
+        for bad in [1, "0", False, None]:
+            self.assertFalse(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": {**info, "object_count": bad}}}))
+        # missing evidence should not certify
+        self.assertFalse(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": {**info, "object_count": 0, "evidence": ""}}}))
+        # wrong status should not certify
+        self.assertFalse(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": {**info, "object_count": 0, "status": "CATALOGED_STATIC_REVIEW_PENDING"}}}))
+        # valid zero-universe should certify
+        self.assertTrue(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": {**info, "object_count": 0}}}))
+        # status missing but universe_closed and object_count=0 should NOT certify (status required)
+        info_no_status = {"universe_closed": True, "object_count": 0, "evidence": "e.md"}
+        self.assertFalse(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": info_no_status}}))
+
     def test_exact_scope_preserves_exclusions_and_fails_closed(self):
         conditional_card = self.sub / "conditional.md"
         historical_card = self.sub / "historical.md"

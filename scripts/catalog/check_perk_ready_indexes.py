@@ -270,8 +270,13 @@ def mod_certified(mod, cards, ledger):
         expected = info.get("object_count")
         # A provider with a proven empty catalogable universe has no per-object
         # cards to certify; the closure evidence is the provider-level proof.
-        if not these and (expected == 0 or expected is None):
-            return True
+        # object_count must be explicitly declared as 0 (not missing/null/undefined),
+        # and the provider must explicitly declare a zero-universe closure status.
+        if (not these and type(expected) is int and expected == 0
+                and info.get("status") == "CATALOGED_STATIC_ZERO_UNIVERSE"):
+            evidence = info.get("evidence")
+            if isinstance(evidence, str) and evidence.strip():
+                return True
         return bool(these and all(certified(p, ledger) for p in these))
     return False
 
