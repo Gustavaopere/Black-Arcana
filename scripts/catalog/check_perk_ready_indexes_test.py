@@ -410,6 +410,9 @@ class IndexTests(unittest.TestCase):
     def test_empty_universe_requires_explicit_zero_object_count(self):
         mod = self.root / "✅-example"
         mod.mkdir(parents=True)
+        # Create evidence file with zero-universe keywords
+        evidence_file = mod / "e.md"
+        evidence_file.write_text("ZERO_SEMANTIC_CRAFTING_CONFLICT_BRIDGE universe closed", encoding="utf-8")
         base = {"universe_closed": True, "evidence": "e.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE"}
         self.ledger["providers"] = {"✅-example": dict(base)}
         self.save_manifest()
@@ -424,6 +427,11 @@ class IndexTests(unittest.TestCase):
     def test_empty_universe_requires_no_cards_evidence_and_explicit_status(self):
         # Test mod_certified directly without calling check()
         # Required: universe_closed=True, object_count=0 (int), valid evidence, status=CATALOGED_STATIC_ZERO_UNIVERSE
+        # Create evidence file in the test provider directory
+        self.mod.mkdir(parents=True, exist_ok=True)
+        evidence_file = self.mod / "e.md"
+        evidence_file.write_text("ZERO_SEMANTIC_CRAFTING_CONFLICT_BRIDGE universe closed", encoding="utf-8")
+        
         ledger = {"providers": {}}
         # missing object_count should NOT certify
         info = {"universe_closed": True, "status": "CATALOGED_STATIC_ZERO_UNIVERSE", "evidence": "e.md"}
@@ -440,6 +448,33 @@ class IndexTests(unittest.TestCase):
         # status missing but universe_closed and object_count=0 should NOT certify (status required)
         info_no_status = {"universe_closed": True, "object_count": 0, "evidence": "e.md"}
         self.assertFalse(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": info_no_status}}))
+
+    def test_empty_universe_rejects_nonexistent_evidence_file(self):
+        # Evidence file does not exist
+        base = {"universe_closed": True, "object_count": 0, "evidence": "nonexistent.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE"}
+        self.ledger["providers"]["✅-example"] = dict(base)
+        self.save_manifest()
+        c.check(self.root)
+        self.assertFalse(c.mod_certified(self.mod, [], {"providers": self.ledger["providers"]}))
+
+    def test_empty_universe_rejects_evidence_outside_provider_dir(self):
+        # Evidence path tries to escape provider directory
+        base = {"universe_closed": True, "object_count": 0, "evidence": "../other/evidence.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE"}
+        self.ledger["providers"]["✅-example"] = dict(base)
+        self.save_manifest()
+        c.check(self.root)
+        self.assertFalse(c.mod_certified(self.mod, [], {"providers": self.ledger["providers"]}))
+
+    def test_empty_universe_rejects_evidence_without_zero_universe_keywords(self):
+        # Create a dummy evidence file that doesn't mention zero-universe/fechado/closed
+        dummy = self.root / "wiki/modpack-catalog/providers/✅-example/DUMMY.md"
+        dummy.parent.mkdir(parents=True, exist_ok=True)
+        dummy.write_text("This is a dummy evidence file about something else entirely.", encoding="utf-8")
+        base = {"universe_closed": True, "object_count": 0, "evidence": "DUMMY.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE"}
+        self.ledger["providers"]["✅-example"] = dict(base)
+        self.save_manifest()
+        c.check(self.root)
+        self.assertFalse(c.mod_certified(self.mod, [], {"providers": self.ledger["providers"]}))
 
     def test_exact_scope_preserves_exclusions_and_fails_closed(self):
         conditional_card = self.sub / "conditional.md"
