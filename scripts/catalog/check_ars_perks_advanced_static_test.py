@@ -12,6 +12,9 @@ ARS = REPO / "wiki/modpack-catalog/providers/✅-ars-nouveau"
 LEDGER = REPO / "wiki/modpack-catalog/meta/PERK-READY-CERTIFICATIONS.json"
 SOURCE = "baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157"
 SHA = "02782d071ee5fab3b5c4b8ced67b7e1748277dfd"
+# 5.14.0 certification constants
+CURRENT_SHA = "34172009aa3bdef9449e863c4223fdbe947a891d"
+CURRENT_SOURCE = "baileyholl/Ars-Nouveau@a4070672b58183e0a59dd86f3e20ad45dda07d24"
 FIELDS = frozenset({"identity","behavior","parameters","targeting","costs",
                     "integration","validation"})
 CASES = {
@@ -49,8 +52,8 @@ class FourArmorPerksTest(unittest.TestCase):
                 self.assertEqual(item["evidence_grade"], "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY")
                 self.assertEqual(item["mutating_hook"], "NOT_VERIFIED")
                 self.assertEqual(item["physical_qa"], "NOT_TESTED")
-                self.assertEqual(item["artifact_sha1"], SHA)
-                self.assertEqual(item["source_revision"], SOURCE)
+                self.assertEqual(item["artifact_sha1"], CURRENT_SHA)
+                self.assertEqual(item["source_revision"], CURRENT_SOURCE)
                 self.assertEqual(set(item["evidence"]), FIELDS)
                 for ev in item["evidence"].values():
                     self.assertTrue((REPO/ev["path"]).is_file(), ev["path"])
