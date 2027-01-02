@@ -12,7 +12,7 @@ Adapter entre Ars Nouveau CraftingLecternTile/terminal e Polymorph recipe select
 
 - Hook: @Inject HEAD cancellable em CraftingLecternTile.onCraftingMatrixChanged(UUID).
 - Condições: só age quando RecipeManager é o manager vanilla e existe player por UUID.
-- Lógica: obtém crafting matrix do lectern (container player-scoped), pede receitas de crafting ao recipe manager, filtra resultados vazios, consulta seleção Polymorph (PlayerRecipeData), preserva seleção válida, senão usa primeiro resultado; monta RecipePair list e envia SPacketRecipesList/SPacketPlayerRecipeSync via Polymorph; define 	te.currentRecipe e craftingResultSlot.set(currentRecipe.value().getResultItem(level.registryAccess())); se lista vazia limpa slot/receita; cancela original.
+- Lógica: obtém crafting matrix do lectern (container player-scoped), pede receitas de crafting ao recipe manager, filtra resultados vazios, consulta seleção Polymorph (PlayerRecipeData), preserva seleção válida, senão usa primeiro resultado; monta RecipePair list e envia SPacketRecipesList/SPacketPlayerRecipeSync via Polymorph; define `te.currentRecipe` e craftingResultSlot.set(currentRecipe.value().getResultItem(level.registryAccess())); se lista vazia limpa slot/receita; cancela original.
 
 ## Payload provider-owned (reset)
 

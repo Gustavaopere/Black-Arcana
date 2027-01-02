@@ -16,7 +16,8 @@ Total: 20 entries (files).
 - 10 classes: ArsPolymorphia, CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor, CraftingTerminalScreenMixin, APNetworking, APNetworking\, PacketResetCraftingResult, CraftingTerminalWidget, Widgets.
 - 7 PNG assets: ars_polymorphia.png (logo) + 6 GUI sprites (selector_button*, output_button*, current_output* with highlighted variants).
 - 3 metadata: ars_polymorphia.mixins.json, META-INF/neoforge.mods.toml, META-INF/MANIFEST.MF.
-- No refmap.json present in JAR.
+- No refmap.json present in JAR (declared in mixin config as ars_polymorphia.refmap.json but absent from jar tf inventory).
+- Inventário (jar tf): 33 entries total = 20 file entries + 13 directory entries. Files (20): 10 class files (ArsPolymorphia, CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor, CraftingTerminalScreenMixin, APNetworking, APNetworking$ClientMessageHandler inner class, PacketResetCraftingResult, CraftingTerminalWidget, Widgets), 7 PNG assets (ars_polymorphia.png + 6 GUI sprites: selector_button, selector_button_highlighted, output_button, output_button_highlighted, current_output, current_output_highlighted), 3 metadata files (ars_polymorphia.mixins.json, META-INF/neoforge.mods.toml, META-INF/MANIFEST.MF).
 
 Sem diretório data/. Sem registries JSON de spells/glyphs/rituals. Sem classes de item/bloco/entidade/efeito/spell.
 
@@ -31,7 +32,7 @@ neoforge [21.1.228,) required; minecraft [1.21,1.21.1) required (excludes 1.21.1
 
 -
 required: true, minVersion: 0.8, package: dev.qther.ars_polymorphia.mixin, compatibilityLevel: JAVA_21,
-rrrrrrrrefmap: ars_polymorphia.rrrrrrrrrefmap.json.
+refmap (declared in mixin config): ars_polymorphia.refmap.json (NOTE: no refmap.json file present in the JAR).
 - mixins (common): CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor.
 - client: CraftingTerminalScreenMixin.
 - defaultRequire: 1.
@@ -40,7 +41,7 @@ rrrrrrrrefmap: ars_polymorphia.rrrrrrrrrefmap.json.
 
 - ArsPolymorphia: @Mod("ars_polymorphia"); construtor registra APNetworking.register(IEventBus); onDatapackSyncEvent guardado por !FMLEnvironment.production injeta 2 receitas de teste (ars_nouveau:novice_spell_book a partir de bookshelves / planks+book) via PolymorphApi.getInstance().getRecipeManager() e CraftingLecternTile.getRecipeManager(); não registra items/blocks/entities/effects/spells.
 - APNetworking: PROTOCOL_VERSION="1";
-rregisterPayloads registra play-to-server ResetCraftingResultPacket.TYPE (codec/stream UNIT_CODEC); handler ServerMessageHandler#handle obtém ServerPlayer e delega para ResetCraftingResultPacket#handle.
+registerPayloads registra play-to-server ResetCraftingResultPacket.TYPE (codec/stream UNIT_CODEC); handler ServerMessageHandler#handle obtém ServerPlayer e delega para ResetCraftingResultPacket#handle.
 - ResetCraftingResultPacket: TYPE = ars_polymorphia:reset_crafting_result; handle: exige sender.containerMenu instanceof CraftingTerminalMenu, obtém lectern tile/matrix/level, resolve receita via PolymorphApi.common().getRecipeManager().getPlayerRecipe(menu, RecipeType.CRAFTING, matrix, level, sender), seleciona no PlayerRecipeData, chama invokeOnCraftingMatrixChanged, faz currentRecipe = holder.value(), broadcast; no-op em falhas.
 - CraftingLecternTileMixin: @Inject HEAD cancellable em onCraftingMatrixChanged(UUID); re-resolve receitas de crafting válidas do CraftingLecternTile pelo RecipeManager, preserva seleção Polymorph válida, sincroniza SPacketRecipesList/SPacketPlayerRecipeSync, atualiza currentRecipe/slot; cancela método original quando aplicável.
 - CraftingTerminalScreenMixin: client; @Inject em init (RETURN) cria RecipesWidget.create((CraftingTerminalScreen)(Object)this) e envia PacketResetCraftingResult.INSTANCE ao servidor (PacketDistributor.sendToServer). Sem hooks nomeados além do mixin.
