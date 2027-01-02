@@ -1,83 +1,41 @@
-# Sophisticated Backpacks: Ars Compat — functional contract
+# Sophisticated Backpacks: Ars Compat - functional contract
 
-Status: `EXACT 0.3.0 PUBLISHER SURFACE / BACKPACK UPGRADE BRIDGE / ZERO STANDALONE SPELL-GLYPH-RITUAL IDENTITIES / RUNTIME INTERNALS FAIL-CLOSED`
+Status: `EXACT PHYSICAL JAR AUDITED (0.3.0) / UPGRADE COMPAT BRIDGE / 9 OBJECTS / 0 STANDALONE SPELL-GLYPH-RITUAL IDENTITIES / NO_MUTATION / RUNTIME QA FAIL-CLOSED`
 
-The installed `arssophisticatedcompat-0.3.0.jar` is aligned at release identity level with official CurseForge File ID `8653384`, the NeoForge 1.21.1 release of **Sophisticated Backpacks: Ars Compat**. This document records only publisher-visible gameplay contracts and Black Arcana ownership constraints; it does not reconstruct implementation internals.
+Escopo: contrato técnico estático do JAR físico `arssophisticatedcompat-0.3.0.jar` (SHA-1 `7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6`). Não é contrato de runtime in-game.
 
-## 1. Source Storage Upgrade
+## 1. Superfície do provider
 
-Official contract: a Sophisticated Backpack can store Ars Nouveau Source, with capacity scaling through Sophisticated Stack Upgrades.
+O mod registra 9 itens (1 template + 8 upgrades), 1 creative tab, 4 data components e 3 abas de GUI client-side. Não registra spells/glyphs/rituais/blocos/entidades/efeitos/mixins/payloads de rede.
 
-Boundary:
+- Autoridade de Source: Ars Nouveau (`ISourceTile`, `SourceUtil`, `SourceJarTile`).
+- Autoridade de mochila/inventário/upgrades/persistência: Sophisticated Backpacks/Core (`IStorageWrapper`, `UpgradeHandler`, stack multiplier, ItemStack upgrade storage).
+- Este provider: ponte de conversão/armazenamento/consumo entre os dois.
 
-- Sophisticated Backpacks/Core own backpack storage and upgrade lifecycle;
-- Ars Nouveau owns Source identity/economy;
-- the compat connects those systems;
-- Black Arcana must observe provider-final state rather than reconstruct a capacity formula.
+## 2. Objetos
 
-No exact capacity number/formula is asserted here.
+| Objeto | ID | Papel | Ficha |
+|---|---|---|---|
+| Magic Backpack Upgrade Template | `arssophisticatedcompat:magic_backpack_upgrade_template` | Ingrediente de crafting | [upgrades/magic-backpack-upgrade-template.md](upgrades/magic-backpack-upgrade-template.md) |
+| Source Storage Upgrade | `arssophisticatedcompat:source_storage_upgrade` | Armazena/transfere Source; escala por Stack Upgrades | [upgrades/backpack-source-storage-upgrade.md](upgrades/backpack-source-storage-upgrade.md) |
+| Agronomic Sourcelink Upgrade | `arssophisticatedcompat:agronomic_sourcelink_upgrade` | Converte crops/seeds/saplings/magic plants em Source | [upgrades/agronomic-sourcelink-upgrade.md](upgrades/agronomic-sourcelink-upgrade.md) |
+| Alchemical Sourcelink Upgrade | `arssophisticatedcompat:alchemical_sourcelink_upgrade` | Converte poções em Source por efeitos | [upgrades/alchemical-sourcelink-upgrade.md](upgrades/alchemical-sourcelink-upgrade.md) |
+| Mycelial Sourcelink Upgrade | `arssophisticatedcompat:mycelial_sourcelink_upgrade` | Converte comida em Source por nutrição | [upgrades/mycelial-sourcelink-upgrade.md](upgrades/mycelial-sourcelink-upgrade.md) |
+| Volcanic Sourcelink Upgrade | `arssophisticatedcompat:volcanic_sourcelink_upgrade` | Converte combustível em Source por burn time | [upgrades/volcanic-sourcelink-upgrade.md](upgrades/volcanic-sourcelink-upgrade.md) |
+| Vitalic Sourcelink Upgrade | `arssophisticatedcompat:vitalic_sourcelink_upgrade` | Converte produtos de mob em Source | [upgrades/vitalic-sourcelink-upgrade.md](upgrades/vitalic-sourcelink-upgrade.md) |
+| Enchanter's Upgrade | `arssophisticatedcompat:enchanters_upgrade` | Repara item encantado usando Source armazenado | [upgrades/enchanters-upgrade.md](upgrades/enchanters-upgrade.md) |
+| Potion Jar Upgrade | `arssophisticatedcompat:potion_jar_upgrade` | Armazena duração de poção e mantém efeitos | [upgrades/potion-jar-upgrade.md](upgrades/potion-jar-upgrade.md) |
 
-## 2. Backpack Sourcelink upgrades
+## 3. Invariantes observados
 
-Official project description names Agronomic, Alchemical, Mycelial, Volcanic and Vitalic Sourcelink upgrades. Their public role is to convert eligible backpack contents into Source.
+- Source Storage: `BASE_CAPACITY=10000`, `TRANSFER_RATE=1000`, modos `INPUT/BOTH/OUTPUT`, capacidade = `max(1, stackSizeMultiplier) * 10000` (teto int max).
+- Sourcelinks: tick a cada 20 ticks; 1 item por ciclo; só consome quando capacidade de destino >= valor calculado; destinos = SourceStorage upgrades locais + SourceJarTiles em raio ±5 blocos (ServerLevel).
+- Enchanter's: 20 ticks; `SOURCE_PER_DURABILITY=25`; repara 1 durabilidade por ciclo; requer item danificado+encantado+filtro.
+- Potion Jar: 20 ticks; base 24000 ticks escalada; mistura só mesmo perfil de efeitos; refresh ao <=220 ticks restantes; aplica `min(240, stored+20)` e consome 20.
 
-Required causal invariant for any future Black Arcana observer:
+## 4. Não-objetivos / limites
 
-`one provider-accepted conversion -> one provider item settlement -> one provider Source credit`
-
-Black Arcana must not independently consume the item, credit Source, retry the provider conversion after reload, or award progression from pre-settlement intent.
-
-Exact eligibility tables, yields and cadence remain runtime/API questions.
-
-## 3. Potion Jar Upgrade
-
-Official contract: potion duration can be stored and potion effects can be maintained from that stored duration.
-
-Boundary:
-
-- authoritative effect state remains server gameplay state;
-- backpack/upgrade state remains Sophisticated-owned;
-- GUI/timer/tooltips remain presentation;
-- Black Arcana must not add a second refresh scheduler.
-
-Exact duration schema, tick interval and refresh algorithm are not asserted.
-
-## 4. Enchanter's Upgrade
-
-Official project description states that enchanted items can be repaired using stored Source.
-
-Boundary:
-
-- Source debit happens once in provider authority;
-- durability repair happens once in provider authority;
-- Black Arcana must not turn observation into a second repair proc;
-- repair bookkeeping is not a Black Arcana cast and must not implicitly create Strain, Corruption or Backlash.
-
-Exact repair cost/amount/cadence remain unverified.
-
-## 5. Templates and recipes
-
-The exact release also publishes Ars Nouveau-themed backpack upgrade templates and recipes. These are acquisition/presentation surfaces and do not create new spell, glyph, ritual or Source authorities.
-
-## Semantic result
-
-The exact publisher surface defines compatibility upgrades and no standalone casting content:
-
-- standalone spells: **0**;
-- glyph/spell parts: **0**;
-- rituals: **0**;
-- strict semantic spell/action contribution: **+0**.
-
-This result is catalogue closure, not certification of internal registry topology.
-
-## Explicitly unconfirmed implementation details
-
-Without an allowed exact internal/API boundary, do not assert:
-
-- exact item/upgrade/resource IDs;
-- classes/methods/events;
-- configs or dependency ranges beyond publisher-declared required families;
-- mixins/payloads;
-- numerical capacity/yield/repair values;
-- update cadence;
-- persistence/serialization mechanics.
+- Sem contratos de runtime/QA físico.
+- Sem prova de compatibilidade com todas as versões de Ars Nouveau/Sophisticated além das deps declaradas no mods.toml.
+- Sem hook mutador homologado para perks; integração externa é futura e deve ser fail-closed.
+- Sem afirmação de equivalência binária por re-download independente.

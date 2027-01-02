@@ -1,65 +1,28 @@
-# Sophisticated Backpacks: Ars Compat — transaction and lifecycle boundaries
+# Sophisticated Backpacks: Ars Compat - transaction / lifecycle boundaries
 
-Status: `INTEGRATION SAFETY MODEL / EXACT PUBLISHER SURFACE / PROVIDER INTERNALS NOT ASSERTED`
+Status: `STATIC CONTRACT FROM EXACT JAR / RUNTIME QA FAIL-CLOSED / NO_MUTATION`
 
-This document defines Black Arcana integration constraints derived from the exact 0.3.0 publisher surface for Sophisticated Backpacks: Ars Compat. It is not a claim about the installed JAR's internal algorithm.
+## Ciclo de vida observado
 
-## Source storage lifecycle
+- **Registro:** no construtor do mod (`ArsSophisticatedCompat`) registra DataComponents, Items e CreativeTab no event bus; registra ClientSetup em `FMLClientSetupEvent`.
+- **Instanciação:** wrappers são criados pelo `UpgradeType` factory quando Sophisticated monta upgrades do storage (`SourceStorageUpgradeWrapper/SourceLinkUpgradeWrapper/EnchantersUpgradeWrapper/PotionJarUpgradeWrapper`).
+- **Persistência:** estado fica no ItemStack do upgrade via DataComponents (`SOURCE`, `TRANSFER_MODE`, `POTION_DURATION`, `AUTO_CONSUME`) e `POTION_CONTENTS` vanilla; `save()` é chamado pelos wrappers após mutação.
 
-Black Arcana must preserve one Source authority:
+## Transações / invariantes
 
-- no Black Arcana-side mirrored Source balance;
-- no capacity recalculation from guessed Stack Upgrade formulas;
-- no duplicate balance materialization on backpack unload/reload or server restart;
-- no invented overflow policy when capacity changes.
+1. **Source Storage tick (servidor, por tick quando habilitado):** se pode prover source, calcula `amount=min(source,1000)`, pede `SourceUtil.takeSourceMultipleWithParticles` e remove apenas o recebido efetivo. Não duplica por chamada além do valor removido.
+2. **Sourcelink (servidor, a cada 20 ticks):** verifica capacidade total de destinos antes de extrair item. Extrai 1 item, distribui source para destinos (storage local via `addGeneratedSource` ou ISourceTile via `addSource`), devolve crafting remainder; se remainder não couber, dropa ItemEntity. Uma conversão por item elegível por ciclo.
+3. **Enchanter (servidor, a cada 20 ticks):** consome 25 source via `consumeStoredSource(25)` e só então aplica -1 de dano em 1 item elegível. Fail-closed sem source suficiente.
+4. **Potion Jar (servidor, a cada 20 ticks):** carrega 1 poção compatível por ciclo (capacidade/perfil), adiciona duração e devolve garrafa. Mantém efeitos consumindo 20 ticks armazenados por ciclo; limpa componentes ao zerar.
 
-Overflow and migration behavior belong to the current provider stack and require supported runtime evidence.
+## Limites de autoridade
 
-## Item-to-Source conversion
+- Ars Nouveau: semântica/armazenamento de Source em jars/tiles externos, `SourceUtil`.
+- Sophisticated: inventário da mochila, stack multiplier, handler de upgrades, contexto de posicionamento/entidade.
+- Compat: apenas orquestração local dos upgrades acima.
 
-Treat each Sourcelink conversion as one causal provider transaction. Black Arcana may consume a settled provider event/snapshot later if a real hook exists, but must not repeat:
+## Fail-closed / não verificado
 
-- eligibility resolution;
-- item consumption;
-- Source credit;
-- retries after chunk/server reload.
-
-Concurrency validation must cover player and automation mutation of the same backpack/inventory state where the provider supports it.
-
-## Potion refresh lifecycle
-
-Never treat client-visible duration as authority. Required QA surfaces include:
-
-- upgrade insertion/removal;
-- backpack unload/reload;
-- server restart;
-- Stack Upgrade change;
-- target/effect-context disappearance;
-- multiple relevant upgrades/containers;
-- reconnect.
-
-A removed authoritative provider condition must not leave a Black Arcana-created ghost effect.
-
-## Source-based repair
-
-Enchanter's Upgrade occupies one repair transaction. Black Arcana must not:
-
-- debit Source twice;
-- repair durability twice;
-- emit ordinary offensive proc chains from repair bookkeeping;
-- reinterpret provider repair as a Black Arcana cast;
-- synthesize a fallback repair if the provider hook is unavailable.
-
-If progression later depends on repair, it must observe an authoritative settled result with stable causal identity.
-
-## Cross-provider concurrency
-
-Other Ars/Source integrations do not transfer Source authority away from Ars Nouveau, and other inventory integrations do not transfer backpack state authority away from Sophisticated Backpacks/Core.
-
-Any future Black Arcana integration must avoid double-processing when another adapter observes the same inventory or Source mutation.
-
-## Runtime compatibility gate
-
-The exact compat release identity is closed at catalogue level, but exact deployed host versions, hooks, persistence and lifecycle semantics are not inferred here unless separately proven.
-
-Without a verified provider/API boundary or runtime evidence, integration remains fail-closed.
+- Sem prova de atomicidade cross-mod além do que o bytecode chama.
+- Sem prova de comportamento em reload/chunk unload/multiplayer sob carga (runtime NOT_TESTED).
+- Sem hook mutador homologado (NO_MUTATION).
