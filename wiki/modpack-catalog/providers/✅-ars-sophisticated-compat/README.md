@@ -1,73 +1,56 @@
 # Sophisticated Backpacks: Ars Compat 0.3.0
 
-Status: `EXACT PHYSICAL RELEASE ALIGNED TO OFFICIAL FILE 8653384 / ARS NOUVEAU↔SOPHISTICATED BACKPACKS COMPATIBILITY BRIDGE / PUBLISHER SURFACE CLOSED / 0 PROVIDER-OWNED SPELL-GLYPH-RITUAL IDENTITIES PUBLISHED / CATALOG CLOSED / RUNTIME QA FAIL-CLOSED`
+Status: `EXACT PHYSICAL JAR AUDITED / ARS NOUVEAU + SOPHISTICATED BACKPACKS COMPATIBILITY BRIDGE / 9 PROVIDER-OWNED UPGRADE OBJECTS DOCUMENTED / 0 STANDALONE SPELL-GLYPH-RITUAL IDENTITIES / RUNTIME QA FAIL-CLOSED / NO_MUTATION`
 
-## Installed identity
+## Identidade instalada (evidência física)
 
-Physical pack authority records:
+- JAR: `arssophisticatedcompat-0.3.0.jar`
+- Caminho (MODS_PATH): `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods\arssophisticatedcompat-0.3.0.jar`
+- Mod ID: `arssophisticatedcompat`
+- Versão: `0.3.0`
+- Loader/Minecraft: NeoForge (`[21.1,21.2)`) / Minecraft 1.21.1 (`mods.toml`)
+- SHA-1: `7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6`
+- SHA-256: `113286F68BE4B1EF239A82602E4D11FDC0BE43DB3949227684E235CC789E687A`
+- Tamanho: `68871` bytes
+- Modlist oficial (linha 054): `arssophisticatedcompat-0.3.0.jar` v0.3.0 - Sophisticated Backpacks: Ars Compat / Sophisticated Backpacks Ars-Nouveau Compatibility.
+- Proveniência de release: filename/SHA-1 mapeiam localmente ao CurseForge File ID 8653384 (projeto 1653477, Sophisticated Backpacks: Ars Compat, NeoForge 1.21.1, 2026-08-15). Re-download/byte-compare independente não executado nesta sessão.
 
-- JAR: `arssophisticatedcompat-0.3.0.jar`;
-- mod id: `arssophisticatedcompat`;
-- runtime version: `0.3.0`;
-- loader/game: NeoForge / Minecraft 1.21.1;
-- physical SHA-1: `7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6`;
-- physical CurseForge fingerprint/hash column: `2725765601`.
+## Universo catalogável (fechado por evidência do artefato)
 
-Independent current modpack indexing maps that exact filename and SHA-1 to CurseForge File ID `8653384`. The official CurseForge file page for project `1653477` independently identifies File ID `8653384` as `arssophisticatedcompat-0.3.0.jar`, release `0.3.0`, NeoForge 1.21.1, uploaded 2026-08-15.
+Inventário do JAR (`jar tf`): 45 entries (classes + assets + data). Sem mixins, sem payloads de rede registrados, sem bloco/entidade/efeito/spell/glyph/ritual próprio.
 
-This closes the installed release identity at the catalogue/provenance level. It does not claim that Black Arcana independently re-downloaded and byte-compared a fresh publisher copy in this checkpoint.
+Objetos provider-owned relevantes para interoperabilidade (9):
 
-## Correction of the previous evidence model
+1. `magic_backpack_upgrade_template` (item ingrediente, sem lógica runtime própria)
+2. `source_storage_upgrade` (armazenamento/transferência de Source)
+3. `agronomic_sourcelink_upgrade` (conversão de itens em Source)
+4. `alchemical_sourcelink_upgrade` (conversão de poções em Source)
+5. `mycelial_sourcelink_upgrade` (conversão de comida em Source)
+6. `volcanic_sourcelink_upgrade` (conversão de combustível em Source)
+7. `vitalic_sourcelink_upgrade` (conversão de produtos de mob em Source)
+8. `enchanters_upgrade` (reparo de itens encantados com Source)
+9. `potion_jar_upgrade` (armazenamento/manutenção de efeitos de poção)
 
-The earlier catalogue compared the physical JAR against **Sophisticated Storage: Ars Compat** File ID `8655579`, filename `arssophisticatedstoragecompat-0.3.0.jar`, and therefore treated the installed artifact as a different byte artifact.
+Identidades semânticas de spell/glyph/ritual próprias do provider: **0**.
+Superfícies de suporte (não objetos independentes): `ModItems`, `ModDataComponents` (SOURCE/TRANSFER_MODE/POTION_DURATION/AUTO_CONSUME), `ModCreativeTabs`, `ClientSetup` (registro de 3 abas GUI), containers/settings tabs, `SourceLinkType`/`SourceTransferMode`.
 
-That comparison joined two distinct sibling projects:
+## Limites de autoridade
 
-- File `8653384` / `arssophisticatedcompat-0.3.0.jar` = **Sophisticated Backpacks: Ars Compat**;
-- File `8655579` / `arssophisticatedstoragecompat-0.3.0.jar` = **Sophisticated Storage: Ars Compat**.
+- Ars Nouveau é autoridade de Source/ISourceTile/SourceUtil/receitas de itens Ars referenciados.
+- Sophisticated Backpacks/Core é autoridade de storage/upgrade handler/inventário/stack multiplier/persistência de ItemStack no upgrade.
+- Este compat apenas conecta os dois sistemas via upgrades; não possui casts/spells próprios.
+- Black Arcana não deve espelhar Source, duplicar conversão/reparo/refresh de poção nem reinterpretar upgrades como cast.
 
-The installed provider is the **Backpacks** compat. The Storage compat remains a separate product and is not used as the binary authority for this folder.
+## Estado de QA/runtime
 
-## Exact publisher surface for File 8653384
+- `mutating_hook`: NOT_VERIFIED (sem hook próprio homologado; NO_MUTATION).
+- `physical_qa`: NOT_TESTED (fail-closed).
+- Não declarar integração runtime, config efetiva em mundo, nem paridade por source além do artefato.
 
-The official 0.3.0 NeoForge 1.21.1 release describes a compatibility addon for Ars Nouveau and Sophisticated Backpacks with these gameplay-facing surfaces:
+## Evidência
 
-1. **Source Storage Upgrade** — stores Ars Source in a backpack, with capacity scaling through Sophisticated Stack Upgrades;
-2. **Backpack Sourcelink upgrades** — convert eligible backpack contents into Source;
-3. **Potion Jar Upgrade** — stores potion duration and maintains potion effects;
-4. **Enchanter's Upgrade** — repairs enchanted items using stored Source;
-5. Ars Nouveau-themed backpack upgrade templates and recipes.
-
-The project description names Agronomic, Alchemical, Mycelial, Volcanic and Vitalic Sourcelink variants.
-
-Publisher-declared required families are Ars Nouveau, Sophisticated Backpacks and Sophisticated Core. Exact host versions are not inferred here when the current physical snapshot does not expose them in this provider dossier.
-
-## Semantic catalogue result
-
-The exact release is an **upgrade/compatibility bridge**, not a spell school or casting provider. The publisher surface exposes storage/conversion/potion/repair upgrades and templates; it publishes no provider-owned standalone spell, glyph or ritual identities.
-
-Catalogue consequence:
-
-- standalone spells owned by this provider: **0**;
-- glyph/spell-part identities owned by this provider: **0**;
-- rituals owned by this provider: **0**;
-- semantic magic identities added to the strict spell/action ledger: **0**.
-
-This is a closed zero-semantic catalogue result at the accepted publisher/exact-release evidence level. It does not assert the absence of internal helper registries, item IDs or implementation classes; those belong to runtime/API inspection, not to the spell-identity count.
-
-## Authority boundary
-
-- Ars Nouveau owns Source identity/economy and Ars magical semantics.
-- Sophisticated Backpacks/Core own backpack inventory, upgrades, stacking, persistence and container lifecycle.
-- this compat owns only the bridge upgrades between those providers.
-- Black Arcana must not mirror Source, duplicate repair/potion settlement, invent a second conversion loop or reinterpret an upgrade transaction as a Black Arcana cast.
-
-## Runtime boundary
-
-Catalog completion does **not** certify runtime compatibility. Exact classes, registries, configuration, networking, lifecycle hooks and full-pack behavior remain fail-closed until supported evidence or runtime QA establishes them.
-
-See:
-
-- [Functional contract](FUNCTIONAL-CONTRACT.md)
-- [Transaction/lifecycle boundaries](TRANSACTION-LIFECYCLE.md)
-- [Runtime QA gate](RUNTIME-QA.md)
+- Fechamento: [evidence/EXACT-0.3.0-CLOSURE.md](evidence/EXACT-0.3.0-CLOSURE.md)
+- Índice: [INDEX.md](INDEX.md)
+- Contrato funcional: [FUNCTIONAL-CONTRACT.md](FUNCTIONAL-CONTRACT.md)
+- Lifecycle/transação: [TRANSACTION-LIFECYCLE.md](TRANSACTION-LIFECYCLE.md)
+- Runtime QA: [RUNTIME-QA.md](RUNTIME-QA.md)
