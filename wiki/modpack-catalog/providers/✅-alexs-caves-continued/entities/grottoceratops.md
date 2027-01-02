@@ -1,69 +1,51 @@
 # Grottoceratops
 
-**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR. Contrato estático Nível 2 no escopo declarado. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
+**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR. Contrato estático N2 no escopo declarado. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
 
 ## 1. Identidade e proveniência
 
-- ID: `alexscaves:grottoceratops` (registro de criaturas `entity_offset` 265; `egg_offset` 3626; `attribute_factory_offset` 180).
-- Classe: `com.github.alexmodguy.alexscaves.server.entity.living.GrottoceratopsEntity extends com.github.alexmodguy.alexscaves.server.entity.living.DinosaurEntity implements com.github.alexmodguy.alexscaves.citadel.animation.IAnimatedEntity`.
-- Categoria/contratos: DinosaurEntity (Animal, IAnimatedEntity; herbívoro grande).
-- Dimensões: 2.3 × 2.5 (fábrica `lambda$static$14`, `sized_offset` 17).
-- Ovo: `alexscaves:spawn_egg_grottoceratops`.
-- Atributos (registro 1.0.10): ATTACK_DAMAGE 10.0, MOVEMENT_SPEED 0.2, KNOCKBACK_RESISTANCE 0.9, FOLLOW_RANGE 32.0, MAX_HEALTH 50.0, ARMOR 8.0.
-- Artefato-alvo: alexscaves-1.0.10-neoforge+1.21.1.jar (CurseForge 1645389, arquivo 8856293; 75.279.314 B; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`).
-- SHA-256 da classe: `0c6f4cd9ccfb78da5a637a75f58a65a3233d62237c3c4202e151ac10dacd5c8c` (1.1.3: `0c6f4cd9ccfb78da5a637a75f58a65a3233d62237c3c4202e151ac10dacd5c8c`, comparação `equal`).
-- Path: `com/github/alexmodguy/alexscaves/server/entity/living/GrottoceratopsEntity.class`.
-- Evidência: `EXACT-ENTITY-REGISTRY-1.0.10.json` (grottoceratops), `trace-batch3.txt`, `digest-batch3-batch3.txt.txt`.
+`alexscaves:grottoceratops`; `GrottoceratopsEntity extends DinosaurEntity` (que estende `TamableAnimal`) `implements IAnimatedEntity`; categoria CAVE_CREATURE, 2.3 × 2.5, rastreio 8; ver [registro de criaturas](../EXACT-ENTITY-REGISTRY-1.0.10.md). Artefato: `alexscaves-1.0.10-neoforge+1.21.1.jar` (CurseForge 1645389, arquivo 8856293; 75.279.314 bytes; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`). Classes: `GrottoceratopsEntity` `0c6f4cd9ccfb78da5a637a75f58a65a3233d62237c3c4202e151ac10dacd5c8c`; `DinosaurEntity` `26eaee0b19fdb8990a07f22f51082a8be0374a1419b3097ca66bd119ef69eb54`; `GrottoceratopsMeleeGoal` `42a885d6b4e9fc3cfbb59c4152a7a496b890e0b723c974e15c12088f61fb0ed1`; `GrottoceratopsEatPlantsGoal` `84b2eaa753d4af80bac4e40c0111770d6438ab1319eab2b43a8f8a28f6e38eeb`; `AnimalBreedEggsGoal` `daa6e190d82914a08ea0f9d69c5c1af4cc914803c3b31d8d6dc02354031c1033`; `AnimalLayEggGoal` `5a785404cdedd5d28940835d4691404fdddc578e1936be0e04fd9d4f3ecfe9d8`; `DinosaurEggBlock` `ea161150b61ae26ce398b3e968f3f845bc41921ec4c313af85ead2148075ab3f`. Diferem na 1.1.3: `DinosaurEggBlock`; a ficha descreve só a 1.0.10.
 
 ## 2. Ativação, causalidade e condições
 
-- Spawn: `checkDinosaurSpawnRules`; bioma primordial_caves.
-- Métodos-chave (digest): `createAttributes()`, `defineSynchedData()`, `registerGoals()`, `hurt()`, `tick()`, `getTailSwingRot()`, `setTailSwingRot()`, `getAnimationTick()`, `setAnimationTick()`, `getAnimation()`, `setAnimation()`, `getAnimations()`, `getHurtSound()`.
-- Biomas/estruturas (refs):
-- `grottoceratops | data/alexscaves/worldgen/biome/primordial_caves.json | vallumraptor","maxCount":7,"minCount":6,"weight":6},{"type":"alexscaves:grottoceratops","maxCount":4,"minCount":2,"weight":27},{"type":"alexscaves:tremorsaurus","maxCount":1,"mi`
-- Evidência: `trace-batch3.txt`; `digest-batch3-batch3.txt.txt`.
+- Surgimento: `primordial_caves`, peso 27, grupo 2–4; exige bloco da tag `dinosaurs_spawnable_on` embaixo e nenhum fluido.
+- Goals: flutuar (0), corpo a corpo (1), procriar com ovo (2), botar (3; até 100, busca 16), tentação por `tree_star` (4, 1.1), comer plantas (5; 16, vertical 6), passear (6), olhar jogador a 8 (7) e ao redor (7).
+- Alvo: retaliação, ignorando outros Grottoceratops e alertando a manada. Adultos reassumem o último agressor vivo quando a recarga de 600 zera.
+- Não é domesticável por alimento nem aceita comando ou montaria.
 
 ## 3. Efeitos primários e secundários
 
-- IA: Dino base (tame/ride conforme DinosaurEntity), come blocos/plantas via `BlockFoodGoal`/`isFood`; ataques melee/cauda conforme animações; sons GROTTROCERATOPS_*.
-- Goals/IA (extraídos): `FloatGoal`, `GrottoceratopsMeleeGoal`, `AnimalBreedEggsGoal`, `AnimalLayEggGoal`, `TemptGoal`, `GrottoceratopsEatPlantsGoal`, `RandomStrollGoal`, `LookAtPlayerGoal`, `RandomLookAroundGoal`, `HurtByTargetGoal`.
-- Animações (tokens): `ANIMATION_CHEW`, `ANIMATION_CHEW_FROM_GROUND`, `ANIMATION_MELEE_RAM`, `ANIMATION_MELEE_TAIL_1`, `ANIMATION_MELEE_TAIL_2`, `ANIMATION_SPEAK_1`, `ANIMATION_SPEAK_2`.
-- Sons (tokens): `ACSoundRegistry.GROTTOCERATOPS_CALL`, `ACSoundRegistry.GROTTOCERATOPS_DEATH`, `ACSoundRegistry.GROTTOCERATOPS_GRAZE`, `ACSoundRegistry.GROTTOCERATOPS_HURT`, `ACSoundRegistry.GROTTOCERATOPS_IDLE`, `ACSoundRegistry.GROTTOCERATOPS_STEP`.
-- Evidência: `trace-batch3.txt`; `digest-batch3-batch3.txt.txt`.
+**Ataque.** A menos de `largura + largura do alvo + 3`, sorteia `RAM` (50%) ou uma de duas caudadas. Dano nos ticks 11–12: `RAM` × 1.0, cauda × 1.5, sempre `mobAttack`, com visão e distância `< larguras + 1`; recuo `0.8 + 0.5 × fator`.
+
+**Cura.** 2 de vida a cada 100 ticks quando ferido. O código prevê +5 ao fim de mastigar (`animationTick > duração − 1`), mas o atualizador de animações zera o tick assim que ele atinge a duração: pela leitura estática esse ramo não é alcançado.
+
+**Plantas.** Come blocos da tag `grottoceratops_food_blocks` ou a metade inferior de `curly_fern` (que vira `fiddlehead`), destruindo o bloco sem loot; nenhuma checagem de regra de grief foi vista nesse goal.
+
+**Ovo.** Com `tree_star` e outro adulto, um dos dois recebe o ovo, ambos esperam 6000 ticks e saem 1–7 de XP (`doMobLoot`). Bota `grottoceratops_egg`; sobre `dirt_like` o chão vira `fern_thatch`.
 
 ## 4. Parâmetros e fórmulas
 
-- Atributos: MAX_HEALTH 50, MOVEMENT_SPEED 0.2, ATTACK_DAMAGE 10, KNOCKBACK_RESISTANCE 0.2, ARMOR 10. Dimensões 2.75x3.45.
-- Synched data (nomes observados): ver digest (defineSynchedData/SynchedEntityData).
-- NBT/chaves observadas (digest): NÃO VERIFICADO.
-- Loot/refs de entidade:
-- `grottoceratops | data/alexscaves/loot_table/entities/grottoceratops.json | {"pools":[{"name":"grottoceratops_meat","rolls":1,"entries":[{"type":"item","name":"alexscaves:dinosaur_chop","weight":1,"functions":[{"function":"set_count","count":{"min":1,"max":2}},{"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"flags":{"is_on_fire":true}}}],"function":"minecraft:furnace_smelt"},{"function":"minecraft:enchanted_count_increase","enchantment":"minecraft:looting","count":{"min":0,"max":2}}]}]},{"name":"grottoceratops_hide","rolls":1,"entries":[{"type":"item","name":"alexscaves:tough_hide","weight":1,"functions":[{"function":"set_count","count":{"min":0,"max":2}},{"function":"minecraft:enchanted_count_increase","enchantment":"minecraft:looting","count":{"min":0,"max":1}}]}]}]}`
-- Evidência: `trace-batch3.txt`; `digest-batch3-batch3.txt.txt`.
+- Vida 50; armadura 8; ataque 10 (15 na cauda); velocidade 0.2; resistência a recuo 0.9; seguimento 32; degrau 1.1.
+- Dano recebido × 0.75 quando a entidade direta é Vallumraptor.
+- Animações: fala 15/20, mastigar do chão 60, mastigar 40, `RAM` 20, caudas 20.
+- Comer plantas: espera `200 + nextInt(200)` (intervalo reduzido); quebra após o tick 15 da animação.
+- Ovo: estágios 0–2; avanço aleatório 1/20 (1/10 sobre `fern_thatch`) em habitat válido; se exigir jogador, um a até 15; nascem 2 filhotes com idade −24000. Pisar (1/100) ou cair (1/3) pode quebrar e alerta a espécie num raio inflado de 25.
+- Loot: `dinosaur_chop` 1–2 (assado se em chamas, +0–2) e `tough_hide` 0–2 (+0–1).
 
 ## 5. Grafo técnico
 
-- Classe: `com.github.alexmodguy.alexscaves.server.entity.living.GrottoceratopsEntity extends com.github.alexmodguy.alexscaves.server.entity.living.DinosaurEntity implements com.github.alexmodguy.alexscaves.citadel.animation.IAnimatedEntity`.
-- Paridade 1.1.3 (digest):
-- `IDENTICAL 0c6f4cd9ccfb78da5a637a75f58a65a3233d62237c3c4202e151ac10dacd5c8c com/github/alexmodguy/alexscaves/server/entity/living/GrottoceratopsEntity.class`
-- Tags/entity_type refs:
-- `grottoceratops | data/alexscaves/tags/entity_type/dinosaurs.json | {"__comment":"all mobs that do not break dinosaur eggs by walking on them.","values":["alexscaves:subterranodon","alexscaves:vallumraptor","alexscaves:grottoceratops","alexscaves:tremorsaurus","alexscaves:relicheirus","alexscaves:luxtructosaurus","alexscaves:atlatitan","alexscaves:tremorzilla"]}`
+Produtores: surgimento, ovos. Consumidores: `tree_star`, plantas, `amber_curiosity` e `tectonic_shard` (qualquer jogador alterna a aparência e gasta o item). Advancements `breed_grottoceratops`, `defeat_big_dinosaur`, `discover_dinosaur`; tag `dinosaurs`.
 
 ## 6. Autoria, estado e persistência
 
-- Autoria: alexmodguy (Alex's Caves Continued), modid `alexscaves`.
-- Estado: completo (Nível 2). Persistência/NBT conforme chaves observadas; comportamento runtime conforme digest/trace.
+Dano é do próprio animal. NBT herdado: `Command`, `Egg`, `AltSkin` (o antigo `Retro` vira 1). Não há dono em jogo normal porque alimento e nascimento não o domesticam.
 
-## 7. Interoperabilidade / perks
+## 7. Interoperabilidade e pontos para perks
 
-- Loot `grottoceratops`; tags dinosaur/resists_tremorsaurus_roar; interação com plantas/blocos alimentícios.
-- Avanços/refs:
-- `grottoceratops | data/alexscaves/advancement/alexscaves/breed_grottoceratops.json | {"display":{"icon":{"id":"alexscaves:grottoceratops_egg"},"title":{"translate":"advancements.alexscaves.breed_grottoceratops.title"},"description":{"translate":"advancements.alexscaves.breed_grottoceratops.desc"}},"parent":"alexscaves:alexscaves/tree_star","criteria":{"breed":{"trigger":"minecraft:bred_animals","conditions":{"parent":{"type":"alexscaves:grottoceratops"}}}}}`
-- `grottoceratops | data/alexscaves/advancement/alexscaves/defeat_big_dinosaur.json | {"display":{"icon":{"id":"alexscaves:heavy_bone"},"title":{"translate":"advancements.alexscaves.defeat_big_dinosaur.title"},"description":{"translate":"advancements.alexscaves.defeat_big_dinosaur.desc"}},"parent":"alexscaves:alexscaves/breed_grottoceratops","criteria":{"killed_grottoceratops":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":{"type":"alexscaves:grottoceratops"}}},"killed_tremorsaurus":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":{"type":"alexscaves:tremorsaurus"}}},"killed_relicheirus":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":{"type":"alexscaves:relicheirus"}}},"killed_luxtructosaurus":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":{"type":"alexscaves:luxtructosaurus"}}},"killed_atlatitan":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":{"type":"alexscaves:atlatitan"}}}},"requirements":[["killed_grottoceratops","killed_tremorsaurus","killed_relicheirus","killed_luxtructosaurus","killed_atlatitan"]]}`
-- `grottoceratops | data/alexscaves/advancement/alexscaves/discover_dinosaur.json | ecraft:player_killed_entity","conditions":{"entity":{"type":"alexscaves:grottoceratops"}}},"killed_by_grottoceratops":{"trigger":"minecraft:player_hurt_entity","conditions":{"en ... inecraft:player_hurt_entity","conditions":{"entity":{"type":"alexscaves:grottoceratops"}}},"interact_grottoceratops":{"trigger":"minecraft:player_interacted_with_entity","condit ... ayer_interacted_with_entity","conditions":{"entity":{"type":"alexscaves:grottoceratops"}}},"killed_vallumraptor":{"trigger":"minecraft:player_killed_entity","conditions":{"entit`
-- Contrato estático observável; `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
+- A cura por mastigação não deve ser contada como recurso ativo sem teste.
+- Comer plantas altera o mundo; perks de proteção de área precisam considerar isso.
+- Nenhuma API ou hook mutador foi verificado.
 
 ## 8. Validação e pendências
 
-- Certificação estática Nível 2 concluída sobre artefato 1.0.10 (SHA-256 do artefato e da classe registrados).
-- Fail-closed: `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION` preservado.
-- Pendências: nenhuma material para Nível 2; QA física/hook mutador fora do escopo.
+[evidência do lote](../EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-4.md): [CI run 52004308900](https://github.com/Gustavaopere/Black-Arcana/actions/runs/52004308900/job/160791627500) e [CI run 52831623352](https://github.com/Gustavaopere/Black-Arcana/actions/runs/52831623352/job/163542520484) (bloco de ovo e atualizador de animações). Revisão estática manual. `PrehistoricMixtureItem` difere na 1.1.3 e não foi auditado aqui além de não domesticar este animal. Não testado em jogo.

@@ -1,67 +1,50 @@
 # Ferrouslime
 
-**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR. Contrato estático Nível 2 no escopo declarado. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
+**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR. Contrato estático N2 no escopo declarado. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
 
 ## 1. Identidade e proveniência
 
-- ID: `alexscaves:ferrouslime` (registro de criaturas `entity_offset` 163; `egg_offset` 3554; `attribute_factory_offset` 96).
-- Classe: `com.github.alexmodguy.alexscaves.server.entity.living.FerrouslimeEntity` extends `Monster` (não `DeepOneBaseEntity`).
-- Atributos base (`Monster.createMonsterAttributes`): ATTACK_DAMAGE 2.0, MOVEMENT_SPEED 0.35, MAX_HEALTH 10.0 (escalados dinamicamente por head count).
-- Dimensões: 0.85 × 0.85 (fábrica `lambda$static$8`, `sized_offset` 17), escaladas por `getSlimeSize`.
-- Ovo: `alexscaves:spawn_egg_ferrouslime`.
-- Artefato-alvo: `alexscaves-1.0.10-neoforge+1.21.1.jar` (75.279.314 B; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`).
-- SHA-256 da classe: `edae8c5da6ba553f04039bfc49d421392dd99327e634b43c34b62d9307a2302f` (idêntico ao 1.1.3). Internas `$FormGoal/$MeleeGoal/$MoveController` IDENTICAL.
-- Evidência: `EXACT-ENTITY-REGISTRY-1.0.10.json` (ferrouslime), `trace-batch2.txt`, `digest-batch2-batch2.txt.txt`.
+`alexscaves:ferrouslime`; `FerrouslimeEntity extends Monster`; MONSTER, dimensão registrada 0.85 × 0.85; ver [registro de criaturas](../EXACT-ENTITY-REGISTRY-1.0.10.md). Artefato: `alexscaves-1.0.10-neoforge+1.21.1.jar` (CurseForge 1645389, arquivo 8856293; 75.279.314 bytes; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`). Classe `edae8c5da6ba553f04039bfc49d421392dd99327e634b43c34b62d9307a2302f`; `FormGoal` `789189a15c1900beaa6d76236315e6281fe0d75c676e1d041d55e520a1761ab6`; `MeleeGoal` `1e91d32c9a7afcaed8eb8a7c148eca1cad614273a1eb40f36de17676cd2e3756`; `MoveController` `8dda3550eef25330a97d8d077d35d6c6c291fb863b27f8b78dfe5401d6cfe89f`. Todas idênticas na 1.1.3.
 
 ## 2. Ativação, causalidade e condições
 
-- Spawn natural: bioma `magnetic_caves` (peso 200, min/max 1).
-- `finalizeSpawn`: define `headCount` inicial como `1 + random.nextInt(2)` (1–2).
-- `canForm()`: vivo, `mergeCooldown <= 0`.
-- Sem gravidade (`isNoGravity() = true`); queda sem dano (`checkFallDamage` no-op); navegação voadora (`AdvancedPathNavigateNoTeleport`, `FLYING`).
-- Evidência: `trace-batch2.txt`; digest-batch2.
+- Surgimento: no chão, regras de monstro; `magnetic_caves`, peso 200, grupo 1–2. `finalizeSpawn` sorteia `1 + nextInt(2)` cabeças.
+- Goals: flutuar (0); `MeleeGoal` (1); `FormGoal`, a fusão (2); passeio (2; velocidade 1.0, intervalo 20); olhar jogador a 8 blocos (3); olhar ao redor (3).
+- Alvos: retaliação (1); `MobTarget3DGoal` para jogador com visão (2), cuja caixa de busca é inflada pela distância de seguimento em todos os eixos.
+- Sem gravidade e sem dano de queda; navegação e controle de movimento voadores.
 
 ## 3. Efeitos primários e secundários
 
-- Combate: `MeleeGoal` persegue alvo (1.0d), olha, ataca quando dentro de alcance (`1f + slimeSize`) e com linha de visão; cooldown 10 ticks; usa `ACCompat.doHurtTarget`.
-- Ataque por contato: `tick()` quando `attackProgress >= 3.0` e alvo próximo aplica `damageSources().mobAttack()` com dano `4.0f + headCount*2`.
-- Fusão: `FormGoal` procura outro Ferrouslime próximo (AABB 30) que possa formar; ao encostar soma `headCount`s, remove o outro (`DISCARDED`), toca `FERROUSLIME_COMBINE`, define `mergeCooldown=600`.
-- Divisão: `split()` divide em dois quando `headCount >= 2` (cada metade), cria slimes com `mergeCooldown=1200` e remove original; `remove()` ao morrer também divide em duas entidades se `headCount >= 2`.
-- Escalonamento por cabeças: ao mudar `prevHeadCount`, atualiza MAX_HEALTH base para `clamp(headCount*10,10,100)` e ATTACK_DAMAGE para `clamp(headCount*2,2,10)`; cura diferença se saúde atual < novo máximo.
-- `noMoveTime`: se parado perto de alvo por >40 ticks e `mergeCooldown <= 0`, chama `split(1200)`.
-- Evidência: `trace-batch2.txt`; digest-batch2.
+**Golpe imediato.** Com distância menor que `1 + tamanho`, linha de visão e recarga zerada, o goal chama `doHurtTarget` (que arma `ATTACK_TICK` = 10 e executa o ataque de `Monster`), com recarga 10.
+
+**Golpe atrasado, em `tick()`.** Com `ATTACK_TICK` em 0, enquanto o progresso de ataque for ≥ 3 (cai de 5, 1 por tick) e a distância for menor que o tamanho (sem o `+1`), pede `mobAttack` de `4 + 2 × cabeças`, **sem teto**, em até 3 chamadas; a aceitação depende da invulnerabilidade do alvo.
+
+**Fusão.** Pode fundir quem está vivo e com recarga de fusão ≤ 0. Procura o candidato mais próximo numa caixa inflada em 30 (nova varredura a cada 20 chamadas com alvo, 100 sem). Funde quando a distância é ≤ `0.5 + (largura₁ + largura₂)/2`: soma as cabeças **sem teto**, o outro é descartado (`DISCARDED`) e a recarga vira 600.
+
+**Divisão.** No servidor, com alvo vivo, movimento < 0.1 por mais de 40 ticks e recarga ≤ 0: divide em `h/2` e o restante (exige 2 cabeças ou mais, recarga 1200) e descarta o original. Ao ser removido morto com 2 cabeças ou mais, gera dois filhos com recarga 1200. Os filhos copiam nome, NoAI e invulnerabilidade.
 
 ## 4. Parâmetros e fórmulas
 
-- Synched: `HEADS` (int), `ATTACK_TICK` (int).
-- Tamanho: `getSlimeSize = min((log(headCount-1 + mergeProgress) + 1) * 1.2f, 3.2f)`.
-- `mergeProgress` (0..5) anima fusão; `attackProgress` (0..5) anima ataque.
-- `getBaseExperienceReward() = 2`.
-- Imune a `ACEffectRegistry.MAGNETIZING` (`canBeAffected` retorna false para esse efeito).
-- Sons: `FERROUSLIME_HURT`, `FERROUSLIME_DEATH`, `FERROUSLIME_COMBINE`; passo sem som.
-- Loot: `alexscaves:ferrouslime_ball` (0–1, looting +0–1).
-- Tags: `notor_ignores`, `fall_damage_immune`.
-- Evidência: `trace-batch2.txt`; digest-batch2.
+- Base: vida 10, ataque 2, velocidade 0.35, XP 2.
+- Ao mudar o número de cabeças, o progresso de fusão zera; 5 ticks depois a vida máxima base vira `clamp(10h, 10, 100)`, o ataque base `clamp(2h, 2, 10)` e o ser é curado em `ceil(máxima − atual)`.
+- Tamanho: `min((ln(h − 1 + fusão) + 1) × 1.2, 3.2)`, com fusão = 1 em repouso. 1 cabeça: 1.2; 2: ≈ 2.03; 3: ≈ 2.52; 4: ≈ 2.86; 5: ≈ 3.13; 6 ou mais: 3.2. Dimensões = base × tamanho; altura dos olhos 0.625 × altura.
+- Loot só quando as cabeças são ≤ 1: `ferrouslime_ball` 0–1, +0–1 por Looting.
 
 ## 5. Grafo técnico
 
-- Goals: 0 `FloatGoal`, 1 `MeleeGoal`, 2 `FormGoal`, 2 `RandomStrollGoal(1d,20)`, 3 `LookAtPlayerGoal(Player,8.0f)`, 3 `RandomLookAroundGoal`. Targets: 1 `HurtByTargetGoal`, 2 `MobTarget3DGoal(Player,1)`.
-- `MoveController` custom: navegação por deslizamento (eixo cardinal) com `slideStop/lastSlideDirection`.
-- Produz/consome: `ACParticleRegistry.FERROUSLIME`, `ACEntityRegistry.FERROUSLIME`, `ACSoundRegistry`, `ACCompat`.
-- Paridade 1.1.3: classe e 3 internas IDENTICAL.
+Produtores: surgimento, fusão, divisão. Consumidores: dano `mobAttack`, poção de Magnetizing (`ferrouslime_ball`, ver [efeito](../effects/magnetizing.md)). Recusa o efeito `magnetizing`. Tags: `notor_ignores`, `fall_damage_immune`.
 
 ## 6. Autoria, estado e persistência
 
-- Autoria: alexmodguy (Alexs Caves Continued), modid `alexscaves`.
-- Estado: completo (Nível 2). Estado-chave em synched data (`HEADS`, `ATTACK_TICK`) e campos runtime (`mergeCooldown`, `noMoveTime`).
+O autor do dano é o próprio slime. A classe não declara `addAdditionalSaveData` nem `readAdditionalSaveData`: o número de cabeças não é gravado por ela (o comportamento após recarregar o mundo não foi testado).
 
-## 7. Interoperabilidade / perks
+## 7. Interoperabilidade e pontos para perks
 
-- Pontos de integração: escalonamento por `headCount`, imunidade a MAGNETIZING, loot `ferrouslime_ball`, tags `notor_ignores`/`fall_damage_immune`, comportamento de fusão/divisão.
-- Contrato estático observável; `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
+- O golpe atrasado usa `4 + 2 × cabeças` literal e ignora `ATTACK_DAMAGE`; o golpe imediato usa o atributo, limitado a 10 pelo `clamp` do valor base.
+- Vida e ataque base são regravados a cada mudança de cabeças; um perk que altere o valor base é sobrescrito, modificadores não são removidos por essa chamada.
+- Fusão e divisão descartam entidades: marcas, anexos ou contadores ligados a um slime não passam aos filhos por este código.
+- Nenhuma API ou hook mutador foi verificado.
 
 ## 8. Validação e pendências
 
-- Certificação estática Nível 2 concluída sobre artefato 1.0.10.
-- Fail-closed: `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
-- Pendências: nenhuma material para Nível 2.
+[evidência do lote](../EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-3.md): [CI run 52003331692](https://github.com/Gustavaopere/Black-Arcana/actions/runs/52003331692/job/160788469978). Revisão estática manual. Não testado: cadência real dos dois golpes, fusão de muitos slimes, persistência do tamanho após recarregar e desempenho com cabeças sem teto.

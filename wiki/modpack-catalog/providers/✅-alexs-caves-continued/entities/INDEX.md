@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 43/43.**
+**Fichas catalogadas (somente fichas detectadas): 20/20.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 43/43 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](../ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
+**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 20/20 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](../ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
 
 **Barra do catálogo do artefato publisher:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 43/43.**
+**Homologadas para perks (somente fichas detectadas): 20/20.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -44,29 +44,6 @@
 | ✅ | Gum Worm | [ficha/gum_worm.md](gum_worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gumbeeper | [ficha/gumbeeper.md](gumbeeper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gummy Bear | [ficha/gummy_bear.md](gummy_bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Hullbreaker | [ficha/hullbreaker.md](hullbreaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Lanternfish | [ficha/lanternfish.md](lanternfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Licowitch | [ficha/licowitch.md](licowitch.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Luxtructosaurus | [ficha/luxtructosaurus.md](luxtructosaurus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magnetron | [ficha/magnetron.md](magnetron.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mine Guardian | [ficha/mine_guardian.md](mine_guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Notor | [ficha/notor.md](notor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Nucleeper | [ficha/nucleeper.md](nucleeper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Radgill | [ficha/radgill.md](radgill.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Raycat | [ficha/raycat.md](raycat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Relicheirus | [ficha/relicheirus.md](relicheirus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sea Pig | [ficha/sea_pig.md](sea_pig.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Subterranodon | [ficha/subterranodon.md](subterranodon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sweetish Fish | [ficha/sweetish_fish.md](sweetish_fish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Teletor | [ficha/teletor.md](teletor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tremorsaurus | [ficha/tremorsaurus.md](tremorsaurus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tremorzilla | [ficha/tremorzilla.md](tremorzilla.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trilocaris | [ficha/trilocaris.md](trilocaris.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tripodfish | [ficha/tripodfish.md](tripodfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Underzealot | [ficha/underzealot.md](underzealot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Vallumraptor | [ficha/vallumraptor.md](vallumraptor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Vesper | [ficha/vesper.md](vesper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Watcher | [ficha/watcher.md](watcher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

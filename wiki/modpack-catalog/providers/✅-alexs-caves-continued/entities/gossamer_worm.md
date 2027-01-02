@@ -1,69 +1,53 @@
 # Gossamer Worm
 
-**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR. Contrato estático Nível 2 no escopo declarado. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
+**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR. Contrato estático N2 no escopo declarado. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
 
 ## 1. Identidade e proveniência
 
-- ID: `alexscaves:gossamer_worm` (registro de criaturas `entity_offset` 707; `egg_offset` 3896; `attribute_factory_offset` 495).
-- Classe: `com.github.alexmodguy.alexscaves.server.entity.living.GossamerWormEntity extends net.minecraft.world.entity.animal.WaterAnimal implements net.minecraft.world.entity.animal.Bucketable,com.github.alexmodguy.alexscaves.server.entity.util.ACMultipartOwner`.
-- Categoria/contratos: Animal (Bucketable).
-- Dimensões: 1.15 × 0.5 (fábrica `lambda$static$40`, `sized_offset` 17).
-- Ovo: `alexscaves:spawn_egg_gossamer_worm`.
-- Atributos (registro 1.0.10): MOVEMENT_SPEED 0.1, MAX_HEALTH 10.0.
-- Artefato-alvo: alexscaves-1.0.10-neoforge+1.21.1.jar (CurseForge 1645389, arquivo 8856293; 75.279.314 B; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`).
-- SHA-256 da classe: `ce029682f6006de9cd9118826248091f1d4683bafecaa2ed0263c05f84e2f226` (1.1.3: `ce029682f6006de9cd9118826248091f1d4683bafecaa2ed0263c05f84e2f226`, comparação `equal`).
-- Path: `com/github/alexmodguy/alexscaves/server/entity/living/GossamerWormEntity.class`.
-- Evidência: `EXACT-ENTITY-REGISTRY-1.0.10.json` (gossamer_worm), `trace-batch3.txt`, `digest-batch3-batch3.txt.txt`.
+`alexscaves:gossamer_worm`; `GossamerWormEntity extends WaterAnimal implements Bucketable, ACMultipartOwner`; categoria DEEP_SEA_CREATURE, 1.15 × 0.5; ver [registro de criaturas](../EXACT-ENTITY-REGISTRY-1.0.10.md). Artefato: `alexscaves-1.0.10-neoforge+1.21.1.jar` (CurseForge 1645389, arquivo 8856293; 75.279.314 bytes; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`). Classes: `GossamerWormEntity` `ce029682f6006de9cd9118826248091f1d4683bafecaa2ed0263c05f84e2f226`; `GossamerWormEntity$AvoidHurtGoal` `62c920fcde010a279fd0ff333045e8ccdb3b0dde37916ada977a24411c326340`; `GossamerWormPartEntity` `91d690cca2ca715ac55e2b80a2a18bb5b79aa90e748415eb7d91121736136efd`; `ACMultipartEntity` `e1eaace7d12b2ca4ae293eccb933ff3389c1c60179b331a7c428229353b62c78`; `MultipartEntityMessage` `80b85cf0eb8822a2815bc4a02bc7e5cb0751bd2920e8dfc17fe96bc5c37343aa`; `AnimalRandomlySwimGoal` `94f9409334e179b9c29b60ac0413790c9a1d6be484833018164b3364161e9698`; `VerticalSwimmingMoveControl` `ecb1753147d2160b44fc3e447a64076a1c579df2f2c8be83772b525f93c83f34`. Todas idênticas na 1.1.3.
 
 ## 2. Ativação, causalidade e condições
 
-- Spawn: `checkGossamerWormSpawnRules` em água (fluido WATER em pos/abaixo), abaixo de `seaLevel-20`, luz 0–7.
-- Métodos-chave (digest): `defineSynchedData()`, `registerGoals()`, `createAttributes()`, `tick()`, `tickMultipart()`, `getTrailTransformation()`, `travel()`, `hurt()`, `checkGossamerWormSpawnRules()`, `finalizeSpawn()`, `getMaxSpawnClusterSize()`, `addAdditionalSaveData()`, `readAdditionalSaveData()`, `mobInteract()`, `getHurtSound()`, `com.github.alexmodguy.alexscaves.server.entity.living.GossamerWormEntity$AvoidHurtGoal()`, `canUse()`.
-- Biomas/estruturas (refs):
-- `gossamer_worm | data/alexscaves/worldgen/biome/abyssal_chasm.json | ves:sea_pig","maxCount":4,"minCount":3,"weight":50},{"type":"alexscaves:gossamer_worm","maxCount":1,"minCount":1,"weight":20}]},"temperature":0.5}`
-- Evidência: `trace-batch3.txt`; `digest-batch3-batch3.txt.txt`.
+- Surgimento: bloco com fluido água, `y < nível do mar − 25` e `nextInt(3) == 0`; `abyssal_chasm`, peso 20, grupo 1; no máximo 1 por agrupamento.
+- No surgimento natural desce até o fundo da coluna de fluido e se posiciona entre cerca de 1/3 e 2/3 da distância entre o fundo e o ponto sorteado.
+- Goals: fugir ao ser ferido (0); nado aleatório (1). Não há goals de alvo nem ataque.
 
 ## 3. Efeitos primários e secundários
 
-- Comportamento: criatura aquática passiva/bucketable; captura por balde (`GOSSAMER_WORM_BUCKET`), `saveDefaultDataToBucketTag`/load, `requiresCustomPersistence` quando from bucket. Sem combate.
-- Goals/IA (extraídos): `GossamerWormEntity$AvoidHurtGoal`, `AnimalRandomlySwimGoal`.
-- Animações (tokens): NÃO VERIFICADO.
-- Sons (tokens): `ACSoundRegistry.GOSSAMER_WORM_DEATH`, `ACSoundRegistry.GOSSAMER_WORM_HURT`, `ACSoundRegistry.GOSSAMER_WORM_IDLE`.
-- Evidência: `trace-batch3.txt`; `digest-batch3-batch3.txt.txt`.
+**Fuga.** Um dano aceito arma `fleeFor = 40 + nextInt(40)` e memoriza a própria posição. Enquanto durar, procura um ponto que se afaste dali e nada até ele; troca de ponto ao chegar perto.
+
+**Nado.** Na água, sem alvo vivo, com chance 1/3 por avaliação. O centro do sorteio fica, no máximo, 20 blocos abaixo do primeiro ponto sem água achado subindo de 5 em 5, e nunca acima da própria altura; até 15 tentativas com visada livre.
+
+**Fora d'água**, no chão, dá saltos aleatórios (±0.2 horizontal, 0.25 para cima).
+
+**Balde.** Pode ser pego com balde de água (`gossamer_worm_bucket`), também clicando na cauda.
+
+**Cauda.** Cinco partes, removidas junto com o corpo.
 
 ## 4. Parâmetros e fórmulas
 
-- NBT/synched: FROM_BUCKET + dados de balde padrão. Atributos MAX_HEALTH 2.0.
-- Synched data (nomes observados): ver digest (defineSynchedData/SynchedEntityData).
-- NBT/chaves observadas (digest): `FishBucketTag`, `FromBucket`.
-- Loot/refs de entidade:
-- `gossamer_worm | data/alexscaves/loot_table/entities/gossamer_worm.json | {"pools":[{"name":"gossamer_worm","rolls":1,"entries":[{"type":"item","name":"alexscaves:bioluminesscence","weight":1,"functions":[{"function":"set_count","count":{"min":0,"max":3}},{"function":"minecraft:enchanted_count_increase","enchantment":"minecraft:looting","count":{"min":0,"max":2}}]}]}]}`
-- Evidência: `trace-batch3.txt`; `digest-batch3-batch3.txt.txt`.
+- Vida 10; velocidade 0.1. `VerticalSwimmingMoveControl(0.8, 4)`; navegação aquática.
+- Partes: larguras 1.1, 1.1, 1.0, 0.8, 0.6; altura 0.5.
+- Fuga: `getPosAway(16, 7)`, novo ponto se não houver ou se a distância² < 6; velocidade 1.6.
+- Nado: deslocamento de −6 a +5 por eixo; velocidade 1.0; atrito 0.9 por tick na água.
+- Loot: `bioluminesscence` 0–3 (+0–2 Looting).
 
 ## 5. Grafo técnico
 
-- Classe: `com.github.alexmodguy.alexscaves.server.entity.living.GossamerWormEntity extends net.minecraft.world.entity.animal.WaterAnimal implements net.minecraft.world.entity.animal.Bucketable,com.github.alexmodguy.alexscaves.server.entity.util.ACMultipartOwner`.
-- Paridade 1.1.3 (digest):
-- `IDENTICAL ce029682f6006de9cd9118826248091f1d4683bafecaa2ed0263c05f84e2f226 com/github/alexmodguy/alexscaves/server/entity/living/GossamerWormEntity.class`
-- `IDENTICAL 62c920fcde010a279fd0ff333045e8ccdb3b0dde37916ada977a24411c326340 com/github/alexmodguy/alexscaves/server/entity/living/GossamerWormEntity$AvoidHurtGoal.class`
-- Tags/entity_type refs:
-- `gossamer_worm | data/alexscaves/tags/entity_type/glowing_entities.json | {"__comment":"all non-player mobs that glow, used by hullbreaker.","values":["minecraft:glow_squid","minecraft:blaze","minecraft:blaze","minecraft:enderman","minecraft:allay","minecraft:magma_cube","minecraft:phantom","minecraft:warden","alexscaves:teletor","alexscaves:magnetron","alexscaves:boundroid","alexscaves:notor","alexscaves:nucleeper","alexscaves:radgill","alexscaves:raycat","alexscaves:gossamer_worm","alexscaves:tremorzilla"]}`
-- `gossamer_worm | data/alexscaves/tags/entity_type/seafloor_denizens.json | {"__comment":"all mobs that do not sink in muck.","values":["minecraft:drowned","alexscaves:lanternfish","alexscaves:sea_pig","alexscaves:hullbreaker","alexscaves:gossamer_worm","alexscaves:tripodfish","alexscaves:deep_one","alexscaves:deep_one_knight","alexscaves:deep_one_mage"]}`
+Produtores: surgimento e balde. Consumidores: partes → `MultipartEntityMessage` → corpo. Tags `glowing_entities` e `seafloor_denizens`.
 
 ## 6. Autoria, estado e persistência
 
-- Autoria: alexmodguy (Alex's Caves Continued), modid `alexscaves`.
-- Estado: completo (Nível 2). Persistência/NBT conforme chaves observadas; comportamento runtime conforme digest/trace.
+- **Dano na cauda perde a autoria.** A parte devolve `false`; só quando o causador é uma entidade em nível de cliente ela envia mensagem, e o servidor, se o atacante estiver a até 16 blocos do corpo, aplica dano `generic` sem atacante.
+- Golpes processados só no servidor (mobs, magias de servidor) não passam pelas partes. O tratamento de projéteis no cliente não foi verificado.
+- NBT: `FromBucket` e dados de balde. `fleeFor` e posição ferida não são salvos. Não some se veio de balde ou tem nome.
 
-## 7. Interoperabilidade / perks
+## 7. Interoperabilidade e pontos para perks
 
-- Tags: aquatic/seafloor_denizens/can_breathe_under_water; loot gossamer_worm.
-- Avanços/refs:
-- (nenhum avanço específico no digest)
-- Contrato estático observável; `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
+- Perks de dano ou abate que dependam do atacante não veem o jogador quando o acerto é na cauda.
+- O balde é interação de `Bucketable`; nenhum evento próprio foi verificado.
+- Nenhuma API ou hook mutador foi verificado.
 
 ## 8. Validação e pendências
 
-- Certificação estática Nível 2 concluída sobre artefato 1.0.10 (SHA-256 do artefato e da classe registrados).
-- Fail-closed: `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION` preservado.
-- Pendências: nenhuma material para Nível 2; QA física/hook mutador fora do escopo.
+[evidência do lote](../EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-5.md): [CI run 52004308900](https://github.com/Gustavaopere/Black-Arcana/actions/runs/52004308900/job/160791627500). Revisão estática manual. Não testado: projéteis contra a cauda, multiplayer e balde em jogo.

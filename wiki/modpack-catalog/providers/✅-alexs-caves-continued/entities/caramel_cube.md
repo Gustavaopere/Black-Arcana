@@ -4,57 +4,51 @@
 
 ## 1. Identidade e proveniência
 
-`alexscaves:caramel_cube` (`CaramelCubeEntity extends Monster`), MONSTER, 0.8 × 0.8 (tamanho pequeno fixo; fábrica `lambda$static$71`), ovo `alexscaves:spawn_egg_caramel_cube`. Ver [registro de criaturas](../EXACT-ENTITY-REGISTRY-1.0.10.md). Artefato: `alexscaves-1.0.10-neoforge+1.21.1.jar` (CurseForge 1645389, arquivo 8856293; 75.279.314 bytes; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`). Classe `8b2d804f4526ed380c0378077f22aad6ece1442aec6bb0ee7bb752090644e914` (idêntica ao 1.1.3; comparação `equal`).
+`alexscaves:caramel_cube`; `CaramelCubeEntity extends Monster`, possuível por Licowitch; MONSTER, dimensão registrada 0.8 × 0.8; ver [registro de criaturas](../EXACT-ENTITY-REGISTRY-1.0.10.md). Artefato: `alexscaves-1.0.10-neoforge+1.21.1.jar` (CurseForge 1645389, arquivo 8856293; 75.279.314 bytes; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`). Classe `8b2d804f4526ed380c0378077f22aad6ece1442aec6bb0ee7bb752090644e914`, idêntica na 1.1.3. O registro separado `alexscaves:melted_caramel` (`MeltedCaramelEntity`, MISC, 0.99 × 0.1, classe `2338b0a8f579fbe8d71974c8a157c322598d3f17f50e1f6af4e352b7d9186512`) é descrito aqui como produto.
 
 ## 2. Ativação, causalidade e condições
 
-- Surgimento natural: `checkMonsterSpawnRules` (não há `RegisterSpawnPlacements` próprio; o spawn usa as regras padrão de `Monster`). No bioma `candy_cavity`: `minCount 2`, `maxCount 3`, `weight 40`, `charge 0.9`, `energy_budget 0.15`.
-- Goals (ordem de prioridade): `FloatGoal` (1), `AttackGoal` (2), `RandomDirectionGoal` (3), `KeepOnJumpingGoal` (4). Objetivos de alvo: `NearestAttackableTargetGoal` Player (1, 10 blocos, `minVertical 1`, `maxVertical 0`, filtro `dy ≤ 4`), `NearestAttackableTargetGoal` Husk (3).
-- Gatilho de ataque: o `AttackGoal` exige `HAS_JUMPED` e `onGround`, com alcance `bbWidth + 0.25` e cooldown 5 ticks; ao atacar toca `CARAMEL_CUBE_ATTACK`.
-- Posse pela `LicowitchEntity`: `POSSESSOR_LICOWITCH_ID` (default −1); quando possuído, `shouldDropLoot=false` e `canAttack=false` contra amigáveis da licowitch.
-- Atributos base: `MOVEMENT_SPEED 0.25`, `MAX_HEALTH 4.0`, `ATTACK_DAMAGE 2.0`.
+- Surgimento: no chão, regras de monstro; `candy_cavity`, peso 40, grupo 2–3, carga 0.9 e orçamento 0.15. `finalizeSpawn` sorteia o tamanho com `nextInt(3)` e cura.
+- Goals: flutuar (1; em água ou lava, 80% de salto, velocidade 1.2); atacar (2); trocar de direção a cada 40 + `rand(60)` ticks (3); continuar pulando (4).
+- Alvos: jogador (1; intervalo 10, precisa ver, |Δy| ≤ 4) e Husk (3; precisa ver).
+- Ataque: exige alvo e `canAttack`; temporizador de cansaço `reducedTickDelay(300)`. O contato ocorre com distância menor que largura própria + 0.25 + largura do alvo, após ter saltado e estando no chão.
+- Salto a cada 20 ticks (6 quando agressivo), com velocidade × 1.5 quando agressivo.
 
 ## 3. Efeitos primários e secundários
 
-- `finalizeSpawn`: `nextInt(3)+1` → `setSlimeSize` (clamp 0–2); tamanhos fixos `SMALL 0.8` / `MEDIUM 1.5` / `LARGE 3.5`.
-- `getJumpPower`: 0.3 f (tamanho 2), 0.1 f (tamanho 1), senão 0. Partícula `CARAMEL_DROP` em +0.15 Y.
-- `calculateFallDamage`: vanilla − 5.
-- Ao morrer: divide-se em 2 (tamanho pequeno) ou 2–3 (tamanhos maiores) filhos de tamanho −1.
-- Ao levar dano: `spawnMeltedCaramel` gera `size+1` entidades `MELTED_CARAMEL` (despawn `40·(size+1)` ticks, via `ACCompat.createEntity` + `addFreshEntity`).
-- Sons de dano/morte/pulo: `getSquishSound` (`CARAMEL_CUBE_SMALL` se `size < 2`, senão `CARAMEL_CUBE_BIG`); som de ataque: `CARAMEL_CUBE_ATTACK`.
-- XP: 2. Efeito `HUNGER` permitido.
+**Contato.** `hurt(mobAttack, ATTACK_DAMAGE)`, recarga 5.
+
+**Ao ser ferido.** Se `Monster.hurt` aceitar o dano, solta `1 + tamanho` poças de `melted_caramel` no chão, a um raio `(tamanho + 1) × 0.5 × (0.65 + aleatório × 0.5)`, com duração `40 + 40 × tamanho` e velocidade igual à horizontal do cubo invertida.
+
+**Ao morrer.** No servidor, com tamanho > 0: tamanho 2 gera exatamente 2 cubos de tamanho 1; tamanho 1 gera 2 ou 3 de tamanho 0. As cópias herdam persistência, nome, NoAI e invulnerabilidade.
+
+**Poça.** Some ao expirar (padrão 40 ticks) ou sem face superior firme no bloco de baixo. Todo `LivingEntity` na caixa que não seja aliado nem caramel cube, **jogadores incluídos**, recebe `makeStuckInBlock` (0.25, 0.05, 0.25). A poça anda pela própria velocidade, multiplicada por 0.2 após cada tick.
 
 ## 4. Parâmetros e fórmulas
 
-- Atributos escalados por tamanho: `MAX_HEALTH = 4 + 2·size`, `MOVEMENT_SPEED = 0.25 + 0.1·size`, `ATTACK_DAMAGE = 2 + 2·size`; dimensões fixas por tamanho (`SMALL 0.8` / `MEDIUM 1.5` / `LARGE 3.5`).
-- `getJumpPower`: 0.3 f (2), 0.1 f (1), senão 0.
-- `calculateFallDamage`: vanilla − 5.
-- Dados sincronizados: `SIZE` (int), `WANTS_TO_JUMP` (bool), `HAS_JUMPED` (bool), `POSSESSOR_LICOWITCH_ID` (int, default −1).
-- Loot: `alexscaves:caramel` 0–2 + `looting` 0–1.
-- Classes internas: `AttackGoal` (cooldown 5, alcance `bbWidth+0.25`), `FloatGoal`, `RandomDirectionGoal`, `KeepOnJumpingGoal`, `MoveHelper`.
+| Tamanho | Vida | Velocidade | Ataque |
+|---|---:|---:|---:|
+| 0 | 4 | 0.25 | 2 |
+| 1 | 10 | 0.35 | 4 |
+| 2 | 16 | 0.45 | 6 |
+
+Fórmulas com o tamanho limitado a 0–2: vida `4 + 6t`, velocidade `0.25 + 0.1t`, ataque `2 + 2t`. Dimensões pequena 0.8, média 1.5 e grande 3.5 (a associação ao número do tamanho foi inferida dos nomes das constantes). Impulso de salto +0.1 (tamanho 1) ou +0.3 (tamanho 2). Dano de queda reduzido em 5. XP 2. Loot só no tamanho 0: `caramel` 0–2, +0–1 por Looting.
 
 ## 5. Grafo técnico
 
-- `CaramelCubeEntity` → `finalizeSpawn  → `setSlimeSize` → atributos/dimensões/jump/sound.
-- `AttackGoal` → `HAS_JUMPED` + `onGround` → `CARAMEL_CUBE_ATTACK` (ataque).
-- Dano → `spawnMeltedCaramel` → `MELTED_CARAMEL` (derretidos).
-- Morte → divisão em filhos (`size−1`).
-- Spawn: bioma `candy_cavity`; ovo `alexscaves:spawn_egg_caramel_cube`.
-- Tag: `candy_mobs` (não quebra açúcar ao andar).
-- Paridade 1.1.3 (todas IDENTICAL): `CaramelCubeEntity` `8b2d804f...`, `CaramelCubeEntity$AttackGoal` `90ad800c...`, `CaramelCubeEntity$FloatGoal` `5cd35782...`, `CaramelCubeEntity$KeepOnJumpingGoal` `dd35bc28...`, `CaramelCubeEntity$MoveHelper` `7e900092...`, `CaramelCubeEntity$RandomDirectionGoal` `784f9133...`.
+Produtores: surgimento, ovo, divisão e possessão. Consumidores: dano `mobAttack`, `makeStuckInBlock` pela poça e novos cubos na morte. Tag `candy_mobs`. Recusa o efeito `HUNGER`.
 
 ## 6. Autoria, estado e persistência
 
-- Registro: `ACEntityRegistry` (`lambda$static$71`; ovo offset 4200). Classe `8b2d804f...` = 1.1.3 (comparação `equal`). Estados persistidos via `SynchedEntityData` (SIZE, WANTS_TO_JUMP, HAS_JUMPED, POSSESSOR_LICOWITCH_ID). `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`.
+O contato é atribuído ao cubo. A poça não causa dano e não registra autor. NBT do cubo: `SlimeSize`; da poça: `DespawnsIn`. A possessão não é salva. Possuído: não derruba loot e respeita o filtro de protegidos do Licowitch.
 
 ## 7. Interoperabilidade e pontos para perks
 
-- Posse pela licowitch: `POSSESSOR_LICOWITCH_ID` — ponto de perk para mecânica de possessão/criatura companheira.
-- Divisão em filhos e derretidos (`MELTED_CARAMEL`) — ponto para perks de morte/dano.
-- `SIZE`/`WANTS_TO_JUMP`/`HAS_JUMPED` — pontos de leitura em runtime.
-- Loot `alexscaves:caramel` — ponto para perks de loot.
-- Tag `candy_mobs` — ponto para perks de interação com açúcar.
+- `setSlimeSize` reescreve os valores base de vida, velocidade e ataque: perk que mude esses valores base é sobrescrita ao redefinir o tamanho.
+- Cada acerto aceito cria poças; dano de alta cadência multiplica entidades no mundo.
+- As cópias da morte são entidades novas: efeitos, modificadores e dados anexados por perk não são copiados por esse método.
+- Nenhuma API ou hook mutador foi verificado.
 
 ## 8. Validação e pendências
 
-- Nomes de classes/sons/goals verificados em `trace-batch1.txt` (fail-closed). Contrato N2 no escopo declarado: ✅. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`. Sem pendência técnica material para o contrato estático.
+[evidência do lote](../EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-2.md): [CI run 51840314569](https://github.com/Gustavaopere/Black-Arcana/actions/runs/51840314569/job/160269320447) (cubo) e [CI run 52003331692](https://github.com/Gustavaopere/Black-Arcana/actions/runs/52003331692/job/160788469978) (poça). Revisão estática manual. Não testado em jogo: densidade de poças, divisão sob eventos de outros mods e possessão. A tabela de chaves que liga tamanho a dimensão não consta do traço.

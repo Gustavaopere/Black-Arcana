@@ -1,68 +1,59 @@
 # Forsaken
 
-**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR. Contrato estático Nível 2 no escopo declarado. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
+**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR. Contrato estático N2 no escopo declarado. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
 
 ## 1. Identidade e proveniência
 
-- ID: `alexscaves:forsaken` (registro de criaturas `entity_offset` 1030; `egg_offset` 4094; `attribute_factory_offset` 726).
-- Classe: `com.github.alexmodguy.alexscaves.server.entity.living.ForsakenEntity` extends `Monster`, implements `IAnimatedEntity`, `ShakesScreen`.
-- Atributos: MOVEMENT_SPEED 0.25, MAX_HEALTH 250.0, FOLLOW_RANGE 64.0, ATTACK_DAMAGE 10.0, KNOCKBACK_RESISTANCE 0.6.
-- Dimensões: 3.0 × 3.5 (fábrica `lambda$static$59`, `sized_offset` 17).
-- Ovo: `alexscaves:spawn_egg_forsaken`.
-- Artefato-alvo: `alexscaves-1.0.10-neoforge+1.21.1.jar` (75.279.314 B; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`).
-- SHA-256 da classe: `72981b25b3af251b3ee66b6ef16b650997359ff94673ad500256b2d1cee0cde1` (idêntico ao 1.1.3).
-- Evidência: `EXACT-ENTITY-REGISTRY-1.0.10.json` (forsaken), `trace-batch2.txt`, `digest-batch2-batch2.txt.txt`.
+`alexscaves:forsaken`; `ForsakenEntity extends Monster`; MONSTER, 3.0 × 3.5, alcance de rastreio 12, `updateInterval` 1; ver [registro de criaturas](../EXACT-ENTITY-REGISTRY-1.0.10.md). Artefato: `alexscaves-1.0.10-neoforge+1.21.1.jar` (CurseForge 1645389, arquivo 8856293; 75.279.314 bytes; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`). Classe `72981b25b3af251b3ee66b6ef16b650997359ff94673ad500256b2d1cee0cde1`; `ForsakenAttackGoal` `48cfdd6c370f68550d0d7af768466f99f330e8fd4f825a520411a1bc5d70fb55`; `ForsakenRandomlyJumpGoal` `fef046cfb1b6de2bc67d81ce2f5c7dcf5120798be4acaf48f4728981922baa45`; idênticas na 1.1.3. O ataque sônico tem ficha própria já certificada: [Forsaken Sonic Boom](../damage-types/forsaken-sonic-boom.md).
 
 ## 2. Ativação, causalidade e condições
 
-- Spawn: `checkForsakenSpawnRules` exige `checkMonsterSpawnRules` e `random.nextInt(20) == 0` (chance 1/20 adicional).
-- Navegação: `GroundPathNavigatorNoSpin`.
-- Alvos: players (`NearestAttackableTargetGoal(Player,...)`) e mobs filtrados por `TARGETING` (`lambda$static$0` exclui tipos em `ACTagRegistry.FORSAKEN_IGNORES`).
-- Interação de ambiente: `customServerAiStep` quebra blocos destruíveis (não `UNMOVEABLE`, `ACPlatform.canEntityGrief`, `EventHooks.onEntityDestroyBlock`) quando dentro de parede; `destroyBlocksTick` controla cadência (20).
-- Evidência: `trace-batch2.txt`; digest-batch2.
+- Origem: um Vesper sendo sacrificado é convertido em Forsaken quando o contador de sacrifício fica negativo (`VesperEntity.tick`, servidor; classe `f1128d482b2013588516db32da72551e231b9a5bb24a9a8d0181d2a6d30f218f`), com som e animação `SUMMON`. A contagem só avança enquanto o Vesper é passageiro de alguma entidade; a conversão não exige que a montaria seja um Underzealot, que só condiciona as ações pós-sacrifício (`postSacrifice`, `triggerIdleDigging`). Nenhum JSON de dados do JAR o coloca em spawn de bioma ou estrutura. Há regra de colocação registrada (regras de monstro e `nextInt(20) == 0`) e spawn egg.
+- Some longe do jogador quando a distância² passa de 16384.
+- Goals: flutuar (0); `ForsakenAttackGoal` (1); salto ocioso (2; sem alvo, no chão, 1/140, ponto a até 25×10); passear (3; 1.0, intervalo 30); olhar (4).
+- Alvos: retaliação (1; não revida dano de outro Forsaken e não chama ajuda); jogador visível (2); qualquer `Mob` fora de `forsaken_ignores` (3; intervalo 120, exige alcançar, não exige visão). `forsaken_ignores`: morcego, vesper, corrodent, underzealot, forsaken, watcher.
 
 ## 3. Efeitos primários e secundários
 
-- Animações/ataques (IAnimatedEntity): SUMMON(50), PREPARE_JUMP(15), BITE(15), LEFT/RIGHT_SLASH(33), GROUND_SMASH(30), SONIC_ATTACK(35), SONIC_BLAST(45), LEFT/RIGHT_PICKUP(48).
-- Salto: PREPARE_JUMP em chão → `setLeaping(true)`, som `FORSAKEN_LEAP`, aplica impulso; `timeLeaping`/`leapPitch` rastreiam.
-- Sonic: durante SONIC_ATTACK/SONIC_BLAST emite partículas `FORSAKEN_SONAR`/`FORSAKEN_SONAR_LARGE` e ativa `screenShakeAmount`.
-- Ground smash: no tick 12 gera partículas de bloco no solo e tremor de tela.
-- Pickup/held mob: animações LEFT/RIGHT_PICKUP seguram alvo (define `heldMobId`, som `FORSAKEN_GRAB`, move entidade para `getPickupPos()`).
-- Escuridão: com vida < 50% e baixo nível de luz (`getLightLevel()`), aumenta `darknessTime` (ou reduz com luz), cura 1 a cada 30 ticks quando em escuridão; partículas darkness/underzealot smoke.
-- Sonic damage: `getSonicDamageAgainst` retorna 45.0f para alvos com tag `WEAK_TO_FORSAKEN_SONIC_ATTACK`, senão 4.0f.
-- Resistência/reações: imune a dano `SONIC_BOOM` (retorna false) e ganha `sonicCharge`; dano reduzido a 0.5× de `AbstractGolem`.
-- Evidência: `trace-batch2.txt`; digest-batch2.
+**Corpo a corpo.** Com distância < larguras + 1 e sem animação: agarrão (25% se o alvo tiver largura < 2), golpe de garra (até 50%), pancada no chão (25%) ou mordida (25%). Todos usam `mobAttack` de `ATTACK_DAMAGE × fator` com linha de visão e distância < larguras + extra:
+
+| Ataque | Ticks | Fator / extra | Efeito adicional |
+|---|---|---|---|
+| Agarrão | ≥ 30 de 48 | 1.2 / 5 | arrasta o alvo (ticks 10–38) com velocidade 0.33 × vetor até a mão, se a menos de 10 |
+| Garra E/D | 15–18 de 33 | 0.8 / 2 | knockback 3 se o golpe pegar, senão 0.5 (pedido mesmo sem acertar), a ±90° |
+| Pancada | 10–15 de 30 | 0.8 / 3 | cada vítima a até 4 do ponto 3.5 à frente; soma 0.5 em y se estiver no chão |
+| Mordida | 5–8 de 15 | 1.0 / 1 | knockback 0.5 se pegar |
+
+Após um golpe testado em alcance: 1/2 de enfileirar salto e, sem sônico pendente, 1/5 de armá-lo.
+
+**Perseguição e salto.** Corre (velocidade base 0.45; 0.25 andando) com o alvo a menos de 64 e além das larguras. Salta a mais de 30 (chance 0.05) ou quando o caminho não alcança.
+
+**Sônico.** Direcionado: dano 4 (45 contra `warden`). Em área: `ceil(base × 0.65)` = 3, ou 30, decidido pelo **alvo principal**. Detalhes, janelas e filtros na ficha do ataque.
+
+**Defesas.** Dano `sonic_boom` vanilla é anulado e arma o ataque sônico; dano de golem cai à metade. Abaixo de 50% de vida, em escuridão (luz ≤ 4, renovando 30 ticks), cura 1 a cada 30 ticks. Preso em parede, após 10 ticks (e de novo a cada 20) tenta quebrar blocos ao redor, se o griefing permitir (exceto a tag `alexscaves:unmovable`).
 
 ## 4. Parâmetros e fórmulas
 
-- Synched: `RUNNING`, `LEAPING`, `SONIC_CHARGE` (bool), `DARKNESS_TIME`, `SONAR_ID`, `HELD_MOB_ID` (int).
-- Progresso animado: run/leap/arms/darkness/screenShake com prev/cur e interpolação.
-- Corrida: quando `isRunning` e sem atributos de corrida, seta MOVEMENT_SPEED para 0.45d; ao parar volta a 0.25d.
-- `maxUpStep`: 1.1f correndo, 0.6f normal. `getWaterSlowDown() = 0.98f`.
-- Sons: IDLE/HURT/DEATH/LEAP/GRAB/STEP (`ACSoundRegistry.FORSAKEN_*`), volume 2.5f.
-- Loot: `alexscaves:pure_darkness` (7–12).
-- Tags/dados: `forsaken_ignores`, `moth_dust_enrages`, `resists_totem_of_possession`; advancement `defeat_forsaken`.
-- Evidência: `trace-batch2.txt`; digest-batch2.
+- Atributos: vida 250, ataque 10, velocidade 0.25, seguimento 64, resistência a knockback 0.6. Degrau 1.1 correndo, 0.6 andando.
+- Animações: `SUMMON` 50, `PREPARE_JUMP` 15, `BITE` 15, garras 33, pancada 30, sônico 35, rajada 45, agarrões 48.
+- Salto: velocidade horizontal `vetor × 0.155 + 0.2 × atual`, vertical `0.2 + 0.3 × comprimento`.
+- Loot: `pure_darkness` 7–12. Advancement `defeat_forsaken`. O construtor não altera o XP herdado de `Monster`.
 
 ## 5. Grafo técnico
 
-- Goals: 0 `FloatGoal`, 1 `ForsakenAttackGoal`, 2 `ForsakenRandomlyJumpGoal`, 3 `RandomStrollGoal(1d,30)`, 4 `LookAtPlayerGoal(Player,8.0f)`, 4 `RandomLookAroundGoal`. Targets: 1 `HurtByTargetGoal` (alerta outros Forsaken), 2 `NearestAttackableTargetGoal(Player)`, 3 `NearestAttackableTargetGoal(Mob,TARGETING)`.
-- Implementa `ShakesScreen` (`canFeelShake` true, amount por animações).
-- Produz/consome: `ACParticleRegistry` (FORSAKEN_SPIT/UNDERZEALOT_MAGIC/FORSAKEN_SONAR/FORSAKEN_SONAR_LARGE), `ACSoundRegistry`, `ACCompat`, tags `FORSAKEN_IGNORES`/`WEAK_TO_FORSAKEN_SONIC_ATTACK`/`UNMOVEABLE`.
-- Paridade 1.1.3: IDENTICAL.
+Produtor: sacrifício de Vesper. Consumidores: `mobAttack`, dano `forsaken_sonic_boom`, knockback, arrasto, quebra de blocos. Tags: `forsaken_ignores`, `weak_to_forsaken_sonic_attack`, `moth_dust_enrages`, `resists_totem_of_possession`.
 
 ## 6. Autoria, estado e persistência
 
-- Autoria: alexmodguy (Alexs Caves Continued), modid `alexscaves`.
-- Estado: completo (Nível 2). Estado-chave em synched data (running/leaping/sonic/darkness/sonar/heldMob) e campos de animação.
+Autor de todos os danos: o Forsaken. A classe não declara `addAdditionalSaveData`/`readAdditionalSaveData`; contadores do goal, carga sônica e tempo de escuridão não são gravados por ela. O arrasto é calculado nos dois lados a partir do id sincronizado.
 
-## 7. Interoperabilidade / perks
+## 7. Interoperabilidade e pontos para perks
 
-- Pontos de integração: tags de targeting/sonic-weakness/ignore/totem-resist, loot `pure_darkness`, avanço de derrota, efeitos de escuridão e sonic, grief controlado por plataforma.
-- Contrato estático observável; `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
+- `ATTACK_DAMAGE` governa o corpo a corpo; o sônico usa os literais 4 e 45.
+- `MOVEMENT_SPEED` base é regravado ao alternar corrida: modificadores sobrevivem, `setBaseValue` de perk não.
+- O knockback das garras é pedido mesmo quando o dano não entra.
+- Nenhuma API ou hook mutador foi verificado.
 
 ## 8. Validação e pendências
 
-- Certificação estática Nível 2 concluída sobre artefato 1.0.10.
-- Fail-closed: `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `NO_MUTATION`.
-- Pendências: nenhuma material para Nível 2.
+[evidência do lote](../EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-3.md): [CI run 52003331692](https://github.com/Gustavaopere/Black-Arcana/actions/runs/52003331692/job/160788469978) (entidade e goals), [CI run 52057940733](https://github.com/Gustavaopere/Black-Arcana/actions/runs/52057940733/job/160964019435) (sacrifício) e a [prova do ataque sônico](../EXACT-FORSAKEN-CONTRACT-1.0.10.md). Revisão estática manual; contagens de ticks dos goals são chamadas do agendador vanilla. Não testado: número real de hits, arrasto de jogadores, quebra de blocos com proteções.

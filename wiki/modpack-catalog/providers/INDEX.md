@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 18.9%`
 
-**Fichas catalogadas (somente fichas detectadas): 2615/4645.**
+**Fichas catalogadas (somente fichas detectadas): 2592/4622.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.3%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.1%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2605/4645.**
+**Fichas com contrato técnico estático certificado: 2582/4622.**
 
-**Barra das fichas estáticas observadas:** `███████████░░░░░░░░░ 56.1%`
+**Barra das fichas estáticas observadas:** `███████████░░░░░░░░░ 55.9%`
 
-**Mods com escopo integral certificado: 30/164.**
+**Mods com escopo integral certificado: 29/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 18.3%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 17.7%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -34,7 +34,7 @@
 | ✅ | Aces Spell Utils — ✅ catálogo da versão-fonte documentado | 118/118 (100.0%) | 118 | ✅ | ⚠️ 0/118 verificados | ⚠️ 0/118 testados | [Ver fichas](✅-aces-spell-utils/INDEX.md) |
 | ✅ | Acolyte — ✅ catálogo do artefato publisher documentado | 74/74 (100.0%) | 74 | ✅ | ⚠️ 0/74 verificados | ⚠️ 0/74 testados | [Ver fichas](✅-acolyte/INDEX.md) |
 | ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 58 | ✅ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
-| ✅ | Alexs Caves Continued — ✅ catálogo do artefato publisher documentado | 239/239 (100.0%) | 239 | ✅ | ⚠️ 0/239 verificados | ⚠️ 0/239 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
+| ✅ | Alexs Caves Continued — ✅ catálogo do artefato publisher documentado | 216/216 (100.0%) | 216 | ⚠️ | ⚠️ 0/216 verificados | ⚠️ 0/216 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
 | ✅ | Alexs Mobs Continued — ✅ catálogo do artefato publisher documentado | 159/159 (100.0%) | 159 | ✅ | ⚠️ 0/159 verificados | ⚠️ 0/159 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
 | ✅ | Alshanex Familiars — ✅ catálogo do artefato publisher documentado | 116/116 (100.0%) | 116 | ✅ | ⚠️ 0/116 verificados | ⚠️ 0/116 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ✅ | Apokinetics — ✅ catálogo do artefato publisher documentado | 17/17 (100.0%) | 17 | ✅ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-apokinetics/INDEX.md) |

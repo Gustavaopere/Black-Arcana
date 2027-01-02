@@ -4,61 +4,44 @@
 
 ## 1. Identidade e proveniência
 
-`alexscaves:corrodent` (`CorrodentEntity extends Monster`), MONSTER, 0.9 × 0.9, ovo `alexscaves:spawn_egg_corrodent`. Implementa `ICustomCollisions`, `IAnimatedEntity`, `CullingBoundsEntity` e `ACMultipartOwner` (multipart: cabeça + cauda `CorrodentTailEntity`). Ver [registro de criaturas](../EXACT-ENTITY-REGISTRY-1.0.10.md). Artefato: `alexscaves-1.0.10-neoforge+1.21.1.jar` (CurseForge 1645389, arquivo 8856293; 75.279.314 bytes; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`). Classe `f337f8f0433783e4606d60d0b690adcd5e6069c6f691924eb09dcf8ef106c58d` (idêntica ao 1.1.3; comparação `equal`).
+`alexscaves:corrodent`; `CorrodentEntity extends Monster`, com cauda `CorrodentTailEntity extends ACMultipartEntity` (0.9 × 0.9); MONSTER, 0.9 × 0.9; ver [registro de criaturas](../EXACT-ENTITY-REGISTRY-1.0.10.md). Artefato: `alexscaves-1.0.10-neoforge+1.21.1.jar` (CurseForge 1645389, arquivo 8856293; 75.279.314 bytes; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`). Classes: Corrodent `f337f8f0433783e4606d60d0b690adcd5e6069c6f691924eb09dcf8ef106c58d`, cauda `665878b3c4912cf45a0bddf749c8df40e2ebe6bdde7863ffc1c0de65a91b5056`, `CorrodentAttackGoal` `bb22fcc6535c8bb9c34bb953e7b044109ae3a2b992aa8b1cb1c3cfaf41900476`; idênticas na 1.1.3.
 
 ## 2. Ativação, causalidade e condições
 
-- Surgimento natural: `checkMonsterSpawnRules`; `RegisterSpawnPlacements` CORRODENT em `ON_GROUND`/`MOTION_BLOCKING_NO_LEAVES` com `checkCorrodentSpawnRules`. No bioma `forlorn_hollows`: spawner `minCount 3`, `maxCount 4`, `weight 90`, `charge 0.4`, `energy_budget 0.1`.
-- Goals (ordem de prioridade): `FloatGoal` (0), `CorrodentFearLightGoal` (1), `CorrodentAttackGoal` (2), `CorrodentDigRandomlyGoal` (2), `RandomStrollGoal` (7, speed 1.0, 20 s), `LookAtPlayerGoal` (8, Player, 15.0 f), `RandomLookAroundGoal` (9). Objetivos de alvo: `HurtByTargetGoal` (1), `MobTarget3DGoal` (2, Player, 0).
-- Gatilho de escavação: o `CorrodentAttackGoal` só entra em estado de escavação (`burrowing`) quando o alvo está vivo, `fleeLightFor ≤ 0`, no chão, dentro de `bbWidth`+1 do alvo e em alcance de `canReach`; então fixa `burrowCheckTime`/evasão e `burrowing=true` (com 1/20 de chance por tick na transição).
-- Gatilho de medo de luz: `CorrodentFearLightGoal` (prioridade 1) define `fleeLightFor=50` ao detectar luz forte acima, fazendo o corrodent fugir e desistir da escavação (`burrowing=false`, `evadeFor=0`).
-- Atributos: `MOVEMENT_SPEED 0.25`, `MAX_HEALTH 16.0`, `ARMOR 2.0`, `ATTACK_DAMAGE 3.0`.
+- Surgimento: `checkCorrodentSpawnRules`; `forlorn_hollows`, peso 90, grupo 3–4, custo 0.4 e orçamento 0.1.
+- Goals: flutuar (0); fugir da luz (1); atacar (2); cavar ao acaso (2); passear (7, intervalo 20); olhar (8–9). Alvos: retaliação (1); jogador (2; sem exigir visão).
+- Fuga da luz: luz de bloco acima de 7 fora da escavação inicia 50 ticks de fuga; recua para pontos com luz abaixo de 7, cava se ficar preso por mais de 20 ticks e, ao parar no chão, volta a cavar.
+- Ataque (sem fuga ativa), alcance = soma das larguras. Ocioso por mais de 40 ticks, no chão e fora do alcance: enterra-se se o caminho for inalcançável ou d > 20, senão com chance 1/20; esquiva por 60 + `rand(40)` ticks.
+- Escavação livre: sem alvo, veículo ou passageiro, chance 1/20 no chão, destino a ±16, volta à superfície após 300 ticks.
+- Bloco cavável: fora da tag `corrodent_blocks_digging` (`#alexscaves:unmovable` e `#c:glass_blocks`), sem fluido e que oclui.
 
 ## 3. Efeitos primários e secundários
 
-- `tick()`: `digProgress`/`fearProgress` rampa 0↔5 f (passo 1 f). Ao interromper a escavação a partir de `digProgress == 5` toca `CORRODENT_DIG_STOP` e reverte. Na transição terra→escavação, `digPitch` vai a 90°; `timeDigging > 40` libera (sai do estado). Movimento de escavação: deslocamento em Y `+0.35d` ou vertical `0.1`/−0.08; transmissão `entity event 77`; partículas de escavação no cliente via `ACCompat.addParticleForced` (`BLOCK`, 4×0.75^n de offset); luz da superfície acima via `calculateLightAbovePosition`. Durante a escavação, ignora dano de queda e sons de passo, e fica sem gravidade.
-- `getCorrosionAmount`: `10 − dist²` se o bloco estiver a `dist ≤ 10` e for `canDig` e ar/substituível; senão `−1`.
-- `canDigBlock` = `ACTagRegistry.CORRODENT_BLOCKS_DIGGING` OU (fluido vazio E `canOcclude`).
-- `calculateFallDamage` = dano vanilla − 5. `isInvulnerableTo` `IN_WALL` = true (pode atravessar blocos por corrosão).
-- A cauda (multipart) segue a cabeça com `trailTransformations` (buffer circular de 64).
-- Sons: `CORRODENT_IDLE`, `CORRODENT_HURT`, `CORRODENT_DEATH`, `CORRODENT_DIG_STOP`. Animação: `ANIMATION_BITE` (15 ticks).
+**Mordida.** Começa com d < alcance + 1. No tick 8, com linha de visão e d < larguras + 1: `hurt(mobAttack, ATTACK_DAMAGE × 1.5)`, knockback 0.65 **independente do resultado**; o veículo do alvo recebe a velocidade dele e metade do dano. Se a checagem passar, marca para se enterrar. No mesmo tick 8, com ou sem acerto, há 50% de chance de esquivar por 60 + `rand(40)` ticks.
+
+**Escavação.** Atravessa blocos cavando: sem gravidade dentro da parede; fora dela por 40 ticks, sobe 1 bloco com vy 0.35 e para. Não há chamada de destruição de blocos nos métodos traçados. `getCorrosionAmount` só é chamado pelo renderizador (efeito visual no cliente).
 
 ## 4. Parâmetros e fórmulas
 
-- Atributos: `MOVEMENT_SPEED 0.25`, `MAX_HEALTH 16.0`, `ARMOR 2.0`, `ATTACK_DAMAGE 3.0` (fábrica `lambda$static$57`, offset 684).
-- `getCorrosionAmount`: `10 − d²` para `d ≤ 10` com `canDigBlock` e ar/substituível, senão −1.
-- `calculateFallDamage`: `vanilla − 5`. `fleeLightFor`/`timeDigging` iniciados em 0 no construtor; `burrowing`/`burrowCheckTime`/`evadeFor` no `CorrodentAttackGoal`; `evadeFor` recebe `60 + random(40)`.
-- Dados sincronizados: `DIGGING` (bool), `AFRAID` (bool), `DIG_PITCH` (float).
-- Classes internas e auxiliares:
-  - `DiggingMoveControl` (estende `MoveControl`): velocidade `1.0` se `timeDigging ≥ 40`, senão `0.25`; `isWalkable` sempre true.
-  - `DiggingNodeEvaluator` (estende `FlyNodeEvaluator`): `BLOCKED` para LAVA/OPEN/WATER/WATER_BORDER/DANGER_OTHER/DAMAGE_FIRE/DANGER_POWDER_SNOW; `WALKABLE` se `isSafeDig` e `y ≥ minBuild`.
-  - `Navigator` (estende `FlyingPathNavigation(0.8 f, 10.0 f)`): `isStableDestination` = bloco vazio OU `isSafeDig`.
-- Loot: `corrodent_teeth` 0–1 + `coarse_dirt` 0–2, ambos com `looting` 0–1.
-- Avanço: `defeat_corrodent` (pai `discover_forlorn_hollows`, ícone `corrodent_teeth`, critério `player_killed_entity` `alexscaves:corrodent`).
+Atributos: vida 16, armadura 2, ataque 3 (mordida 4.5), velocidade 0.25. Imune a `IN_WALL`; dano de queda reduzido em 5. Loot: `corrodent_teeth` 0–1 e `coarse_dirt` 0–2, cada um com +0–1 por Looting.
 
 ## 5. Grafo técnico
 
-- `CorrodentEntity` → multipart (`isMultipartEntity=true`, `getParts` retorna `allParts`; `setId` → `acAssignPartIds`; `trailTransformations` anel 64) → `CorrodentTailEntity`.
-- `CorrodentAttackGoal` → `canUse` (alvo vivo E `fleeLightFor≤0`) → `tick()` (escavação/ataque/evasão) → sons `CORRODENT_*`, evento 77, partículas `BLOCK`.
-- `CorrodentFearLightGoal` (prio 1) → `fleeLightFor=50` → inibe escavação.
-- Navegação: `Navigator` + `DiggingMoveControl` + `DiggingNodeEvaluator` + `switchNavigator()`.
-- Spawn: `checkMonsterSpawnRules` + `checkCorrodentSpawnRules`; bioma `forlorn_hollows`.
-- Tags: `forsaken_ignores`, `moth_dust_enrages`.
-- Paridade 1.1.3 (todas IDENTICAL): `CorrodentEntity` `f337f8f0...`, `CorrodentEntity$DiggingMoveControl` `fe0a82eb...`, `CorrodentEntity$DiggingNodeEvaluator` `f48c08f1...`, `CorrodentEntity$Navigator` `746ef430...`, `CorrodentAttackGoal` `bb22fcc6...`, `CorrodentDigRandomlyGoal` `d24d0fcf...`, `CorrodentFearLightGoal` `72e57df6...`, `MobTarget3DGoal` `8a11ca3c...`.
+Produtores: surgimento e ovo. Consumidores: dano `mobAttack`, knockback, veículo do alvo, navegação própria de escavação e `MultipartEntityMessage`. Tags `forsaken_ignores`, `moth_dust_enrages`; advancement `defeat_corrodent`.
+
+Cauda: acerto é recusado no servidor; com atacante num nível cliente, segue por mensagem ao corpo (sem multiplicador e sem a checagem de aliado que as partes de saurópode fazem). A cauda não é salva nem criada como entidade própria. No servidor o corpo recebe `damageSources().generic()` com o valor vindo do cliente: fonte e atacante originais se perdem.
 
 ## 6. Autoria, estado e persistência
 
-- Registro: `ACEntityRegistry` (`lambda$static$57`, `sized 0.9×0.9`; ovo offset 4058). Classe `f337f8f0...` = 1.1.3 (comparação `equal`). Estados persistidos via `SynchedEntityData` (DIGGING, AFRAID, DIG_PITCH). `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`.
+A mordida é atribuída ao Corrodent. A classe não declara NBT próprio; fuga, enterramento e esquiva não são salvos por ela.
 
 ## 7. Interoperabilidade e pontos para perks
 
-- Bloco de corrosão: `ACTagRegistry.CORRODENT_BLOCKS_DIGGING` — ponto de perk para interação com blocos/tags.
-- Medo de luz: `fleeLightFor` e `CorrodentFearLightGoal` — ponto para perks de luz/cegueira.
-- Escavação/evasão: `burrowing`, `evadeFor`, `timeDigging`, `digProgress` — pontos para perks de combate/ataque.
-- Multipart + evento 77 + partículas `BLOCK` — pontos para percepção visual e física.
-- Sons `CORRODENT_IDLE/HURT/DEATH/DIG_STOP` — pontos para perks de áudio/redução.
-- Dados sincronizados `DIGGING`/`AFRAID`/`DIG_PITCH` — pontos para leitura em runtime.
+- `ATTACK_DAMAGE` escala a mordida com fator 1.5.
+- **Dano na cauda chega como `damageSources().generic()`**: perks que dependam do autor, da arma ou de encantamentos não o verão. O servidor não compara o remetente com o id informado nem revalida o valor.
+- Reduzir a luz exigida ou bloquear a escavação altera o comportamento central; o ponto observável é `canDigBlock` e a tag de bloco.
+- Nenhuma API ou hook mutador foi verificado.
 
 ## 8. Validação e pendências
 
-- Nomes de classes/sons/goals verificados em `trace-batch1.txt` (fail-closed). Contrato N2 no escopo declarado: ✅. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`. Sem pendência técnica material para o contrato estático.
+[evidência do lote](../EXACT-ENTITY-BEHAVIOR-1.0.10-LOTE-2.md): [CI run 51840314569](https://github.com/Gustavaopere/Black-Arcana/actions/runs/51840314569/job/160269320447) (criatura e goals), [CI run 52003331692](https://github.com/Gustavaopere/Black-Arcana/actions/runs/52003331692/job/160788469978) (cauda e tag) e [CI run 52004308900](https://github.com/Gustavaopere/Black-Arcana/actions/runs/52004308900/job/160791627500) (`ACMultipartEntity` e mensagem). Revisão estática manual. Não testado em jogo: travamentos em parede, interação com claims e rota de projéteis na cauda.
