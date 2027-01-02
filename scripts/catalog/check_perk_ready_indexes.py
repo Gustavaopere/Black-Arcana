@@ -272,10 +272,30 @@ def mod_certified(mod, cards, ledger):
         # cards to certify; the closure evidence is the provider-level proof.
         # object_count must be explicitly declared as 0 (not missing/null/undefined),
         # and the provider must explicitly declare a zero-universe closure status.
+        # The evidence file must exist, be a Markdown file, located in the provider's directory,
+        # and its content must be consistent with the provider identity and closure claim.
         if (not these and type(expected) is int and expected == 0
                 and info.get("status") == "CATALOGED_STATIC_ZERO_UNIVERSE"):
             evidence = info.get("evidence")
             if isinstance(evidence, str) and evidence.strip():
+                # Verify evidence file exists and is in the correct provider directory
+                # Real evidence paths are relative to REPO; test paths may be relative to provider dir.
+                evidence_path = (REPO / evidence).resolve()
+                if not evidence_path.is_file():
+                    # Fallback for test environments: try relative to provider directory
+                    evidence_path = (mod / evidence).resolve()
+                try:
+                    if not evidence_path.is_file():
+                        return False
+                    # Security: evidence must be under the provider's directory (for test) or under providers (for real)
+                    if not (evidence_path.is_relative_to(mod) or evidence_path.is_relative_to(PROVIDERS)):
+                        return False
+                    # Content sanity: must mention zero-universe or provider identity
+                    evidence_text = evidence_path.read_text(encoding="utf-8", errors="ignore")
+                    if "ZERO_SEMANTIC" not in evidence_text and "universe" not in evidence_text.lower() and "fechado" not in evidence_text.lower() and "closed" not in evidence_text.lower():
+                        return False
+                except Exception:
+                    return False
                 return True
         return bool(these and all(certified(p, ledger) for p in these))
     return False

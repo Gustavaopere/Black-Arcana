@@ -7,16 +7,16 @@ Status: CATALOGED / EXACT PHYSICAL 1.0.4 / SOURCE-PINNED 97c0838 / ZERO SEMANTIC
 - JAR físico (MODS_PATH): ars_polymorphia-1.0.4.jar
 - modId: ars_polymorphia
 - versão: 1.0.4
-- Minecraft/loader (decl.): 1.21.1 / NeoForge ([21.1.228,), loader [4,))
+- Minecraft/loader (decl.): 1.21 (range [1.21,1.21.1) exclui 1.21.1) / NeoForge ([21.1.228,), loader [4,))
 - SHA1: a846a4945c0a0b4cecf171f7d1b352d8a69f43c5
 - SHA256: 0e5aebd79c186516410174b7a58fb003d496f13385209c0cb4f514bc7b78a05b
 - tamanho: 21114 bytes
-- Inventário JAR: 10 classes + 6 assets (6 texturas GUI + logo) + ars_polymorphia.mixins.json + META-INF/neoforge.mods.toml + META-INF/MANIFEST.MF + ars_polymorphia.refmap.json = 21 entries. Sem data/, sem registries de spells/glyphs/rituais/itens/blocos/entidades.
+- Inventário JAR: 10 classes + 7 assets (logo + 6 texturas GUI) + ars_polymorphia.mixins.json + META-INF/neoforge.mods.toml + META-INF/MANIFEST.MF = 20 entries. (refmap.json not present in JAR). Sem data/, sem registries de spells/glyphs/rituais/itens/blocos/entidades.
 
 ## Divergência modlist x instalação (registrada)
 
 - Modlist oficial (
-eoforge-rpg-skilltree PROJECT-INSTRUCTIONS/modlist/modlist.md, consultada nesta sessão): entrada 048 declara instalado ars_polymorphia-1.0.3.jar / 1.0.3, com nota de update 1.0.4 (CurseForge file 9433369, "Dependência Ars Nouveau 5.13.4 e ABI a conferir").
+neoforge-rpg-skilltree PROJECT-INSTRUCTIONS/modlist/modlist.md, consultada nesta sessão): entrada 048 declara instalado ars_polymorphia-1.0.3.jar / 1.0.3, com nota de update 1.0.4 (CurseForge file 9433369, "Dependência Ars Nouveau 5.13.4 e ABI a conferir").
 - Instalação física (MODS_PATH.txt -> C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods): contém ars_polymorphia-1.0.4.jar (2026-11-15, 21114 bytes), **sem** ars_polymorphia-1.0.3.jar.
 - Contrato estático reancorado no artefato físico 1.0.4. Não afirmar paridade binária 1.0.3==1.0.4. O catálogo anterior 1.0.3 (source e09b6c9) permanece válido como histórico daquela versão.
 
@@ -25,9 +25,9 @@ eoforge-rpg-skilltree PROJECT-INSTRUCTIONS/modlist/modlist.md, consultada nesta 
 - Repo: Vonr/Ars-Polymorphia
 - Tag/commit: 97c0838b5a89645cc60217e8e15e85dfefc75a2c (tag 1.0.4)
 - gradle.properties: mod_version=1.0.4, mod_id=ars_polymorphia, licença GNU LGPL 3.0, MC 1.21.1, NeoForge 21.1.228 ([21.1.228,)), Ars Nouveau 5.13.4.1434 ([5.13.4,)), Polymorph 5995380 / range [1.0.7,).
-- META-INF/neoforge.mods.toml (jar/source template): deps required
-eoforge [21.1.228,), minecraft [1.21,1.21.1), ars_nouveau [5.13.4,) (AFTER, BOTH), polymorph [1.0.7,) (AFTER, SERVER). Mixin config ars_polymorphia.mixins.json.
-- Observação de host físico: pack expõe ars_nouveau-1.21.1-5.14.0.jar (satisfaz [5.13.4,)), polymorph-neoforge-1.2.0+1.21.1.jar (modId polymorph, satisfaz [1.0.7,)) e também polymorph_plus-neoforge-1.5.1-1.21.1.jar (polymorph_plus). A dependência declarada é polymorph; a presença de polymorph_plus é coexistência observada, não prova de alias de modId/API.
+- META-INF/neoforge.mods.toml (jar/source template): deps rrrequired
+neoforge [21.1.228,), minecraft [1.21,1.21.1), ars_nouveau [5.13.4,) (AFTER, BOTH), polymorph [1.0.7,) (AFTER, SERVER). Mixin config ars_polymorphia.mixins.json.
+- Observação de host físico: pack expõe ars_nouveau-1.21.1-5.14.0.jar (satisfaz [5.13.4,)), polymorph-neoforge-1.2.0+1.21.1.jar (modId polymorph, satisfaz [1.0.7,)) e também polymorph_plus-neoforge-1.5.1-1.21.1.jar (polymorph_plus). A dependência declarada é polymorph; a presença de polymorph_plus é coexistência observada, não prova de alias de modId/API. Nota: minecraft range [1.21,1.21.1) não inclui 1.21.1; host roda 1.21.1. Nota: minecraft range [1.21,1.21.1) não inclui 1.21.1; host roda 1.21.1.
 
 ## Superfície provider-owned (inventário fechado)
 
@@ -38,7 +38,7 @@ Sem registries/provider-owned objects de magia: nenhum spell/glyph/ritual/escola
 - 1 payload serverbound: ars_polymorphia:reset_crafting_result (unit codec/stream, sem stack/recipe id arbitrário do cliente).
 - 1 handler: ResetCraftingResultPacket#handle (server-side).
 - 4 mixins/accessors (3 common + 1 client),
-equired=true, Java 21:
+required=true, Java 21:
   - CraftingLecternTileAccessor (invoker invokeOnCraftingMatrixChanged(UUID))
   - CraftingLecternTileMixin (@Inject HEAD em onCraftingMatrixChanged(UUID), cancellable)
   - CraftingTerminalMenuAccessor (accessors getCraftingResultSlot(), getTe())
@@ -64,7 +64,7 @@ Ars Nouveau possui o terminal/crafting substrate. Polymorph possui o estado de s
 - **Autoridade:** resolução server-side por recipe manager + Polymorph API; payload do cliente não carrega output/recipe arbitrário. Sem trust no cliente para efeito final.
 - **Condições/bordas:** no-op quando sem player/contexto/menu Ars; no-op quando currentRecipe == null; no-op em resolução de reset vazia; guard level.isClientSide/!isClientSide conforme lado.
 - **Risco de integração:** mixins
-equired=true em alvos Ars Nouveau internos (CraftingLecternTile, CraftingTerminalMenu, CraftingTerminalScreen) => drift de ABI/mixin é risco real; ranges permissivos não provam compatibilidade runtime. serverSideOnly em dep polymorph na metadata 1.0.4 conflita conceitualmente com mixin client declarado (mas mixin config é carregada normalmente) — classificar como risco de metadata/runtime, não como prova de falha.
+required=true em alvos Ars Nouveau internos (CraftingLecternTile, CraftingTerminalMenu, CraftingTerminalScreen) => drift de ABI/mixin é risco real; ranges permissivos não provam compatibilidade runtime. serverSideOnly em dep polymorph na metadata 1.0.4 conflita conceitualmente com mixin client declarado (mas mixin config é carregada normalmente) — classificar como risco de metadata/runtime, não como prova de falha.
 - **NO_MUTATION / fail-closed:** Black Arcana não deve criar segundo resolver, não deve espelhar estado Polymorph, não deve tratar GUI/packet como autoridade de settlement, não deve converter bridge em provider de domínio mágico.
 
 ## QA/runtime

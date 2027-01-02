@@ -12,11 +12,11 @@ Status: EXACT PHYSICAL JAR AUDITED / SOURCE-PINNED 97c0838 / ZERO SEMANTIC-MAGIC
 
 ## Inventário estrutural (jar tf)
 
-Total: 21 entries.
-- 10 classes: ArsPolymorphia, CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor, CraftingTerminalScreenMixin, APNetworking, APNetworking, ResetCraftingResultPacket, ResetCraftingResultPacket, ArsPolymorphia.
-- 6 PNG assets: ars_polymorphia.png + 5 sprites GUI (selector_button*, output_button*, current_output*).
+Total: 20 entries (files).
+- 10 classes: ArsPolymorphia, CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor, CraftingTerminalScreenMixin, APNetworking, APNetworking\, PacketResetCraftingResult, CraftingTerminalWidget, Widgets.
+- 7 PNG assets: ars_polymorphia.png (logo) + 6 GUI sprites (selector_button*, output_button*, current_output* with highlighted variants).
 - 3 metadata: ars_polymorphia.mixins.json, META-INF/neoforge.mods.toml, META-INF/MANIFEST.MF.
-- 1 mapping: ars_polymorphia.refmap.json.
+- No refmap.json present in JAR.
 
 Sem diretório data/. Sem registries JSON de spells/glyphs/rituals. Sem classes de item/bloco/entidade/efeito/spell.
 
@@ -24,14 +24,14 @@ Sem diretório data/. Sem registries JSON de spells/glyphs/rituals. Sem classes 
 
 - modId=ars_polymorphia, version=1.0.4, displayName=Ars Polymorphia, licença GNU LGPL 3.0.
 - deps:
-eoforge [21.1.228,) required; minecraft [1.21,1.21.1) required; ars_nouveau [5.13.4,) required AFTER BOTH; polymorph [1.0.7,) required AFTER SERVER (serverSideOnly=true).
+neoforge [21.1.228,) required; minecraft [1.21,1.21.1) required (excludes 1.21.1; host runs 1.21.1 — range not satisfied) (excludes 1.21.1; host runs 1.21.1 — range not satisfied); ars_nouveau [5.13.4,) required AFTER BOTH; polymorph [1.0.7,) required AFTER SERVER (serverSideOnly=true).
 - mixin: [[mixins]] config="ars_polymorphia.mixins.json".
 
 ## Mixin config
 
 -
-equired: true, minVersion: 0.8, package: dev.qther.ars_polymorphia.mixin, compatibilityLevel: JAVA_21,
-efmap: ars_polymorphia.refmap.json.
+required: true, minVersion: 0.8, package: dev.qther.ars_polymorphia.mixin, compatibilityLevel: JAVA_21,
+rrrrrrrrefmap: ars_polymorphia.rrrrrrrrrefmap.json.
 - mixins (common): CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor.
 - client: CraftingTerminalScreenMixin.
 - defaultRequire: 1.
@@ -40,7 +40,7 @@ efmap: ars_polymorphia.refmap.json.
 
 - ArsPolymorphia: @Mod("ars_polymorphia"); construtor registra APNetworking.register(IEventBus); onDatapackSyncEvent guardado por !FMLEnvironment.production injeta 2 receitas de teste (ars_nouveau:novice_spell_book a partir de bookshelves / planks+book) via PolymorphApi.getInstance().getRecipeManager() e CraftingLecternTile.getRecipeManager(); não registra items/blocks/entities/effects/spells.
 - APNetworking: PROTOCOL_VERSION="1";
-egisterPayloads registra play-to-server ResetCraftingResultPacket.TYPE (codec/stream UNIT_CODEC); handler ServerMessageHandler#handle obtém ServerPlayer e delega para ResetCraftingResultPacket#handle.
+rregisterPayloads registra play-to-server ResetCraftingResultPacket.TYPE (codec/stream UNIT_CODEC); handler ServerMessageHandler#handle obtém ServerPlayer e delega para ResetCraftingResultPacket#handle.
 - ResetCraftingResultPacket: TYPE = ars_polymorphia:reset_crafting_result; handle: exige sender.containerMenu instanceof CraftingTerminalMenu, obtém lectern tile/matrix/level, resolve receita via PolymorphApi.common().getRecipeManager().getPlayerRecipe(menu, RecipeType.CRAFTING, matrix, level, sender), seleciona no PlayerRecipeData, chama invokeOnCraftingMatrixChanged, faz currentRecipe = holder.value(), broadcast; no-op em falhas.
 - CraftingLecternTileMixin: @Inject HEAD cancellable em onCraftingMatrixChanged(UUID); re-resolve receitas de crafting válidas do CraftingLecternTile pelo RecipeManager, preserva seleção Polymorph válida, sincroniza SPacketRecipesList/SPacketPlayerRecipeSync, atualiza currentRecipe/slot; cancela método original quando aplicável.
 - CraftingTerminalScreenMixin: client; @Inject em init (RETURN) cria RecipesWidget.create((CraftingTerminalScreen)(Object)this) e envia PacketResetCraftingResult.INSTANCE ao servidor (PacketDistributor.sendToServer). Sem hooks nomeados além do mixin.
