@@ -2,13 +2,13 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 30/164.**
+**Providers com catálogo concluído: 31/164.**
 
-**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 18.3%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 18.9%`
 
-**Fichas catalogadas (somente fichas detectadas): 2606/4636.**
+**Fichas catalogadas (somente fichas detectadas): 2615/4645.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.2%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.3%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2596/4636.**
+**Fichas com contrato técnico estático certificado: 2605/4645.**
 
-**Barra das fichas estáticas observadas:** `███████████░░░░░░░░░ 56.0%`
+**Barra das fichas estáticas observadas:** `███████████░░░░░░░░░ 56.1%`
 
-**Mods com escopo integral certificado: 29/164.**
+**Mods com escopo integral certificado: 30/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 17.7%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 18.3%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -57,7 +57,7 @@
 | ✅ | Ars Nouveau | 138/138 (100.0%) | 138 | ✅ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
 | ✅ | Ars Polymorphia | 0/0 | 0 | ✅ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-polymorphia/INDEX.md) |
 | ⚠️ | Ars Sable | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sable/INDEX.md) |
-| ⚠️ | Ars Sophisticated Compat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sophisticated-compat/INDEX.md) |
+| ✅ | Ars Sophisticated Compat | 9/9 (100.0%) | 9 | ✅ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-ars-sophisticated-compat/INDEX.md) |
 | ⚠️ | Ars Technica | 11/11 (100.0%) | 11 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-ars-technica/INDEX.md) |
 | ⚠️ | Ars Two Way Portals | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-two-way-portals/INDEX.md) |
 | ⚠️ | Ars Zero | 18/18 (100.0%) | 18 | ⚠️ | ⚠️ 0/18 verificados | ⚠️ 0/18 testados | [Ver fichas](✅-ars-zero/INDEX.md) |

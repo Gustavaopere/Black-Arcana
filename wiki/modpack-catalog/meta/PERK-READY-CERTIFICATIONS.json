@@ -113609,6 +113609,420 @@
           "reason": "Evidencia de fechamento de universo 3.4.5 com particao de classes/recursos e leitura Vineflower/javap de RegenSynergyHandler/SourceSynergyPolicy/ChunkScanUtil."
         }
       }
+    },
+    "✅-ars-sophisticated-compat/upgrades/magic-backpack-upgrade-template.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Ars Sophisticated Compat 0.3.0 exact physical JAR (CF file 8653384 identity mapping by filename/SHA1; no independent re-download/byte-compare). 9 provider-owned upgrade/template objects; 0 own spells/glyphs/rituals. Static bytecode/resource contract only; runtime QA NOT_TESTED; NO_MUTATION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "Identity/recipe/registration evidence from ModItems+jar resources."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/magic-backpack-upgrade-template.md",
+          "reason": "Template has no gameplay behavior beyond vanilla item/recipe ingredient role; no tick/container/components."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/magic-backpack-upgrade-template.md",
+          "reason": "No gameplay numeric parameters; vanilla Item with no custom logic/components."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/magic-backpack-upgrade-template.md",
+          "reason": "No targeting or runtime effect; item is a crafting ingredient only (static registration/recipe evidence)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/magic-backpack-upgrade-template.md",
+          "reason": "No cast cost/cooldown/consumption behavior; used only as crafting ingredient in recipes."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/magic-backpack-upgrade-template.md",
+          "reason": "No mutating hook; integration surface is recipe/data-pack item ID only (NO_MUTATION)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "jar tf + javap -private -c + recipe/lang/model/mods.toml inspection on exact SHA-1/SHA-256 artifact; commands listed in closure evidence."
+        }
+      }
+    },
+    "✅-ars-sophisticated-compat/upgrades/agronomic-sourcelink-upgrade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Ars Sophisticated Compat 0.3.0 exact physical JAR (CF file 8653384 identity mapping by filename/SHA1; no independent re-download/byte-compare). 9 provider-owned upgrade/template objects; 0 own spells/glyphs/rituals. Static bytecode/resource contract only; runtime QA NOT_TESTED; NO_MUTATION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "ModItems+SourceLinkType.AGRONOMIC+recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/agronomic-sourcelink-upgrade.md",
+          "reason": "Every 20 ticks server-side consumes 1 eligible item when destination capacity >= value; stores source to local SourceStorage upgrade or nearby SourceJarTile."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/agronomic-sourcelink-upgrade.md",
+          "reason": "Interval 20 ticks; range ±5 blocks; base 20/sapling 50; magic plant doubles; 1 item/cycle."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/agronomic-sourcelink-upgrade.md",
+          "reason": "No entity targeting; scans backpack inventory and nearby jar tiles."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/agronomic-sourcelink-upgrade.md",
+          "reason": "Consumes backpack item (1) as conversion input; no player cast."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/agronomic-sourcelink-upgrade.md",
+          "reason": "Uses Sophisticated handler + Ars ISourceTile/SourceJarTile; no own mutating hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "jar tf + javap -private -c + recipe/lang/model/mods.toml inspection on exact SHA-1/SHA-256 artifact; commands listed in closure evidence."
+        }
+      }
+    },
+    "✅-ars-sophisticated-compat/upgrades/alchemical-sourcelink-upgrade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Ars Sophisticated Compat 0.3.0 exact physical JAR (CF file 8653384 identity mapping by filename/SHA1; no independent re-download/byte-compare). 9 provider-owned upgrade/template objects; 0 own spells/glyphs/rituals. Static bytecode/resource contract only; runtime QA NOT_TESTED; NO_MUTATION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "ModItems+SourceLinkType.ALCHEMICAL+recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/alchemical-sourcelink-upgrade.md",
+          "reason": "Every 20 ticks consumes 1 eligible potion when destination capacity >= computed value; stores source."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/alchemical-sourcelink-upgrade.md",
+          "reason": "Interval 20 ticks; value 75+duration/50+amplifier*250+150 per effect, scaled by pow(2.1,effectCount) when >1; 1 item/cycle."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/alchemical-sourcelink-upgrade.md",
+          "reason": "No entity targeting; inventory + nearby jars."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/alchemical-sourcelink-upgrade.md",
+          "reason": "Consumes 1 potion item."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/alchemical-sourcelink-upgrade.md",
+          "reason": "No own mutating hook; Ars/Sophisticated boundaries."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "jar tf + javap -private -c + recipe/lang/model/mods.toml inspection on exact SHA-1/SHA-256 artifact; commands listed in closure evidence."
+        }
+      }
+    },
+    "✅-ars-sophisticated-compat/upgrades/mycelial-sourcelink-upgrade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Ars Sophisticated Compat 0.3.0 exact physical JAR (CF file 8653384 identity mapping by filename/SHA1; no independent re-download/byte-compare). 9 provider-owned upgrade/template objects; 0 own spells/glyphs/rituals. Static bytecode/resource contract only; runtime QA NOT_TESTED; NO_MUTATION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "ModItems+SourceLinkType.MYCELIAL+recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/mycelial-sourcelink-upgrade.md",
+          "reason": "Every 20 ticks consumes 1 eligible food (not crop/seed) when capacity >= value; stores source."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/mycelial-sourcelink-upgrade.md",
+          "reason": "Interval 20 ticks; value 11*nutrition+60*saturation; magic food => *2.5+10; 1 item/cycle."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/mycelial-sourcelink-upgrade.md",
+          "reason": "No entity targeting."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/mycelial-sourcelink-upgrade.md",
+          "reason": "Consumes 1 food item."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/mycelial-sourcelink-upgrade.md",
+          "reason": "No own mutating hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "jar tf + javap -private -c + recipe/lang/model/mods.toml inspection on exact SHA-1/SHA-256 artifact; commands listed in closure evidence."
+        }
+      }
+    },
+    "✅-ars-sophisticated-compat/upgrades/volcanic-sourcelink-upgrade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Ars Sophisticated Compat 0.3.0 exact physical JAR (CF file 8653384 identity mapping by filename/SHA1; no independent re-download/byte-compare). 9 provider-owned upgrade/template objects; 0 own spells/glyphs/rituals. Static bytecode/resource contract only; runtime QA NOT_TESTED; NO_MUTATION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "ModItems+SourceLinkType.VOLCANIC+recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/volcanic-sourcelink-upgrade.md",
+          "reason": "Every 20 ticks consumes 1 eligible fuel when capacity >= value; stores source."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/volcanic-sourcelink-upgrade.md",
+          "reason": "Interval 20 ticks; fire_essence=2000; else burnTime/12; blazing archwood log +100; archwood log +50; blaze powder min 300."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/volcanic-sourcelink-upgrade.md",
+          "reason": "No entity targeting."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/volcanic-sourcelink-upgrade.md",
+          "reason": "Consumes 1 fuel item."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/volcanic-sourcelink-upgrade.md",
+          "reason": "No own mutating hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "jar tf + javap -private -c + recipe/lang/model/mods.toml inspection on exact SHA-1/SHA-256 artifact; commands listed in closure evidence."
+        }
+      }
+    },
+    "✅-ars-sophisticated-compat/upgrades/vitalic-sourcelink-upgrade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Ars Sophisticated Compat 0.3.0 exact physical JAR (CF file 8653384 identity mapping by filename/SHA1; no independent re-download/byte-compare). 9 provider-owned upgrade/template objects; 0 own spells/glyphs/rituals. Static bytecode/resource contract only; runtime QA NOT_TESTED; NO_MUTATION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "ModItems+SourceLinkType.VITALIC+recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/vitalic-sourcelink-upgrade.md",
+          "reason": "Every 20 ticks consumes 1 eligible mob product when capacity >= value; stores source."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/vitalic-sourcelink-upgrade.md",
+          "reason": "Interval 20 ticks; fixed 200 for matching tags/items; else 0; 1 item/cycle."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/vitalic-sourcelink-upgrade.md",
+          "reason": "No entity targeting."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/vitalic-sourcelink-upgrade.md",
+          "reason": "Consumes 1 mob-drop item."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/vitalic-sourcelink-upgrade.md",
+          "reason": "No own mutating hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "jar tf + javap -private -c + recipe/lang/model/mods.toml inspection on exact SHA-1/SHA-256 artifact; commands listed in closure evidence."
+        }
+      }
+    },
+    "✅-ars-sophisticated-compat/upgrades/enchanters-upgrade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Ars Sophisticated Compat 0.3.0 exact physical JAR (CF file 8653384 identity mapping by filename/SHA1; no independent re-download/byte-compare). 9 provider-owned upgrade/template objects; 0 own spells/glyphs/rituals. Static bytecode/resource contract only; runtime QA NOT_TESTED; NO_MUTATION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "ModItems+EnchantersUpgradeItem/Wrapper+recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/enchanters-upgrade.md",
+          "reason": "Every 20 ticks server-side finds SourceStorage with >=25 source and repairs 1 damaged+enchanted filtered item by 1 durability."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/enchanters-upgrade.md",
+          "reason": "SOURCE_PER_DURABILITY=25; 1 durability/cycle; filter 3 slots; empty allow-list matches all."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/enchanters-upgrade.md",
+          "reason": "No entity targeting; selects item in backpack inventory by filter/lowest durability ratio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/enchanters-upgrade.md",
+          "reason": "Consumes 25 source from local SourceStorage upgrade."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/enchanters-upgrade.md",
+          "reason": "Depends on SourceStorageUpgradeWrapper in same handler; no own mutating hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "jar tf + javap -private -c + recipe/lang/model/mods.toml inspection on exact SHA-1/SHA-256 artifact; commands listed in closure evidence."
+        }
+      }
+    },
+    "✅-ars-sophisticated-compat/upgrades/potion-jar-upgrade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Ars Sophisticated Compat 0.3.0 exact physical JAR (CF file 8653384 identity mapping by filename/SHA1; no independent re-download/byte-compare). 9 provider-owned upgrade/template objects; 0 own spells/glyphs/rituals. Static bytecode/resource contract only; runtime QA NOT_TESTED; NO_MUTATION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "ModItems+PotionJarUpgradeItem/Wrapper+recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/potion-jar-upgrade.md",
+          "reason": "Every 20 ticks loads 1 compatible potion from backpack (stores duration, returns bottle) and maintains effects on LivingEntity when auto-consume active."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/potion-jar-upgrade.md",
+          "reason": "BASE_CAPACITY_TICKS=24000 scaled by stack multiplier; refresh threshold <=220 ticks; apply min(240,stored+20); consume 20 ticks/cycle."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/potion-jar-upgrade.md",
+          "reason": "Affects carrying LivingEntity; no hostile targeting."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/potion-jar-upgrade.md",
+          "reason": "Consumes potion items and stored duration ticks; returns glass bottle."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/potion-jar-upgrade.md",
+          "reason": "Vanilla potion components + Sophisticated handler; no own mutating hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "jar tf + javap -private -c + recipe/lang/model/mods.toml inspection on exact SHA-1/SHA-256 artifact; commands listed in closure evidence."
+        }
+      }
+    },
+    "✅-ars-sophisticated-compat/upgrades/backpack-source-storage-upgrade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "provider_universe_closed": true,
+      "scope_note": "Ars Sophisticated Compat 0.3.0 exact physical JAR (CF file 8653384 identity mapping by filename/SHA1; no independent re-download/byte-compare). 9 provider-owned upgrade/template objects; 0 own spells/glyphs/rituals. Static bytecode/resource contract only; runtime QA NOT_TESTED; NO_MUTATION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "ModItems/SourceStorageUpgradeItem/Wrapper/Container registration and recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/backpack-source-storage-upgrade.md",
+          "reason": "Server tick moves source (rate 1000) to nearby jars via SourceUtil when enabled and canProvide; modes INPUT/BOTH/OUTPUT gate accept/provide."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/backpack-source-storage-upgrade.md",
+          "reason": "BASE_CAPACITY=10000 scaled by stackSizeMultiplier (int max clamp); TRANSFER_RATE=1000; min multiplier ceil(source/10000)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/backpack-source-storage-upgrade.md",
+          "reason": "No entity targeting; relays around stored/holder position to jars (radius 5 in call)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/backpack-source-storage-upgrade.md",
+          "reason": "No cast/cooldown/mana; transfers stored source."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/upgrades/backpack-source-storage-upgrade.md",
+          "reason": "ISourceTile/ITickableUpgrade wrapper in Sophisticated handler; no own mutating hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+          "reason": "jar tf + javap -private -c + recipe/lang/model/mods.toml inspection on exact SHA-1/SHA-256 artifact; commands listed in closure evidence."
+        }
+      }
     }
   },
   "providers": {
@@ -116588,6 +117002,20 @@
       "modlist_declared_version": "1.0.3",
       "modlist_declared_jar": "ars_polymorphia-1.0.3.jar",
       "source_revision": "Vonr/Ars-Polymorphia@97c0838b5a89645cc60217e8e15e85dfefc75a2c"
+    },
+    "✅-ars-sophisticated-compat": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-ars-sophisticated-compat/evidence/EXACT-0.3.0-CLOSURE.md",
+      "version": "0.3.0",
+      "artifact_sha1": "7cc6c1e1d92d109230f68b6a63dc4bfb13c245a6",
+      "artifact_sha256": "113286f68be4b1ef239a82602e4d11fdc0be43db3949227684e235cc789e687a",
+      "artifact_size_bytes": 68871,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 9,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "status": "CATALOGED_STATIC_CLOSED",
+      "scope_note": "9 provider-owned items/upgrades documented from exact physical jar; 0 spells/glyphs/rituals. Runtime QA NOT_TESTED; NO_MUTATION."
     }
   },
   "known_rosters": {
