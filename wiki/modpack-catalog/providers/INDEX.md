@@ -2,9 +2,9 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 31/164.**
+**Providers com catálogo concluído: 30/164.**
 
-**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 18.9%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 18.3%`
 
 **Fichas catalogadas (somente fichas detectadas): 2583/4613.**
 
@@ -73,7 +73,7 @@
 | ✅ | Bosses Rise | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-bosses-rise/INDEX.md) |
 | ✅ | Cataclysm | 57/57 (100.0%) | 57 | ✅ | ⚠️ 0/57 verificados | ⚠️ 0/57 testados | [Ver fichas](✅-cataclysm/INDEX.md) |
 | ✅ | Cataclysm Spellbooks | 59/59 (100.0%) | 59 | ✅ | ⚠️ 0/59 verificados | ⚠️ 0/59 testados | [Ver fichas](✅-cataclysm-spellbooks/INDEX.md) |
-| ✅ | Cold Sweat | 0/0 | 0 | ✅ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-cold-sweat/INDEX.md) |
+| ⚠️ | Cold Sweat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-cold-sweat/INDEX.md) |
 | ✅ | Companions | 9/9 (100.0%) | 9 | ✅ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-companions/INDEX.md) |
 | ⚠️ | Corail Tombstone | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-corail-tombstone/INDEX.md) |
 | ⚠️ | Create Chromatic Return | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-create-chromatic-return/INDEX.md) |

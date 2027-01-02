@@ -270,7 +270,77 @@ def mod_certified(mod, cards, ledger):
         expected = info.get("object_count")
         # A provider with a proven empty catalogable universe has no per-object
         # cards to certify; the closure evidence is the provider-level proof.
-        if not these and (expected == 0 or expected is None):
+        # object_count must be explicitly declared as 0 (not missing/null/undefined),
+        # and the provider must explicitly declare a zero-universe closure status.
+        # The evidence file must exist, be a Markdown file, located in the corresponding provider directory,
+        # and its content must be consistent with the provider identity and closure claim.
+        if (not these and type(expected) is int and expected == 0
+                and info.get("status") == "CATALOGED_STATIC_ZERO_UNIVERSE"):
+            evidence = info.get("evidence")
+            if not isinstance(evidence, str) or not evidence.strip():
+                return False
+            # Safety: must be a repo-relative .md path with no traversal/absolute/URL forms.
+            parts = Path(evidence).parts
+            if (not evidence.endswith(".md")
+                    or not parts
+                    or any(p in {"..", ".", ""} for p in parts)
+                    or Path(evidence).is_absolute()
+                    or ":" in evidence
+                    or "\\" in evidence
+                    or "://" in evidence):
+                return False
+            # Resolve real repo-relative paths first; fall back to provider-relative for test roots.
+            evidence_path = (REPO / evidence).resolve()
+            if not evidence_path.is_file():
+                evidence_path = (mod / evidence).resolve()
+            try:
+                if not evidence_path.is_file():
+                    return False
+                # Must be inside the corresponding provider directory.
+                if not evidence_path.is_relative_to(mod.resolve()):
+                    return False
+                evidence_text = evidence_path.read_text(encoding="utf-8", errors="ignore")
+                text_lower = evidence_text.lower()
+                mod_name = mod.name.lstrip("✅-").lstrip("⚠️-").lower()
+                # Identity: must correspond to this provider (not generic "provider" words).
+                has_identity_marker = (mod.name.lower() in text_lower
+                                       or mod_name in text_lower
+                                       or mod_name.replace('-', '_') in text_lower
+                                       or mod_name.replace('-', ' ') in text_lower)
+                # Applicable version/hash must be present in evidence.
+                version = info.get("version")
+                has_version = isinstance(version, str) and version.strip() != "" and version.lower() in text_lower
+                has_hash = any(
+                    isinstance(info.get(k), str) and info.get(k).strip() != "" and info.get(k).lower() in text_lower
+                    for k in ("artifact_sha1", "artifact_sha256")
+                )
+                # Explicit zero-universe closed declaration (no generic 'closed'/'zero' alone).
+                has_explicit_zero_universe = (
+                    "zero_semantic" in text_lower
+                    or "zero semantic-magic" in text_lower
+                    or "universo semântico-mágico próprio fechado em 0" in text_lower
+                    or "universo semantico-magico proprio fechado em 0" in text_lower
+                    or "semantic-magic/perk-relevant universe: 0" in text_lower
+                    or "zero semantic-magic/perk-relevant universe" in text_lower
+                )
+                has_explicit_closed = (
+                    "universo fechado" in text_lower
+                    or "universe closed" in text_lower
+                    or "closed in 0" in text_lower
+                    or "fechado em 0" in text_lower
+                )
+                has_explicit_object_count_zero = (
+                    "object_count=0" in text_lower
+                    or "object_count: 0" in text_lower
+                    or "object count: 0" in text_lower
+                    or "| 0 |" in text_lower
+                    or "objeto(s) proprio(s)" in text_lower and "0" in text_lower
+                )
+                if not (has_identity_marker and has_version and has_hash
+                        and has_explicit_zero_universe and has_explicit_closed and has_explicit_object_count_zero):
+                    return False
+            except Exception:
+                return False
             return True
         return bool(these and all(certified(p, ledger) for p in these))
     return False
