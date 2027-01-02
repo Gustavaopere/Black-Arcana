@@ -302,24 +302,42 @@ def mod_certified(mod, cards, ledger):
                 evidence_text = evidence_path.read_text(encoding="utf-8", errors="ignore")
                 text_lower = evidence_text.lower()
                 mod_name = mod.name.lstrip("✅-").lstrip("⚠️-").lower()
-                has_zero_marker = ("zero_semantic" in text_lower
-                                   or "object_count" in text_lower
-                                   or "universo semântico" in text_lower
-                                   or "universo semantico" in text_lower
-                                   or "semantic-magic/perk-relevant universe" in text_lower
-                                   or "zero semantic" in text_lower
-                                   or "zero-universe" in text_lower
-                                   or "universe_closed" in text_lower)
-                has_closed_marker = ("fechado" in text_lower or "closed" in text_lower)
-                # Identity/closure consistency: evidence must be inside the corresponding provider dir (enforced above)
-                # and include explicit zero-universe closure markers plus provider identity/name token.
+                # Identity: must correspond to this provider (not generic "provider" words).
                 has_identity_marker = (mod.name.lower() in text_lower
                                        or mod_name in text_lower
                                        or mod_name.replace('-', '_') in text_lower
-                                       or mod_name.replace('-', ' ') in text_lower
-                                       or "provider" in text_lower
-                                       or "zero_semantic" in text_lower)
-                if not (has_zero_marker and has_closed_marker and has_identity_marker):
+                                       or mod_name.replace('-', ' ') in text_lower)
+                # Applicable version/hash must be present in evidence.
+                version = info.get("version")
+                has_version = isinstance(version, str) and version.strip() != "" and version.lower() in text_lower
+                has_hash = any(
+                    isinstance(info.get(k), str) and info.get(k).strip() != "" and info.get(k).lower() in text_lower
+                    for k in ("artifact_sha1", "artifact_sha256")
+                )
+                # Explicit zero-universe closed declaration (no generic 'closed'/'zero' alone).
+                has_explicit_zero_universe = (
+                    "zero_semantic" in text_lower
+                    or "zero semantic-magic" in text_lower
+                    or "universo semântico-mágico próprio fechado em 0" in text_lower
+                    or "universo semantico-magico proprio fechado em 0" in text_lower
+                    or "semantic-magic/perk-relevant universe: 0" in text_lower
+                    or "zero semantic-magic/perk-relevant universe" in text_lower
+                )
+                has_explicit_closed = (
+                    "universo fechado" in text_lower
+                    or "universe closed" in text_lower
+                    or "closed in 0" in text_lower
+                    or "fechado em 0" in text_lower
+                )
+                has_explicit_object_count_zero = (
+                    "object_count=0" in text_lower
+                    or "object_count: 0" in text_lower
+                    or "object count: 0" in text_lower
+                    or "| 0 |" in text_lower
+                    or "objeto(s) proprio(s)" in text_lower and "0" in text_lower
+                )
+                if not (has_identity_marker and has_version and has_hash
+                        and has_explicit_zero_universe and has_explicit_closed and has_explicit_object_count_zero):
                     return False
             except Exception:
                 return False

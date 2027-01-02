@@ -12,12 +12,12 @@ Status: EXACT PHYSICAL JAR AUDITED / SOURCE-PINNED 97c0838 / ZERO SEMANTIC-MAGIC
 
 ## Inventário estrutural (jar tf)
 
-Total: 20 entries (files).
-- 10 classes: ArsPolymorphia, CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor, CraftingTerminalScreenMixin, APNetworking, APNetworking\, PacketResetCraftingResult, CraftingTerminalWidget, Widgets.
-- 7 PNG assets: ars_polymorphia.png (logo) + 6 GUI sprites (selector_button*, output_button*, current_output* with highlighted variants).
-- 3 metadata: ars_polymorphia.mixins.json, META-INF/neoforge.mods.toml, META-INF/MANIFEST.MF.
-- No refmap.json present in JAR (declared in mixin config as ars_polymorphia.refmap.json but absent from jar tf inventory).
-- Inventário (jar tf): 33 entries total = 20 file entries + 13 directory entries. Files (20): 10 class files (ArsPolymorphia, CraftingLecternTileAccessor, CraftingLecternTileMixin, CraftingTerminalMenuAccessor, CraftingTerminalScreenMixin, APNetworking, APNetworking$ClientMessageHandler inner class, PacketResetCraftingResult, CraftingTerminalWidget, Widgets), 7 PNG assets (ars_polymorphia.png + 6 GUI sprites: selector_button, selector_button_highlighted, output_button, output_button_highlighted, current_output, current_output_highlighted), 3 metadata files (ars_polymorphia.mixins.json, META-INF/neoforge.mods.toml, META-INF/MANIFEST.MF).
+- Total: **33 entries** = **20 file entries + 13 directory entries**.
+- Arquivos (20):
+  - 10 classes: `ArsPolymorphia`, `CraftingLecternTileAccessor`, `CraftingLecternTileMixin`, `CraftingTerminalMenuAccessor`, `CraftingTerminalScreenMixin`, `APNetworking`, `APNetworking$ClientMessageHandler` (inner class), `PacketResetCraftingResult`, `CraftingTerminalWidget`, `Widgets`.
+  - 7 PNG assets: `ars_polymorphia.png` (logo) + 6 GUI sprites (`selector_button`, `selector_button_highlighted`, `output_button`, `output_button_highlighted`, `current_output`, `current_output_highlighted`).
+  - 3 metadata: `ars_polymorphia.mixins.json`, `META-INF/neoforge.mods.toml`, `META-INF/MANIFEST.MF`.
+- `refmap.json` declarado no mixin config (`ars_polymorphia.refmap.json`) mas **ausente do JAR**.
 
 Sem diretório data/. Sem registries JSON de spells/glyphs/rituals. Sem classes de item/bloco/entidade/efeito/spell.
 
@@ -41,8 +41,8 @@ refmap (declared in mixin config): ars_polymorphia.refmap.json (NOTE: no refmap.
 
 - ArsPolymorphia: @Mod("ars_polymorphia"); construtor registra APNetworking.register(IEventBus); onDatapackSyncEvent guardado por !FMLEnvironment.production injeta 2 receitas de teste (ars_nouveau:novice_spell_book a partir de bookshelves / planks+book) via PolymorphApi.getInstance().getRecipeManager() e CraftingLecternTile.getRecipeManager(); não registra items/blocks/entities/effects/spells.
 - APNetworking: PROTOCOL_VERSION="1";
-registerPayloads registra play-to-server ResetCraftingResultPacket.TYPE (codec/stream UNIT_CODEC); handler ServerMessageHandler#handle obtém ServerPlayer e delega para ResetCraftingResultPacket#handle.
-- ResetCraftingResultPacket: TYPE = ars_polymorphia:reset_crafting_result; handle: exige sender.containerMenu instanceof CraftingTerminalMenu, obtém lectern tile/matrix/level, resolve receita via PolymorphApi.common().getRecipeManager().getPlayerRecipe(menu, RecipeType.CRAFTING, matrix, level, sender), seleciona no PlayerRecipeData, chama invokeOnCraftingMatrixChanged, faz currentRecipe = holder.value(), broadcast; no-op em falhas.
+registerPayloads registra play-to-server `PacketResetCraftingResult.TYPE` (`ars_polymorphia:reset_crafting_result`, codec/stream `EMPTY_CODEC`/unit); `ServerMessageHandler#handle` obtém `ServerPlayer` e delega para `PacketResetCraftingResult#handle`.
+- `PacketResetCraftingResult`: `TYPE = ars_polymorphia:reset_crafting_result`; `handle`: exige `sender.containerMenu instanceof CraftingTerminalMenu`, obtém lectern tile/matrix/level, resolve receita via `PolymorphApi.common().getRecipeManager().getPlayerRecipe(menu, RecipeType.CRAFTING, matrix, level, sender)`, seleciona no `PlayerRecipeData`, chama `invokeOnCraftingMatrixChanged`, faz `currentRecipe = holder.value()`, broadcast; no-op em falhas.
 - CraftingLecternTileMixin: @Inject HEAD cancellable em onCraftingMatrixChanged(UUID); re-resolve receitas de crafting válidas do CraftingLecternTile pelo RecipeManager, preserva seleção Polymorph válida, sincroniza SPacketRecipesList/SPacketPlayerRecipeSync, atualiza currentRecipe/slot; cancela método original quando aplicável.
 - CraftingTerminalScreenMixin: client; @Inject em init (RETURN) cria RecipesWidget.create((CraftingTerminalScreen)(Object)this) e envia PacketResetCraftingResult.INSTANCE ao servidor (PacketDistributor.sendToServer). Sem hooks nomeados além do mixin.
 - Accessors: apenas invoker/accessor para refresh Ars e acesso ao slot/tile.
@@ -55,4 +55,4 @@ registerPayloads registra play-to-server ResetCraftingResultPacket.TYPE (codec/s
 
 ## Conclusão
 
-Universo de objetos mágicos/perk-relevantes próprios independentes: **0**. Superfície é adapter técnico bridge (crafting recipe conflict) com contrato estático documentável; runtime QA permanece fail-closed.
+Declaração explícita (provider ars_polymorphia, version 1.0.4, SHA1 a846a4945c0a0b4cecf171f7d1b352d8a69f43c5, SHA256 0e5aebd79c186516410174b7a58fb003d496f13385209c0cb4f514bc7b78a05b): universo semântico-mágico próprio fechado em 0; ZERO_SEMANTIC crafting-conflict bridge; object_count=0; universe_closed=true. Superfície é adapter técnico bridge (crafting recipe conflict) com contrato estático documentável; runtime QA permanece fail-closed.

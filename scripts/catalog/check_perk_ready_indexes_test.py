@@ -410,10 +410,21 @@ class IndexTests(unittest.TestCase):
     def test_empty_universe_requires_explicit_zero_object_count(self):
         mod = self.root / "✅-example"
         mod.mkdir(parents=True)
-        # Create evidence file with zero-universe keywords
+        # Create evidence file with explicit zero-universe closure + provider identity + version/hash
         evidence_file = mod / "e.md"
-        evidence_file.write_text("ZERO_SEMANTIC_CRAFTING_CONFLICT_BRIDGE universe closed", encoding="utf-8")
-        base = {"universe_closed": True, "evidence": "e.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE"}
+        evidence_file.write_text(
+            "provider example version 1.2.3 sha1 aaa sha256 bbb "
+            "ZERO_SEMANTIC universe closed object_count=0 universo semântico-mágico próprio fechado em 0",
+            encoding="utf-8",
+        )
+        base = {
+            "universe_closed": True,
+            "evidence": "e.md",
+            "status": "CATALOGED_STATIC_ZERO_UNIVERSE",
+            "version": "1.2.3",
+            "artifact_sha1": "aaa",
+            "artifact_sha256": "bbb",
+        }
         self.ledger["providers"] = {"✅-example": dict(base)}
         self.save_manifest()
         # missing object_count must not be treated as zero
@@ -430,11 +441,22 @@ class IndexTests(unittest.TestCase):
         # Create evidence file in the test provider directory
         self.mod.mkdir(parents=True, exist_ok=True)
         evidence_file = self.mod / "e.md"
-        evidence_file.write_text("ZERO_SEMANTIC_CRAFTING_CONFLICT_BRIDGE universe closed", encoding="utf-8")
+        evidence_file.write_text(
+            "provider example version 1.2.3 sha1 aaa sha256 bbb "
+            "ZERO_SEMANTIC universe closed object_count=0 universo semântico-mágico próprio fechado em 0",
+            encoding="utf-8",
+        )
 
         ledger = {"providers": {}}
         # missing object_count should NOT certify
-        info = {"universe_closed": True, "status": "CATALOGED_STATIC_ZERO_UNIVERSE", "evidence": "e.md"}
+        info = {
+            "universe_closed": True,
+            "status": "CATALOGED_STATIC_ZERO_UNIVERSE",
+            "evidence": "e.md",
+            "version": "1.2.3",
+            "artifact_sha1": "aaa",
+            "artifact_sha256": "bbb",
+        }
         self.assertFalse(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": info}}))
         # object_count must be int 0
         for bad in [1, "0", False, None]:
@@ -446,7 +468,7 @@ class IndexTests(unittest.TestCase):
         # valid zero-universe should certify
         self.assertTrue(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": {**info, "object_count": 0}}}))
         # status missing but universe_closed and object_count=0 should NOT certify (status required)
-        info_no_status = {"universe_closed": True, "object_count": 0, "evidence": "e.md"}
+        info_no_status = {"universe_closed": True, "object_count": 0, "evidence": "e.md", "version": "1.2.3", "artifact_sha1": "aaa"}
         self.assertFalse(c.mod_certified(self.mod, [], {**ledger, "providers": {"✅-example": info_no_status}}))
 
     def test_empty_universe_rejects_nonexistent_evidence_file(self):
@@ -470,11 +492,38 @@ class IndexTests(unittest.TestCase):
         dummy = self.root / "wiki/modpack-catalog/providers/✅-example/DUMMY.md"
         dummy.parent.mkdir(parents=True, exist_ok=True)
         dummy.write_text("This is a dummy evidence file about something else entirely.", encoding="utf-8")
-        base = {"universe_closed": True, "object_count": 0, "evidence": "DUMMY.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE"}
+        base = {"universe_closed": True, "object_count": 0, "evidence": "DUMMY.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE", "version": "1.2.3", "artifact_sha1": "aaa", "artifact_sha256": "bbb"}
         self.ledger["providers"]["✅-example"] = dict(base)
         self.save_manifest()
         c.check(self.root)
         self.assertFalse(c.mod_certified(self.mod, [], {"providers": self.ledger["providers"]}))
+
+    def test_empty_universe_rejects_divergent_identity(self):
+        self.mod.mkdir(parents=True, exist_ok=True)
+        (self.mod / "e.md").write_text(
+            "provider other-mod version 1.2.3 sha1 aaa sha256 bbb ZERO_SEMANTIC universe closed object_count=0 fechado em 0",
+            encoding="utf-8",
+        )
+        info = {"universe_closed": True, "object_count": 0, "evidence": "e.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE", "version": "1.2.3", "artifact_sha1": "aaa", "artifact_sha256": "bbb"}
+        self.assertFalse(c.mod_certified(self.mod, [], {"providers": {"✅-example": info}}))
+
+    def test_empty_universe_rejects_not_closed_declaration(self):
+        self.mod.mkdir(parents=True, exist_ok=True)
+        (self.mod / "e.md").write_text(
+            "provider example version 1.2.3 sha1 aaa sha256 bbb ZERO_SEMANTIC universe open object_count=0",
+            encoding="utf-8",
+        )
+        info = {"universe_closed": True, "object_count": 0, "evidence": "e.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE", "version": "1.2.3", "artifact_sha1": "aaa", "artifact_sha256": "bbb"}
+        self.assertFalse(c.mod_certified(self.mod, [], {"providers": {"✅-example": info}}))
+
+    def test_empty_universe_rejects_nonzero_count_declaration(self):
+        self.mod.mkdir(parents=True, exist_ok=True)
+        (self.mod / "e.md").write_text(
+            "provider example version 1.2.3 sha1 aaa sha256 bbb ZERO_SEMANTIC universe closed object_count=2",
+            encoding="utf-8",
+        )
+        info = {"universe_closed": True, "object_count": 2, "evidence": "e.md", "status": "CATALOGED_STATIC_ZERO_UNIVERSE", "version": "1.2.3", "artifact_sha1": "aaa", "artifact_sha256": "bbb"}
+        self.assertFalse(c.mod_certified(self.mod, [], {"providers": {"✅-example": info}}))
 
     def test_exact_scope_preserves_exclusions_and_fails_closed(self):
         conditional_card = self.sub / "conditional.md"
