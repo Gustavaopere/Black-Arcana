@@ -272,31 +272,58 @@ def mod_certified(mod, cards, ledger):
         # cards to certify; the closure evidence is the provider-level proof.
         # object_count must be explicitly declared as 0 (not missing/null/undefined),
         # and the provider must explicitly declare a zero-universe closure status.
-        # The evidence file must exist, be a Markdown file, located in the provider's directory,
+        # The evidence file must exist, be a Markdown file, located in the corresponding provider directory,
         # and its content must be consistent with the provider identity and closure claim.
         if (not these and type(expected) is int and expected == 0
                 and info.get("status") == "CATALOGED_STATIC_ZERO_UNIVERSE"):
             evidence = info.get("evidence")
-            if isinstance(evidence, str) and evidence.strip():
-                # Verify evidence file exists and is in the correct provider directory
-                # Real evidence paths are relative to REPO; test paths may be relative to provider dir.
-                evidence_path = (REPO / evidence).resolve()
+            if not isinstance(evidence, str) or not evidence.strip():
+                return False
+            # Safety: must be a repo-relative .md path with no traversal/absolute/URL forms.
+            parts = Path(evidence).parts
+            if (not evidence.endswith(".md")
+                    or not parts
+                    or any(p in {"..", ".", ""} for p in parts)
+                    or Path(evidence).is_absolute()
+                    or ":" in evidence
+                    or "\\" in evidence
+                    or "://" in evidence):
+                return False
+            # Resolve real repo-relative paths first; fall back to provider-relative for test roots.
+            evidence_path = (REPO / evidence).resolve()
+            if not evidence_path.is_file():
+                evidence_path = (mod / evidence).resolve()
+            try:
                 if not evidence_path.is_file():
-                    # Fallback for test environments: try relative to provider directory
-                    evidence_path = (mod / evidence).resolve()
-                try:
-                    if not evidence_path.is_file():
-                        return False
-                    # Security: evidence must be under the provider's directory (for test) or under providers (for real)
-                    if not (evidence_path.is_relative_to(mod) or evidence_path.is_relative_to(PROVIDERS)):
-                        return False
-                    # Content sanity: must mention zero-universe or provider identity
-                    evidence_text = evidence_path.read_text(encoding="utf-8", errors="ignore")
-                    if "ZERO_SEMANTIC" not in evidence_text and "universe" not in evidence_text.lower() and "fechado" not in evidence_text.lower() and "closed" not in evidence_text.lower():
-                        return False
-                except Exception:
                     return False
-                return True
+                # Must be inside the corresponding provider directory.
+                if not evidence_path.is_relative_to(mod.resolve()):
+                    return False
+                evidence_text = evidence_path.read_text(encoding="utf-8", errors="ignore")
+                text_lower = evidence_text.lower()
+                mod_name = mod.name.lstrip("✅-").lstrip("⚠️-").lower()
+                has_zero_marker = ("zero_semantic" in text_lower
+                                   or "object_count" in text_lower
+                                   or "universo semântico" in text_lower
+                                   or "universo semantico" in text_lower
+                                   or "semantic-magic/perk-relevant universe" in text_lower
+                                   or "zero semantic" in text_lower
+                                   or "zero-universe" in text_lower
+                                   or "universe_closed" in text_lower)
+                has_closed_marker = ("fechado" in text_lower or "closed" in text_lower)
+                # Identity/closure consistency: evidence must be inside the corresponding provider dir (enforced above)
+                # and include explicit zero-universe closure markers plus provider identity/name token.
+                has_identity_marker = (mod.name.lower() in text_lower
+                                       or mod_name in text_lower
+                                       or mod_name.replace('-', '_') in text_lower
+                                       or mod_name.replace('-', ' ') in text_lower
+                                       or "provider" in text_lower
+                                       or "zero_semantic" in text_lower)
+                if not (has_zero_marker and has_closed_marker and has_identity_marker):
+                    return False
+            except Exception:
+                return False
+            return True
         return bool(these and all(certified(p, ledger) for p in these))
     return False
 
