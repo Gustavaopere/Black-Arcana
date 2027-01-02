@@ -27,16 +27,16 @@ neoforge-rpg-skilltree PROJECT-INSTRUCTIONS/modlist/modlist.md, consultada nesta
 - gradle.properties: mod_version=1.0.4, mod_id=ars_polymorphia, licença GNU LGPL 3.0, MC 1.21.1, NeoForge 21.1.228 ([21.1.228,)), Ars Nouveau 5.13.4.1434 ([5.13.4,)), Polymorph 5995380 / range [1.0.7,).
 - META-INF/neoforge.mods.toml (jar/source template): deps required
 neoforge [21.1.228,), minecraft [1.21,1.21.1), ars_nouveau [5.13.4,) (AFTER, BOTH), polymorph [1.0.7,) (AFTER, SERVER). Mixin config ars_polymorphia.mixins.json.
-- Observação de host físico: pack expõe ars_nouveau-1.21.1-5.14.0.jar (satisfaz [5.13.4,)), polymorph-neoforge-1.2.0+1.21.1.jar (modId polymorph, satisfaz [1.0.7,)) e também polymorph_plus-neoforge-1.5.1-1.21.1.jar (polymorph_plus). A dependência declarada é polymorph; a presença de polymorph_plus é coexistência observada, não prova de alias de modId/API.
+- Observação de host físico: pack expõe ars_nouveau-1.21.1-5.14.0.jar e polymorph-neoforge-1.2.0+1.21.1.jar (modId polymorph) e também polymorph_plus-neoforge-1.5.1-1.21.1.jar (polymorph_plus). A dependência declarada é polymorph; a presença de polymorph_plus é coexistência observada, não prova de alias de modId/API. Apesar de versões de deps/modloader observadas no host, o range Minecraft declarado `[1.21,1.21.1)` exclui 1.21.1; portanto compatibilidade Minecraft/runtime NÃO presumida.
 
 ## Superfície provider-owned (inventário fechado)
 
 Sem registries/provider-owned objects de magia: nenhum spell/glyph/ritual/escola/recurso de mana/entidade/bloco/item/data asset de gameplay. Superfície direta exata:
 
 - 1 classe de entrypoint: ArsPolymorphia (@Mod("ars_polymorphia"), dist = Dist.DEDICATED_SERVER).
-- 1 classe de networking: APNetworking (registrar versão 1, play-to-server ResetCraftingResultPacket).
+- 1 classe de networking: APNetworking (registrar versão 1, play-to-server `PacketResetCraftingResult`).
 - 1 payload serverbound: ars_polymorphia:reset_crafting_result (unit codec/stream, sem stack/recipe id arbitrário do cliente).
-- 1 handler: ResetCraftingResultPacket#handle (server-side).
+- 1 handler: `PacketResetCraftingResult#handle` (server-side).
 - 4 mixins/accessors (3 common + 1 client),
 required=true, Java 21:
   - CraftingLecternTileAccessor (invoker invokeOnCraftingMatrixChanged(UUID))
@@ -71,7 +71,7 @@ required=true em alvos Ars Nouveau internos (CraftingLecternTile, CraftingTermin
 
 - Runtime QA físico: **NOT_TESTED / FAIL-CLOSED** (sem boot dedicado/cliente, sem teste multiplayer, sem teste de conflito real de receita, sem reload/reconnect).
 - Hooks mutadores de gameplay Black Arcana: **N/A (NO_MUTATION catalog only)**.
-- Compatibilidade declarada por metadata vs host físico: satisfazível em tese (Ars 5.14.0 >= 5.13.4; polymorph 1.2.0 >= 1.0.7; MC 1.21.1; NeoForge 21.1.248 host >= 21.1.228), mas compatibilidade runtime real NÃO comprovada.
+- Compatibilidade Minecraft declarada por metadata vs host físico: **NÃO satisfeita/não presumida** porque `minecraft [1.21,1.21.1)` exclui 1.21.1 (host 1.21.1). Demais deps/modloader observados não comprovam compatibilidade runtime real.
 
 ## Evidências
 

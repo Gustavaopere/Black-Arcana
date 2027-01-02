@@ -27,7 +27,7 @@ Adapter entre Ars Nouveau CraftingLecternTile/terminal e Polymorph recipe select
 
 ## Limites/NÃO VERIFICADO
 
-- Compatibilidade runtime real com Ars 5.14.0 / polymorph 1.2.0+1.21.1 no host atual (MC range [1.21,1.21.1) exclui 1.21.1): NÃO VERIFICADO (metadata compatível em range; mixins required=true).
+- Compatibilidade runtime real no host atual: **NÃO VERIFICADO / NÃO PRESUMIDA**. O range Minecraft declarado `[1.21,1.21.1)` exclui 1.21.1 (host 1.21.1), portanto não há compatibilidade MC presumida; demais deps/modloader e mixins `required=true` não comprovam runtime.
 - Isolamento multiplayer (2 jogadores, mesmo lectern): NÃO VERIFICADO.
 - Persistência reload/reconnect da seleção: NÃO VERIFICADO.
 - Comportamento com polymorph_plus coexistindo: NÃO VERIFICADO (dep declarada é polymorph).
