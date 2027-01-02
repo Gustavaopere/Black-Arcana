@@ -431,7 +431,7 @@ class IndexTests(unittest.TestCase):
         self.mod.mkdir(parents=True, exist_ok=True)
         evidence_file = self.mod / "e.md"
         evidence_file.write_text("ZERO_SEMANTIC_CRAFTING_CONFLICT_BRIDGE universe closed", encoding="utf-8")
-        
+
         ledger = {"providers": {}}
         # missing object_count should NOT certify
         info = {"universe_closed": True, "status": "CATALOGED_STATIC_ZERO_UNIVERSE", "evidence": "e.md"}
