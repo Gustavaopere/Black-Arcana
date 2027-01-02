@@ -22,9 +22,9 @@
 
 **Barra das fichas estáticas observadas:** `███████████░░░░░░░░░ 55.8%`
 
-**Mods com escopo integral certificado: 29/164.**
+**Mods com escopo integral certificado: 28/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 17.7%`
+**Progresso global confirmado (homologação integral para perks):** `███░░░░░░░░░░░░░░░░░ 17.1%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
